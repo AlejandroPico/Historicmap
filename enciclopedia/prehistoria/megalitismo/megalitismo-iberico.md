@@ -56,7 +56,7 @@ La península ibérica es, después de Francia, la región de Europa con más mo
 Esta página continúa la historia que termina en [[prehistoria-neolitico-iberico|el Neolítico ibérico]], cuyo último apartado anuncia la aparición de los sepulcros megalíticos. El contexto europeo y el debate sobre el origen del megalitismo están en [[prehistoria-megalitismo|el megalitismo]], y el foco bretón con el que se relaciona, en [[prehistoria-carnac-bretana|Carnac y Bretaña]]. El arte esquemático pintado en abrigos, contemporáneo de los megalitos, se trata en [[prehistoria-arte-levantino-esquematico|el arte levantino y esquemático]].
 
 :::clave
-El megalitismo ibérico comenzó hacia el 4500–4000 a. C. en el oeste y el suroeste peninsulares, alcanzó su máxima escala en el IV milenio con monumentos como Menga y la Anta Grande do Zambujeiro y se transformó en el III milenio, durante el Calcolítico, en los tholoi de falsa cúpula de Los Millares y Valencina. Lo construyeron las mismas poblaciones agrícolas que habían llegado en el Neolítico, no un pueblo nuevo.
+El megalitismo ibérico comenzó hacia el 4500–4000 a. C. en el oeste y el suroeste peninsulares, alcanzó su máxima escala en el IV milenio con monumentos como Menga y la Anta Grande do Zambujeiro y se transformó en el III milenio, durante el Calcolítico, en los tholoi de falsa cúpula de [[prehistoria-calcolitico-iberico|Los Millares]] y Valencina. Lo construyeron las mismas poblaciones agrícolas que habían llegado en el Neolítico, no un pueblo nuevo.
 :::
 
 ## Historia de la investigación
@@ -127,7 +127,7 @@ Muy cerca, en la estructura 10.042–10.049, se halló en 2008 la tumba de la ll
 
 ## Los Millares y el sureste
 
-En el sureste peninsular, el poblado fortificado de **Los Millares** (Santa Fe de Mondújar, Almería), excavado por Luis Siret desde 1891 y por Antonio Arribas y Fernando Molina desde 1978, es el yacimiento epónimo del Calcolítico del sureste (≈ 3200–2200 a. C.). Sus murallas con bastiones y sus fortines se estudiarán en el bloque de los primeros metales. Su necrópolis, con unos ochenta **tholoi** de falsa cúpula, corredores segmentados por losas perforadas y enterramientos colectivos con ídolos, cerámicas decoradas con motivos oculados, cobre y objetos de marfil y cáscara de huevo de avestruz, fue durante décadas el gran argumento del difusionismo. Hoy sabemos que sus tholoi son un desarrollo local del megalitismo andaluz, más de mil años anteriores a los tholoi micénicos.
+En el sureste peninsular, el poblado fortificado de **Los Millares** (Santa Fe de Mondújar, Almería), excavado por Luis Siret desde 1891 y por Antonio Arribas y Fernando Molina desde 1978, es el yacimiento epónimo del Calcolítico del sureste (≈ 3200–2200 a. C.). Sus murallas con bastiones, sus fortines y su metalurgia se estudian en [[prehistoria-calcolitico-iberico|el Calcolítico de la península ibérica]]. Su necrópolis, con unos ochenta **tholoi** de falsa cúpula, corredores segmentados por losas perforadas y enterramientos colectivos con ídolos, cerámicas decoradas con motivos oculados, cobre y objetos de marfil y cáscara de huevo de avestruz, fue durante décadas el gran argumento del difusionismo. Hoy sabemos que sus tholoi son un desarrollo local del megalitismo andaluz, más de mil años anteriores a los tholoi micénicos.
 
 En la comarca de **Gorafe** (Granada) se concentran más de doscientos dólmenes, uno de los mayores conjuntos de Europa, distribuidos a lo largo de las ramblas y de los bordes de las altiplanicies del altiplano de Guadix.
 

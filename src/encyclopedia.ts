@@ -385,7 +385,15 @@ async function renderIndex() {
     return [label, list] as [string, { id: string; titulo: string }[]];
   }).filter(([, l]) => l.length);
   const preIds = new Set<string>([PREHISTORY_INTRO, ...preSub.flatMap(([, l]) => l.map(p => p.id))]);
-  const preBody = (pageById(PREHISTORY_INTRO) ? entry(PREHISTORY_INTRO, titleOf(PREHISTORY_INTRO, '')) : '') + preSub.map(([k, l]) => group(k, l.map(p => entry(p.id, p.titulo)).join(''), l.some(p => p.id === current), l.length, true)).join('');
+  // «Culturas del mapa» se subdivide por bloque geográfico (subcarpeta de prehistoria/culturas/).
+  const cultureBlocks: [string, string][] = [['prehistoria-de-eurasia-y-africa', tx('encyclopedia.culturasPrehistoriaEurasiaAfrica')], ['antiguedad-de-eurasia', tx('encyclopedia.culturasAntiguedadEurasia')], ['pueblos-medievales-de-eurasia', tx('encyclopedia.culturasMedievalesEurasia')], ['africa', tx('encyclopedia.culturasAfrica')], ['asia-meridional-y-sudeste-asiatico', tx('encyclopedia.culturasAsiaMeridional')], ['asia-oriental-y-siberia', tx('encyclopedia.culturasAsiaOriental')], ['oceania-y-artico', tx('encyclopedia.culturasOceaniaArtico')], ['norteamerica', tx('encyclopedia.culturasNorteamerica')], ['mesoamerica-y-caribe', tx('encyclopedia.culturasMesoamericaCaribe')], ['sudamerica', tx('encyclopedia.culturasSudamerica')]];
+  const cultureLabel = tx('encyclopedia.prehistoriaCulturas');
+  const subBody = (k: string, l: { id: string; titulo: string }[]) => {
+    if (k !== cultureLabel) return l.map(p => entry(p.id, p.titulo)).join('');
+    const block = (id: string) => pageById(id)?.ruta.split('/')[2] ?? '';
+    return cultureBlocks.map(([b, label]) => { const items = l.filter(p => block(p.id) === b); return items.length ? group(label, items.map(p => entry(p.id, p.titulo)).join(''), items.some(p => p.id === current), items.length, true) : ''; }).join('') + l.filter(p => !cultureBlocks.some(([b]) => b === block(p.id))).map(p => entry(p.id, p.titulo)).join('');
+  };
+  const preBody = (pageById(PREHISTORY_INTRO) ? entry(PREHISTORY_INTRO, titleOf(PREHISTORY_INTRO, '')) : '') + preSub.map(([k, l]) => group(k, subBody(k, l), l.some(p => p.id === current), l.length, true)).join('');
   const preCount = preSub.reduce((n, [, l]) => n + l.length, 0) + (pageById(PREHISTORY_INTRO) ? 1 : 0);
   nav.innerHTML = [
     entry('fecha-' + consultedYear, (consultedYear <= -1000000 ? tx('encyclopedia.laTierraHace') : tx('encyclopedia.elMundoEn')) + formatYear(consultedYear), tx('encyclopedia.ahoraEnElMapa')),

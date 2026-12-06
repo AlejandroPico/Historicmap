@@ -1,5 +1,12 @@
 # Historial de versiones
 
+## 0.79.0 · 6 de diciembre de 2026
+
+- P10-H · Culturas del mapa: 112 fichas de familias (≈ 510.000 palabras) que agrupan las 503 culturas `CULTURE-*` del mapa, en diez bloques geográficos de «Prehistoria reciente › Culturas del mapa». Cada ficha trata cada una de sus culturas con su apartado y sus enlaces ⌖ a la mancha del mapa en sus distintas épocas, y explica los errores de situación o de nombre de los datos de origen (Historical Basemaps) cuando los hay.
+- Cierre de la fase P10 · Prehistoria reciente: 169 páginas (≈ 824.000 palabras).
+- P10-G · Primeros metales (29/11/2026): 6 páginas (≈ 33.000 palabras) en «Prehistoria reciente › Primeros metales»: orígenes de la metalurgia, Calcolítico europeo (Varna, Cucuteni-Trypillia, Ötzi), Calcolítico ibérico (Los Millares, Zambujal, Valencina), campaniforme, Bronce antiguo (El Argar, Únětice, Wessex) y Yamnaya y los indoeuropeos.
+- Índice: «Culturas del mapa» se subdivide en diez bloques geográficos (subcarpetas de `prehistoria/culturas/`), preparado para las 112 fichas de familias de P10-H.
+
 ## 0.78.0 · 29 de noviembre de 2026
 
 - Enciclopedia P10-E · Neolítico y domesticación por focos: 12 páginas (≈ 62.000 palabras) en «Prehistoria reciente › Neolítico»: la revolución neolítica (sustituye al tema heredado `neolithic-transition`, que conserva su esquema al final), Creciente Fértil, Çatalhöyük, China, Mesoamérica, Andes y Amazonía, Sahara y Sahel, Nueva Guinea y Asia meridional, Neolítico europeo, Neolítico ibérico, genética de la expansión neolítica y animales domésticos.

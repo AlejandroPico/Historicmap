@@ -1904,3 +1904,15 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 
 - 12 páginas en `prehistoria/neolitico/` (orden 1–12; `revolucion-neolitica.md` usa el id heredado `neolithic-transition`, que ahora aparece en «Prehistoria › Neolítico» por ser página Markdown de esa carpeta) y 6 en `prehistoria/megalitismo/`. El mapa no tiene manchas de Linear, Starčevo, Yangshao ni del megalitismo atlántico, británico o maltés: los enlaces ⌖ usan las culturas existentes más próximas.
 - DOI de Olalde 2019 corregido a 10.1126/science.aav4040 en tres páginas.
+
+## 104. Enciclopedia · P10-G y preparación de P10-H · 29/11/2026
+
+- 6 páginas en `prehistoria/metales/` (orden 1–6). No hay manchas de Argar, Cerámica Cordada ni Cucuteni-Trypillia en el mapa.
+- P10-H: las 503 `CULTURE-*` agrupadas en 112 familias (lista en PLAN.md por bloques; la agrupación está en `enciclopedia/prehistoria/culturas/familias.json` (slug, título, bloque, fechas y claves de sus culturas)). Fichas en `prehistoria/culturas/<bloque>/`; el índice anida «Culturas del mapa» por bloque (`cultureBlocks` en encyclopedia.ts).
+
+## 105. Enciclopedia · P10-G, P10-H y cierre de P10 · 0.79.0 · 6/12/2026
+
+- P10-G: 6 páginas en `prehistoria/metales/`. P10-H: 112 fichas de familias de culturas en `prehistoria/culturas/<bloque>/` (ids `cultura-<slug>`), generadas a partir de /tmp/claude-0/familias-detalle.json (familias, culturas con ownerKey y ventanas del mapa; se pierde con la sesión: la relación familia → culturas está en cada ficha, en su tabla «En el mapa»). Índice: «Culturas del mapa» subdividido en diez bloques geográficos (subcarpetas).
+- Parte de G y H se hizo en sesiones cuyo contexto se perdió (§104 puede no existir); se validó todo al cerrar.
+- P10 cerrada: 169 páginas, ≈ 824.000 palabras. Las fichas documentan errores de situación o de nombre de las manchas de origen (Historical Basemaps): Proto-Thai en el norte de China, Mogollon en México central, Rajput del 800 en Birmania, «Burmese» antes del siglo IX, Hopi, Navajo, Zapotec, Ciboney, etc. (deuda anotada en PLAN.md §8).
+- Siguiente: P11. PLAN.md §5 contiene el plan detallado y la decisión pendiente sobre la granularidad de los anales.

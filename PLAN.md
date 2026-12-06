@@ -2,9 +2,9 @@
 
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
-- **Actualizado:** 29 de noviembre de 2026.
-- **Versión:** 0.78.0.
-- **Enciclopedia:** 497 páginas, ≈ 1,78 millones de palabras y ≈ 13.600 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Actualizado:** 6 de diciembre de 2026.
+- **Versión:** 0.79.0.
+- **Enciclopedia:** 615 páginas, ≈ 2,25 millones de palabras y ≈ 17.900 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -22,12 +22,12 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | Arquitectura y componentes | P00–P02 | ✅ |
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
-| 3 · Humanidad prehistórica | P09 ✅ · P10 | 🟡 P10 en curso (faltan G y H) |
+| 3 · Humanidad prehistórica | P09–P10 | ✅ |
 | 4 · Historia (3500 a. C.–2026) | P11–P21 | ⬜ Pendiente |
 | 5 · Cobertura total, temas y cierre | P22–P24 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P10-G y P10-H (apartado 4), entrega 0.79.0, que cierra P10.
+**Siguiente paso:** P11 · Historia del 3500 al 1200 a. C. (apartado 5), empezando por P11-0 (infraestructura de historia y decisión sobre los anales).
 
 ---
 
@@ -93,6 +93,7 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 - [x] **P10-0 y P10-A** (0.76.0): desplegable y portada de la Prehistoria reciente, enlaces a culturas del mapa y 11 páginas del Paleolítico superior (ver apartado 4).
 - [x] **P10-B, C y D** (0.77.0): Último Máximo Glacial, poblamiento de los continentes, Epipaleolítico y Mesolítico (21 páginas).
 - [x] **P10-E y F** (0.78.0): Neolítico por focos y megalitismo (18 páginas).
+- [x] **P10-G y H** (0.79.0): primeros metales (6 páginas) y 112 fichas de las culturas del mapa. **P10 cerrada:** 169 páginas, ≈ 824.000 palabras.
 
 - [x] **P09 · Evolución humana** (0.70.0–0.75.0): 81 páginas, ≈ 403.000 palabras.
   - [x] P09-0 · Árbol evolutivo interactivo de los 39 linajes (0.70.0).
@@ -140,7 +141,7 @@ Los anales del 3000 a. C. al 2026 suman 5.026 páginas. En la Antigüedad remota
 
 ---
 
-## 4. P10 · Del Paleolítico superior al Neolítico 🟡
+## 4. P10 · Del Paleolítico superior al Neolítico ✅
 
 **Objetivo:** cerrar la Prehistoria. El Paleolítico superior como sociedad y arte (la tecnología ya está en P09-D); el Último Máximo Glacial; el poblamiento de los continentes; el Mesolítico; el Neolítico por focos; el megalitismo; los primeros metales; y las 503 culturas del mapa.
 
@@ -186,19 +187,26 @@ Los anales del 3000 a. C. al 2026 suman 5.026 páginas. En la Antigüedad remota
   - [x] Genética de la expansión neolítica.
   - [x] Animales domésticos.
 - [x] **P10-F · Megalitismo** (0.78.0, 6 páginas): síntesis, Stonehenge, Carnac y Bretaña, megalitismo ibérico (Antequera), Malta, Newgrange.
-- [ ] **P10-G · Primeros metales** (~6)
-  - [ ] Calcolítico: Varna, Ötzi, Los Millares, cultura campaniforme.
-  - [ ] Bronce antiguo: El Argar, Únětice.
-  - [ ] Metalurgia en Anatolia y el Cáucaso.
-  - [ ] Estepas: Yamna e indoeuropeos.
-- [ ] **P10-H · Culturas del mapa** (~120 fichas que agrupan las 503 `CULTURE-*` por familias afines)
-  - [ ] Fichas B/C con ámbito, cronología, rasgos, yacimientos y enlace al mapa.
-  - [ ] Agrupación por continentes y épocas en el índice.
-- [ ] **Entregas previstas:**
+- [x] **P10-G · Primeros metales** (29/11/2026, 6 páginas; entra en 0.79.0)
+  - [x] Orígenes de la metalurgia.
+  - [x] Calcolítico europeo: Varna, Cucuteni-Trypillia, Ötzi.
+  - [x] Calcolítico ibérico: Los Millares, Zambujal, Valencina.
+  - [x] Campaniforme.
+  - [x] Bronce antiguo: El Argar, Únětice, Wessex.
+  - [x] Yamnaya e indoeuropeos.
+- [x] **P10-H · Culturas del mapa** (0.79.0): 112 fichas que agrupan las 503 `CULTURE-*` por familias afines, en «Prehistoria reciente › Culturas del mapa», subdividido en 10 bloques. Cada ficha trata todas sus culturas con su enlace ⌖ a la mancha del mapa.
+  - [x] Agrupación en familias (112) y bloques en el índice.
+  - [x] H1 · Prehistoria de Eurasia y África (9) y Antigüedad de Eurasia (12).
+  - [x] H2 · Pueblos medievales de Eurasia (18).
+  - [x] H3 · África (9) y Asia meridional y sudeste asiático (10).
+  - [x] H4 · Asia oriental y Siberia (6) y Oceanía y Ártico (5).
+  - [x] H5 · Norteamérica (28).
+  - [x] H6 · Mesoamérica y Caribe (7) y Sudamérica (8).
+- [x] **Entregas:**
   - 0.76.0: P10-0 y P10-A ✅ (28/11/2026).
   - 0.77.0: P10-B, P10-C y P10-D ✅ (28/11/2026).
   - 0.78.0: P10-E y P10-F ✅ (29/11/2026).
-  - 0.79.0: P10-G, P10-H y cierre.
+  - 0.79.0: P10-G y P10-H ✅ (6/12/2026); P10 cerrada: 169 páginas, ≈ 824.000 palabras.
 
 ---
 
@@ -218,17 +226,25 @@ Cada fase histórica entrega para su intervalo:
 - [ ] Generación de borradores de anales a partir de los datos (dirigentes, entidades y eventos), revisados y redactados después.
 - [ ] Desplegable «Historia» en el índice, por épocas, regiones y tipos.
 
-### P11 · 3500–1200 a. C. ⬜ (~140 páginas + 1.800 anales)
+### P11 · 3500–1200 a. C. ⬜ (~150 páginas temáticas + panoramas)
 
-- [ ] P11-0 · Infraestructura de historia (lo anterior).
-- [ ] P11-A · Mesopotamia: Uruk y la escritura, ciudades sumerias, Acad (Sargón), Ur III, Babilonia (Hammurabi), Asiria antigua, Mitanni y Kasitas.
-- [ ] P11-B · Egipto: predinástico, Imperio Antiguo (Keops, pirámides de Guiza), primer periodo intermedio, Imperio Medio (Amenemhat I, Sesostris I), hicsos, Imperio Nuevo (Hatshepsut, Tutmosis III, Akenatón, Tutankamón, Ramsés II).
-- [ ] P11-C · Indo, China y Asia: Harappa y Mohenjo-Daro, Erlitou, Shang (Anyang, oráculos), Bactria-Margiana.
-- [ ] P11-D · Anatolia, Egeo y Mediterráneo: hititas, minoicos, micénicos, Ugarit, El Argar, colapso de la Edad del Bronce y Pueblos del Mar.
-- [ ] P11-E · América y resto: Caral, primeros olmecas, Sahara y Nubia (Kerma).
-- [ ] P11-F · Anales 3000–2001 a. C.
-- [ ] P11-G · Anales 2000–1201 a. C.
-- [ ] P11-H · Personas y eventos clave (Gilgamesh como figura literaria, Kadesh…).
+**Decisión pendiente del propietario (antes de empezar):** los anales «año a año» del 3000 al 1201 a. C. suman 1.800 páginas; con la norma de 1.500 palabras son 2,7 millones de palabras, inabarcables y en gran parte vacías (casi ningún año de esa época tiene hechos fechados). Propuesta: en P11 la página automática «El mundo en *año*» (ya existe: dirigentes y entidades activos, unidad cronológica) se enriquece con el **panorama de su siglo**, y se escriben **18 panoramas de siglo** y **4 de época**; los anales anuales con prosa propia empiezan donde haya hechos fechados año a año (época clásica, P13 en adelante).
+
+- [ ] **P11-0 · Infraestructura de historia** (código)
+  - [ ] Desplegable «Historia» en el índice, con portada y subdesplegables por región (Mesopotamia, Egipto, Levante y Anatolia, Egeo, Indo e Irán, China, Europa, América, África) y por tipo (entidades, personas, eventos, obras).
+  - [ ] Componente de panorama por fecha: «El mundo en *año*» muestra el panorama del siglo y de la época que lo contienen.
+  - [ ] Enlaces ⌖ a las entidades políticas del mapa (claves de `Países/`), validados por el compilador como los de culturas.
+  - [ ] Plantilla de ficha de entidad, persona y evento (cabecera, ficha lateral, sucesiones con el componente existente).
+- [ ] **P11-A · Mesopotamia** (~30): Uruk y la escritura cuneiforme, ciudades sumerias (Ur, Lagash, Kish, Nippur), Dinástico Arcaico, Acad (Sargón, Naram-Sin), Gutis, Ur III (Ur-Nammu, Shulgi), Isin-Larsa, Babilonia (Hammurabi y su código), Asiria antigua (Kanesh), Mitanni, Kasitas; obras (zigurat de Ur, Epopeya de Gilgamesh).
+- [ ] **P11-B · Egipto** (~30): Predinástico y unificación (Narmer), Dinástico Temprano, Imperio Antiguo (Zoser, Keops, pirámides de Guiza), Primer Periodo Intermedio, Imperio Medio (Amenemhat I, Sesostris I y III), hicsos, Imperio Nuevo (Ahmosis, Hatshepsut, Tutmosis III, Amenhotep III, Akenatón y Amarna, Tutankamón, Ramsés II, Kadesh), Nubia y Kerma.
+- [ ] **P11-C · Levante, Anatolia y Egeo** (~25): Ebla, Mari, Ugarit, ciudades cananeas, hititas (Hattusa, Suppiluliuma, tratado de Kadesh), Troya, Creta minoica (Cnosos, Lineal A, erupción de Tera), micénicos (Lineal B, Micenas, Pilos).
+- [ ] **P11-D · Indo, Irán y Asia central** (~12): civilización del Indo (Harappa, Mohenjo-Daro, Lothal, escritura), Elam, Jiroft, complejo Bactria-Margiana, llegada indoaria.
+- [ ] **P11-E · China** (~10): Longshan tardío, Erlitou y la cuestión Xia, Shang (Zhengzhou, Anyang, huesos oraculares, bronces, Fu Hao), Sanxingdui.
+- [ ] **P11-F · Europa y Mediterráneo occidental** (~10): Edad del Bronce europea (Únětice, túmulos, campos de urnas inicial), El Argar y el Bronce ibérico, Nuragas, Wessex, disco de Nebra (enlazando a P10-G sin repetir).
+- [ ] **P11-G · América, África y Asia oriental insular** (~8): Caral y el Formativo andino, olmecas tempranos, Kerma, Nok temprano y el Sahel, Austronesia.
+- [ ] **P11-H · Grandes procesos y eventos** (~10): invención de la escritura, la rueda y el carro, el bronce y el comercio del estaño, el colapso del Bronce Final y los Pueblos del Mar, cronología absoluta (cronologías media, alta y baja).
+- [ ] **P11-I · Panoramas** (~22): 4 de época (Uruk y la urbanización; III milenio; II milenio inicial; Bronce Final) y 18 de siglo, «El mundo en el siglo XXX a. C.» … «siglo XIII a. C.», por regiones.
+- [ ] **Entregas previstas:** 0.80.0 (P11-0 + A), 0.81.0 (B), 0.82.0 (C + D), 0.83.0 (E + F + G), 0.84.0 (H + I y cierre).
 
 ### P12 · 1200–500 a. C. ⬜ (~130 + 700 anales)
 
@@ -383,4 +399,3 @@ Cada fase histórica entrega para su intervalo:
 - [ ] Imágenes más específicas para las industrias de transición (Châtelperroniense).
 - [ ] Imagen de la recolectora de miel de la Araña para el arte levantino (la de Commons es GPL).
 - [ ] Imagen más grande de arpones Saqqaq en la página del Ártico.
-- [ ] Al escribir Los Millares (P10-G), enlazarla desde `prehistoria-megalitismo-iberico`.
