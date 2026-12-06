@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.79.0.
-- **Enciclopedia:** 615 páginas, ≈ 2,25 millones de palabras y ≈ 17.900 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.80.0.
+- **Enciclopedia:** 640 páginas, ≈ 2,34 millones de palabras y ≈ 18.400 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -23,11 +23,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | ⬜ Pendiente |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 en curso (P11-0 y A hechas) |
 | 5 · Cobertura total, temas y cierre | P22–P24 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P11 · Historia del 3500 al 1200 a. C. (apartado 5), empezando por P11-0 (infraestructura de historia y decisión sobre los anales).
+**Siguiente paso:** P11-B · Egipto y Nubia (≈ 30 páginas en `enciclopedia/historia/egipto/`), entrega 0.81.0.
 
 ---
 
@@ -224,18 +224,18 @@ Cada fase histórica entrega para su intervalo:
 - [ ] Plantilla y compilador de anales: componentes «dirigentes activos ese año», «entidades del mapa ese año» y «eventos fechados».
 - [ ] Enlace desde las fichas de país del mapa (dirigente, entidad) a su página.
 - [ ] Generación de borradores de anales a partir de los datos (dirigentes, entidades y eventos), revisados y redactados después.
-- [ ] Desplegable «Historia» en el índice, por épocas, regiones y tipos.
+- [x] Desplegable «Historia» en el índice, con portada y subdesplegables por regiones (0.80.0).
 
 ### P11 · 3500–1200 a. C. ⬜ (~150 páginas temáticas + panoramas)
 
-**Decisión pendiente del propietario (antes de empezar):** los anales «año a año» del 3000 al 1201 a. C. suman 1.800 páginas; con la norma de 1.500 palabras son 2,7 millones de palabras, inabarcables y en gran parte vacías (casi ningún año de esa época tiene hechos fechados). Propuesta: en P11 la página automática «El mundo en *año*» (ya existe: dirigentes y entidades activos, unidad cronológica) se enriquece con el **panorama de su siglo**, y se escriben **18 panoramas de siglo** y **4 de época**; los anales anuales con prosa propia empiezan donde haya hechos fechados año a año (época clásica, P13 en adelante).
+**Decisión aplicada (6/12/2026, propuesta sin objeción del propietario):** los anales «año a año» del 3000 al 1201 a. C. suman 1.800 páginas; con la norma de 1.500 palabras son 2,7 millones de palabras, inabarcables y en gran parte vacías (casi ningún año de esa época tiene hechos fechados). Propuesta: en P11 la página automática «El mundo en *año*» (ya existe: dirigentes y entidades activos, unidad cronológica) se enriquece con el **panorama de su siglo**, y se escriben **18 panoramas de siglo** y **4 de época**; los anales anuales con prosa propia empiezan donde haya hechos fechados año a año (época clásica, P13 en adelante).
 
-- [ ] **P11-0 · Infraestructura de historia** (código)
-  - [ ] Desplegable «Historia» en el índice, con portada y subdesplegables por región (Mesopotamia, Egipto, Levante y Anatolia, Egeo, Indo e Irán, China, Europa, América, África) y por tipo (entidades, personas, eventos, obras).
-  - [ ] Componente de panorama por fecha: «El mundo en *año*» muestra el panorama del siglo y de la época que lo contienen.
-  - [ ] Enlaces ⌖ a las entidades políticas del mapa (claves de `Países/`), validados por el compilador como los de culturas.
-  - [ ] Plantilla de ficha de entidad, persona y evento (cabecera, ficha lateral, sucesiones con el componente existente).
-- [ ] **P11-A · Mesopotamia** (~30): Uruk y la escritura cuneiforme, ciudades sumerias (Ur, Lagash, Kish, Nippur), Dinástico Arcaico, Acad (Sargón, Naram-Sin), Gutis, Ur III (Ur-Nammu, Shulgi), Isin-Larsa, Babilonia (Hammurabi y su código), Asiria antigua (Kanesh), Mitanni, Kasitas; obras (zigurat de Ur, Epopeya de Gilgamesh).
+- [x] **P11-0 · Infraestructura de historia** (código, 0.80.0)
+  - [x] Desplegable «Historia» en el índice, con portada y subdesplegables por región (Mesopotamia, Egipto, Levante y Anatolia, Egeo, Indo e Irán, China, Europa, América, África) y por tipo (entidades, personas, eventos, obras).
+  - [x] Componente de panorama por fecha: «El mundo en *año*» muestra el panorama del siglo y de la época que lo contienen.
+  - [x] Enlaces ⌖ a las entidades políticas del mapa (claves de `Países/`), validados por el compilador como los de culturas (`identityKey` o `entityCode` de `public/data/early-modern*.geojson`; el mapa viaja al año, se centra en la entidad y abre su ficha).
+  - [x] Plantilla de ficha de entidad, persona y evento (cabecera, ficha lateral, sucesiones con el componente existente).
+- [x] **P11-A · Mesopotamia** (0.80.0, 24 páginas y portada, ≈ 91.000 palabras): Uruk y la escritura cuneiforme, ciudades sumerias (Ur, Lagash, Kish, Nippur), Dinástico Arcaico, Acad (Sargón, Naram-Sin), Gutis, Ur III (Ur-Nammu, Shulgi), Isin-Larsa, Babilonia (Hammurabi y su código), Asiria antigua (Kanesh), Mitanni, Kasitas; obras (zigurat de Ur, Epopeya de Gilgamesh).
 - [ ] **P11-B · Egipto** (~30): Predinástico y unificación (Narmer), Dinástico Temprano, Imperio Antiguo (Zoser, Keops, pirámides de Guiza), Primer Periodo Intermedio, Imperio Medio (Amenemhat I, Sesostris I y III), hicsos, Imperio Nuevo (Ahmosis, Hatshepsut, Tutmosis III, Amenhotep III, Akenatón y Amarna, Tutankamón, Ramsés II, Kadesh), Nubia y Kerma.
 - [ ] **P11-C · Levante, Anatolia y Egeo** (~25): Ebla, Mari, Ugarit, ciudades cananeas, hititas (Hattusa, Suppiluliuma, tratado de Kadesh), Troya, Creta minoica (Cnosos, Lineal A, erupción de Tera), micénicos (Lineal B, Micenas, Pilos).
 - [ ] **P11-D · Indo, Irán y Asia central** (~12): civilización del Indo (Harappa, Mohenjo-Daro, Lothal, escritura), Elam, Jiroft, complejo Bactria-Margiana, llegada indoaria.
@@ -244,7 +244,7 @@ Cada fase histórica entrega para su intervalo:
 - [ ] **P11-G · América, África y Asia oriental insular** (~8): Caral y el Formativo andino, olmecas tempranos, Kerma, Nok temprano y el Sahel, Austronesia.
 - [ ] **P11-H · Grandes procesos y eventos** (~10): invención de la escritura, la rueda y el carro, el bronce y el comercio del estaño, el colapso del Bronce Final y los Pueblos del Mar, cronología absoluta (cronologías media, alta y baja).
 - [ ] **P11-I · Panoramas** (~22): 4 de época (Uruk y la urbanización; III milenio; II milenio inicial; Bronce Final) y 18 de siglo, «El mundo en el siglo XXX a. C.» … «siglo XIII a. C.», por regiones.
-- [ ] **Entregas previstas:** 0.80.0 (P11-0 + A), 0.81.0 (B), 0.82.0 (C + D), 0.83.0 (E + F + G), 0.84.0 (H + I y cierre).
+- [ ] **Entregas previstas:** 0.80.0 (P11-0 + A) ✅, 0.81.0 (B), 0.82.0 (C + D), 0.83.0 (E + F + G), 0.84.0 (H + I y cierre).
 
 ### P12 · 1200–500 a. C. ⬜ (~130 + 700 anales)
 

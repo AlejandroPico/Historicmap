@@ -1,5 +1,13 @@
 # Historial de versiones
 
+## 0.80.0 · 6 de diciembre de 2026
+
+- Enciclopedia P11-0 · Desplegable «Historia» en el índice, con portada (`historia`) que se abre al desplegarlo y subdesplegables por región (carpetas de `enciclopedia/historia/`: panoramas, grandes procesos, Mesopotamia, Egipto y Nubia, Levante, Anatolia, Egeo, Irán, India, China, Asia oriental, Europa, Iberia, África, América y Oceanía), ordenados por fecha.
+- Enlaces `[[@CLAVE año|texto]]` a las entidades políticas del mapa (`identityKey` o `entityCode` de `public/data/early-modern*.geojson`): el mapa viaja al año, se centra en el estado y abre su ficha. El compilador valida que la entidad exista ese año.
+- Anales: las páginas «El mundo en *año*» del 3000 al 1201 a. C. se seguirán generando con los datos y mostrarán el panorama del siglo y de la época (P11-I); los anales anuales con prosa propia empiezan en P13.
+- Enciclopedia P11-A · Mesopotamia: portada de la Historia y 24 páginas (≈ 91.000 palabras): síntesis, Uruk, escritura cuneiforme, Dinástico Arcaico, Cementerio Real de Ur, Lagash y Gudea, Acad, Sargón, Naram-Sin, Ur III, Shulgi, Isin-Larsa, Mari, Asiria antigua, Shamshi-Adad, Babilonia paleobabilónica, Hammurabi, Código de Hammurabi, casitas, Mitanni, Asiria media, epopeya de Gilgamesh, religión y sociedad y economía.
+- Prueba de navegador nueva: la portada de la Historia se abre desde su desplegable y el enlace del Imperio acadio (−2250) centra la entidad en el mapa.
+
 ## 0.79.0 · 6 de diciembre de 2026
 
 - P10-H · Culturas del mapa: 112 fichas de familias (≈ 510.000 palabras) que agrupan las 503 culturas `CULTURE-*` del mapa, en diez bloques geográficos de «Prehistoria reciente › Culturas del mapa». Cada ficha trata cada una de sus culturas con su apartado y sus enlaces ⌖ a la mancha del mapa en sus distintas épocas, y explica los errores de situación o de nombre de los datos de origen (Historical Basemaps) cuando los hay.

@@ -316,7 +316,7 @@ const richTitle = (t: string) => esc(t).replace(/\*([^*]+)\*/g, '<em>$1</em>');
 function group(title: string, body: string, open = false, count?: number, sub = false, intro?: string) { return `<details class="enc-group${sub ? ' enc-subgroup' : ''}"${open ? ' open' : ''}><summary${intro ? ` data-encyclopedia-intro="${esc(intro)}"` : ''}>${esc(title)}${count !== undefined ? ` <small>${count.toLocaleString(language)}</small>` : ''}</summary><div>${body}</div></details>`; }
 const entry = (id: string, title: string, sub = '') => `<button data-encyclopedia-entry="${esc(id)}"${history[cursor] === id ? ' aria-current="page"' : ''}>${sub ? `<small>${esc(sub)}</small>` : ''}${richTitle(title)}</button>`;
 
-const SCALE_INTRO = 'escala-temporal', HUMAN_INTRO = 'humanidad-evolucion-humana', PREHISTORY_INTRO = 'prehistoria', NEOLITHIC_THEME = 'neolithic-transition';
+const SCALE_INTRO = 'escala-temporal', HUMAN_INTRO = 'humanidad-evolucion-humana', PREHISTORY_INTRO = 'prehistoria', HISTORY_INTRO = 'historia', NEOLITHIC_THEME = 'neolithic-transition';
 let searchSerial = 0;
 async function renderIndex() {
   const input = byId('encyclopedia-search') as HTMLInputElement, query = input.value.trim(), nav = byId('encyclopedia-index'), serial = ++searchSerial;
@@ -347,7 +347,7 @@ async function renderIndex() {
     return (trail.find(t => t.rank === 'era' && t.parent === 'Phanerozoic') ?? trail.find(t => t.rank === 'eon'))?.name ?? 'General';
   };
   const ERA_ORDER = [tx('encyclopedia.hadico'), 'Arcaico', 'Proterozoico', 'Paleozoico', 'Mesozoico', 'Cenozoico', 'General'];
-  delete branches.humanidad; delete branches.prehistoria; // integradas en sus desplegables propios
+  delete branches.humanidad; delete branches.prehistoria; delete branches.historia; // integradas en sus desplegables propios
   const byBranch = Object.entries(branches).map(([b, title]) => {
     const all = pages.filter(p => p.rama === b); if (!all.length) return '';
     const sorted = all.sort((x, y) => (x.inicio !== null && y.inicio !== null ? x.inicio - y.inicio : 0) || (x.orden ?? 1e9) - (y.orden ?? 1e9) || x.titulo.localeCompare(y.titulo,language));
@@ -395,6 +395,13 @@ async function renderIndex() {
   };
   const preBody = (pageById(PREHISTORY_INTRO) ? entry(PREHISTORY_INTRO, titleOf(PREHISTORY_INTRO, '')) : '') + preSub.map(([k, l]) => group(k, subBody(k, l), l.some(p => p.id === current), l.length, true)).join('');
   const preCount = preSub.reduce((n, [, l]) => n + l.length, 0) + (pageById(PREHISTORY_INTRO) ? 1 : 0);
+  // Historia: portada y un subdesplegable por región (subcarpeta de enciclopedia/historia/), en orden fijo; las páginas, por fecha.
+  const histFolders: [string, string][] = [['panoramas', tx('encyclopedia.historiaPanoramas')], ['procesos', tx('encyclopedia.historiaProcesos')], ['mesopotamia', tx('encyclopedia.historiaMesopotamia')], ['egipto', tx('encyclopedia.historiaEgipto')], ['levante', tx('encyclopedia.historiaLevante')], ['anatolia', tx('encyclopedia.historiaAnatolia')], ['egeo', tx('encyclopedia.historiaEgeo')], ['iran', tx('encyclopedia.historiaIran')], ['india', tx('encyclopedia.historiaIndia')], ['china', tx('encyclopedia.historiaChina')], ['asia-oriental', tx('encyclopedia.historiaAsiaOriental')], ['europa', tx('encyclopedia.historiaEuropa')], ['iberia', tx('encyclopedia.historiaIberia')], ['africa', tx('encyclopedia.historiaAfrica')], ['america', tx('encyclopedia.historiaAmerica')], ['oceania', tx('encyclopedia.historiaOceania')]];
+  const byDate = (x: IndexPage, y: IndexPage) => (x.inicio ?? 0) - (y.inicio ?? 0) || (x.orden ?? 1e9) - (y.orden ?? 1e9) || x.titulo.localeCompare(y.titulo, language);
+  const histSub = histFolders.map(([folder, label]) => [label, pages.filter(p => p.rama === 'historia' && p.ruta.split('/')[1] === folder).sort(byDate)] as [string, IndexPage[]]).filter(([, l]) => l.length);
+  const histIds = new Set<string>([HISTORY_INTRO, ...histSub.flatMap(([, l]) => l.map(p => p.id))]);
+  const histBody = (pageById(HISTORY_INTRO) ? entry(HISTORY_INTRO, titleOf(HISTORY_INTRO, '')) : '') + histSub.map(([k, l]) => group(k, l.map(p => entry(p.id, p.titulo)).join(''), l.some(p => p.id === current), l.length, true)).join('');
+  const histCount = histSub.reduce((n, [, l]) => n + l.length, 0) + (pageById(HISTORY_INTRO) ? 1 : 0);
   nav.innerHTML = [
     entry('fecha-' + consultedYear, (consultedYear <= -1000000 ? tx('encyclopedia.laTierraHace') : tx('encyclopedia.elMundoEn')) + formatYear(consultedYear), tx('encyclopedia.ahoraEnElMapa')),
     ...general.map(p => entry(p.id, p.titulo)),
@@ -402,6 +409,7 @@ async function renderIndex() {
     group(tx('encyclopedia.conceptosYProcesos'), concepts, false, conceptCount),
     group(tx('encyclopedia.evolucionHumana'), humanBody, humanIds.has(current), humanCount, false, pageById(HUMAN_INTRO) ? HUMAN_INTRO : undefined),
     preCount ? group(tx('encyclopedia.prehistoria'), preBody, preIds.has(current), preCount, false, pageById(PREHISTORY_INTRO) ? PREHISTORY_INTRO : undefined) : '',
+    histCount ? group(tx('encyclopedia.historia'), histBody, histIds.has(current), histCount, false, pageById(HISTORY_INTRO) ? HISTORY_INTRO : undefined) : '',
     group(tx('encyclopedia.edadesDeLaHumanidad'), humanUnits.map(u => entry('human-' + u.id, u.name, u.scope)).join(''), false, humanUnits.length),
     byBranch,
     group(tx('encyclopedia.archivoAudiovisual'), archive, history[cursor]?.startsWith('video-'), events.length)

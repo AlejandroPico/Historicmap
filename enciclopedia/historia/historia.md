@@ -1,0 +1,263 @@
+---
+id: historia
+tipo: tema
+titulo: Historia
+alias: [Historia universal, Historia escrita, Historia antigua, Edades de la historia, Periodización histórica, Edad Antigua, Edad Media, Edad Moderna, Edad Contemporánea, Cronología media, Cronología alta, Cronología baja, Cronología ultrabaja, Protohistoria, History]
+resumen: Portada de toda la Historia de la enciclopedia, desde la aparición de la escritura hacia el 3300 a. C. hasta hoy. Explica qué separa la historia de la prehistoria, qué tipos de fuentes la sostienen, cómo se organiza el apartado en regiones, panoramas por siglo y grandes procesos, de dónde vienen las cuatro edades tradicionales y por qué son eurocéntricas, compara en una tabla las periodizaciones de las grandes regiones del mundo, enseña a leer las cronologías antiguas —alta, media, baja y ultrabaja— y guía por lo que ya está escrito y lo que vendrá.
+padre: geo-Holocene
+orden: 0
+inicio: -3500
+fin: 2026
+anclaMapa: -3000
+ficha:
+  Intervalo: ≈ 3500 a. C. – 2026 (las primeras tablillas contables de Uruk son de ≈ 3300 a. C.)
+  Unidad geológica: Holoceno; edades Norgripiense (hasta ≈ 2250 a. C.) y Megalayense
+  Criterio de comienzo: la escritura, que aparece en momentos muy distintos según la región
+  Primeras escrituras: Mesopotamia ≈ 3300 a. C.; Egipto ≈ 3250–3150 a. C.; China ≈ 1250 a. C.; Mesoamérica ≈ 900–600 a. C.
+  Periodización tradicional: Edad Antigua, Media, Moderna y Contemporánea (Cellarius, 1685–1702; la Contemporánea, de tradición francesa desde 1789)
+  Cronología usada: cronología media para Mesopotamia (Hammurabi 1792–1750 a. C.); Shaw (2000) para Egipto, con Hornung, Krauss y Warburton (2006) entre paréntesis cuando difieren
+  Notación: años civiles sin año cero; 1 a. C. va seguido de 1 d. C.
+  Organización: dieciséis regiones, panoramas por siglo («El mundo en *año*») y grandes procesos
+relacionados: [prehistoria, historia-mesopotamia, historia-escritura-cuneiforme, historia-uruk, historia-acad, historia-ur-iii, geo-Holocene, geo-Meghalayan, geo-Northgrippian, uncertainty]
+fuentes:
+  - titulo: Wikipedia · Historia
+    url: https://es.wikipedia.org/wiki/Historia
+  - titulo: Wikipedia · Periodization
+    url: https://en.wikipedia.org/wiki/Periodization
+  - titulo: Wikipedia · Chronology of the ancient Near East
+    url: https://en.wikipedia.org/wiki/Chronology_of_the_ancient_Near_East
+  - titulo: Wikipedia · Protohistory
+    url: https://en.wikipedia.org/wiki/Protohistory
+  - titulo: Cellarius, C. (1685–1702) · Historia universalis in antiquam, medii aevi ac novam divisa. Jena
+    url: https://en.wikipedia.org/wiki/Christoph_Cellarius
+  - titulo: Van De Mieroop, M. (2016) · A History of the Ancient Near East, ca. 3000–323 BC. 3.ª ed., Chichester, Wiley-Blackwell
+    url: https://en.wikipedia.org/wiki/Ancient_Near_East
+  - titulo: Shaw, I. (ed.) (2000) · The Oxford History of Ancient Egypt. Oxford University Press
+    url: https://en.wikipedia.org/wiki/Egyptian_chronology
+  - titulo: Hornung, E., Krauss, R. y Warburton, D. A. (eds.) (2006) · Ancient Egyptian Chronology. Leiden, Brill
+    url: https://en.wikipedia.org/wiki/Egyptian_chronology
+  - titulo: Bronk Ramsey, C. et al. (2010) · Radiocarbon-based chronology for dynastic Egypt. Science 328, 1554–1557
+    url: https://doi.org/10.1126/science.1189395
+  - titulo: Manning, S. W. et al. (2016) · Integrated tree-ring-radiocarbon high-resolution timeframe to resolve earlier second millennium BCE Mesopotamian chronology. PLoS ONE 11, e0157144
+    url: https://doi.org/10.1371/journal.pone.0157144
+  - titulo: Gasche, H., Armstrong, J. A., Cole, S. W. y Gurzadyan, V. G. (1998) · Dating the Fall of Babylon. A Reappraisal of Second-Millennium Chronology. Gante y Chicago
+    url: https://en.wikipedia.org/wiki/Ultra-low_chronology
+  - titulo: Goody, J. (2006) · The Theft of History. Cambridge University Press
+    url: https://en.wikipedia.org/wiki/Eurocentrism
+---
+
+La **Historia**, en esta enciclopedia, es el tramo del pasado humano que puede estudiarse con **textos escritos** además de con restos materiales. Empieza en el sur de Mesopotamia hacia el 3300 a. C., cuando los administradores del templo de Uruk comenzaron a anotar sobre tablillas de arcilla cantidades de cebada, cabezas de ganado y raciones de trabajadores, y llega hasta el presente. Abarca algo más de cinco mil años: una décima parte del tiempo que *Homo sapiens* lleva siendo la única humanidad del planeta, y apenas una fracción de la duración de la [[geo-Holocene|época holocena]] en que se inscribe. En ese intervalo nacieron las ciudades, los Estados, los imperios, las religiones universales, la ciencia, la imprenta, la industria y la red de intercambios que hoy une a todas las sociedades del mundo.
+
+Esta página es la puerta del apartado. Explica qué distingue la historia de la prehistoria y por qué la frontera no es una fecha, sino una condición que cada región alcanza en un momento diferente; qué fuentes usan los historiadores y qué grado de confianza merece cada una; cómo se organizan las páginas; de dónde proceden las cuatro edades tradicionales y por qué no sirven igual en todas partes; cómo se leen las cronologías de la Antigüedad, que en el III y el II milenio a. C. bailan en décadas o incluso en siglos; y qué partes de la Historia están ya escritas y cuáles vendrán después. Lo anterior a la escritura se trata en la portada de la [[prehistoria|Prehistoria reciente]], con la que este apartado se solapa a propósito durante varios milenios.
+
+:::clave
+La historia no comienza en una fecha universal: comienza en cada lugar cuando sus habitantes, o sus vecinos, dejan constancia escrita de su vida. Mesopotamia entra en la historia hacia el 3300 a. C., Egipto poco después, China hacia el 1250 a. C., Mesoamérica en el I milenio a. C., buena parte de África y de Oceanía muchos siglos más tarde. Por eso este apartado se organiza por regiones y por siglos, y no por una sucesión única de edades.
+:::
+
+## Historia y prehistoria
+
+### La palabra
+
+*Historia* procede del griego ἱστορία (*historíē* en jonio), que significaba «indagación», «investigación de lo que uno ha visto o averiguado». La palabra deriva de ἵστωρ (*hístōr*), «el que sabe», «el testigo» o «el juez», y en último término de la raíz indoeuropea reconstruida como *weid-*, «ver» y «saber», la misma del latín *videre* y del castellano *ver* e *idea*. **Heródoto de Halicarnaso**, hacia el 430 a. C., abrió su obra presentándola como la exposición de su *historíē*, y desde entonces el término pasó a designar tanto la investigación del pasado como el pasado mismo. Esa doble acepción, el relato y lo relatado, sigue viva en castellano: «la historia de Roma» puede ser lo que ocurrió en Roma o el libro que lo cuenta.
+
+![Tablilla protocuneiforme con impresión de sello](medios/historia-a1/tablilla-cebada-yemdet-nasr.jpg "Tablilla protocuneiforme de la fase de Yemdet Nasr (Uruk III, ≈ 3100–2900 a. C., Museo Metropolitano de Nueva York): cuenta de distribución de cebada sellada con un cilindro que muestra a un hombre con perros de caza y jabalíes. CC0.")
+
+### La escritura como frontera
+
+La definición clásica, heredada del siglo XIX, sitúa el comienzo de la historia en la **invención de la escritura**. No se trata de una preferencia arbitraria por los documentos: la escritura cambia el tipo de preguntas que pueden contestarse. Con restos materiales se reconstruyen modos de vida, economías, técnicas y, con el ADN antiguo, movimientos de población; con textos se conocen además **nombres propios, lenguas, acontecimientos fechados, leyes, creencias formuladas por sus fieles, conflictos contados por sus protagonistas**. Un yacimiento puede mostrar que una ciudad fue incendiada; solo un texto puede decir quién la incendió, en qué año de su reinado y con qué justificación.
+
+La frontera, sin embargo, es gradual. Las primeras escrituras fueron herramientas contables con un repertorio limitado de signos y no registraban la lengua hablada en toda su extensión: las tablillas protocuneiformes de Uruk, hacia el 3300–3000 a. C., anotan cantidades y productos, pero no frases. Hasta mediados del III milenio a. C. no hay en Mesopotamia inscripciones reales que narren hechos, y hasta el siglo XXIV a. C. no aparecen relatos políticos extensos, como los conos de los gobernantes de Lagash. La historia política de Sumer en el primer tercio del III milenio se reconstruye, por eso, casi tanto con arqueología como con textos. La [[historia-escritura-cuneiforme|página de la escritura cuneiforme]] explica esa evolución, desde las fichas de arcilla hasta los sistemas silábicos que podían escribir cualquier lengua.
+
+### Protohistoria
+
+Entre la prehistoria y la historia se sitúa la **protohistoria**: el estudio de los pueblos que no escribían pero de los que hablan los textos de otros. Los íberos, los celtas, los escitas o los nubios de ciertas épocas son protohistóricos en este sentido, porque se conocen por la arqueología y por lo que escribieron sobre ellos griegos, romanos, egipcios o chinos. También lo son los pueblos de las montañas de los Zagros o de Anatolia que aparecen en las tablillas mesopotámicas del III milenio. La protohistoria plantea un problema de fuentes característico: todo lo que se sabe de esos pueblos por escrito procede de observadores ajenos, a menudo hostiles, que los describían con sus propias categorías.
+
+### Prehistoria e historia en paralelo
+
+Durante milenios, sociedades históricas y prehistóricas coexistieron. Cuando Hammurabi dictaba su código en Babilonia, hacia el 1754 a. C., la península ibérica vivía la cultura de El Argar, sin escritura; cuando Ramsés II firmaba la paz con los hititas, en 1259 a. C., Australia, América y la mayor parte de África y de Europa seguían en la prehistoria. Por eso esta enciclopedia no corta la [[prehistoria|Prehistoria reciente]] en el 3300 a. C., sino hacia el **1000 a. C.**, y este apartado empieza en el **3500 a. C.**, cuando en el sur de Mesopotamia ya existía la primera ciudad. Las regiones que entran en la historia más tarde se tratan en sus páginas prehistóricas hasta que aparecen en los textos.
+
+## Las fuentes de la historia
+
+### Tipos de fuentes
+
+Los historiadores distinguen las **fuentes primarias**, producidas en la época que se estudia, de las **secundarias**, elaboradas después a partir de las primarias. Para la Antigüedad, las primarias se dividen además por su soporte, y cada soporte ha dado nacimiento a una disciplina:
+
+| Fuente | Soporte y ejemplos | Disciplina | Qué aporta | Limitaciones |
+| --- | --- | --- | --- | --- |
+| Epigráfica | Piedra, metal, arcilla: inscripciones reales, decretos, epitafios | Epigrafía; asiriología y egiptología para el Próximo Oriente | Textos fechables, a menudo oficiales, en su contexto original | Propaganda del poder; fragmentación |
+| Archivística | Tablillas de arcilla, papiros, tablillas de madera | Asiriología, papirología | Contabilidad, cartas, contratos, juicios: la vida cotidiana | Conservación desigual: el papiro solo sobrevive en climas secos |
+| Literaria | Obras copiadas y recopiadas: crónicas, epopeyas, historias | Filología | Relatos extensos, ideas, géneros | Copias tardías; transmisión con errores e intereses |
+| Numismática | Monedas, desde el siglo VII a. C. | Numismática | Fechas, títulos, economía, iconografía | Solo para sociedades monetarias |
+| Iconográfica | Relieves, pinturas, sellos | Historia del arte | Ceremonias, guerra, vestido | Convenciones artísticas, no fotografía |
+| Material | Edificios, objetos, restos humanos y ambientales | Arqueología, arqueometría, paleogenómica | Todo lo que no se escribió | Sin nombres ni intenciones salvo por asociación |
+
+### El problema de la conservación
+
+El volumen de las fuentes no depende solo de lo que se escribió, sino de lo que sobrevivió. La arcilla de Mesopotamia, cocida accidentalmente en los incendios de palacios y bibliotecas, se conserva durante milenios: por eso se conocen cientos de miles de tablillas cuneiformes, más documentos del siglo XVIII a. C. que de algunos siglos de la Europa altomedieval. El papiro egipcio sobrevivió en el desierto, pero no en el Delta húmedo, donde estaban las grandes ciudades. Los textos chinos más antiguos conservados son inscripciones sobre hueso y bronce, pero los libros de tablillas de bambú de la dinastía Shang se han perdido. Las bibliotecas de pergamino o de papel dependieron de copias sucesivas, y gran parte de la literatura griega y latina se conoce solo por manuscritos medievales. Cualquier síntesis de la Antigüedad refleja, en parte, este azar de la conservación.
+
+### Cómo trabaja el historiador
+
+La **crítica de fuentes**, formulada sistemáticamente en el siglo XIX por la escuela alemana de Leopold von Ranke y codificada en manuales como el de Charles-Victor Langlois y Charles Seignobos (1898), pregunta por cada documento quién lo escribió, cuándo, para quién, con qué propósito y con qué información. Una inscripción real asiria que dice haber matado a miles de enemigos y una carta privada que menciona de pasada una cosecha mala ofrecen grados de fiabilidad muy diferentes. A esa crítica se añadieron en el siglo XX la historia económica y social de la escuela francesa de los *Annales*, que privilegió las estructuras de larga duración frente a los acontecimientos; la arqueología procesual y posprocesual; la demografía histórica; y, en las últimas dos décadas, las ciencias del clima, la dendrocronología y el ADN antiguo, que permiten contrastar los textos con datos independientes.
+
+## Cómo está organizado este apartado
+
+### Regiones
+
+La Historia se divide en **dieciséis regiones**, cada una con su propio subdesplegable en el índice, ordenado por fechas: **Mesopotamia**, **Egipto**, el **Levante** (Siria, Líbano, Palestina, Jordania y Chipre), **Anatolia**, el **Egeo**, **Irán**, la **India**, **China**, **Asia oriental** (Corea, Japón, Mongolia y el Sudeste Asiático continental e insular), **Europa**, **Iberia**, **África**, **América** y **Oceanía**, más dos agrupaciones transversales, los **panoramas** y los **procesos**. Cada región tiene una página de síntesis y páginas monográficas de cinco tipos: **entidades** (ciudades-estado, reinos, imperios y dinastías), **personas**, **eventos** (guerras, batallas, crisis), **obras** (monumentos, textos y objetos) y **temas** (sociedad, economía, religión, escritura).
+
+La Península Ibérica tiene una región propia, separada de Europa, porque la enciclopedia nace en ella y quiere tratar su historia con un detalle que no tendría cabida en una síntesis continental.
+
+### Panoramas por siglo y «El mundo en *año*»
+
+Las páginas de la región **panoramas** describen el mundo entero en un intervalo: una época, un siglo o una década. Al abrir la enciclopedia desde el mapa, en cualquier año, la página **«El mundo en *año*»** reúne automáticamente, de lo más concreto a lo más general, los anales de ese año, el panorama de su siglo y los de las épocas que lo contienen, y después las unidades geológicas, los dirigentes de cada Estado y todas las páginas fechadas cuyo intervalo incluye ese año. Así, al abrir el 2450 a. C., el lector encuentra el panorama del siglo XXV a. C., las páginas de Sumer y del Egipto del Imperio Antiguo, y la lista de los gobernantes conocidos.
+
+### Grandes procesos
+
+La región **procesos** recoge los fenómenos que no caben en una región: la urbanización, la difusión del carro y del caballo, la metalurgia del bronce y del hierro, la crisis del final de la Edad del Bronce, las rutas comerciales, las grandes epidemias, el clima y sus crisis, como el **evento de 4,2 ka**, que marca el comienzo de la edad [[geo-Meghalayan|Megalayense]] y coincide con el final del imperio de Akkad y del Imperio Antiguo egipcio.
+
+### Enlaces al mapa
+
+Muchas páginas incluyen enlaces que llevan al mapa en un año concreto y centran una entidad política o una cultura. Por ejemplo, las [[@REFERENCE-URUK-URBAN-NETWORKS -3300|redes urbanas de Uruk hacia el 3300 a. C.]], las [[@REFERENCE-SUMER-EARLY-CITIES -2600|ciudades-estado sumerias hacia el 2600 a. C.]], el [[@AKKADIAN-EMPIRE -2250|imperio de Akkad hacia el 2250 a. C.]], la [[@BABYLONIA-FIRST-MILLENNIUM -1750|Babilonia de Hammurabi hacia el 1750 a. C.]] o [[@HIST-Q41137 -1250|Asiria hacia el 1250 a. C.]]
+
+## Las grandes edades y sus problemas
+
+### Origen de la periodización tradicional
+
+La división de la historia en **Edad Antigua, Edad Media, Edad Moderna y Edad Contemporánea** es una construcción europea con fecha y autor. Los humanistas italianos de los siglos XIV y XV, empezando por **Francesco Petrarca**, contrapusieron la Antigüedad clásica, que admiraban, a los «tiempos oscuros» que la siguieron, y se presentaron a sí mismos como restauradores. **Leonardo Bruni**, en su historia de Florencia (1442), distinguió ya tres épocas. El erudito alemán **Christoph Keller**, latinizado **Cellarius**, consagró el esquema en manuales escolares publicados en Jena entre 1685 y 1702: historia antigua, historia del «medio evo» (*medium aevum*) y historia nueva. La **Edad Contemporánea**, iniciada con la Revolución francesa de 1789, es una aportación de la historiografía francesa del siglo XIX que se impuso en Francia, España, Italia y América Latina, pero no en el mundo anglosajón, donde *modern history* abarca desde el Renacimiento hasta hoy y se habla de *early modern* para los siglos XVI a XVIII.
+
+| Edad | Comienzo convencional | Alternativas habituales | Final convencional |
+| --- | --- | --- | --- |
+| Antigua | Escritura, ≈ 3300 a. C. | Primeros Estados, ≈ 3100 a. C. | Caída del Imperio romano de Occidente, 476 |
+| Media | 476 | Edicto de Milán (313); expansión del islam (632–711) | Caída de Constantinopla (1453) o llegada de Colón a América (1492) |
+| Moderna | 1453 o 1492 | Reforma protestante (1517) | Revolución francesa (1789) |
+| Contemporánea | 1789 | Independencia de los Estados Unidos (1776); revolución industrial (≈ 1760–1840) | Abierta |
+
+### Por qué es eurocéntrica
+
+Las fechas de esa tabla son acontecimientos de la historia de Europa occidental y del Mediterráneo. El año 476 no significó nada en China, que vivía la división entre las dinastías del Norte y del Sur, ni en la India de los Gupta, ni en Mesoamérica, donde Teotihuacan estaba en su apogeo; tampoco en el Imperio romano de Oriente, que siguió existiendo un milenio más. Aplicar la etiqueta «Edad Media» a Japón o a Etiopía obliga a buscar equivalentes del feudalismo europeo y a forzar los datos. El antropólogo **Jack Goody** llamó a esta proyección «el robo de la historia»: la imposición, a todo el planeta, de categorías nacidas para ordenar el pasado de un continente.
+
+La periodización tradicional falla por tres razones semejantes a las que hacen fallar el sistema de las tres edades en la prehistoria. La primera es la **diacronía**: las transformaciones que en Europa definen un corte ocurren en otras regiones antes, después o nunca. La segunda es la **diferencia de criterio**: China se periodiza por dinastías, la India por imperios y religiones, el mundo islámico desde la Hégira del 622, Japón por las sedes de la corte y los regímenes militares, Mesoamérica y los Andes por horizontes arqueológicos, Egipto por las dinastías de Manetón agrupadas en imperios y periodos intermedios. La tercera es la **conexión tardía**: hasta los siglos XV y XVI no existió una historia mundial integrada, de modo que una sola secuencia para todo el planeta antes de esa fecha solo puede ser cronológica, no estructural.
+
+### El criterio de esta enciclopedia
+
+Este apartado usa las **edades europeas** solo para Europa y el Mediterráneo, y para el resto del mundo las **periodizaciones propias de cada región**, explicadas en su página de síntesis. La única medida común es el calendario: los panoramas se ordenan por **siglos y años**, que no presuponen ninguna interpretación. La tabla siguiente compara, a grandes rasgos, las secuencias de las principales regiones desde el 3500 a. C.
+
+| Región | ≈ 3500–2000 a. C. | ≈ 2000–1000 a. C. | ≈ 1000 a. C.–500 d. C. | ≈ 500–1500 | ≈ 1500–1800 | Desde ≈ 1800 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Europa occidental | Neolítico final y Calcolítico; megalitos | Edad del Bronce | Edad del Hierro; Grecia y Roma | Edad Media | Edad Moderna | Edad Contemporánea |
+| Mesopotamia e Irán | Uruk, Dinástico Arcaico, Akkad, Ur III | Paleobabilónico, Paleoasirio, casitas, Mitanni, Asiria media | Imperios neoasirio, neobabilónico, aqueménida, seléucida, parto, sasánida | Califatos; Abasíes en Bagdad; mongoles | Safávidas y otomanos | Qajar, Mandato británico, Estados actuales |
+| Egipto | Predinástico, Dinástico temprano, Imperio Antiguo | Primer periodo intermedio, Imperio Medio, Segundo periodo intermedio, Imperio Nuevo | Tercer periodo intermedio, Baja Época, ptolemaicos, Roma | Bizancio, califatos, fatimíes, ayubíes, mamelucos | Egipto otomano | Muhammad Alí, protectorado británico, república |
+| India | Harappa temprano y maduro (≈ 2600–1900 a. C.) | Harappa tardío; periodo védico antiguo | Mahajanapadas, Maurya, Kushán, Gupta | Reinos regionales; sultanato de Delhi | Imperio mogol | Raj británico; independencia (1947) |
+| China | Neolítico de Longshan | Erlitou, Shang (escritura ≈ 1250 a. C.) | Zhou, Qin, Han, Seis Dinastías | Sui, Tang, Song, Yuan, Ming | Ming y Qing | Qing tardío, república, República Popular |
+| Japón | Jōmon medio y tardío | Jōmon final | Yayoi y Kofun | Asuka, Nara, Heian, Kamakura, Muromachi | Sengoku y Edo | Meiji y Japón contemporáneo |
+| Mesoamérica | Arcaico | Formativo temprano; olmecas | Formativo medio y tardío; Clásico (Teotihuacan, mayas) | Clásico tardío y Posclásico (toltecas, mexicas) | Virreinato de Nueva España | Independencia (1821) |
+| Andes | Precerámico tardío; Norte Chico (Caral) | Periodo Inicial | Horizonte Temprano (Chavín), Intermedio Temprano (Moche, Nasca) | Horizonte Medio (Wari, Tiwanaku), Intermedio Tardío, Horizonte Tardío (incas) | Virreinato del Perú | Independencias (1810–1825) |
+| África subsahariana | Sahara en desecación; pastores | Expansión bantú temprana; Kerma en Nubia | Kush (Napata, Meroe), Aksum, Nok | Ghana, Malí, Gran Zimbabue, ciudades swahilis | Songhay, Congo, comercio atlántico de esclavos | Colonización (≈ 1880–1914); independencias (1956–1990) |
+
+### Fechas de la primera escritura
+
+:::grafico barras | Fecha aproximada de la primera escritura propia en distintas regiones (años antes de nuestra era; valores redondeados, inicio de sistemas que registran la lengua al menos parcialmente) | años a. C. | región
+región; años a. C.
+Mesopotamia (protocuneiforme); 3300
+Egipto (jeroglíficos de Abidos); 3200
+Elam (protoelamita); 3100
+Valle del Indo (escritura harappense); 2600
+Creta (jeroglífico cretense y lineal A); 1800
+Anatolia (cuneiforme hitita); 1650
+China (inscripciones oraculares); 1250
+Mesoamérica (olmeca y zapoteca); 700
+:::
+
+Varios de esos sistemas siguen sin descifrar —la escritura del Indo, el protoelamita, el lineal A—, de modo que esas regiones tienen textos, pero no textos legibles, y su historia temprana se escribe, a efectos prácticos, como una prehistoria con signos.
+
+## Cómo leer las cronologías antiguas
+
+### Por qué bailan las fechas
+
+Para el I milenio a. C. y la era cristiana, las fechas son en general seguras al año. Para el III y el II milenio a. C., no. Los escribas mesopotámicos fechaban los documentos por **nombres de año** («año en que Hammurabi destruyó Mari») o por **epónimos** (en Asiria, el año llevaba el nombre de un alto funcionario, el *limmu*), y los egipcios por **años de reinado** del faraón vivo. Con listas de reyes, listas de nombres de año y sincronismos entre reinos se puede reconstruir una **cronología relativa** —quién reinó antes que quién y cuántos años—, pero fijarla en el calendario exige al menos un dato astronómico absoluto.
+
+La cadena asiria de epónimos está anclada en el **eclipse de Sol del 15 de junio del 763 a. C.**, mencionado en el año del epónimo Bur-Saggile, y permite fechar con seguridad la historia asiria desde el siglo X a. C. Antes de esa fecha, la cadena se rompe y las listas reales presentan lagunas y variantes, y el error crece hacia atrás.
+
+### Alta, media, baja y ultrabaja
+
+Para el II milenio a. C. mesopotámico, el ancla principal es la **tablilla de Venus de Ammisaduqa**, la sección 63 de la serie astrológica *Enūma Anu Enlil*, que registra las salidas y puestas de Venus durante los veintiún años del reinado de Ammisaduqa, el cuarto sucesor de Hammurabi. Como el ciclo de Venus se repite aproximadamente cada ocho años y las condiciones exactas cada 56 o 64 años, la tablilla admite varias soluciones separadas por esos intervalos. De ahí nacen las cronologías alternativas, que se suelen nombrar por la fecha que asignan al reinado de Hammurabi o a la caída de Babilonia ante los hititas.
+
+| Cronología | Reinado de Hammurabi | Caída de Babilonia | Defensores y argumentos |
+| --- | --- | --- | --- |
+| Alta | 1848–1806 a. C. | 1651 a. C. | Revitalizada por algunos astrónomos (P. J. Huber) a partir de los meses lunares de los textos de Ur III |
+| Media | **1792–1750 a. C.** | **1595 a. C.** | La más usada en manuales y museos; compatible con la dendrocronología de Kültepe y Acemhöyük (Manning et al., 2016) |
+| Baja | 1728–1686 a. C. | 1531 a. C. | Defendida por historiadores del Egeo y de Egipto para acortar el Segundo periodo intermedio |
+| Ultrabaja | 1696–1654 a. C. | 1499 a. C. | Propuesta por Gasche, Armstrong, Cole y Gurzadyan (1998) a partir de la cerámica y de eclipses |
+
+Esta enciclopedia usa la **cronología media**, como la mayoría de los manuales y de las grandes colecciones, y advierte de las alternativas cuando importan. La diferencia no es menor: entre la alta y la ultrabaja median 152 años, más que la duración de muchos reinos. La datación de los anillos de árboles de los edificios de Kültepe y Acemhöyük, combinada con radiocarbono de alta resolución y con los epónimos asirios, ha favorecido en la última década la cronología media o una ligeramente más baja, pero el debate sigue abierto.
+
+:::debate ¿Qué cronología del II milenio a. C. es la correcta?
+**La media, por convención y por la dendrocronología.** Los partidarios de la cronología media señalan que es la que mejor encaja con la secuencia de anillos de árboles de las vigas de los palacios de Anatolia central, vinculada por textos a reyes asirios como Samsi-Addu, y con varias series de radiocarbono.
+
+**La baja y la ultrabaja, por la cerámica y los sincronismos.** Otros investigadores observan que la secuencia cerámica de Mesopotamia y la conexión con Egipto y el Egeo dejan un «vacío» de siglos en la Edad Oscura que sigue a la caída de Babilonia si se acepta la media; acortarlo exige rebajar todas las fechas.
+
+**La alta, por la astronomía de Ur III.** Una minoría, partiendo de las duraciones de los meses lunares registradas en textos económicos de Ur III, defiende la cronología alta.
+
+Ninguna postura se ha impuesto por completo. Para el lector, la consecuencia práctica es que cualquier fecha mesopotámica anterior al 1400 a. C. debe leerse con un margen de ± 50 a 100 años, y las del III milenio, con márgenes aún mayores, porque a la incertidumbre del ancla se suma la de la duración del periodo guti y de los reinados más antiguos.
+:::
+
+### Egipto
+
+La cronología egipcia se basa en los años de reinado de las listas reales (el Canon de Turín, las listas de Abidos y de Saqqara), en la tradición de **Manetón**, sacerdote del siglo III a. C. que dividió los reyes en treinta dinastías, y en unos pocos datos astronómicos: el **orto helíaco de Sirio** (Sothis) mencionado en el papiro Ebers y en los papiros de Illahun, y algunas fases lunares. Las dos cronologías de referencia son la de la *Oxford History of Ancient Egypt*, editada por **Ian Shaw** (2000), y la de **Erik Hornung, Rolf Krauss y David Warburton** (2006); difieren en unas pocas décadas en el Imperio Antiguo y en menos en el Imperio Nuevo. En 2010, un equipo dirigido por **Christopher Bronk Ramsey** fechó con radiocarbono 211 muestras de plantas de contexto real seguro y confirmó, a grandes rasgos, la cronología histórica, con un desplazamiento ligeramente más antiguo para el Imperio Antiguo. En esta enciclopedia, las fechas egipcias siguen a Shaw, con las de Hornung, Krauss y Warburton entre paréntesis cuando difieren.
+
+### Notación de los años
+
+Los años se expresan en el **calendario civil**, con «a. C.» y «d. C.», y sin año cero: al 1 a. C. le sigue el 1 d. C. En la cabecera de las páginas y en el mapa se usan números negativos (−2334 = 2334 a. C.). Los astrónomos usan un año cero, de modo que su año −2333 corresponde al 2334 a. C. de los historiadores; la diferencia importa al comparar fechas de eclipses. Las fechas de radiocarbono se dan calibradas, y cuando una cifra es una estimación se escribe con «≈» o con un intervalo.
+
+## La historia en el tiempo largo
+
+:::linea-tiempo Hitos de cinco mil años de historia escrita
+-3500 / -3100 | Periodo de Uruk tardío: primera ciudad y primeras tablillas contables
+-3100 | Unificación de Egipto bajo la dinastía I
+-2900 / -2350 | Dinástico Arcaico sumerio: ciudades-estado en guerra
+-2600 / -1900 | Ciudades del valle del Indo
+-2334 / -2154 | Imperio de Akkad, el primer Estado territorial de Mesopotamia
+-2200 | Evento climático de 4,2 ka; comienzo del Megalayense
+-1792 / -1750 | Hammurabi de Babilonia (cronología media)
+-1550 / -1069 | Imperio Nuevo egipcio
+-1250 | Inscripciones oraculares Shang: primera escritura china conocida
+-1200 / -1150 | Crisis del final de la Edad del Bronce en el Mediterráneo oriental
+-550 / -330 | Imperio aqueménida
+-221 | Unificación de China por los Qin
+476 | Fin del Imperio romano de Occidente
+622 | Hégira: comienzo del calendario islámico
+1206 / 1368 | Imperio mongol
+1453 | Conquista otomana de Constantinopla
+1492 | Llegada de Colón a América
+1789 | Revolución francesa
+1914 / 1945 | Guerras mundiales
+2026 | Presente de esta enciclopedia
+:::
+
+## Guía de lo que ya hay
+
+### Mesopotamia
+
+La primera región escrita es la de **Mesopotamia**, la tierra donde nació la escritura. Su página de síntesis, [[historia-mesopotamia|Mesopotamia del IV al II milenio a. C.]], presenta la geografía, las fuentes, las lenguas y la tabla de periodos, y desde ella se accede a las monografías:
+
+- [[historia-uruk|Uruk y el periodo de Uruk]] (≈ 4000–3100 a. C.): la primera ciudad, el recinto de Eanna, la expansión de Uruk por Siria, Anatolia e Irán y el Uruk de Gilgamesh.
+- [[historia-escritura-cuneiforme|La escritura cuneiforme]]: de las fichas de arcilla a las tablillas de Uruk, la escuela de los escribas, la adaptación a otras lenguas y el desciframiento del siglo XIX.
+- [[historia-sumer-dinastico-arcaico|Sumer en el Dinástico Arcaico]] (≈ 2900–2350 a. C.): las ciudades-estado, la guerra entre Lagash y Umma, las reformas de Urukagina y Lugalzagesi.
+- [[historia-ur-cementerio-real|Ur y su Cementerio Real]]: las tumbas excavadas por Woolley, Puabi, el Estandarte de Ur y el debate sobre los sacrificios humanos.
+- [[historia-lagash-gudea|Lagash y Gudea]]: la ciudad-estado mejor documentada del III milenio y su renacimiento tras la caída de Akkad.
+- [[historia-acad|El imperio acadio]] (2334–2154 a. C.), con las biografías de [[historia-sargon|Sargón de Akkad]] y de [[historia-naram-sin|Naram-Sin]].
+- [[historia-ur-iii|La tercera dinastía de Ur]] (2112–2004 a. C.): el Estado burocrático de Ur-Namma y Shulgi.
+
+La región se completa con el periodo de [[historia-isin-larsa|Isin-Larsa]] y la llegada de los amorreos, [[historia-mari|Mari]] y sus archivos, la [[historia-asiria-antigua|Asiria antigua]] de los mercaderes de Kanesh y de [[historia-shamshi-adad|Shamshi-Adad]], la [[historia-babilonia-paleobabilonica|Babilonia paleobabilónica]] de [[historia-hammurabi|Hammurabi]] y su [[historia-codigo-hammurabi|código]], la Babilonia de los [[historia-kasitas|casitas]], [[historia-mitanni|Mitanni]] y la [[historia-asiria-media|Asiria media]], además de tres síntesis temáticas: la [[historia-epopeya-gilgamesh|epopeya de Gilgamesh]], la [[historia-religion-mesopotamica|religión]] y la [[historia-sociedad-economia-mesopotamica|sociedad y la economía]] mesopotámicas. Mientras tanto, el contexto de las ciudades sirias, hurritas y cananeas del Bronce está en la ficha de [[cultura-ciudades-y-reinos-del-bronce-en-el-proximo-oriente|ciudades y reinos del Bronce en el Próximo Oriente]], y los antecedentes calcolíticos de Ubaid, en la de [[cultura-calcolitico-de-mesopotamia-el-levante-y-el-nilo-ubaid-gasul-y-naqada|Ubaid, Gasul y Naqada]].
+
+### Lo que vendrá
+
+El plan de la Historia avanza por fases cronológicas. La primera cubre del **3500 al 1200 a. C.**: además de Mesopotamia, el Egipto de los faraones desde la unificación hasta el final del Imperio Nuevo; el Levante de Ebla, Ugarit y Canaán; la Anatolia de los mercaderes asirios y del imperio hitita; el Egeo minoico y micénico; Elam y la meseta iraní; la civilización del Indo; la China de Erlitou y de los Shang; la Europa y la Iberia de la Edad del Bronce; Nubia y Kerma; y las primeras sociedades complejas de América. Esa fase termina con la **crisis del final de la Edad del Bronce**, hacia el 1200–1150 a. C. Las siguientes fases recorrerán la Edad del Hierro y los imperios del I milenio a. C., la Antigüedad tardía, los siglos medievales, la expansión europea y la historia contemporánea, hasta el presente. Cada fase añadirá también los **panoramas por siglo** y, progresivamente, los **anales anuales**, que cubrirán como mínimo desde el 3000 a. C. hasta hoy.
+
+## Principios de redacción
+
+Las páginas de Historia siguen los mismos principios que el resto de la enciclopedia, con algunas reglas propias. Cada página explica **cómo se sabe lo que se sabe**: qué textos, qué yacimientos y qué excavadores. Las fechas del III y el II milenio a. C. se dan en la cronología media y se indica la alternativa cuando cambia la interpretación. Los nombres propios se transcriben en la forma más extendida en castellano, con la transcripción erudita entre paréntesis la primera vez (por ejemplo, Urukagina o Uruinimgina). Las lenguas antiguas se citan en cursiva con su traducción. Y los debates historiográficos se presentan con sus argumentos, sin dar por cerrada una cuestión que la investigación mantiene abierta, como la naturaleza de los sacrificios del Cementerio Real de Ur o el alcance real del imperio de Akkad.
+
+:::curiosidad
+El documento escrito más antiguo con nombre propio de persona podría ser una tablilla de Uruk de hacia el 3100 a. C. que registra unas 29.086 medidas de cebada a lo largo de 37 meses y termina con la palabra *Kushim*: quizá el nombre del administrador, quizá su cargo. Si es un nombre, el primer individuo conocido de la historia fue un contable.
+:::

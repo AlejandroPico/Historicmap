@@ -60,6 +60,7 @@ Un artículo temático con `padre: geo-<unidad>` forma parte de esa unidad: apar
 - **Negrita**, *cursiva*, `código`, enlaces externos `[texto](https://…)`.
 - Enlaces internos: `[[geo-Triassic]]` o `[[geo-Triassic|el Triásico]]`. El compilador falla si el destino no existe.
 - Enlaces al mapa de un yacimiento: `[[@CLAVE año|texto]]`, con la `identityKey` del punto en `public/data/hominin-sites.geojson` o `human-evidence.geojson` y un año civil en que ese punto se muestra (p. ej. `[[@ARCH-SDB-DEEP-9F9A5BBEB4B6 -1800000|Dmanisi]]`). Al pulsarlo se cierra la enciclopedia, el mapa viaja a ese año, centra el punto y abre su ficha. El compilador falla si la clave no existe o si el punto no se muestra en ese año.
+- La misma sintaxis vale para culturas y regiones culturales del mapa (`ownerKey` o `contextKey` de los registros `cultural-region` de `public/data/cultural-index.json`) y para entidades políticas (`identityKey` o `entityCode` de los polígonos de `public/data/early-modern*.geojson`, p. ej. `[[@AKKADIAN-EMPIRE -2250|Imperio acadio]]`); el año debe caer dentro de una de sus ventanas `start…end`.
 - Listas, tablas con `|`, citas con `>`, imágenes `![texto alternativo](medios/carpeta/archivo.jpg "Pie con autor y licencia")`.
 - Bloques especiales:
 

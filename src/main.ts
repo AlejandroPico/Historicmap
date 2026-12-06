@@ -227,8 +227,8 @@ async function focusSite(key:string,target:number){
   const until=performance.now()+90000;
   while(performance.now()<until&&($('#map').dataset.loadedYear!==String(target)||$('#map').getAttribute('aria-busy')==='true'||year!==target))await new Promise(r=>setTimeout(r,150));
   if(year!==target)return;
-  // Primero un punto de yacimiento (identityKey); si no, una cultura o región cultural (ownerKey o contextKey), centrada en su foco.
-  const f=regionalData.features.find(x=>x.geometry?.type==='Point'&&x.properties?.identityKey===key)??regionalData.features.find(x=>x.geometry&&x.geometry.type!=='Point'&&(x.properties?.ownerKey===key||x.properties?.contextKey===key));
+  // Primero un punto de yacimiento (identityKey); si no, una cultura o región cultural (ownerKey o contextKey) y, por último, una entidad política del mapa (identityKey), centradas en su foco o en el centro de su caja.
+  const f=regionalData.features.find(x=>x.geometry?.type==='Point'&&x.properties?.identityKey===key)??regionalData.features.find(x=>x.geometry&&x.geometry.type!=='Point'&&(x.properties?.ownerKey===key||x.properties?.contextKey===key))??loaded.features.find(x=>x.geometry&&(x.properties?.identityKey===key||x.properties?.entityCode===key));
   if(!f){$('#map').dataset.focusedSite='';return;}
   const focus=(()=>{const v=f.properties?.focus;try{const c=typeof v==='string'?JSON.parse(v):v;return Array.isArray(c)&&c.length===2?c as [number,number]:undefined;}catch{return undefined;}})();
   const at=(f.geometry!.type==='Point'?(f.geometry as GeoJSON.Point).coordinates:focus??bboxCenter(f.geometry!)) as [number,number];

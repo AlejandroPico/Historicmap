@@ -1916,3 +1916,11 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Parte de G y H se hizo en sesiones cuyo contexto se perdió (§104 puede no existir); se validó todo al cerrar.
 - P10 cerrada: 169 páginas, ≈ 824.000 palabras. Las fichas documentan errores de situación o de nombre de las manchas de origen (Historical Basemaps): Proto-Thai en el norte de China, Mogollon en México central, Rajput del 800 en Birmania, «Burmese» antes del siglo IX, Hopi, Navajo, Zapotec, Ciboney, etc. (deuda anotada en PLAN.md §8).
 - Siguiente: P11. PLAN.md §5 contiene el plan detallado y la decisión pendiente sobre la granularidad de los anales.
+
+## 106. Enciclopedia · P11-0 y P11-A · 0.80.0 · 6/12/2026
+
+- Índice: desplegable «Historia» (`HISTORY_INTRO = 'historia'`, portada `enciclopedia/historia/historia.md`) con subdesplegables por carpeta de región (`histFolders` en encyclopedia.ts; claves i18n `encyclopedia.historia*`), entradas ordenadas por `inicio`.
+- Enlaces ⌖ a entidades políticas: `politicalWindows()` en build-encyclopedia.mjs lee `public/data/early-modern*.geojson` (`identityKey ?? entityCode`, ventanas `start…end`); `focusSite` en main.ts recurre a los polígonos políticos cargados si la clave no es un punto ni una región cultural. Prueba e2e: Acad −2250.
+- Anales: decisión aplicada (PLAN.md §5). Las páginas `tipo: contexto` de `historia/panoramas/` se muestran solas en «El mundo en *año*» (componente existente); P11-I escribirá 4 panoramas de época y 18 de siglo.
+- P11-A: 24 páginas en `historia/mesopotamia/` (orden 1–24) más la portada; medios en `medios/historia-a1…a4/`. Claves útiles: REFERENCE-URUK-URBAN-NETWORKS, REFERENCE-SUMER-EARLY-CITIES, AKKADIAN-EMPIRE, REFERENCE-GUTIAN-REGIONAL-POWERS, REFERENCE-ISIN-LARSA-CITY-STATES, BABYLONIA-FIRST-MILLENNIUM, HIST-Q41137 (Asiria), HIST-Q178665 (Mitanni), HIST-Q128904 (Elam), HITTITE-KINGDOM. No hay yacimientos mesopotámicos como puntos del mapa. Sin imagen: sociedad y economía mesopotámicas (propuesta: tablilla de raciones de Girsu o sello de arado sembrador).
+- Datos que conviene revisar (informes de los lotes): acompañantes de Puabi, tumba PG 789 del cráneo de 2009, fechas de Gudea, nombres de año de Shulgi, Washukanni = Tell Fakhariya, fecha de la traducción de Lara Peinado.

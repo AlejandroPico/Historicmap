@@ -84,3 +84,21 @@ test('prehistory portal opens from its dropdown and culture links focus the cult
   await expect(page.locator('#selection')).toBeVisible();
   expect(errors).toEqual([]);
 });
+
+test('history portal opens from its dropdown and political links focus the map entity', async ({ page }) => {
+  test.setTimeout(180000);
+  const errors: string[] = []; page.on('pageerror', e => errors.push(e.message));
+  await page.goto('/#year=-2250');
+  await expect(page.locator('#map')).toHaveAttribute('data-loaded-year', '-2250', { timeout: 90000 });
+  await page.locator('#encyclopedia-button').click();
+  await page.locator('#encyclopedia-index summary[data-encyclopedia-intro="historia"]').click();
+  await expect(page.locator('#encyclopedia')).toHaveAttribute('data-article', 'historia');
+  await expect(page.locator('#encyclopedia-index [data-encyclopedia-entry="historia-acad"]')).toHaveCount(1);
+  await page.locator('#encyclopedia-article [data-encyclopedia-entry="historia-acad"]').first().click();
+  await expect(page.locator('#encyclopedia')).toHaveAttribute('data-article', 'historia-acad');
+  await page.locator('#encyclopedia-article .enc-maplink[data-encyclopedia-site="AKKADIAN-EMPIRE"]').first().click();
+  await expect(page.locator('#encyclopedia')).not.toBeVisible();
+  await expect(page.locator('#map')).toHaveAttribute('data-focused-site', 'AKKADIAN-EMPIRE', { timeout: 60000 });
+  await expect(page.locator('#selection')).toBeVisible();
+  expect(errors).toEqual([]);
+});

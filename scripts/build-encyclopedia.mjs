@@ -29,6 +29,22 @@ function siteWindows() {
   return siteWindowCache;
 }
 
+// Entidades políticas del mapa (identityKey de las instantáneas early-modern*.geojson), leídas solo si hace falta.
+let politicalCache = null;
+function politicalWindows() {
+  if (politicalCache) return politicalCache;
+  politicalCache = new Map();
+  const data = join(dirname(fileURLToPath(import.meta.url)), '..', 'public', 'data');
+  for (const file of readdirSync(data).filter(f => /^early-modern.*\.geojson$/.test(f))) {
+    for (const f of JSON.parse(readFileSync(join(data, file), 'utf8')).features) {
+      const p = f.properties ?? {}, a = Number(p.start), b = Number(p.end), key = p.identityKey ?? p.entityCode;
+      if (!key || !Number.isFinite(a) || !Number.isFinite(b)) continue;
+      const w = politicalCache.get(key) ?? []; if (!w.some(([x, y]) => x === a && y === b)) w.push([a, b]); politicalCache.set(key, w);
+    }
+  }
+  return politicalCache;
+}
+
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const readJson = p => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
 
@@ -148,7 +164,7 @@ export function compileEncyclopedia() {
     for (const id of refs) { linkCount++; if (!resolves(id)) errors.push(`${p.rel}: enlace a una página inexistente «${id}»`); }
     { const ls = p.body.split('\n'); ls.forEach((l, n) => { if (/^:::componente\b/.test(l.trim()) && (ls[n + 1] ?? '').trim() !== ':::') errors.push(`${p.rel}: «${l.trim()}» sin cierre «:::» en la línea siguiente (se tragaría el resto de la página)`); }); }
     for (const { key, year } of mapLinks(p.body)) {
-      linkCount++; const w = siteWindows().get(key);
+      linkCount++; const w = siteWindows().get(key) ?? politicalWindows().get(key);
       if (!w) errors.push(`${p.rel}: enlace al mapa con un yacimiento inexistente «${key}»`);
       else if (!w.some(([a, b]) => a <= year && year <= b)) errors.push(`${p.rel}: el yacimiento «${key}» no se muestra en el año ${year} (ventanas: ${w.map(([a, b]) => `${a}…${b}`).join(', ')})`);
     }
