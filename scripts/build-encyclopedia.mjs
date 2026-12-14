@@ -164,7 +164,7 @@ export function compileEncyclopedia() {
     for (const id of refs) { linkCount++; if (!resolves(id)) errors.push(`${p.rel}: enlace a una página inexistente «${id}»`); }
     { const ls = p.body.split('\n'); ls.forEach((l, n) => { if (/^:::componente\b/.test(l.trim()) && (ls[n + 1] ?? '').trim() !== ':::') errors.push(`${p.rel}: «${l.trim()}» sin cierre «:::» en la línea siguiente (se tragaría el resto de la página)`); }); }
     for (const { key, year } of mapLinks(p.body)) {
-      linkCount++; const w = siteWindows().get(key) ?? politicalWindows().get(key);
+      linkCount++; const w0 = [...(siteWindows().get(key) ?? []), ...(politicalWindows().get(key) ?? [])], w = w0.length ? w0 : null;
       if (!w) errors.push(`${p.rel}: enlace al mapa con un yacimiento inexistente «${key}»`);
       else if (!w.some(([a, b]) => a <= year && year <= b)) errors.push(`${p.rel}: el yacimiento «${key}» no se muestra en el año ${year} (ventanas: ${w.map(([a, b]) => `${a}…${b}`).join(', ')})`);
     }

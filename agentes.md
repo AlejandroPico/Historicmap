@@ -1931,3 +1931,10 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - El encargo común de P11 está ahora en un único archivo (se perdió el entorno anterior): reconstruido desde enciclopedia/README.md y las páginas modelo de Mesopotamia.
 - Grafías: «Sesostris» en las páginas del Imperio Medio (la síntesis usa también «Senusret»); «Akenatón» y «Tutankamón» en los títulos, «Ajenatón» y «Tutanjamón» como alias.
 - Datos que conviene revisar (informes de los lotes): fechas HKW aproximadas, cifras del papiro Harris I y de Kerma (Reisner), fecha de la incursión kushita de El Kab, inauguración del Gran Museo Egipcio (noviembre de 2025).
+
+## 108. Enciclopedia · P11-C y P11-D · 0.82.0 · 14/12/2026
+
+- 33 páginas: `historia/levante/` (6), `historia/anatolia/` (6), `historia/egeo/` (10), `historia/india/` (7, incluida `indoarios`) e `historia/iran/` (4). Medios en `medios/historia-c1…c4/` y `historia-d1…d2/`.
+- build-encyclopedia.mjs: las ventanas de un enlace ⌖ son ahora la unión de las de punto o región cultural y las de entidad política (antes, si la clave existía como región cultural, se ignoraban sus ventanas políticas). Caso: REFERENCE-MINOAN-PALATIAL-NETWORKS (región −4000…−2001; entidad −1600…−1401). `focusSite` ya recurría a la entidad política cuando la región no está ese año; prueba e2e nueva (Creta −1550).
+- Ventanas que faltan en el mapa: Grecia continental antes de −1500, Indo después de −1701, Imperio Antiguo antes de −2500 (tratadas con el polígono vecino o sin enlace).
+- Datos que conviene revisar (informes de los lotes): fechas de Untash-Napirisha, desciframiento del elamita lineal, cifras de Ebla y Ugarit, Uluburun, DOI de los estudios de Tera, cifras de Shahr-i Sokhta, medidas de Mohenjo-daro, Lothal y Dholavira.

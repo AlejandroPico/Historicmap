@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.81.0.
-- **Enciclopedia:** 670 páginas, ≈ 2,46 millones de palabras y ≈ 19.150 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.82.0.
+- **Enciclopedia:** 703 páginas, ≈ 2,58 millones de palabras y ≈ 20.100 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -23,11 +23,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 en curso (P11-0, A y B hechas) |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 en curso (P11-0 a D hechas) |
 | 5 · Cobertura total, temas y cierre | P22–P24 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P11-C y D · Levante, Anatolia y Egeo; Indo, Irán y Asia central (≈ 37 páginas), entrega 0.82.0.
+**Siguiente paso:** P11-E, F y G · China; Europa y el Mediterráneo occidental; América y África (≈ 28 páginas), entrega 0.83.0.
 
 ---
 
@@ -237,14 +237,14 @@ Cada fase histórica entrega para su intervalo:
   - [x] Plantilla de ficha de entidad, persona y evento (cabecera, ficha lateral, sucesiones con el componente existente).
 - [x] **P11-A · Mesopotamia** (0.80.0, 24 páginas y portada, ≈ 91.000 palabras): Uruk y la escritura cuneiforme, ciudades sumerias (Ur, Lagash, Kish, Nippur), Dinástico Arcaico, Acad (Sargón, Naram-Sin), Gutis, Ur III (Ur-Nammu, Shulgi), Isin-Larsa, Babilonia (Hammurabi y su código), Asiria antigua (Kanesh), Mitanni, Kasitas; obras (zigurat de Ur, Epopeya de Gilgamesh).
 - [x] **P11-B · Egipto** (0.81.0, 30 páginas, ≈ 139.000 palabras): Predinástico y unificación (Narmer), Dinástico Temprano, Imperio Antiguo (Zoser, Keops, pirámides de Guiza), Primer Periodo Intermedio, Imperio Medio (Amenemhat I, Sesostris I y III), hicsos, Imperio Nuevo (Ahmosis, Hatshepsut, Tutmosis III, Amenhotep III, Akenatón y Amarna, Tutankamón, Ramsés II, Kadesh), Nubia y Kerma.
-- [ ] **P11-C · Levante, Anatolia y Egeo** (~25): Ebla, Mari, Ugarit, ciudades cananeas, hititas (Hattusa, Suppiluliuma, tratado de Kadesh), Troya, Creta minoica (Cnosos, Lineal A, erupción de Tera), micénicos (Lineal B, Micenas, Pilos).
-- [ ] **P11-D · Indo, Irán y Asia central** (~12): civilización del Indo (Harappa, Mohenjo-Daro, Lothal, escritura), Elam, Jiroft, complejo Bactria-Margiana, llegada indoaria.
+- [x] **P11-C · Levante, Anatolia y Egeo** (0.82.0, 22 páginas; Mari ya estaba en Mesopotamia): Ebla, Mari, Ugarit, ciudades cananeas, hititas (Hattusa, Suppiluliuma, tratado de Kadesh), Troya, Creta minoica (Cnosos, Lineal A, erupción de Tera), micénicos (Lineal B, Micenas, Pilos).
+- [x] **P11-D · Indo, Irán y Asia central** (0.82.0, 11 páginas): civilización del Indo (Harappa, Mohenjo-Daro, Lothal, escritura), Elam, Jiroft, complejo Bactria-Margiana, llegada indoaria.
 - [ ] **P11-E · China** (~10): Longshan tardío, Erlitou y la cuestión Xia, Shang (Zhengzhou, Anyang, huesos oraculares, bronces, Fu Hao), Sanxingdui.
 - [ ] **P11-F · Europa y Mediterráneo occidental** (~10): Edad del Bronce europea (Únětice, túmulos, campos de urnas inicial), El Argar y el Bronce ibérico, Nuragas, Wessex, disco de Nebra (enlazando a P10-G sin repetir).
 - [ ] **P11-G · América, África y Asia oriental insular** (~8): Caral y el Formativo andino, olmecas tempranos, Kerma, Nok temprano y el Sahel, Austronesia.
 - [ ] **P11-H · Grandes procesos y eventos** (~10): invención de la escritura, la rueda y el carro, el bronce y el comercio del estaño, el colapso del Bronce Final y los Pueblos del Mar, cronología absoluta (cronologías media, alta y baja).
 - [ ] **P11-I · Panoramas** (~22): 4 de época (Uruk y la urbanización; III milenio; II milenio inicial; Bronce Final) y 18 de siglo, «El mundo en el siglo XXX a. C.» … «siglo XIII a. C.», por regiones.
-- [ ] **Entregas previstas:** 0.80.0 (P11-0 + A) ✅, 0.81.0 (B) ✅, 0.82.0 (C + D), 0.83.0 (E + F + G), 0.84.0 (H + I y cierre).
+- [ ] **Entregas previstas:** 0.80.0 (P11-0 + A) ✅, 0.81.0 (B) ✅, 0.82.0 (C + D) ✅, 0.83.0 (E + F + G), 0.84.0 (H + I y cierre).
 
 ### P12 · 1200–500 a. C. ⬜ (~130 + 700 anales)
 

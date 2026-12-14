@@ -1,5 +1,12 @@
 # Historial de versiones
 
+## 0.82.0 · 14 de diciembre de 2026
+
+- Enciclopedia P11-C · Levante, Anatolia y Egeo: 22 páginas en «Historia»: Levante (síntesis, Ebla, Ugarit, el nacimiento del alfabeto, Canaán, Biblos, Alalakh y Qatna), Anatolia (síntesis, reino hitita, Hattusa, Suppiluliuma I, religión y leyes hititas, Troya) y Egeo (síntesis, Cícladas, Creta minoica, Cnosos, Tera, Akrotiri y el Lineal A, Heládico antiguo y medio, micénicos, Micenas, Pilos y el Lineal B).
+- Enciclopedia P11-D · Indo, Irán y Asia central: 11 páginas: civilización del Indo, Harappa, Mohenjo-daro, Lothal y Dholavira, escritura del Indo, fin de las ciudades del Indo, llegada de los indoarios, la meseta iraní en la Edad del Bronce, Elam, Jiroft y el complejo Bactria-Margiana. En total, 33 páginas y ≈ 138.000 palabras.
+- Enlaces ⌖: una clave que existe a la vez como región cultural y como entidad política (p. ej. la red de palacios minoicos) se valida con las ventanas de ambas, y el mapa centra la entidad política en los años en que ya no hay región cultural. Prueba de navegador nueva para ese caso.
+- La portada de la Historia incluye la guía de las nuevas regiones.
+
 ## 0.81.0 · 13 de diciembre de 2026
 
 - Enciclopedia P11-B · Egipto y Nubia: 30 páginas (≈ 139.000 palabras) en «Historia › Egipto y Nubia»: síntesis del Egipto faraónico, escritura jeroglífica, Predinástico y unificación, Narmer, Dinástico Temprano, Imperio Antiguo, Zoser e Imhotep, Keops, pirámides de Guiza, Textos de las Pirámides, Primer Periodo Intermedio, Imperio Medio, Sesostris III, literatura del Imperio Medio, Segundo Periodo Intermedio e hicsos, Kerma, religión, muerte y momificación, sociedad y economía, Imperio Nuevo, Ahmosis, Hatshepsut, Tutmosis III, Amenhotep III, Akenatón y Amarna, cartas de Amarna, Tutankamón, Ramsés II, batalla de Qadesh, y Deir el-Medina y el Valle de los Reyes. Enlaces ⌖ a los reinos egipcios, a Kerma y a las potencias vecinas en el mapa.
