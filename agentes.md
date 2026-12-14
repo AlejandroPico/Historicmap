@@ -1938,3 +1938,10 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - build-encyclopedia.mjs: las ventanas de un enlace ⌖ son ahora la unión de las de punto o región cultural y las de entidad política (antes, si la clave existía como región cultural, se ignoraban sus ventanas políticas). Caso: REFERENCE-MINOAN-PALATIAL-NETWORKS (región −4000…−2001; entidad −1600…−1401). `focusSite` ya recurría a la entidad política cuando la región no está ese año; prueba e2e nueva (Creta −1550).
 - Ventanas que faltan en el mapa: Grecia continental antes de −1500, Indo después de −1701, Imperio Antiguo antes de −2500 (tratadas con el polígono vecino o sin enlace).
 - Datos que conviene revisar (informes de los lotes): fechas de Untash-Napirisha, desciframiento del elamita lineal, cifras de Ebla y Ugarit, Uluburun, DOI de los estudios de Tera, cifras de Shahr-i Sokhta, medidas de Mohenjo-daro, Lothal y Dholavira.
+
+## 109. Enciclopedia · P11-E, F y G · 0.83.0 · 14/12/2026
+
+- 29 páginas: `historia/china/` (8), `historia/europa/` (6), `historia/iberia/` (5), `historia/america/` (5), `historia/africa/` (3), `historia/oceania/` (1), `historia/asia-oriental/` (1). Medios en `medios/historia-e1…e2`, `f1…f2`, `g1…g2`.
+- DOI: comprobados en Crossref (api.crossref.org/works/<doi>) los ≈ 130 DOI de `enciclopedia/historia`. Olalde et al. 2019 es 10.1126/science.aav4040 (aav1444 es otro artículo); la referencia de Uhlig 2019 (Tollense) apuntaba a un artículo de Sulawesi y pasa a URL de Wikipedia. Conviene hacer lo mismo con las páginas de prehistoria y humanidad.
+- Sin manchas en el mapa: Cerdeña y Córcega en el Bronce. HIST-Q135364 (Formativo mesoamericano) no admite −900 en el compilador (su tramo −1000…−701 no se registra como región cultural); pendiente de revisar.
+- Datos que conviene revisar (informes de los lotes): cifras de Taosi, Shimao, Sanxingdui y Yinxu; Tollense (≈ 12.000 huesos); fecha de Taperinha (la página de prehistoria da 7000–6000 a. C. y la de historia 6000–5000); museos de las cabezas olmecas; cifras de Khok Phanom Di y Lothagam North.

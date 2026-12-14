@@ -36,7 +36,7 @@ fuentes:
   - titulo: Cintas-Peña, M. et al. (2023) · Amelogenin peptide analyses reveal female leadership in Copper Age Iberia (c. 2900–2650 BC). Scientific Reports 13, 9594
     url: https://en.wikipedia.org/wiki/Valencina_de_la_Concepci%C3%B3n
   - titulo: Olalde, I. et al. (2019) · The genomic history of the Iberian Peninsula over the past 8000 years. Science 363, 1230–1234
-    url: https://doi.org/10.1126/science.aav1444
+    url: https://doi.org/10.1126/science.aav4040
   - titulo: Valera, A. C. (ed.) · Perdigões Project, Era Arqueologia; Wikipedia · Perdigões
     url: https://pt.wikipedia.org/wiki/Recinto_megal%C3%ADtico_dos_Perdig%C3%B5es
   - titulo: Wikipedia · Calcolítico en la península ibérica; Vila Nova de São Pedro; Valencina de la Concepción

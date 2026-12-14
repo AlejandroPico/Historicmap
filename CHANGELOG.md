@@ -1,5 +1,13 @@
 # Historial de versiones
 
+## 0.83.0 · 14 de diciembre de 2026
+
+- Enciclopedia P11-E · China: 8 páginas: síntesis, Longshan, Taosi y Shimao, Erlitou y la cuestión Xia, Sanxingdui, dinastía Shang, Anyang (Yinxu), huesos oraculares, y bronces Shang y tumba de Fu Hao.
+- Enciclopedia P11-F · Europa y Mediterráneo occidental: 11 páginas: síntesis de la Europa del Bronce, túmulos y campos de urnas, batalla del Tollense, disco de Nebra, Bronce nórdico, nuragas de Cerdeña; y la península ibérica (síntesis, motillas de La Mancha, Cogotas I, Baleares y Bronce del Suroeste).
+- Enciclopedia P11-G · América, África y Pacífico: 10 páginas: síntesis del Formativo americano, Caral y el Norte Chico, Formativo andino, olmecas de San Lorenzo, Poverty Point; África del 3500 al 1000 a. C., Dhar Tichitt, pastores del Sahara; Japón, Corea y el Sudeste asiático; expansión austronesia y Lapita. En total, 29 páginas y ≈ 102.000 palabras.
+- Comprobados en Crossref los DOI de todas las páginas de Historia. Corregidos: Olalde et al. 2019 (10.1126/science.aav4040) en las páginas de Iberia, y una referencia de Tollense que apuntaba a otro artículo.
+- La portada de la Historia incluye la guía de todas las regiones.
+
 ## 0.82.0 · 14 de diciembre de 2026
 
 - Enciclopedia P11-C · Levante, Anatolia y Egeo: 22 páginas en «Historia»: Levante (síntesis, Ebla, Ugarit, el nacimiento del alfabeto, Canaán, Biblos, Alalakh y Qatna), Anatolia (síntesis, reino hitita, Hattusa, Suppiluliuma I, religión y leyes hititas, Troya) y Egeo (síntesis, Cícladas, Creta minoica, Cnosos, Tera, Akrotiri y el Lineal A, Heládico antiguo y medio, micénicos, Micenas, Pilos y el Lineal B).

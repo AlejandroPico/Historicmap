@@ -278,5 +278,5 @@ Abrir http://127.0.0.1:5173/ . Para pararlo, `Ctrl+C`. No ejecutar `npm run buil
 | P08 | ✅ Procesos y bestiario (18/11/2026) · versión 0.69.0 · 96 páginas, ≈ 259.000 palabras |
 | P09 | ✅ Evolución humana completa (23/11/2026) · versiones 0.70.0–0.75.0 · 81 páginas, ≈ 403.000 palabras |
 | P10 | ✅ Prehistoria reciente completa (6/12/2026) · versiones 0.76.0–0.79.0 · 169 páginas, ≈ 824.000 palabras |
-| P11 | 🟡 En curso · 0.80.0: infraestructura de historia y Mesopotamia (25 páginas, ≈ 91.000 palabras) · 0.81.0: Egipto y Nubia (30 páginas, ≈ 139.000 palabras) · 0.82.0: Levante, Anatolia, Egeo, Indo, Irán y Asia central (33 páginas, ≈ 138.000 palabras) |
+| P11 | 🟡 En curso · 0.80.0: infraestructura de historia y Mesopotamia (25 páginas, ≈ 91.000 palabras) · 0.81.0: Egipto y Nubia (30 páginas, ≈ 139.000 palabras) · 0.82.0: Levante, Anatolia, Egeo, Indo, Irán y Asia central (33 páginas, ≈ 138.000 palabras) · 0.83.0: China, Europa, Iberia, América, África, Asia oriental y Pacífico (29 páginas, ≈ 102.000 palabras) |
 | P12–P24 | Pendientes |

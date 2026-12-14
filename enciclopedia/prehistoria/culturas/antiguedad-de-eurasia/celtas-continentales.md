@@ -41,7 +41,7 @@ fuentes:
   - titulo: Patterson, N. et al. (2022) · Large-scale migration into Britain during the Middle to Late Bronze Age. Nature 601, 588–594
     url: https://doi.org/10.1038/s41586-021-04287-4
   - titulo: Olalde, I. et al. (2019) · The genomic history of the Iberian Peninsula over the past 8000 years. Science 363, 1230–1234
-    url: https://doi.org/10.1126/science.aav1444
+    url: https://doi.org/10.1126/science.aav4040
   - titulo: Historical Basemaps (A. Ourednik) · compilación de mapas históricos mundiales usada por las manchas del atlas
     url: https://github.com/aourednik/historical-basemaps
 ---

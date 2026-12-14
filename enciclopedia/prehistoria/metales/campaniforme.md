@@ -24,7 +24,7 @@ fuentes:
   - titulo: Olalde, I. et al. (2018) · The Beaker phenomenon and the genomic transformation of northwest Europe. Nature 555, 190–196
     url: https://doi.org/10.1038/nature25738
   - titulo: Olalde, I. et al. (2019) · The genomic history of the Iberian Peninsula over the past 8000 years. Science 363, 1230–1234
-    url: https://doi.org/10.1126/science.aav1444
+    url: https://doi.org/10.1126/science.aav4040
   - titulo: Castillo, A. del (1928) · La cultura del vaso campaniforme. Su origen y extensión en Europa. Barcelona, Universidad de Barcelona
     url: https://es.wikipedia.org/wiki/Cultura_del_vaso_campaniforme
   - titulo: Harrison, R. J. (1980) · The Beaker Folk. Copper Age archaeology in Western Europe. Londres, Thames and Hudson
