@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.83.0.
-- **Enciclopedia:** 732 páginas, ≈ 2,71 millones de palabras y ≈ 21.000 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.84.0.
+- **Enciclopedia:** 740 páginas, ≈ 2,74 millones de palabras y ≈ 21.300 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -23,11 +23,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 en curso (P11-0 a G hechas) |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 en curso (P11-0 a H hechas) |
 | 5 · Cobertura total, temas y cierre | P22–P24 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P11-H e I · grandes procesos y panoramas por época y siglo; cierre de P11, entrega 0.84.0.
+**Siguiente paso:** P11-I · panoramas por época y siglo y cierre de P11, entrega 0.85.0.
 
 ---
 
@@ -242,9 +242,9 @@ Cada fase histórica entrega para su intervalo:
 - [x] **P11-E · China** (0.83.0, 8 páginas): Longshan tardío, Erlitou y la cuestión Xia, Shang (Zhengzhou, Anyang, huesos oraculares, bronces, Fu Hao), Sanxingdui.
 - [x] **P11-F · Europa y Mediterráneo occidental** (0.83.0, 11 páginas, 5 de ellas de la península ibérica): Edad del Bronce europea (Únětice, túmulos, campos de urnas inicial), El Argar y el Bronce ibérico, Nuragas, Wessex, disco de Nebra (enlazando a P10-G sin repetir).
 - [x] **P11-G · América, África y Asia oriental insular** (0.83.0, 10 páginas): Caral y el Formativo andino, olmecas tempranos, Kerma, Nok temprano y el Sahel, Austronesia.
-- [ ] **P11-H · Grandes procesos y eventos** (~10): invención de la escritura, la rueda y el carro, el bronce y el comercio del estaño, el colapso del Bronce Final y los Pueblos del Mar, cronología absoluta (cronologías media, alta y baja).
+- [x] **P11-H · Grandes procesos y eventos** (0.84.0, 8 páginas en «Historia › Grandes procesos»: escritura, Estado y ciudad, cronología absoluta, rueda, carro y caballo, bronce y estaño, diplomacia, clima y sociedades, colapso del Bronce Final): invención de la escritura, la rueda y el carro, el bronce y el comercio del estaño, el colapso del Bronce Final y los Pueblos del Mar, cronología absoluta (cronologías media, alta y baja).
 - [ ] **P11-I · Panoramas** (~22): 4 de época (Uruk y la urbanización; III milenio; II milenio inicial; Bronce Final) y 18 de siglo, «El mundo en el siglo XXX a. C.» … «siglo XIII a. C.», por regiones.
-- [ ] **Entregas previstas:** 0.80.0 (P11-0 + A) ✅, 0.81.0 (B) ✅, 0.82.0 (C + D) ✅, 0.83.0 (E + F + G) ✅, 0.84.0 (H + I y cierre).
+- [ ] **Entregas previstas:** 0.80.0 (P11-0 + A) ✅, 0.81.0 (B) ✅, 0.82.0 (C + D) ✅, 0.83.0 (E + F + G) ✅, 0.84.0 (H) ✅, 0.85.0 (I y cierre).
 
 ### P12 · 1200–500 a. C. ⬜ (~130 + 700 anales)
 

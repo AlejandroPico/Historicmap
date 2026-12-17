@@ -1,5 +1,11 @@
 # Historial de versiones
 
+## 0.84.0 · 17 de diciembre de 2026
+
+- Enciclopedia P11-H · Grandes procesos: 8 páginas comparativas (≈ 53.000 palabras) en «Historia › Grandes procesos»: la invención de la escritura, el nacimiento del Estado y de la ciudad, la cronología absoluta del III y II milenio a. C., la rueda, el carro y el caballo, el bronce y las rutas del estaño, la diplomacia del Bronce Final, el clima y las sociedades (evento de 4,2 ka) y el colapso del final de la Edad del Bronce y los Pueblos del Mar.
+- La portada de la Historia incluye la guía de los grandes procesos.
+- Correcciones: el origen del estaño de Uluburun en la página de la metalurgia temprana (Powell et al. 2022: Asia central y Tauro; Cornualles corresponde a los lingotes de Israel) y la longitud de Tell Leilan en el mapa del Megalayense.
+
 ## 0.83.0 · 14 de diciembre de 2026
 
 - Enciclopedia P11-E · China: 8 páginas: síntesis, Longshan, Taosi y Shimao, Erlitou y la cuestión Xia, Sanxingdui, dinastía Shang, Anyang (Yinxu), huesos oraculares, y bronces Shang y tumba de Fu Hao.

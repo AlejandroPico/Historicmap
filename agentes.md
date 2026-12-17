@@ -1945,3 +1945,10 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - DOI: comprobados en Crossref (api.crossref.org/works/<doi>) los ≈ 130 DOI de `enciclopedia/historia`. Olalde et al. 2019 es 10.1126/science.aav4040 (aav1444 es otro artículo); la referencia de Uhlig 2019 (Tollense) apuntaba a un artículo de Sulawesi y pasa a URL de Wikipedia. Conviene hacer lo mismo con las páginas de prehistoria y humanidad.
 - Sin manchas en el mapa: Cerdeña y Córcega en el Bronce. HIST-Q135364 (Formativo mesoamericano) no admite −900 en el compilador (su tramo −1000…−701 no se registra como región cultural); pendiente de revisar.
 - Datos que conviene revisar (informes de los lotes): cifras de Taosi, Shimao, Sanxingdui y Yinxu; Tollense (≈ 12.000 huesos); fecha de Taperinha (la página de prehistoria da 7000–6000 a. C. y la de historia 6000–5000); museos de las cabezas olmecas; cifras de Khok Phanom Di y Lothagam North.
+
+## 110. Enciclopedia · P11-H · 0.84.0 · 17/12/2026
+
+- 8 páginas en `historia/procesos/` (orden 1–8, padre `historia`), medios en `medios/historia-h1…h3/`. DOI comprobados en Crossref por los propios lotes.
+- P11-I y el cierre de P11 pasan a 0.85.0.
+- Corregidos: estaño de Uluburun en `prehistoria-metalurgia-temprana` (Powell 2022) y longitud de Tell Leilan en `geo-Meghalayan` (41,52).
+- Datos que conviene revisar (informes): fechas de Manning 2016 para Waršama y Sarıkaya; Gini de Kohler 2017; precios y volúmenes de Kanesh; conclusiones de Ön 2021/2023 y Finné 2017; el gráfico de márgenes de cronología es una elaboración propia (lo dice su pie).

@@ -168,7 +168,7 @@ En la península ibérica, el Megalayense es la edad en que se configuraron los 
 :::mapa Localidades del Megalayense
 25.26, 91.71 | Cueva de Mawmluh (Sohra, Meghalaya): GSSP del Megalayense
 60.57, -140.40 | Monte Logan (Yukón, Canadá): estratotipo auxiliar
-36.96, 41.92 | Tell Leilan (Siria)
+36.96, 41.52 | Tell Leilan (Siria)
 24.40, 59.00 | Sondeo del golfo de Omán (posición aproximada)
 -3.07, 37.35 | Kilimanjaro (Tanzania): polvo de hace 4.000 años
 42.63, 0.66 | Aneto (Pirineos): glaciares de la Pequeña Edad del Hielo
