@@ -1,5 +1,11 @@
 # Historial de versiones
 
+## 0.85.0 · 18 de diciembre de 2026
+
+- Enciclopedia P11-I · Panoramas: 22 páginas (≈ 65.000 palabras) en «Historia › Panoramas»: 4 de época (el mundo de Uruk y la urbanización, 3500–3001 a. C.; el III milenio; el II milenio inicial; el Bronce Final) y 18 de siglo, del XXX al XIII a. C., región por región, con sus fechas y enlaces a las monografías y al mapa. Al consultar cualquier año del 3500 al 1201 a. C., «El mundo en *año*» muestra el panorama de su siglo y el de su época.
+- Prueba de navegador nueva: la página del año −1274 muestra el panorama del siglo XIII y, después, el del Bronce Final.
+- Cierre de la fase P11 · Historia del 3500 al 1200 a. C.: 147 páginas (≈ 624.000 palabras) en 16 regiones, grandes procesos y panoramas; todos los DOI de la Historia comprobados en Crossref.
+
 ## 0.84.0 · 17 de diciembre de 2026
 
 - Enciclopedia P11-H · Grandes procesos: 8 páginas comparativas (≈ 53.000 palabras) en «Historia › Grandes procesos»: la invención de la escritura, el nacimiento del Estado y de la ciudad, la cronología absoluta del III y II milenio a. C., la rueda, el carro y el caballo, el bronce y las rutas del estaño, la diplomacia del Bronce Final, el clima y las sociedades (evento de 4,2 ka) y el colapso del final de la Edad del Bronce y los Pueblos del Mar.

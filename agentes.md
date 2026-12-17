@@ -1952,3 +1952,11 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - P11-I y el cierre de P11 pasan a 0.85.0.
 - Corregidos: estaño de Uluburun en `prehistoria-metalurgia-temprana` (Powell 2022) y longitud de Tell Leilan en `geo-Meghalayan` (41,52).
 - Datos que conviene revisar (informes): fechas de Manning 2016 para Waršama y Sarıkaya; Gini de Kohler 2017; precios y volúmenes de Kanesh; conclusiones de Ön 2021/2023 y Finné 2017; el gráfico de márgenes de cronología es una elaboración propia (lo dice su pie).
+
+## 111. Enciclopedia · P11-I y cierre de P11 · 0.85.0 · 18/12/2026
+
+- 22 páginas `tipo: contexto` en `historia/panoramas/`: 4 de época (orden 1–4) y 18 de siglo (`historia-panorama-siglo-<n>-ac`, orden 10–27, `inicio` −(n·100), `fin` −(n·100−99)). `datePage` las muestra completas, de la más corta a la más larga (siglo, después época). Prueba e2e en hominin-tree.spec.ts (año −1274).
+- Correcciones: tabla sincrónica de `segundo-milenio-inicial` (caída de Ur en el siglo XXI).
+- Deuda del mapa: Elam (HIST-Q128904) no tiene polígonos entre −2700 y −2201; los polígonos «Early Dynastic» cubren hasta −2501 (IV dinastía); sin manchas para Liangzhu/Longshan, la Europa occidental del III milenio, Cerdeña y Córcega.
+- Discrepancias entre monografías anotadas por los lotes: inicio de la XIII dinastía (1773/1795), Anyang como capital (≈ 1300 o ≈ 1250), inicio de Longshan (2600 en su monografía, 3000 en `china`), Puzur-Inshushinak (≈ 2100 en `elam`, antes en `acad`).
+- P11 cerrada: 147 páginas, ≈ 624.000 palabras. Encargo común de los agentes de P11: /home/claude/briefs/p11-brief.md (se pierde con el entorno; su contenido se reconstruye desde enciclopedia/README.md y este archivo).

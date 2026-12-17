@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.84.0.
-- **Enciclopedia:** 740 páginas, ≈ 2,74 millones de palabras y ≈ 21.300 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.85.0.
+- **Enciclopedia:** 762 páginas, ≈ 2,80 millones de palabras y ≈ 23.100 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -23,11 +23,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 en curso (P11-0 a H hechas) |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); sigue P12 |
 | 5 · Cobertura total, temas y cierre | P22–P24 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P11-I · panoramas por época y siglo y cierre de P11, entrega 0.85.0.
+**Siguiente paso:** P12 · Historia del 1200 al 500 a. C. (apartado 5), empezando por la decisión sobre los anales de ese periodo y P12-A.
 
 ---
 
@@ -226,7 +226,7 @@ Cada fase histórica entrega para su intervalo:
 - [ ] Generación de borradores de anales a partir de los datos (dirigentes, entidades y eventos), revisados y redactados después.
 - [x] Desplegable «Historia» en el índice, con portada y subdesplegables por regiones (0.80.0).
 
-### P11 · 3500–1200 a. C. ⬜ (~150 páginas temáticas + panoramas)
+### P11 · 3500–1200 a. C. ✅ (0.80.0–0.85.0 · 147 páginas, ≈ 624.000 palabras)
 
 **Decisión aplicada (6/12/2026, propuesta sin objeción del propietario):** los anales «año a año» del 3000 al 1201 a. C. suman 1.800 páginas; con la norma de 1.500 palabras son 2,7 millones de palabras, inabarcables y en gran parte vacías (casi ningún año de esa época tiene hechos fechados). Propuesta: en P11 la página automática «El mundo en *año*» (ya existe: dirigentes y entidades activos, unidad cronológica) se enriquece con el **panorama de su siglo**, y se escriben **18 panoramas de siglo** y **4 de época**; los anales anuales con prosa propia empiezan donde haya hechos fechados año a año (época clásica, P13 en adelante).
 
@@ -243,8 +243,8 @@ Cada fase histórica entrega para su intervalo:
 - [x] **P11-F · Europa y Mediterráneo occidental** (0.83.0, 11 páginas, 5 de ellas de la península ibérica): Edad del Bronce europea (Únětice, túmulos, campos de urnas inicial), El Argar y el Bronce ibérico, Nuragas, Wessex, disco de Nebra (enlazando a P10-G sin repetir).
 - [x] **P11-G · América, África y Asia oriental insular** (0.83.0, 10 páginas): Caral y el Formativo andino, olmecas tempranos, Kerma, Nok temprano y el Sahel, Austronesia.
 - [x] **P11-H · Grandes procesos y eventos** (0.84.0, 8 páginas en «Historia › Grandes procesos»: escritura, Estado y ciudad, cronología absoluta, rueda, carro y caballo, bronce y estaño, diplomacia, clima y sociedades, colapso del Bronce Final): invención de la escritura, la rueda y el carro, el bronce y el comercio del estaño, el colapso del Bronce Final y los Pueblos del Mar, cronología absoluta (cronologías media, alta y baja).
-- [ ] **P11-I · Panoramas** (~22): 4 de época (Uruk y la urbanización; III milenio; II milenio inicial; Bronce Final) y 18 de siglo, «El mundo en el siglo XXX a. C.» … «siglo XIII a. C.», por regiones.
-- [ ] **Entregas previstas:** 0.80.0 (P11-0 + A) ✅, 0.81.0 (B) ✅, 0.82.0 (C + D) ✅, 0.83.0 (E + F + G) ✅, 0.84.0 (H) ✅, 0.85.0 (I y cierre).
+- [x] **P11-I · Panoramas** (0.85.0, 22 páginas, ≈ 65.000 palabras; se muestran solos en «El mundo en *año*»): 4 de época (Uruk y la urbanización; III milenio; II milenio inicial; Bronce Final) y 18 de siglo, «El mundo en el siglo XXX a. C.» … «siglo XIII a. C.», por regiones.
+- [x] **Entregas:** 0.80.0 (P11-0 + A) ✅, 0.81.0 (B) ✅, 0.82.0 (C + D) ✅, 0.83.0 (E + F + G) ✅, 0.84.0 (H) ✅, 0.85.0 (I y cierre) ✅.
 
 ### P12 · 1200–500 a. C. ⬜ (~130 + 700 anales)
 

@@ -119,3 +119,19 @@ test('a key with cultural and political windows focuses the political entity in 
   await expect(page.locator('#selection')).toBeVisible();
   expect(errors).toEqual([]);
 });
+
+test('the date page shows the century and epoch panoramas of the consulted year', async ({ page }) => {
+  test.setTimeout(180000);
+  const errors: string[] = []; page.on('pageerror', e => errors.push(e.message));
+  await page.goto('/#year=-1274');
+  await expect(page.locator('#map')).toHaveAttribute('data-loaded-year', '-1274', { timeout: 90000 });
+  await page.locator('#encyclopedia-button').click();
+  await expect(page.locator('#encyclopedia')).toHaveAttribute('data-article', 'fecha--1274');
+  const century = page.locator('#encyclopedia-article #enc-ctx-historia-panorama-siglo-13-ac');
+  const epoch = page.locator('#encyclopedia-article #enc-ctx-historia-panorama-bronce-final');
+  await expect(century).toHaveCount(1);
+  await expect(epoch).toHaveCount(1);
+  expect(await century.evaluate((c, e) => !!(c.compareDocumentPosition(e!) & Node.DOCUMENT_POSITION_FOLLOWING), await epoch.elementHandle())).toBe(true);
+  await expect(page.locator('#encyclopedia-index [data-encyclopedia-entry="historia-panorama-siglo-13-ac"]')).toHaveCount(1);
+  expect(errors).toEqual([]);
+});
