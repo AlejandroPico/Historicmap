@@ -1,5 +1,10 @@
 # Historial de versiones
 
+## 0.86.0 · 18 de diciembre de 2026
+
+- Enciclopedia P12-A · Asiria, Babilonia, Urartu, Elam y medos: 13 páginas (≈ 50.000 palabras): Asiria del 1200 al 911 a. C., el imperio neoasirio, Assurnasirpal II y Salmanasar III, Tiglat-Pileser III y Sargón II, Senaquerib y Asarhadón, Asurbanipal y la biblioteca de Nínive, el arte de los palacios asirios, Babilonia del 1155 al 626 a. C., el imperio neobabilónico, Nabucodonosor II, Urartu, el Elam neoelamita y los medos. Enlaces ⌖ a los imperios neoasirio y neobabilónico, Urartu, Elam, Media, Lidia y los estados neohititas del mapa.
+- La portada de la Historia abre el apartado de la Edad del Hierro.
+
 ## 0.85.0 · 18 de diciembre de 2026
 
 - Enciclopedia P11-I · Panoramas: 22 páginas (≈ 65.000 palabras) en «Historia › Panoramas»: 4 de época (el mundo de Uruk y la urbanización, 3500–3001 a. C.; el III milenio; el II milenio inicial; el Bronce Final) y 18 de siglo, del XXX al XIII a. C., región por región, con sus fechas y enlaces a las monografías y al mapa. Al consultar cualquier año del 3500 al 1201 a. C., «El mundo en *año*» muestra el panorama de su siglo y el de su época.

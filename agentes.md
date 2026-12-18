@@ -1960,3 +1960,10 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Deuda del mapa: Elam (HIST-Q128904) no tiene polígonos entre −2700 y −2201; los polígonos «Early Dynastic» cubren hasta −2501 (IV dinastía); sin manchas para Liangzhu/Longshan, la Europa occidental del III milenio, Cerdeña y Córcega.
 - Discrepancias entre monografías anotadas por los lotes: inicio de la XIII dinastía (1773/1795), Anyang como capital (≈ 1300 o ≈ 1250), inicio de Longshan (2600 en su monografía, 3000 en `china`), Puzur-Inshushinak (≈ 2100 en `elam`, antes en `acad`).
 - P11 cerrada: 147 páginas, ≈ 624.000 palabras. Encargo común de los agentes de P11: /home/claude/briefs/p11-brief.md (se pierde con el entorno; su contenido se reconstruye desde enciclopedia/README.md y este archivo).
+
+## 112. Enciclopedia · P12-A · 0.86.0 · 18/12/2026
+
+- 13 páginas: `historia/mesopotamia/` (orden 30–36 Asiria, 40–42 Babilonia), `historia/anatolia/urartu.md` (orden 10), `historia/iran/elam-neoelamita.md` y `medos.md` (orden 10–11). Medios en `medios/historia-p12a1…a2/`. DOI comprobados en Crossref por los lotes.
+- Encargo común de los agentes de historia: /home/claude/briefs/hist-brief.md (P11 + reglas de P12 y claves del mapa del Hierro en el Próximo Oriente).
+- Huecos del mapa: BABYLONIA-FIRST-MILLENNIUM no tiene polígonos entre −800 y −651 ni entre −630 y −616.
+- Decisión pendiente del propietario: granularidad de los anales de P12 (P12-G).

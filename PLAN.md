@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.85.0.
-- **Enciclopedia:** 762 páginas, ≈ 2,80 millones de palabras y ≈ 23.100 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.86.0.
+- **Enciclopedia:** 775 páginas, ≈ 2,85 millones de palabras y ≈ 23.500 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -23,11 +23,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); sigue P12 |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 en curso (P12-A hecha) |
 | 5 · Cobertura total, temas y cierre | P22–P24 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P12 · Historia del 1200 al 500 a. C. (apartado 5), empezando por la decisión sobre los anales de ese periodo y P12-A.
+**Siguiente paso:** P12-B · Fenicia, Cartago arcaica, Israel y Judá, filisteos (entrega 0.87.0). Pendiente la decisión sobre los anales de P12-G (panoramas por siglo, o además anales anuales desde el 800 a. C.).
 
 ---
 
@@ -246,9 +246,9 @@ Cada fase histórica entrega para su intervalo:
 - [x] **P11-I · Panoramas** (0.85.0, 22 páginas, ≈ 65.000 palabras; se muestran solos en «El mundo en *año*»): 4 de época (Uruk y la urbanización; III milenio; II milenio inicial; Bronce Final) y 18 de siglo, «El mundo en el siglo XXX a. C.» … «siglo XIII a. C.», por regiones.
 - [x] **Entregas:** 0.80.0 (P11-0 + A) ✅, 0.81.0 (B) ✅, 0.82.0 (C + D) ✅, 0.83.0 (E + F + G) ✅, 0.84.0 (H) ✅, 0.85.0 (I y cierre) ✅.
 
-### P12 · 1200–500 a. C. ⬜ (~130 + 700 anales)
+### P12 · 1200–500 a. C. 🟡 (~130 + anales por decidir)
 
-- [ ] P12-A · Imperio neoasirio, Neobabilonia (Nabucodonosor II), Urartu, Elam.
+- [x] P12-A · Imperio neoasirio, Neobabilonia (Nabucodonosor II), Urartu, Elam (0.86.0, 13 páginas, ≈ 50.000 palabras; incluye Asiria 1200–911, Babilonia 1155–626 y los medos).
 - [ ] P12-B · Fenicia, Cartago arcaica, Israel y Judá, filisteos.
 - [ ] P12-C · Grecia oscura y arcaica, colonización, Etruria, Roma de los reyes, Tartessos e iberos.
 - [ ] P12-D · Persia aqueménida (Ciro, Cambises, Darío), Lidia y Media.

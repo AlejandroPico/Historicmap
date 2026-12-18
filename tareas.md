@@ -40,7 +40,8 @@ Encargo del propietario (7/11/2026): enciclopedia monumental, técnica, autocomp
 - [x] P11-C y P11-D (0.82.0): Levante, Anatolia, Egeo, Indo, Irán y Asia central, 33 páginas. 
 - [x] P11-E, F y G (0.83.0): China, Europa, Iberia, América, África, Asia oriental y Pacífico, 29 páginas. 
 - [x] P11-H (0.84.0): 8 páginas de grandes procesos. 
-- [x] P11-I (0.85.0): 22 panoramas de época y siglo. P11 cerrada (147 páginas). Siguiente: P12 (plan en PLAN.md).
+- [x] P11-I (0.85.0): 22 panoramas de época y siglo. P11 cerrada (147 páginas). 
+- [x] P12-A (0.86.0): Asiria, Babilonia, Urartu, Elam neoelamita y medos, 13 páginas. Siguiente: P12-B (plan en PLAN.md).
 - [x] P10-G (29/11/2026): primeros metales, 6 páginas. P10-H en curso: 112 fichas de familias de culturas del mapa.
 - [x] P08 · «Tectónica de placas y cratones» rehecha con cortes interactivos (0.69.0).
 - [ ] P05–P24 y opcionales PX1/PX2 según el plan.
