@@ -1,5 +1,10 @@
 # Historial de versiones
 
+## 0.87.0 · 18 de diciembre de 2026
+
+- Enciclopedia P12-B · Levante de la Edad del Hierro: 11 páginas (≈ 46.500 palabras): las ciudades fenicias, la expansión fenicia por el Mediterráneo, la Cartago arcaica, los arameos y Damasco, el Chipre del Hierro, Israel y Judá en la Edad del Hierro, el reino de Israel, el reino de Judá, los filisteos, Amón, Moab y Edom, y el exilio en Babilonia. Los temas bíblicos distinguen el relato bíblico, la arqueología y las fuentes extrabíblicas, y exponen los debates (cronología alta y baja, David y Salomón, redacción de la Biblia). Enlaces ⌖ a Fenicia, las colonias fenicias, Cartago, Israel, Judá y Filistea en el mapa.
+- Unificado el nombre del último rey de Damasco (Rezín).
+
 ## 0.86.0 · 18 de diciembre de 2026
 
 - Enciclopedia P12-A · Asiria, Babilonia, Urartu, Elam y medos: 13 páginas (≈ 50.000 palabras): Asiria del 1200 al 911 a. C., el imperio neoasirio, Assurnasirpal II y Salmanasar III, Tiglat-Pileser III y Sargón II, Senaquerib y Asarhadón, Asurbanipal y la biblioteca de Nínive, el arte de los palacios asirios, Babilonia del 1155 al 626 a. C., el imperio neobabilónico, Nabucodonosor II, Urartu, el Elam neoelamita y los medos. Enlaces ⌖ a los imperios neoasirio y neobabilónico, Urartu, Elam, Media, Lidia y los estados neohititas del mapa.

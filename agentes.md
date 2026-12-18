@@ -1967,3 +1967,10 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Encargo común de los agentes de historia: /home/claude/briefs/hist-brief.md (P11 + reglas de P12 y claves del mapa del Hierro en el Próximo Oriente).
 - Huecos del mapa: BABYLONIA-FIRST-MILLENNIUM no tiene polígonos entre −800 y −651 ni entre −630 y −616.
 - Decisión pendiente del propietario: granularidad de los anales de P12 (P12-G).
+
+## 113. Enciclopedia · P12-B · 0.87.0 · 18/12/2026
+
+- 11 páginas: `historia/levante/` (fenicia 20–23, Israel y Judá y vecinos 30–35) y `historia/africa/cartago-arcaica.md` (orden 10). Medios en `medios/historia-p12b1…b2/`. DOI comprobados en Crossref por los lotes.
+- Unificado «Rezín» (último rey de Damasco) en las páginas de P12-A.
+- Sin manchas en el mapa: Amón, Moab y Edom.
+- Datos que conviene revisar: fechas de los reyes de Tiro (aproximadas), asedio de Tiro (585–572 frente a 585–573 en nabucodonosor-ii), cifras de población de Judá y de deportados, producción de aceite de Ecrón.
