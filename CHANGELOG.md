@@ -1,5 +1,13 @@
 # Historial de versiones
 
+## 0.88.0 · 18 de diciembre de 2026
+
+- Enciclopedia P12-C · Mediterráneo central y occidental: 24 páginas (≈ 110.000 palabras).
+  - Grecia: Edad Oscura, polis arcaica, Homero y Hesíodo, colonización griega, Esparta, Atenas arcaica, Solón y Clístenes, tiranos.
+  - Italia y Europa: la Italia de la Edad del Hierro, Villanoviano y etruscos, Roma de los reyes, escrituras y lenguas de la Italia arcaica, pueblos itálicos, Magna Grecia y Sicilia, Hallstatt, Europa del norte y del este.
+  - Península ibérica: síntesis de la primera Edad del Hierro, Bronce Final atlántico, Gadir y los fenicios, Tartessos, iberos arcaicos, celtas de la Meseta, castros del Noroeste y talayótico.
+- La portada de la Historia incluye el Mediterráneo del Hierro.
+
 ## 0.87.0 · 18 de diciembre de 2026
 
 - Enciclopedia P12-B · Levante de la Edad del Hierro: 11 páginas (≈ 46.500 palabras): las ciudades fenicias, la expansión fenicia por el Mediterráneo, la Cartago arcaica, los arameos y Damasco, el Chipre del Hierro, Israel y Judá en la Edad del Hierro, el reino de Israel, el reino de Judá, los filisteos, Amón, Moab y Edom, y el exilio en Babilonia. Los temas bíblicos distinguen el relato bíblico, la arqueología y las fuentes extrabíblicas, y exponen los debates (cronología alta y baja, David y Salomón, redacción de la Biblia). Enlaces ⌖ a Fenicia, las colonias fenicias, Cartago, Israel, Judá y Filistea en el mapa.

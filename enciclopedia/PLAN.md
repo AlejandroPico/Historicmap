@@ -279,5 +279,5 @@ Abrir http://127.0.0.1:5173/ . Para pararlo, `Ctrl+C`. No ejecutar `npm run buil
 | P09 | ✅ Evolución humana completa (23/11/2026) · versiones 0.70.0–0.75.0 · 81 páginas, ≈ 403.000 palabras |
 | P10 | ✅ Prehistoria reciente completa (6/12/2026) · versiones 0.76.0–0.79.0 · 169 páginas, ≈ 824.000 palabras |
 | P11 | ✅ Historia del 3500 al 1200 a. C. completa (18/12/2026) · versiones 0.80.0–0.85.0 · 147 páginas, ≈ 624.000 palabras · 0.80.0: infraestructura de historia y Mesopotamia (25 páginas, ≈ 91.000 palabras) · 0.81.0: Egipto y Nubia (30 páginas, ≈ 139.000 palabras) · 0.82.0: Levante, Anatolia, Egeo, Indo, Irán y Asia central (33 páginas, ≈ 138.000 palabras) · 0.83.0: China, Europa, Iberia, América, África, Asia oriental y Pacífico (29 páginas, ≈ 102.000 palabras) · 0.84.0: grandes procesos (8 páginas, ≈ 53.000 palabras) · 0.85.0: panoramas (22 páginas, ≈ 65.000 palabras) |
-| P12 | 🟡 En curso · 0.86.0: Asiria, Babilonia, Urartu, Elam y medos (13 páginas, ≈ 50.000 palabras) · 0.87.0: Levante del Hierro (11 páginas, ≈ 46.500 palabras) |
+| P12 | 🟡 En curso · 0.86.0: Asiria, Babilonia, Urartu, Elam y medos (13 páginas, ≈ 50.000 palabras) · 0.87.0: Levante del Hierro (11 páginas, ≈ 46.500 palabras) · 0.88.0: Grecia, Italia, Hallstatt e Iberia (24 páginas, ≈ 110.000 palabras) |
 | P13–P24 | Pendientes |

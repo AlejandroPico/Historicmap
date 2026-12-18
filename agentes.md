@@ -1974,3 +1974,10 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Unificado «Rezín» (último rey de Damasco) en las páginas de P12-A.
 - Sin manchas en el mapa: Amón, Moab y Edom.
 - Datos que conviene revisar: fechas de los reyes de Tiro (aproximadas), asedio de Tiro (585–572 frente a 585–573 en nabucodonosor-ii), cifras de población de Judá y de deportados, producción de aceite de Ecrón.
+
+## 114. Enciclopedia · P12-C · 0.88.0 · 18/12/2026
+
+- 24 páginas: `historia/egeo/` (orden 20–27), `historia/europa/` (orden 20–28), `historia/iberia/` (orden 10–18). Medios en `medios/historia-p12c1…c6/`. DOI comprobados en Crossref por los lotes.
+- Sin manchas en el mapa: Tartessos e iberos (la mancha REFERENCE-IBERIAN-EARLY-IRON-AGE de −700…−601 cubre el sur aunque su rótulo habla del interior), pueblos itálicos antes de −500, Cerdeña.
+- Créditos corregidos a mano: autores de pozo-moro.jpg (Luis García) y toros-guisando.jpg (Ecemaml).
+- Datos que conviene revisar (informes): recuentos de la ría de Huelva y del tesoro de Villena, faraones de los vasos de Laurita, cifras de Carratiermes, Ullastret y Son Catlar, fechas de las colonias griegas, medidas de las láminas de Pyrgi, población de la Heuneburg.
