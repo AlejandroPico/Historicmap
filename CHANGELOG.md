@@ -1,5 +1,14 @@
 # Historial de versiones
 
+## 0.89.0 · 19 de diciembre de 2026
+
+- Enciclopedia P12-D y E: 18 páginas (≈ 85.000 palabras).
+  - Anatolia e Irán: Frigia, Lidia, Ciro y el imperio persa, Cambises y Darío, Persépolis y la administración aqueménida, Zoroastro y la religión irania.
+  - Egipto, Kush y el norte de África: Tercer Periodo Intermedio, dinastía kushita, dinastía saíta, Napata y los orígenes de Meroe, libios y amazigh antiguos.
+  - China: Zhou Occidentales, Primaveras y Otoños, Confucio y Lao-Tse, literatura y pensamiento Zhou.
+  - India: India védica, mahajanapadas, Buda y Mahavira.
+- La portada de la Historia incluye estas regiones.
+
 ## 0.88.0 · 18 de diciembre de 2026
 
 - Enciclopedia P12-C · Mediterráneo central y occidental: 24 páginas (≈ 110.000 palabras).

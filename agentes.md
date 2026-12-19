@@ -1981,3 +1981,9 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Sin manchas en el mapa: Tartessos e iberos (la mancha REFERENCE-IBERIAN-EARLY-IRON-AGE de −700…−601 cubre el sur aunque su rótulo habla del interior), pueblos itálicos antes de −500, Cerdeña.
 - Créditos corregidos a mano: autores de pozo-moro.jpg (Luis García) y toros-guisando.jpg (Ecemaml).
 - Datos que conviene revisar (informes): recuentos de la ría de Huelva y del tesoro de Villena, faraones de los vasos de Laurita, cifras de Carratiermes, Ullastret y Son Catlar, fechas de las colonias griegas, medidas de las láminas de Pyrgi, población de la Heuneburg.
+
+## 115. Enciclopedia · P12-D y E · 0.89.0 · 19/12/2026
+
+- 18 páginas: `anatolia/` (frigia, lidia: orden 20–21), `iran/` (Ciro, Cambises y Darío, Persépolis, Zoroastro: 20–23), `egipto/` (40–44), `china/` (20–23), `india/` (20–22). Medios en `medios/historia-p12d1…d2`, `p12e1…e2`. DOI comprobados en Crossref por los lotes.
+- Huecos del mapa: WESTERN-ZHOU-COURT empieza en −1000 (falta 1046–1001); Magadha solo desde −600.
+- Datos que conviene revisar: orden Shabaka/Shebitku en la tabla (sigue a Shaw), reinados Haryanka (cronología corta calculada), reinados Zhou del Proyecto Xia-Shang-Zhou, cifras del pleito de las tablillas de Persépolis, medidas de túmulos lidios y frigios.

@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.88.0.
-- **Enciclopedia:** 810 páginas, ≈ 3,0 millones de palabras y ≈ 24.500 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.89.0.
+- **Enciclopedia:** 828 páginas, ≈ 3,1 millones de palabras y ≈ 25.000 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -23,11 +23,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 en curso (P12-A, B y C hechas) |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 en curso (P12-A a E hechas) |
 | 5 · Cobertura total, temas y cierre | P22–P24 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P12-D y E · Persia aqueménida y Lidia; Zhou, India védica y mahajanapadas, Kush (entrega 0.89.0). Pendiente la decisión sobre los anales de P12-G (panoramas por siglo, o además anales anuales desde el 800 a. C.).
+**Siguiente paso:** P12-F, G y H · olmecas y Chavín, grandes procesos y panoramas por siglo, figuras restantes; cierre de P12 (entrega 0.90.0). Pendiente la decisión sobre los anales de P12-G (panoramas por siglo, o además anales anuales desde el 800 a. C.).
 
 ---
 
@@ -251,8 +251,8 @@ Cada fase histórica entrega para su intervalo:
 - [x] P12-A · Imperio neoasirio, Neobabilonia (Nabucodonosor II), Urartu, Elam (0.86.0, 13 páginas, ≈ 50.000 palabras; incluye Asiria 1200–911, Babilonia 1155–626 y los medos).
 - [x] P12-B · Fenicia, Cartago arcaica, Israel y Judá, filisteos (0.87.0, 11 páginas, ≈ 46.500 palabras; incluye arameos y Damasco, Chipre, Amón, Moab y Edom, y el exilio en Babilonia).
 - [x] P12-C · Grecia oscura y arcaica, colonización, Etruria, Roma de los reyes, Tartessos e iberos (0.88.0, 24 páginas, ≈ 110.000 palabras: Grecia 8, Italia y Europa 8, península ibérica 8).
-- [ ] P12-D · Persia aqueménida (Ciro, Cambises, Darío), Lidia y Media.
-- [ ] P12-E · Zhou, Primaveras y Otoños; India védica y los mahajanapadas; Kush (dinastía XXV).
+- [x] P12-D · Persia aqueménida (Ciro, Cambises, Darío), Lidia y Media (0.89.0, 6 páginas: Frigia, Lidia, Ciro, Cambises y Darío, Persépolis, Zoroastro; los medos ya estaban en P12-A).
+- [x] P12-E · Zhou, Primaveras y Otoños; India védica y los mahajanapadas; Kush (dinastía XXV) (0.89.0, 12 páginas: Egipto y Kush 5, China 4, India 3; incluye Confucio, Lao-Tse, Buda y Mahavira).
 - [ ] P12-F · Olmecas y Chavín.
 - [ ] P12-G · Anales 1200–501 a. C.
 - [ ] P12-H · Personas: Homero (figura), Zoroastro, Buda, Confucio, Lao-Tse, Solón.
