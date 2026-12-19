@@ -1987,3 +1987,9 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - 18 páginas: `anatolia/` (frigia, lidia: orden 20–21), `iran/` (Ciro, Cambises y Darío, Persépolis, Zoroastro: 20–23), `egipto/` (40–44), `china/` (20–23), `india/` (20–22). Medios en `medios/historia-p12d1…d2`, `p12e1…e2`. DOI comprobados en Crossref por los lotes.
 - Huecos del mapa: WESTERN-ZHOU-COURT empieza en −1000 (falta 1046–1001); Magadha solo desde −600.
 - Datos que conviene revisar: orden Shabaka/Shebitku en la tabla (sigue a Shaw), reinados Haryanka (cronología corta calculada), reinados Zhou del Proyecto Xia-Shang-Zhou, cifras del pleito de las tablillas de Persépolis, medidas de túmulos lidios y frigios.
+
+## 116. Enciclopedia · P12-F · 0.90.0 · 19/12/2026
+
+- 7 páginas: `america/` (olmecas-la-venta, chavin, mayas-preclasicos, zapotecos-oaxaca-formativo: orden 20–23), `africa/nok-hierro-africano.md` (20), `levante/sabeos-arabia.md` (40), `oceania/polinesia-occidental.md` (20). Medios en `medios/historia-p12f1…f2/`.
+- Limitación del compilador: los registros `polity-reference` de cultural-index.json (p. ej. HIST-Q135364 −1000…−601, HIST-Q128904 −2700…−2201 vía REFERENCE-…-WORLD) no se aceptan como ventanas de enlaces ⌖ (build-encyclopedia.mjs, línea ~26). Antes de admitirlos hay que comprobar que `focusSite` (main.ts) los encuentra en las capas del mapa.
+- Imagen mejorable: sirwah-inscripcion-2005-50.webp (300 px).

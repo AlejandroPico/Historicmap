@@ -1,5 +1,10 @@
 # Historial de versiones
 
+## 0.90.0 · 19 de diciembre de 2026
+
+- Enciclopedia P12-F · América, África, Arabia y Pacífico: 7 páginas (≈ 35.000 palabras): los olmecas de La Venta, Chavín de Huántar, los mayas preclásicos, los zapotecos del Formativo, Nok y el hierro africano, Saba y la Arabia antigua, y la Polinesia occidental.
+- La portada de la Historia incluye estas regiones.
+
 ## 0.89.0 · 19 de diciembre de 2026
 
 - Enciclopedia P12-D y E: 18 páginas (≈ 85.000 palabras).

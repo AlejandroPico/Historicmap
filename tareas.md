@@ -44,7 +44,8 @@ Encargo del propietario (7/11/2026): enciclopedia monumental, técnica, autocomp
 - [x] P12-A (0.86.0): Asiria, Babilonia, Urartu, Elam neoelamita y medos, 13 páginas. 
 - [x] P12-B (0.87.0): Levante del Hierro, 11 páginas. 
 - [x] P12-C (0.88.0): Grecia, Italia, Hallstatt y península ibérica del Hierro, 24 páginas. 
-- [x] P12-D y E (0.89.0): Persia, Anatolia, Egipto tardío y Kush, China Zhou e India, 18 páginas. Siguiente: P12-F, G y H y cierre de P12 (plan en PLAN.md).
+- [x] P12-D y E (0.89.0): Persia, Anatolia, Egipto tardío y Kush, China Zhou e India, 18 páginas. 
+- [x] P12-F (0.90.0): América, África, Arabia y Pacífico, 7 páginas. Siguiente: P12-G y H y cierre de P12 (plan en PLAN.md).
 - [x] P10-G (29/11/2026): primeros metales, 6 páginas. P10-H en curso: 112 fichas de familias de culturas del mapa.
 - [x] P08 · «Tectónica de placas y cratones» rehecha con cortes interactivos (0.69.0).
 - [ ] P05–P24 y opcionales PX1/PX2 según el plan.
