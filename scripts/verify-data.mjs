@@ -35,6 +35,10 @@ for (const entry of manifest.entries) {
   else if(entry.format==='human-lineage-catalogue'){
     if(data.taxa.length!==entry.records||data.taxa.some(t=>!t.source||!t.canonicalFile||t.oldestKa<t.youngestKa||!t.classification)||!data.policy.noAutomaticWar)throw Error('Invalid lineage catalogue');
   }
+  else if(entry.format==='sea-level-stack'){
+    const r=data.shelfRaster,png=await readFile(new URL(r.file,root));
+    if(data.rows.length!==entry.records||data.rows.some((row,i)=>row[0]!==i||!(row[1]<=0))||createHash('sha256').update(png).digest('hex')!==r.sha256||png.readUInt32BE(16)!==r.width||png.readUInt32BE(20)!==r.height)throw Error('Invalid sea level stack or shelf raster');
+  }
   else if(entry.format==='ice-automatic-policy'){
     if(data.samples.length!==entry.records||!data.thresholdKm2||data.samples.some(s=>s.autoVisible!==(s.excessAreaKm2>=data.thresholdKm2)))throw Error('Invalid automatic ice policy');
   }

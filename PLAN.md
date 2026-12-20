@@ -3,7 +3,7 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.90.0.
+- **Versión:** 0.91.0.
 - **Enciclopedia:** 835 páginas, ≈ 3,13 millones de palabras y ≈ 25.300 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
@@ -14,6 +14,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
   - [`enciclopedia/README.md`](enciclopedia/README.md): formato de las páginas.
 
 ---
+
+## Mejoras visuales del atlas
+
+- [x] **0.91.0 · Espacio estrellado y superficie glacial:** fondo de estrellas en el globo en todas las épocas; mantos de hielo de los últimos 3,6 Ma (PaleoMIST y Batchelor et al. 2019) pintados con el acabado del motor gráfico del tiempo profundo; plataformas continentales emergidas por la bajada del mar (Spratt y Lisiecki 2016 sobre ETOPO1), con su propia capa.
+- [x] **Color de los océanos (revisado, sin cambios):** un océano rojo global tras la Gran Oxigenación no está respaldado; se mantiene la variante rojiza opcional (2,6–2,1 Ga) y el mar verdoso del Arcaico. Ver agentes §117.
 
 ## 0. Resumen del estado
 
@@ -27,7 +32,7 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 5 · Cobertura total, temas y cierre | P22–P24 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P12-G y H · grandes procesos del Hierro y panoramas por época y siglo (XII–VI a. C.); cierre de P12 (entrega 0.91.0). Pendiente la decisión sobre los anales de P12-G (panoramas por siglo, o además anales anuales desde el 800 a. C.).
+**Siguiente paso:** P12-G y H · grandes procesos del Hierro y panoramas por época y siglo (XII–VI a. C.); cierre de P12 (entrega 0.92.0). Pendiente la decisión sobre los anales de P12-G (panoramas por siglo, o además anales anuales desde el 800 a. C.).
 
 ---
 

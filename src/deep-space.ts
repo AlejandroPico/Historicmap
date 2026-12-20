@@ -1,4 +1,4 @@
-// Espacio y atmósfera del tiempo profundo (solo en el globo): fondo estrellado que se desplaza al girar la Tierra y
+// Espacio y atmósfera (solo en el globo): fondo estrellado en todas las épocas, que se desplaza al girar la Tierra, y, en el tiempo profundo,
 // halo atmosférico alrededor del limbo, con color según la época (resplandor del magma, calima anaranjada del Arcaico,
 // azul tras la oxigenación, blanco azulado en las glaciaciones globales) y sombreado esférico (luz rasante y penumbra)
 // sobre el disco. Son elementos HTML detrás y encima del lienzo del mapa,
@@ -6,7 +6,7 @@
 import type { Map as MapLibreMap } from 'maplibre-gl';
 import type { DeepScene } from './deep-earth';
 
-interface Space { stars: HTMLDivElement; aura: HTMLDivElement; shade: HTMLDivElement; map: MapLibreMap; on: boolean }
+interface Space { stars: HTMLDivElement; aura: HTMLDivElement; shade: HTMLDivElement; map: MapLibreMap; on: boolean; globe: boolean }
 let space: Space | undefined;
 
 /** Azulejo de estrellas determinista (sin azar entre visitas): tres tamaños, tonos fríos y cálidos y una banda tenue. */
@@ -27,15 +27,16 @@ function starTile() {
 }
 
 function place() {
-  if (!space?.on) return;
+  if (!space?.globe) return;
   const { map, aura, stars, shade } = space, center = map.getCenter();
+  stars.style.backgroundPosition = `${-center.lng * 2.2}px ${center.lat * 2.2}px`;
+  if (!space.on) return;
   const c = map.project(center), limb = map.project([center.lng, center.lat >= 0 ? center.lat - 90 : center.lat + 90]);
   const r = Math.hypot(limb.x - c.x, limb.y - c.y);
   if (!Number.isFinite(r) || r < 8) { aura.style.opacity = shade.style.opacity = '0'; return; }
   const d = r * 3;                                                     // el limbo queda al 66,67 % del degradado
   aura.style.opacity = '1'; aura.style.width = aura.style.height = `${d}px`; aura.style.transform = `translate(${c.x - d / 2}px,${c.y - d / 2}px)`;
   shade.style.opacity = '1'; shade.style.width = shade.style.height = `${r * 2}px`; shade.style.transform = `translate(${c.x - r}px,${c.y - r}px)`;
-  stars.style.backgroundPosition = `${-center.lng * 2.2}px ${center.lat * 2.2}px`;
 }
 
 /** Activa, colorea u oculta el espacio y el halo según la escena y la proyección. */
@@ -48,11 +49,12 @@ export function updateDeepSpace(map: MapLibreMap, scene: DeepScene | undefined, 
     stars.style.backgroundImage = `url(${starTile()})`;
     host.prepend(aura); host.prepend(stars);
     map.getCanvas().after(shade);                                     // sobre el lienzo, bajo marcadores y controles
-    space = { stars, aura, shade, map, on: false };
+    space = { stars, aura, shade, map, on: false, globe: false };
     map.on('move', place); map.on('resize', place);
   }
-  const on = !!scene && globe; space.on = on; host.classList.toggle('deep-space', on);
-  if (!on || !scene) return;
+  const on = !!scene && globe; space.on = on; space.globe = globe;
+  host.classList.toggle('deep-space', on); host.classList.toggle('globe-space', globe);
+  if (!on || !scene) { place(); return; }
   const magma = scene.mode === 'magma', cooling = scene.mode === 'cooling';
   const [rgb, strength, reach] = magma ? ['255,138,36', .95, 1] : cooling ? ['226,84,34', .5, .7]
     : ice === 'snowball' ? ['196,228,246', .62, .55] : age >= 2500 && age <= 3400 ? ['222,152,92', .55, .6]

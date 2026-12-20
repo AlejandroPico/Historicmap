@@ -1,5 +1,12 @@
 # Historial de versiones
 
+## 0.91.0 · 20 de diciembre de 2026
+
+- Globo: el fondo de espacio con estrellas (que antes solo aparecía antes de hace 7 millones de años) se muestra ahora en todas las épocas al ver el globo, con cualquier tema.
+- Mantos de hielo de los últimos 3,6 millones de años: los contornos de PaleoMIST (80.000 años a hoy) y de Batchelor et al. (2019) se pintan con el mismo acabado del motor gráfico del tiempo profundo (cúpula, frente azulado, grietas y relieve), por debajo de las culturas, las áreas humanas y los yacimientos. Si el dispositivo no tiene WebGL2 se conserva el relleno plano anterior.
+- Nueva capa «Tierras emergidas por la bajada del mar»: las plataformas continentales que quedaban al descubierto (Beringia, Doggerland, Sunda, Sahul…) según la curva de nivel del mar de Spratt y Lisiecki (2016, hasta 798.000 años) sobre la batimetría actual ETOPO1 de NOAA. Datos preparados con `scripts/prepare-sea-level.py` (`public/data/sea-level-spratt2016.json` y `shelf-depth.png`).
+- Prueba de navegador nueva (glacial-surface.spec.ts).
+
 ## 0.90.0 · 19 de diciembre de 2026
 
 - Enciclopedia P12-F · América, África, Arabia y Pacífico: 7 páginas (≈ 35.000 palabras): los olmecas de La Venta, Chavín de Huántar, los mayas preclásicos, los zapotecos del Formativo, Nok y el hierro africano, Saba y la Arabia antigua, y la Polinesia occidental.

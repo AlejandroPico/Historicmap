@@ -517,9 +517,9 @@ dialog.date-picker::backdrop{background:transparent;backdrop-filter:none}
 .encyclopedia-entity-link:hover span{text-decoration:underline;text-underline-offset:3px}
 .leader-encyclopedia svg{display:inline-block}
 /* Tiempo profundo en el globo: espacio estrellado y halo atmosférico detrás del lienzo (deep-space.ts). */
-#map.deep-space{background:radial-gradient(ellipse at 30% 20%,#0b1326 0,#04060d 55%,#010204 100%)!important}
+#map.globe-space,#map.deep-space{background:radial-gradient(ellipse at 30% 20%,#0b1326 0,#04060d 55%,#010204 100%)!important}
 .deep-stars,.deep-aura{position:absolute;display:none;pointer-events:none}
-#map.deep-space .deep-stars,#map.deep-space .deep-aura{display:block}
+#map.globe-space .deep-stars,#map.deep-space .deep-aura{display:block}
 .deep-stars{inset:0;background-repeat:repeat;opacity:.92}
 .deep-aura{left:0;top:0;border-radius:50%;will-change:transform;--aura:104,170,255;--aura-a:.5;--aura-reach:.5;
  background:radial-gradient(circle closest-side,transparent 0,transparent 65.6%,rgba(var(--aura),var(--aura-a)) 66.6%,rgba(var(--aura),calc(var(--aura-a)*.42)) calc(66.7% + var(--aura-reach)*4.5%),rgba(var(--aura),calc(var(--aura-a)*.13)) calc(66.7% + var(--aura-reach)*14%),transparent calc(66.7% + var(--aura-reach)*33%))}

@@ -1,7 +1,7 @@
 import { tx } from './i18n';
 import{readableRulerLabels}from'./ruler-labels';
 import{PREHISTORY_START,isPrehistoric,hasHumanEvidence,humanGroups,humanGroupCounts,humanLegend,cultureLabel}from'./prehistory';
-import {prehistoricClimate} from './ice-history';
+import {prehistoricClimate, ageFromYear} from './ice-history';
 import{displayIceSampleFor as iceSampleFor,displayIceCaption as iceCaption,iceAvailabilityNote}from'./ice-synthesis';
 import{iceEnabledFor,climateContext,type IceMode}from'./ice-automatic';
 import{distributionsAt,coexistencePattern,distributionCoast,distributionCard,distributionLegend,lineageInventory}from'./human-distributions';
@@ -12,11 +12,12 @@ import type{EvidencePolicy}from'./earth-models';
 import{deepSceneAt,deepIceAt,deepSources,deepBackground,deepAge}from'./deep-earth';
 import{drawDeepSurface,animateDeepSurface,deepSurfaceAnimated,deepRenderProfile,deepPoleColors}from'./deep-render';
 import{updateDeepSpace}from'./deep-space';
+import{drawPleistocene,loadShelves,seaLevelAt,shelvesReady}from'./pleistocene-surface';
 import{formatEventDate}from'./dates';
 import * as maplibregl from 'maplibre-gl';
 import { type GeoJSONSource, type ExpressionSpecification, type MapGeoJSONFeature } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
-import { createIcons, ArrowRight, BookOpen, ChevronDown, Database, Funnel, Globe2, Info, Layers, Map as MapIcon, MapPin, Maximize, Minimize, Mountain, Orbit, Pause, Play, Search, SkipBack, SkipForward, Sun, Sunset, Moon, Contrast, X } from 'lucide';
+import { createIcons, ArrowRight, BookOpen, ChevronDown, Database, Funnel, Globe2, Info, Layers, Map as MapIcon, MapPin, Maximize, Minimize, Mountain, Orbit, Pause, Play, Search, SkipBack, SkipForward, Sun, Sunset, Moon, Contrast, Waves, X } from 'lucide';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import './style.css';
 import './planet.css';
@@ -48,7 +49,7 @@ import { appearances,appearanceLabels,appearanceIcons,palettes,resolveAppearance
 import {AFFILIATION_KINDS,AFFILIATIONS,affiliationLegend,affiliationGroups,affiliationSummary,affiliationsAvailable,type AffiliationKind} from './historical-affiliations';
 
 const VERSION = packageInfo.version;
-const icons = { ArrowRight, BookOpen, ChevronDown, Database, Funnel, Globe2, Info, Layers, Map:MapIcon, MapPin, Maximize, Minimize, Mountain, Orbit, Pause, Play, Search, SkipBack, SkipForward, Sun, Sunset, Moon, Contrast, X };
+const icons = { ArrowRight, BookOpen, ChevronDown, Database, Funnel, Globe2, Info, Layers, Map:MapIcon, MapPin, Maximize, Minimize, Mountain, Orbit, Pause, Play, Search, SkipBack, SkipForward, Sun, Sunset, Moon, Contrast, X, Waves};
 const $ = <T extends HTMLElement = HTMLElement>(selector: string) => document.querySelector<T>(selector)!;
 const icon = (name: string) => `<i data-lucide="${name}" aria-hidden="true"></i>`;
 function visibilityControls(scope:'layer'|'filter'){
@@ -88,7 +89,7 @@ app.innerHTML = `
     </section>
     <section id="layers-panel" class="layers-panel" role="dialog" aria-labelledby="layers-title" hidden>
       <div class="popover-head"><h2 id="layers-title">${tx('main.capasDelAtlas')}</h2><button id="close-layers" class="icon-button" aria-label="${tx('main.cerrarCapas')}">${icon('x')}</button></div>
-      <div class="layers">${visibilityControls('layer')}<button id="chronology-layer" class="layer-button active" aria-pressed="true"><span class="layer-icon">${icon('orbit')}</span><span><strong>${tx('main.etapasDelCronograma')}</strong><small>${tx('main.mostrarErasPeriodosYEdades')}</small></span><span class="layer-indicator"></span></button><button id="chronology-colors" class="layer-button active" aria-pressed="true"><span class="layer-icon">${icon('orbit')}</span><span><strong>${tx('main.coloresDelCronograma')}</strong><small>${tx('main.etapasGeologicasYPeriodizacionesHumanas')}</small></span><span class="layer-indicator"></span></button><button id="ice-layer" class="layer-button" aria-pressed="false"><span class="layer-icon">❄</span><span><strong>${tx('main.mantosDeHielo')}</strong><small id="ice-help">${tx('main.reconstruccionFechadaPaleomist10')}</small></span><span class="layer-indicator"></span></button><label class="theme-control" for="ice-mode">Hielo<select id="ice-mode"><option value="auto">${tx('main.automaticoSegunReconstruccion')}</option><option value="on">${tx('main.mostrarModeloDisponible')}</option><option value="off">${tx('main.ocultarHielo')}</option></select></label><button id="ice-uncertainty" class="layer-button" aria-pressed="false" hidden><span class="layer-icon">❄</span><span><strong>${tx('main.incertidumbreDelHielo')}</strong><small>${tx('main.contornosMinimoYMaximoDe')}</small></span><span class="layer-indicator"></span></button><button id="physical-layer" class="layer-button" aria-pressed="false"><span class="layer-icon">${icon('mountain')}</span><span><strong>${tx('main.relieveDeReferencia')}</strong><small>${tx('main.topografiaContemporaneaDesde10000')}</small></span><span class="layer-indicator"></span></button><button id="places-layer" class="layer-button" aria-pressed="false"><span class="layer-icon">${icon('map-pin')}</span><span><strong>${tx('main.capitalesCiudadesYYacimientos')}</strong><small id="places-help">${tx('main.capitalesCortesYSedesFechadas')}</small></span><span class="layer-indicator"></span></button><button id="occupations-layer" class="layer-button" aria-pressed="false"><span class="layer-icon">${icon('layers')}</span><span><strong>${tx('main.ocupacionesYDisputas')}</strong><small id="occupations-help">${tx('main.franjasYPuntosDeConflictos')}</small></span><span class="layer-indicator"></span></button></div>
+      <div class="layers">${visibilityControls('layer')}<button id="chronology-layer" class="layer-button active" aria-pressed="true"><span class="layer-icon">${icon('orbit')}</span><span><strong>${tx('main.etapasDelCronograma')}</strong><small>${tx('main.mostrarErasPeriodosYEdades')}</small></span><span class="layer-indicator"></span></button><button id="chronology-colors" class="layer-button active" aria-pressed="true"><span class="layer-icon">${icon('orbit')}</span><span><strong>${tx('main.coloresDelCronograma')}</strong><small>${tx('main.etapasGeologicasYPeriodizacionesHumanas')}</small></span><span class="layer-indicator"></span></button><button id="ice-layer" class="layer-button" aria-pressed="false"><span class="layer-icon">❄</span><span><strong>${tx('main.mantosDeHielo')}</strong><small id="ice-help">${tx('main.reconstruccionFechadaPaleomist10')}</small></span><span class="layer-indicator"></span></button><label class="theme-control" for="ice-mode">Hielo<select id="ice-mode"><option value="auto">${tx('main.automaticoSegunReconstruccion')}</option><option value="on">${tx('main.mostrarModeloDisponible')}</option><option value="off">${tx('main.ocultarHielo')}</option></select></label><button id="ice-uncertainty" class="layer-button" aria-pressed="false" hidden><span class="layer-icon">❄</span><span><strong>${tx('main.incertidumbreDelHielo')}</strong><small>${tx('main.contornosMinimoYMaximoDe')}</small></span><span class="layer-indicator"></span></button><button id="shelf-layer" class="layer-button active" aria-pressed="true"><span class="layer-icon">${icon('waves')}</span><span><strong>${tx('main.tierrasEmergidas')}</strong><small id="shelf-help">${tx('main.plataformasSinDatos')}</small></span><span class="layer-indicator"></span></button><button id="physical-layer" class="layer-button" aria-pressed="false"><span class="layer-icon">${icon('mountain')}</span><span><strong>${tx('main.relieveDeReferencia')}</strong><small>${tx('main.topografiaContemporaneaDesde10000')}</small></span><span class="layer-indicator"></span></button><button id="places-layer" class="layer-button" aria-pressed="false"><span class="layer-icon">${icon('map-pin')}</span><span><strong>${tx('main.capitalesCiudadesYYacimientos')}</strong><small id="places-help">${tx('main.capitalesCortesYSedesFechadas')}</small></span><span class="layer-indicator"></span></button><button id="occupations-layer" class="layer-button" aria-pressed="false"><span class="layer-icon">${icon('layers')}</span><span><strong>${tx('main.ocupacionesYDisputas')}</strong><small id="occupations-help">${tx('main.franjasYPuntosDeConflictos')}</small></span><span class="layer-indicator"></span></button></div>
     </section>
     <div id="selection" class="selection-card" hidden><button id="close-selection" class="icon-button" aria-label="${tx('main.cerrarSeleccion')}">${icon('x')}</button><span class="eyebrow" id="selection-date">${tx('main.enElMapa')}</span><h2 id="selection-title"></h2><button id="selection-encyclopedia" class="encyclopedia-entity-link" hidden>${icon('book-open')}<span>${tx('main.historiaYDirigentesEnLa')}</span></button><p id="selection-status" role="status" hidden></p><div id="selection-alternatives" hidden></div><div id="selection-text"></div></div>
     <section id="planet-panel" class="planet-panel" role="dialog" aria-labelledby="planet-title" hidden>
@@ -113,7 +114,7 @@ let position = yearToPosition(year);
 let political = true, physical = false, showPlaces = false, showOccupations = false, showRegional = true, showHumanRanges = true;
 let humanFilter='';
 let iceMode:IceMode='auto';
-let showIceUncertainty=false;
+let showIceUncertainty=false,showShelves=true,iceSurface:FeatureCollection|null=null,iceSurfaceKey='';
 let activePlanetTab:PlanetTab='planet';
 let chronologyColored=true,chronologyVisible=true;
 let planetPolicy:EvidencePolicy='reconstruction',earthOptics:'standard'|'ferruginous'='standard';
@@ -194,6 +195,7 @@ $('#appearance-button').onclick=()=>{appearance=appearances[(appearances.indexOf
 applyAppearance();setInterval(()=>{if(appearance==='auto')applyAppearance();},60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&appearance==='auto')applyAppearance();});
 const deepCanvas=document.createElement('canvas');deepCanvas.width=deepCanvas.height=deepRenderProfile().size;
+const glacialCanvas=document.createElement('canvas');glacialCanvas.width=glacialCanvas.height=2048;
 let deepSurfaceKey='',deepAnimation=0;
 /** Escenas con magma o volcanes: se repintan en cada fotograma (salvo con movimiento reducido). */
 function animateDeep(on:boolean){
@@ -246,6 +248,8 @@ map.on('load', () => {
   map.addLayer({id:'deep-poles',type:'fill',source:'deep-poles',layout:{visibility:'none'},paint:{'fill-color':['get','color'],'fill-antialias':false}});
   map.addSource('reference-land',{type:'geojson',data:empty,tolerance:0.2,maxzoom:7});
   map.addLayer({id:'reference-land',type:'fill',source:'reference-land',paint:{'fill-color':'#6c7776','fill-opacity':1}});
+  map.addSource('glacial-surface',{type:'canvas',canvas:glacialCanvas,animate:false,coordinates:[[-180,85.051129],[180,85.051129],[180,-85.051129],[-180,-85.051129]]});
+  map.addLayer({id:'glacial-surface',type:'raster',source:'glacial-surface',layout:{visibility:'none'},paint:{'raster-fade-duration':0}});
   map.addSource('cultural-regions',{type:'geojson',data:empty,promoteId:RENDER_ID,tolerance:0.2,maxzoom:7,attribution:'<a href="https://github.com/aourednik/historical-basemaps">Regiones culturales · A. Ourednik · GPL-3.0</a>'});
   map.addLayer({id:'cultural-fill',type:'fill',source:'cultural-regions',filter:['==',['get','kind'],'cultural-region'],paint:{'fill-color':['get','color'],'fill-opacity':1}});
   map.addLayer({id:'regional-polity-fill',type:'fill',source:'cultural-regions',filter:['==',['get','kind'],'polity-reference'],paint:{'fill-color':['get','color'],'fill-opacity':1}});
@@ -510,7 +514,7 @@ function refreshMap(force=false):Promise<void> {
       const commit=async()=>{
         if(current!==requestNumber)return;
         $('#map').dataset.loadStage='ice';
-        if($('#map').dataset.iceFile!==iceKey){await (map.getSource('ice-margins') as GeoJSONSource).setData(iceMargins);if(current!==requestNumber)return;$('#map').dataset.iceFile=iceKey;}
+        if($('#map').dataset.iceFile!==iceKey){await (map.getSource('ice-margins') as GeoJSONSource).setData(iceMargins);if(current!==requestNumber)return;$('#map').dataset.iceFile=iceKey;iceSurface={type:'FeatureCollection',features:iceMargins.features.filter(f=>(f.properties?.variant??'best')==='best')};iceSurfaceKey=iceKey;}
         $('#map').dataset.iceAgeBp=targetIce?String(targetIce.ageBP):'';
         $('#map').dataset.iceModel=targetIce?.model??'';
         $('#map').dataset.loadStage='territories';
@@ -590,6 +594,25 @@ function applyGovernmentFilter(){
  $('#map').dataset.governmentMatches=String(governmentFilter?counts.get(governmentFilter)??0:new Set(loaded.features.map(f=>f.properties?.identityKey??f.properties?.entityCode??f.id)).size);
  $('#government-help').textContent=governmentFilter?tx('main.entidadesConEstaClasificacionEn',{v0:counts.get(governmentFilter)??0,year}):tx('main.formaInstitucionalYEvaluacionPolitica');
 }
+/** Superficie glacial (hielo con el acabado del motor gráfico y plataformas emergidas por la bajada del mar). */
+function paintGlacialSurface(iceOn:boolean):boolean{
+ updateDeepSpace(map,deepSceneAt(year),deepAge(year),iceMode!=='off'?deepIceAt(year):null,projection==='globe');
+ const deep=!!deepSceneAt(year),sea=!deep&&year<0&&year>=-1_000_000?seaLevelAt(ageFromYear(year)):null;
+ const shelfOn=showShelves&&sea!==null&&sea<=-3&&year<=-4000;
+ $('#map').dataset.seaLevel=sea===null?'':String(Math.round(sea));$('#map').dataset.shelvesVisible=String(shelfOn);
+ $('#shelf-layer').classList.toggle('active',showShelves&&sea!==null&&year<=-4000);$('#shelf-layer').setAttribute('aria-pressed',String(showShelves));$('#shelf-layer').toggleAttribute('disabled',sea===null||year>-4000);
+ $('#shelf-help').textContent=sea!==null&&year<=-4000?tx('main.nivelDelMarAprox',{v0:Math.round(sea)}):tx('main.plataformasSinDatos');
+ if(deep||(!iceOn&&!shelfOn)){map.setLayoutProperty('glacial-surface','visibility','none');$('#map').dataset.glacialSurface='';return false;}
+ const land=map.getPaintProperty('reference-land','fill-color');
+ const ok=drawPleistocene(glacialCanvas,{ice:iceOn?iceSurface:null,iceKey:iceSurfaceKey,showIce:iceOn,seaLevel:sea,showShelf:shelfOn,land:typeof land==='string'?land:'#6c7776'});
+ if(!ok){map.setLayoutProperty('glacial-surface','visibility','none');$('#map').dataset.glacialSurface='';return false;}
+ if(shelfOn&&!shelvesReady())void loadShelves(import.meta.env.BASE_URL+'data/shelf-depth.png').then(()=>{if(showShelves&&shelvesReady())applyLayers();});
+ const below=Number($('#map').dataset.territories??0)>0?'ice-line':'cultural-fill';if(map.getLayer(below))map.moveLayer('glacial-surface',below);
+ map.setLayoutProperty('glacial-surface','visibility','visible');
+ const source=map.getSource('glacial-surface')as maplibregl.CanvasSource|undefined;if(source){source.play();map.once('render',()=>source.pause());}
+ $('#map').dataset.glacialSurface=[iceOn?'ice':'',shelfOn?'shelves':''].filter(Boolean).join('+');
+ return iceOn;
+}
 function applyLayers(){
   cityData=withGovernance(cityData,year);
   for(const [kind,on]of [['political',political],['cultural',showRegional],['human-ranges',showHumanRanges]]as const)for(const control of document.querySelectorAll(`[data-visibility=${kind}]`)){control.classList.toggle('active',on);control.setAttribute('aria-pressed',String(on));}
@@ -600,7 +623,8 @@ function applyLayers(){
   $('#ice-layer').classList.toggle('active',iceEnabledFor(year,iceMode));$('#ice-layer').setAttribute('aria-pressed',String(iceEnabledFor(year,iceMode)));$<HTMLSelectElement>('#ice-mode').value=iceMode;$('#map').dataset.iceMode=iceMode;$('#ice-help').textContent=iceSampleFor(year)?(iceMode==='auto'?tx('main.automatico'):'')+(iceSampleFor(year)!.kind==='interval-hypothesis'?iceSampleFor(year)!.label+tx('main.hipotesisDeIntervaloNoFrente'):'Referencia '+formatYear(iceSampleFor(year)!.referenceYear)+tx('main.muestrasDe25005')):tx('main.sinContornoDeHieloIncorporado');
   if(!ready)return;
   const iceOn=iceEnabledFor(year,iceMode)&&$('#map').dataset.iceAgeBp===String(iceSampleFor(year)!.ageBP);
-  for(const id of ['ice-fill','ice-line'])map.setLayoutProperty(id,'visibility',iceOn?'visible':'none');$('#map').dataset.iceVisible=String(iceOn);
+  const glacial=paintGlacialSurface(iceOn);
+  map.setLayoutProperty('ice-fill','visibility',iceOn&&!glacial?'visible':'none');map.setLayoutProperty('ice-line','visibility',iceOn?'visible':'none');map.setPaintProperty('ice-line','line-opacity',glacial?.55:1);$('#map').dataset.iceVisible=String(iceOn);
   const olderIce=iceSampleFor(year)?.kind==='interval-hypothesis';$('#ice-uncertainty').hidden=!olderIce;$('#ice-uncertainty').toggleAttribute('disabled',!iceOn);$('#ice-uncertainty').setAttribute('aria-pressed',String(showIceUncertainty));$('#ice-uncertainty').classList.toggle('active',showIceUncertainty);
   for(const id of['ice-minimum','ice-maximum'])map.setLayoutProperty(id,'visibility',iceOn&&olderIce&&showIceUncertainty?'visible':'none');$('#map').dataset.iceUncertainty=String(!!(iceOn&&olderIce&&showIceUncertainty));
   for(const control of document.querySelectorAll('[data-visibility=human-ranges]'))control.toggleAttribute('disabled',!isPrehistoric(year));
@@ -793,7 +817,7 @@ $('#human-group-select').onchange=()=>{humanFilter=$<HTMLSelectElement>('#human-
 $('#ice-uncertainty').onclick=()=>{showIceUncertainty=!showIceUncertainty;applyLayers();void refreshMap();};
 $('#ice-layer').onclick=()=>{iceMode=deepSceneAt(year)?(iceMode==='off'?'auto':'off'):iceEnabledFor(year,iceMode)?'off':'on';applyLayers();void refreshMap();};
 $('#ice-mode').onchange=()=>{iceMode=$<HTMLSelectElement>('#ice-mode').value as IceMode;applyLayers();void refreshMap();};
-$('#physical-layer').onclick=()=>{physical=!physical;applyLayers();updateSources();};$('#places-layer').onclick=()=>{showPlaces=!showPlaces;applyLayers();};
+$('#physical-layer').onclick=()=>{physical=!physical;applyLayers();updateSources();};$('#shelf-layer').onclick=()=>{showShelves=!showShelves;applyLayers();};$('#places-layer').onclick=()=>{showPlaces=!showPlaces;applyLayers();};
 app.addEventListener('click',event=>{const button=(event.target as Element).closest<HTMLButtonElement>('[data-visibility]');if(!button||button.disabled)return;if(button.dataset.visibility==='political')political=!political;else if(button.dataset.visibility==='human-ranges')showHumanRanges=!showHumanRanges;else showRegional=!showRegional;applyLayers();renderSelection();refreshSearch();});
 $('#occupations-layer').onclick=()=>{showOccupations=!showOccupations;applyLayers();};
 $('#theme-select').onchange=()=>{stopPlay();political=true;theme=$<HTMLSelectElement>('#theme-select').value as Theme;affiliation='';$<HTMLSelectElement>('#affiliation-select').value='';void refreshMap();};
