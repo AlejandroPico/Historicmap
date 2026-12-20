@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.91.0.
-- **Enciclopedia:** 835 páginas, ≈ 3,13 millones de palabras y ≈ 25.300 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.92.0.
+- **Enciclopedia:** 848 páginas, ≈ 3,18 millones de palabras y ≈ 26.600 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 en curso (P12-A a F hechas) |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); sigue P13 |
 | 5 · Cobertura total, temas y cierre | P22–P24 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P12-G y H · grandes procesos del Hierro y panoramas por época y siglo (XII–VI a. C.); cierre de P12 (entrega 0.92.0). Pendiente la decisión sobre los anales de P12-G (panoramas por siglo, o además anales anuales desde el 800 a. C.).
+**Siguiente paso:** P13 · Historia del 500 a. C. al 1 d. C. (apartado 5), empezando por P13-A.
 
 ---
 
@@ -251,7 +251,7 @@ Cada fase histórica entrega para su intervalo:
 - [x] **P11-I · Panoramas** (0.85.0, 22 páginas, ≈ 65.000 palabras; se muestran solos en «El mundo en *año*»): 4 de época (Uruk y la urbanización; III milenio; II milenio inicial; Bronce Final) y 18 de siglo, «El mundo en el siglo XXX a. C.» … «siglo XIII a. C.», por regiones.
 - [x] **Entregas:** 0.80.0 (P11-0 + A) ✅, 0.81.0 (B) ✅, 0.82.0 (C + D) ✅, 0.83.0 (E + F + G) ✅, 0.84.0 (H) ✅, 0.85.0 (I y cierre) ✅.
 
-### P12 · 1200–500 a. C. 🟡 (~130 + anales por decidir)
+### P12 · 1200–500 a. C. ✅ (0.86.0–0.92.0 · 86 páginas, ≈ 382.000 palabras)
 
 - [x] P12-A · Imperio neoasirio, Neobabilonia (Nabucodonosor II), Urartu, Elam (0.86.0, 13 páginas, ≈ 50.000 palabras; incluye Asiria 1200–911, Babilonia 1155–626 y los medos).
 - [x] P12-B · Fenicia, Cartago arcaica, Israel y Judá, filisteos (0.87.0, 11 páginas, ≈ 46.500 palabras; incluye arameos y Damasco, Chipre, Amón, Moab y Edom, y el exilio en Babilonia).
@@ -259,8 +259,8 @@ Cada fase histórica entrega para su intervalo:
 - [x] P12-D · Persia aqueménida (Ciro, Cambises, Darío), Lidia y Media (0.89.0, 6 páginas: Frigia, Lidia, Ciro, Cambises y Darío, Persépolis, Zoroastro; los medos ya estaban en P12-A).
 - [x] P12-E · Zhou, Primaveras y Otoños; India védica y los mahajanapadas; Kush (dinastía XXV) (0.89.0, 12 páginas: Egipto y Kush 5, China 4, India 3; incluye Confucio, Lao-Tse, Buda y Mahavira).
 - [x] P12-F · Olmecas y Chavín (0.90.0, 7 páginas: La Venta, Chavín, mayas preclásicos, zapotecos; Nok y el hierro africano, Saba y Arabia, Polinesia occidental).
-- [ ] P12-G · Anales 1200–501 a. C.
-- [ ] P12-H · Personas: Homero (figura), Zoroastro, Buda, Confucio, Lao-Tse, Solón.
+- [x] P12-G · Grandes procesos y panoramas (0.92.0, 13 páginas: difusión del hierro, alfabeto y escrituras, imperios universales, era axial; 2 panoramas de época y 7 de siglo, XII–VI a. C.). Sin anales anuales (decisión por defecto, como en P11).
+- [x] P12-H · Personas: Homero, Zoroastro, Buda, Confucio, Lao-Tse y Solón, tratados en sus páginas regionales (P12-C a E).
 
 ### P13 · 500 a. C.–1 d. C. ⬜ (~180 + 500 anales)
 

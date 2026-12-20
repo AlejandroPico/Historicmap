@@ -199,4 +199,4 @@ Para algunos autores (Liverani, Cline), la interdependencia del sistema del Bron
 
 Cada siglo de este periodo tiene su propio panorama, con lo que ocurría región por región y sus fechas: [[historia-panorama-siglo-16-ac|siglo XVI a. C.]] (desde 1550), [[historia-panorama-siglo-15-ac|siglo XV a. C.]], [[historia-panorama-siglo-14-ac|siglo XIV a. C.]], [[historia-panorama-siglo-13-ac|siglo XIII a. C.]].
 
-El periodo anterior se describe en [[historia-panorama-segundo-milenio-inicial|El II milenio inicial (2200–1551 a. C.)]].
+El periodo anterior se describe en [[historia-panorama-segundo-milenio-inicial|El II milenio inicial (2200–1551 a. C.)]], y el siguiente en [[historia-panorama-hierro-temprano|El mundo tras el colapso: la primera Edad del Hierro (1200–801 a. C.)]].

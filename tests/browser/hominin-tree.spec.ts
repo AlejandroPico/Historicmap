@@ -135,3 +135,20 @@ test('the date page shows the century and epoch panoramas of the consulted year'
   await expect(page.locator('#encyclopedia-index [data-encyclopedia-entry="historia-panorama-siglo-13-ac"]')).toHaveCount(1);
   expect(errors).toEqual([]);
 });
+
+test('Iron Age panoramas and territorial references reach the map', async ({ page }) => {
+  test.setTimeout(180000);
+  const errors: string[] = []; page.on('pageerror', e => errors.push(e.message));
+  await page.goto('/#year=-753');
+  await expect(page.locator('#map')).toHaveAttribute('data-loaded-year', '-753', { timeout: 90000 });
+  await page.locator('#encyclopedia-button').click();
+  await expect(page.locator('#encyclopedia-article #enc-ctx-historia-panorama-siglo-8-ac')).toHaveCount(1);
+  await expect(page.locator('#encyclopedia-article #enc-ctx-historia-panorama-hierro-imperios')).toHaveCount(1);
+  await page.locator('#encyclopedia-index summary[data-encyclopedia-intro="historia"]').click();
+  await page.locator('#encyclopedia-article [data-encyclopedia-entry="historia-olmecas-la-venta"]').first().click();
+  await expect(page.locator('#encyclopedia')).toHaveAttribute('data-article', 'historia-olmecas-la-venta');
+  await page.locator('#encyclopedia-article .enc-maplink[data-encyclopedia-site="HIST-Q135364"]').nth(1).click();
+  await expect(page.locator('#map')).toHaveAttribute('data-loaded-year', '-800', { timeout: 90000 });
+  await expect(page.locator('#map')).toHaveAttribute('data-focused-site', 'HIST-Q135364', { timeout: 60000 });
+  expect(errors).toEqual([]);
+});

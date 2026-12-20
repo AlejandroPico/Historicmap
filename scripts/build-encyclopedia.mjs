@@ -23,7 +23,7 @@ function siteWindows() {
   }
   // Culturas y regiones culturales del mapa (Países/CULTURE-* y referencias): se enlazan por su ownerKey o su contextKey.
   if (existsSync(join(data, 'cultural-index.json'))) for (const r of JSON.parse(readFileSync(join(data, 'cultural-index.json'), 'utf8')).records ?? []) {
-    if (!Number.isFinite(r.start) || !Number.isFinite(r.end) || r.kind === 'polity-reference') continue;
+    if (!Number.isFinite(r.start) || !Number.isFinite(r.end)) continue;   // también las referencias territoriales de estados (polity-reference), visibles cuando el mapa no tiene el estado ese año
     for (const key of new Set([r.ownerKey, r.contextKey].filter(Boolean))) { const w = siteWindowCache.get(key) ?? []; w.push([r.start, r.end]); siteWindowCache.set(key, w); }
   }
   return siteWindowCache;

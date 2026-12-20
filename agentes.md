@@ -2001,3 +2001,12 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Capa nueva `#shelf-layer` (activa por defecto; solo hasta −4000 y dentro de 798 ka). Atributos de prueba: `data-glacial-surface` (`ice`, `shelves`, `ice+shelves`), `data-sea-level`, `data-shelves-visible`.
 - Datos: `scripts/prepare-sea-level.py` (entradas: spratt2016.txt de NCEI y ETOPO1 a 0,1° de ERDDAP `etopo180`). Solo cuentan fondos conectados al océano (cuencas > 3.000 celdas); el Caspio se excluye. Limitación: batimetría actual, sin rebote isostático ni sedimentación.
 - Revisión del «océano rojo» (vídeo citado por el propietario, 2.434,6 Ma): no hay pruebas de un océano rojo global. Las formaciones de hierro bandeado sí registran oxidación del hierro, pero sus precursores parecen ser en buena parte silicatos ferrosos verdes (greenalita: Rasmussen et al. 2013, Geology; Johnson et al. 2018, GRL), y los mares arcaicos ricos en hierro se proponen verdes (Matsuo et al. 2025, Nature Ecology & Evolution). Se mantienen el mar verdoso, la calima arcaica y la variante rojiza opcional. La glaciación huroniana global (Makganyene) es discutida; se mantiene la representación regional.
+
+## 118. Enciclopedia · P12-G y cierre de P12 · 0.92.0 · 20/12/2026
+
+- 13 páginas: `procesos/` (orden 10–13: edad-hierro-difusion, alfabeto-escrituras-hierro, imperios-universales, era-axial) y `panoramas/` (hierro-temprano y hierro-imperios, orden 5–6; siglo-12-ac … siglo-6-ac, orden 28–34). Medios en `medios/historia-p12g1…g2/`.
+- build-encyclopedia.mjs: `siteWindows` admite ahora los registros `polity-reference` de cultural-index.json. `regionsAt` los dibuja cuando el estado no está en el mapa ese año y `focusSite` los encuentra entre los polígonos regionales (prueba e2e: olmecas −800).
+- Unificadas fechas de Tiglat-Pileser III (744–727) y Sargón II (721–705) en hierro-imperios, y del rey Zhao en hierro-temprano.
+- DOI: los ≈ 245 DOI de `enciclopedia/historia` resuelven en Crossref y su primer autor coincide con la cita.
+- Huecos del mapa: Judá sin polígono después de −701; Babilonia solo −650…−631 y −615…−601 en el siglo VII; sin manchas mesoamericanas entre −1000 y −701 salvo la referencia olmeca.
+- P12 cerrada: 86 páginas, ≈ 382.000 palabras. Sin anales anuales; los panoramas de siglo cubren «El mundo en año».

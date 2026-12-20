@@ -1,5 +1,11 @@
 # Historial de versiones
 
+## 0.92.0 · 20 de diciembre de 2026
+
+- Enciclopedia P12-G · Grandes procesos y panoramas: 13 páginas (≈ 54.000 palabras): la difusión del hierro, el alfabeto y las escrituras del I milenio a. C., los primeros imperios universales, la «era axial»; panoramas de época (primera Edad del Hierro, 1200–801 a. C.; era de los imperios, 800–501 a. C.) y de siglo, del XII al VI a. C., que aparecen solos en «El mundo en *año*».
+- Enlaces ⌖: ahora también se aceptan las referencias territoriales de estados del mapa (por ejemplo, el ámbito olmeca hacia el 800 a. C. o Elam en el III milenio), que el mapa dibuja cuando no tiene el estado ese año. Prueba de navegador nueva.
+- Cierre de la fase P12 · Historia del 1200 al 500 a. C.: 86 páginas (≈ 382.000 palabras); todos los DOI de la Historia comprobados en Crossref.
+
 ## 0.91.0 · 20 de diciembre de 2026
 
 - Globo: el fondo de espacio con estrellas (que antes solo aparecía antes de hace 7 millones de años) se muestra ahora en todas las épocas al ver el globo, con cualquier tema.
