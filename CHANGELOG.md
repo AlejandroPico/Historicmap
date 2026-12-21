@@ -1,5 +1,10 @@
 # Historial de versiones
 
+## 0.93.0 · 21 de diciembre de 2026
+
+- Enciclopedia P13-A · Grecia clásica: 18 páginas (≈ 95.000 palabras): síntesis de la Grecia clásica, Guerras Médicas, la Atenas de Pericles y Pericles, la democracia ateniense, el Partenón y la Acrópolis, la Esparta clásica, la guerra del Peloponeso, Heródoto, Tucídides y Jenofonte, la Grecia del siglo IV hasta Queronea, los sofistas y Sócrates, Platón, Aristóteles, la ciencia y la medicina, el teatro, el arte clásico, Olimpia y los santuarios, y la Sicilia clásica de Gelón a Agatocles.
+- La portada de la Historia incluye estas páginas.
+
 ## 0.92.0 · 20 de diciembre de 2026
 
 - Enciclopedia P12-G · Grandes procesos y panoramas: 13 páginas (≈ 54.000 palabras): la difusión del hierro, el alfabeto y las escrituras del I milenio a. C., los primeros imperios universales, la «era axial»; panoramas de época (primera Edad del Hierro, 1200–801 a. C.; era de los imperios, 800–501 a. C.) y de siglo, del XII al VI a. C., que aparecen solos en «El mundo en *año*».

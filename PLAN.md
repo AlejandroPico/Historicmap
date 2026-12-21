@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.92.0.
-- **Enciclopedia:** 848 páginas, ≈ 3,18 millones de palabras y ≈ 26.600 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.93.0.
+- **Enciclopedia:** 866 páginas, ≈ 3,27 millones de palabras y ≈ 27.100 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); sigue P13 |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 en curso (P13-A hecha) |
 | 5 · Cobertura total, temas y cierre | P22–P24 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P13 · Historia del 500 a. C. al 1 d. C. (apartado 5), empezando por P13-A.
+**Siguiente paso:** P13-B · Macedonia, Alejandro Magno, reinos helenísticos y diádocos.
 
 ---
 
@@ -262,15 +262,15 @@ Cada fase histórica entrega para su intervalo:
 - [x] P12-G · Grandes procesos y panoramas (0.92.0, 13 páginas: difusión del hierro, alfabeto y escrituras, imperios universales, era axial; 2 panoramas de época y 7 de siglo, XII–VI a. C.). Sin anales anuales (decisión por defecto, como en P11).
 - [x] P12-H · Personas: Homero, Zoroastro, Buda, Confucio, Lao-Tse y Solón, tratados en sus páginas regionales (P12-C a E).
 
-### P13 · 500 a. C.–1 d. C. ⬜ (~180 + 500 anales)
+### P13 · 500 a. C.–1 d. C. 🟡 (~180 + 500 anales)
 
-- [ ] P13-A · Guerras Médicas, Atenas clásica, Esparta, Guerra del Peloponeso.
+- [x] P13-A · Guerras Médicas, Atenas clásica, Esparta, Guerra del Peloponeso (0.93.0, 18 páginas: síntesis de la Grecia clásica, Guerras Médicas, Atenas de Pericles, democracia, Partenón, Esparta clásica, Peloponeso, Heródoto y Tucídides, siglo IV, sofistas y Sócrates, Platón, Aristóteles, ciencia y medicina, teatro, arte, santuarios y Sicilia clásica).
 - [ ] P13-B · Macedonia, Alejandro Magno, reinos helenísticos y diádocos.
 - [ ] P13-C · República romana, Guerras Púnicas, Hispania romana (Numancia), guerras civiles, Julio César, Augusto.
 - [ ] P13-D · Maurya (Chandragupta, Ashoka), Reinos Combatientes, Qin Shi Huang, Han occidental.
 - [ ] P13-E · Partia, Nabatea, Meroe, Axum temprano; mesoamericanos preclásicos.
 - [ ] P13-F · Anales 500–1 a. C.
-- [ ] P13-G · Personas y obras: Pericles, Sócrates, Platón, Aristóteles, Aníbal, Escipión; Partenón, Gran Muralla, guerreros de terracota.
+- [ ] P13-G · Personas y obras: (Pericles, Sócrates, Platón, Aristóteles y el Partenón ya hechos en P13-A) Aníbal, Escipión; Partenón, Gran Muralla, guerreros de terracota.
 
 ### P14 · 1–600 ⬜ (~200 + 600 anales)
 

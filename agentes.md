@@ -2010,3 +2010,10 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - DOI: los ≈ 245 DOI de `enciclopedia/historia` resuelven en Crossref y su primer autor coincide con la cita.
 - Huecos del mapa: Judá sin polígono después de −701; Babilonia solo −650…−631 y −615…−601 en el siglo VII; sin manchas mesoamericanas entre −1000 y −701 salvo la referencia olmeca.
 - P12 cerrada: 86 páginas, ≈ 382.000 palabras. Sin anales anuales; los panoramas de siglo cubren «El mundo en año».
+
+## 119. Enciclopedia · P13-A · Grecia clásica · 0.93.0 · 21/12/2026
+
+- 18 páginas: `egeo/` orden 40–56 (grecia-clasica como síntesis y padre; guerras-medicas, atenas-pericles, pericles, partenon-acropolis, democracia-ateniense, esparta-clasica, guerra-peloponeso, tucidides-herodoto, grecia-siglo-iv, sofistas-socrates, platon-academia, aristoteles, ciencia-medicina-griega, teatro-griego, arte-griego-clasico, olimpia-santuarios) y `europa/sicilia-clasica` (orden 30, hija de magna-grecia-sicilia). Medios en `medios/historia-p13a1…a4/`.
+- Pericles, Sócrates, Platón, Aristóteles y el Partenón quedan hechos (adelantan parte de P13-G).
+- Huecos del mapa: ni Atenas ni la Liga de Delos tienen polígono en el siglo V (ATHENS-CLASSICAL solo −366…−338 y −323…−319); se usan REFERENCE-GREEK-POLEIS-ARCHAIC y HIST-Q389688. SPARTA-CLASSICAL no se dibuja entre −480 y −451.
+- Datos marcados como estimaciones en las páginas: población y ciudadanos de Atenas, espartiatas, pérdidas en Sicilia, coste del Partenón, cuentas del Erecteion (Randall 1953).
