@@ -1,5 +1,14 @@
 # Historial de versiones
 
+## 0.94.0 · 22 de diciembre de 2026
+
+- Enciclopedia P13-B · Macedonia, Alejandro y el mundo helenístico: 23 páginas (≈ 110.000 palabras).
+  - Historia política: síntesis del mundo helenístico, Macedonia y Filipo II, Alejandro Magno, sus campañas, los diádocos, la Macedonia antigónida y las ligas griegas, el Egipto persa, los Ptolomeos, Cleopatra, los seléucidas, la Judea helenística y los macabeos, Pérgamo y Anatolia, y los reinos grecobactrianos e indogriegos.
+  - Cultura y ciencia: Alejandría y su Biblioteca, la piedra de Rosetta, Euclides, Arquímedes, astronomía y geografía, medicina y técnica, filosofía, arte, literatura, sociedad y economía.
+- Enlaces ⌖ al mapa: el compilador resuelve ahora las claves de los estados año a año igual que el mapa, así que se pueden enlazar todos los estados hasta 1885 (antes, solo hasta el 301 a. C.). La comprobación descubrió y corrigió 12 enlaces antiguos que no abrían ninguna ficha (Egipto asirio, Magadha, hicsos, Imperio Nuevo). Prueba de navegador nueva.
+- Correcciones: la tumba I de Vergina recoge el estudio de 2025, y la carga de caballería de Alejandro en Queronea se presenta como reconstrucción moderna.
+- Plan: los anales anuales (500 a. C.–2026) tienen fase propia, P24; la revisión final pasa a ser P25.
+
 ## 0.93.0 · 21 de diciembre de 2026
 
 - Enciclopedia P13-A · Grecia clásica: 18 páginas (≈ 95.000 palabras): síntesis de la Grecia clásica, Guerras Médicas, la Atenas de Pericles y Pericles, la democracia ateniense, el Partenón y la Acrópolis, la Esparta clásica, la guerra del Peloponeso, Heródoto, Tucídides y Jenofonte, la Grecia del siglo IV hasta Queronea, los sofistas y Sócrates, Platón, Aristóteles, la ciencia y la medicina, el teatro, el arte clásico, Olimpia y los santuarios, y la Sicilia clásica de Gelón a Agatocles.

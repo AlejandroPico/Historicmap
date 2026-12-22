@@ -29,18 +29,35 @@ function siteWindows() {
   return siteWindowCache;
 }
 
-// Entidades políticas del mapa (identityKey de las instantáneas early-modern*.geojson), leídas solo si hace falta.
+// Entidades políticas del mapa hasta 1885, leídas solo si hace falta. La clave se resuelve año a año igual que
+// resolve1880 (src/historical-1880.ts): registro fechado del catálogo, identityKey de la instantánea o clave del QID.
 let politicalCache = null;
 function politicalWindows() {
   if (politicalCache) return politicalCache;
   politicalCache = new Map();
   const data = join(dirname(fileURLToPath(import.meta.url)), '..', 'public', 'data');
+  const load = f => JSON.parse(readFileSync(join(data, f), 'utf8'));
+  const catalogues = readdirSync(data).filter(f => /^historical-(bc)?\d+-entities\.json$/.test(f)).map(load).sort((a, b) => a.coverageStart - b.coverageStart);
+  const catalogueOf = y => catalogues.findLast(c => c.coverageStart <= y && y <= c.coverageEnd);
+  const years = new Map(), add = (key, y) => { if (key) (years.get(key) ?? years.set(key, new Set()).get(key)).add(y); };
   for (const file of readdirSync(data).filter(f => /^early-modern.*\.geojson$/.test(f))) {
-    for (const f of JSON.parse(readFileSync(join(data, file), 'utf8')).features) {
-      const p = f.properties ?? {}, a = Number(p.start), b = Number(p.end), key = p.identityKey ?? p.entityCode;
-      if (!key || !Number.isFinite(a) || !Number.isFinite(b)) continue;
-      const w = politicalCache.get(key) ?? []; if (!w.some(([x, y]) => x === a && y === b)) w.push([a, b]); politicalCache.set(key, w);
+    for (const f of load(file).features) {
+      const p = f.properties ?? {}, a = Number(p.start), b = Number(p.end), name = String(p.originalName ?? p.name ?? '');
+      if (!Number.isFinite(a) || !Number.isFinite(b)) continue;
+      let c, rules;
+      for (let y = a; y <= Math.min(b, 1885); y++) {
+        if (!c || y > c.coverageEnd) { c = catalogueOf(y); rules = c?.records.filter(r => r.names.includes(name)) ?? []; }
+        if (!c) continue;
+        const rule = rules.find(r => r.start <= y && r.end >= y);
+        const key = rule?.key ?? p.identityKey ?? c.qidKeys[String(p.wikidata ?? '')];
+        add(key, y); add(rule?.entityCode, y);
+      }
     }
+  }
+  for (const [key, set] of years) {
+    const w = [];
+    for (const y of [...set].sort((a, b) => a - b)) { const last = w.at(-1); if (last && y === last[1] + 1) last[1] = y; else w.push([y, y]); }
+    politicalCache.set(key, w);
   }
   return politicalCache;
 }

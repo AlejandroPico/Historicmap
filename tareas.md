@@ -47,11 +47,12 @@ Encargo del propietario (7/11/2026): enciclopedia monumental, técnica, autocomp
 - [x] P12-D y E (0.89.0): Persia, Anatolia, Egipto tardío y Kush, China Zhou e India, 18 páginas. 
 - [x] P12-F (0.90.0): América, África, Arabia y Pacífico, 7 páginas. Siguiente: P12-G y H y cierre de P12 (plan en PLAN.md).
 - [x] P12-G y cierre de P12 (0.92.0): grandes procesos y panoramas, 13 páginas. P12 cerrada (86 páginas).
-- [x] P13-A (0.93.0): Grecia clásica, 18 páginas. Siguiente: P13-B (plan en PLAN.md).
+- [x] P13-A (0.93.0): Grecia clásica, 18 páginas.
+- [x] P13-B (0.94.0): Macedonia, Alejandro y el mundo helenístico, 23 páginas. Los anales anuales pasan a una fase propia, P24; la revisión final es P25. Siguiente: P13-C (plan en PLAN.md).
 - [x] 0.91.0: estrellas en el globo en todas las épocas, superficie glacial del Pleistoceno y tierras emergidas por la bajada del mar.
 - [x] P10-G (29/11/2026): primeros metales, 6 páginas. P10-H en curso: 112 fichas de familias de culturas del mapa.
 - [x] P08 · «Tectónica de placas y cratones» rehecha con cortes interactivos (0.69.0).
-- [ ] P05–P24 y opcionales PX1/PX2 según el plan.
+- [ ] P05–P25 y opcionales PX1/PX2 según el plan.
 
 Riesgo anotado: el sitio publicado ocupa ≈1,3 GB (límite recomendado de Pages: 1 GB). Si el despliegue vuelve a agotar el plazo, relanzar el trabajo; a medio plazo conviene sacar retratos/datos pesados de Pages.
 

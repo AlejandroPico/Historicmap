@@ -2017,3 +2017,13 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Pericles, Sócrates, Platón, Aristóteles y el Partenón quedan hechos (adelantan parte de P13-G).
 - Huecos del mapa: ni Atenas ni la Liga de Delos tienen polígono en el siglo V (ATHENS-CLASSICAL solo −366…−338 y −323…−319); se usan REFERENCE-GREEK-POLEIS-ARCHAIC y HIST-Q389688. SPARTA-CLASSICAL no se dibuja entre −480 y −451.
 - Datos marcados como estimaciones en las páginas: población y ciudadanos de Atenas, espartiatas, pérdidas en Sicilia, coste del Partenón, cuentas del Erecteion (Randall 1953).
+
+## 120. Enciclopedia · P13-B · Alejandro y el mundo helenístico · 0.94.0 · 22/12/2026
+
+- 23 páginas: `egeo/` orden 60–72 (mundo-helenistico es la síntesis y el padre), `egipto/` 50–54, `mesopotamia/seleucidas`, `levante/judea-helenistica-macabeos`, `anatolia/pergamo-anatolia-helenistica`, `iran/grecobactrianos-indogriegos`, `europa/arquimedes`. Medios en `medios/historia-p13b1…b4/`.
+- build-encyclopedia.mjs, `politicalWindows`: las instantáneas desde −300 no traen `identityKey`; la clave se calcula año a año con `historical-*-entities.json`, con el mismo orden que `resolve1880` (registro fechado → identityKey → QID). **Si cambia `resolve1880` hay que cambiar esta función.** Cubre hasta 1885; desde 1886 los contornos vienen de `history.topojson` y sus claves no se validan todavía (hará falta en P19).
+- Antes la validación aceptaba claves que el mapa sustituye por otra: Egipto asirio (HIST-Q97357417 → HIST-Q662410), Magadha después de −545 (HIST-Q12459974), Egipto en −1550 (EGYPT-NEW-KINGDOM) y −1050 (EGYPT-21ST-DYNASTY).
+- Los 138 DOI de la fase resuelven en Crossref. El 10.4324/9780203349755 (Hölbl) figura allí a nombre de la traductora, Saavedra: es correcto.
+- Por revisar en P25: citas de libro y capítulo de autores antiguos y cifras secundarias (tonelaje del *Siracusia*, demografía seléucida y de Delos) no están cotejadas una a una con las ediciones.
+- Pérgamo: el museo de Berlín anuncia la reapertura de la sala del altar para el 4 de junio de 2027; actualizar la página después.
+- **Anales (decisión del propietario, 21/12/2026):** fase propia P24, del 500 a. C. al 2026 (2.526 páginas); P25 es la revisión y el cierre.

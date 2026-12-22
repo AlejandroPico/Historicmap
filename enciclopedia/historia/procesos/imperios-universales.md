@@ -143,7 +143,7 @@ Las **poblaciones** son aún más inciertas, porque no se conservan censos. Para
 | Zhou Occidental | 1046–771 a. C. | Feng y Hao | Llanura central | Feudos de linajes (fengjian) | Chino | Saqueo de Hao (771) |
 | Magadha (mahajanapadas) | ≈ 600–321 a. C. | Rajagriha, Pataliputra | Ganges medio y bajo | Reino territorial en formación | Sin escritura atestiguada | Paso a los Nanda y los Maurya |
 
-Los mapas permiten seguir esta sucesión: [[@HIST-Q10914393 -670|Asiria hacia 670 a. C.]], [[@HIST-Q624887 -570|Babilonia hacia 570 a. C.]], [[@HIST-Q389688 -500|Persia hacia 500 a. C.]], [[@WESTERN-ZHOU-COURT -900|los Zhou Occidentales hacia 900 a. C.]], [[@EASTERN-ZHOU-COURT -650|los Zhou Orientales hacia 650 a. C.]] y [[@HIST-Q234009 -520|Magadha hacia 520 a. C.]].
+Los mapas permiten seguir esta sucesión: [[@HIST-Q10914393 -670|Asiria hacia 670 a. C.]], [[@HIST-Q624887 -570|Babilonia hacia 570 a. C.]], [[@HIST-Q389688 -500|Persia hacia 500 a. C.]], [[@WESTERN-ZHOU-COURT -900|los Zhou Occidentales hacia 900 a. C.]], [[@EASTERN-ZHOU-COURT -650|los Zhou Orientales hacia 650 a. C.]] y [[@HIST-Q12459974 -520|Magadha hacia 520 a. C.]].
 
 ### Ejércitos
 

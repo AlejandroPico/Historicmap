@@ -152,7 +152,7 @@ Los cuatro reyes de la dinastía sargónida llevaron el imperio a su apogeo.
 - **Asarhadón** (680–669 a. C.) reconstruyó Babilonia, impuso a todo el imperio en el 672 a. C. **juramentos de lealtad** a sus herederos y conquistó **Egipto** en el 671 a. C. Su reinado, vivido entre presagios y enfermedades, es el mejor conocido desde dentro gracias a las cartas de sus eruditos. Ambos reinados se tratan en [[historia-senaquerib-asarhadon|Senaquerib y Asarhadón]].
 - **Asurbanipal** (668–631 a. C.) consolidó Egipto hasta el saqueo de Tebas (664), libró una terrible guerra civil contra su hermano **Shamash-shum-ukin**, rey de Babilonia (652–648), destruyó **Susa** y el reino de Elam (647) y reunió la **biblioteca** de Nínive. Al final de su reinado, Egipto se había independizado y las fuentes se vuelven muy escasas; véase [[historia-asurbanipal-biblioteca|Asurbanipal y la biblioteca de Nínive]].
 
-El imperio se ve en el mapa en el [[@HIST-Q10914393 -850|850 a. C.]], bajo Salmanasar III; en el [[@HIST-Q10914393 -720|720 a. C.]], tras las conquistas de Tiglat-Pileser III; y en el [[@HIST-Q10914393 -660|660 a. C.]], en su máxima extensión, cuando incluía el [[@HIST-Q97357417 -645|Egipto asirio]].
+El imperio se ve en el mapa en el [[@HIST-Q10914393 -850|850 a. C.]], bajo Salmanasar III; en el [[@HIST-Q10914393 -720|720 a. C.]], tras las conquistas de Tiglat-Pileser III; y en el [[@HIST-Q10914393 -660|660 a. C.]], en su máxima extensión, cuando incluía el [[@HIST-Q662410 -645|Egipto asirio]].
 
 ## Provincias, vasallos y deportaciones
 

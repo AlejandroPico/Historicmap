@@ -152,3 +152,17 @@ test('Iron Age panoramas and territorial references reach the map', async ({ pag
   await expect(page.locator('#map')).toHaveAttribute('data-focused-site', 'HIST-Q135364', { timeout: 60000 });
   expect(errors).toEqual([]);
 });
+
+test('political map links after 300 BC resolve the catalogue key', async ({ page }) => {
+  test.setTimeout(180000);
+  const errors: string[] = []; page.on('pageerror', e => errors.push(e.message));
+  await page.goto('/#year=-245');
+  await expect(page.locator('#map')).toHaveAttribute('data-loaded-year', '-245', { timeout: 90000 });
+  await page.locator('#encyclopedia-button').click();
+  await page.locator('#encyclopedia-index summary[data-encyclopedia-intro="historia"]').click();
+  await page.locator('#encyclopedia-article [data-encyclopedia-entry="historia-mundo-helenistico"]').first().click();
+  await expect(page.locator('#encyclopedia')).toHaveAttribute('data-article', 'historia-mundo-helenistico');
+  await page.locator('#encyclopedia-article .enc-maplink[data-encyclopedia-site="SELEUCID-EMPIRE"]').first().click();
+  await expect(page.locator('#map')).toHaveAttribute('data-focused-site', 'SELEUCID-EMPIRE', { timeout: 90000 });
+  expect(errors).toEqual([]);
+});

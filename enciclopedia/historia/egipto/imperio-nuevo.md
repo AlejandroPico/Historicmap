@@ -113,7 +113,7 @@ La fecha del comienzo de la XVIII dinastía depende del orto de Sirio del papiro
 
 ### Ahmosis y Amenhotep I
 
-[[historia-ahmosis|Ahmosis]] completó la guerra contra los hicsos iniciada por Seqenenra Taa y Kamose: tomó Avaris, persiguió a sus defensores hasta **Sharuhen**, en el sur de Palestina, que asedió durante tres años, y recuperó la Baja Nubia hasta Buhen. Con él se cerraba el Segundo Periodo Intermedio y comenzaba, en el atlas, [[@EGYPT-17TH-DYNASTY -1550|el reino tebano reunificado]]. Su hijo **Amenhotep I** (1525–1504 a. C.) consolidó el Estado, emprendió una campaña en Nubia y construyó en Karnak. Su madre **Ahmose-Nefertari** y él fueron venerados después como patronos de la necrópolis tebana y de sus obreros, de modo que su culto en Deir el-Medina duró más de cuatro siglos.
+[[historia-ahmosis|Ahmosis]] completó la guerra contra los hicsos iniciada por Seqenenra Taa y Kamose: tomó Avaris, persiguió a sus defensores hasta **Sharuhen**, en el sur de Palestina, que asedió durante tres años, y recuperó la Baja Nubia hasta Buhen. Con él se cerraba el Segundo Periodo Intermedio y comenzaba, en el atlas, [[@EGYPT-NEW-KINGDOM -1550|el reino tebano reunificado]]. Su hijo **Amenhotep I** (1525–1504 a. C.) consolidó el Estado, emprendió una campaña en Nubia y construyó en Karnak. Su madre **Ahmose-Nefertari** y él fueron venerados después como patronos de la necrópolis tebana y de sus obreros, de modo que su culto en Deir el-Medina duró más de cuatro siglos.
 
 ### Tutmosis I y la conquista de Kush
 

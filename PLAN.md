@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.93.0.
-- **Enciclopedia:** 866 páginas, ≈ 3,27 millones de palabras y ≈ 27.100 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.94.0.
+- **Enciclopedia:** 889 páginas, ≈ 3,38 millones de palabras y ≈ 27.750 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 en curso (P13-A hecha) |
-| 5 · Cobertura total, temas y cierre | P22–P24 | ⬜ Pendiente |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 en curso (P13-A y B hechas) |
+| 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P13-B · Macedonia, Alejandro Magno, reinos helenísticos y diádocos.
+**Siguiente paso:** P13-C · República romana, guerras púnicas, Hispania romana, guerras civiles, César y Augusto.
 
 ---
 
@@ -127,22 +127,23 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | Fase | Contenido | Páginas temáticas | Anales anuales |
 |---|---|---|---|
 | P10 | Paleolítico superior → Neolítico y culturas | ~60 monografías + ~120 fichas de culturas | — |
-| P11 | 3500–1200 a. C. | ~140 | 1.800 (3000–1201 a. C.) |
-| P12 | 1200–500 a. C. | ~130 | 700 |
-| P13 | 500 a. C.–1 d. C. | ~180 | 500 |
-| P14 | 1–600 | ~200 | 600 |
-| P15 | 600–1000 | ~180 | 400 |
-| P16 | 1000–1450 | ~250 | 450 |
-| P17 | 1450–1650 | ~260 | 200 |
-| P18 | 1650–1789 | ~220 | 139 |
-| P19 | 1789–1914 | ~280 | 125 |
-| P20 | 1914–1945 | ~260 | 31 |
-| P21 | 1945–2026 | ~300 | 82 |
+| P11 | 3500–1200 a. C. | ~140 | panoramas de siglo |
+| P12 | 1200–500 a. C. | ~130 | panoramas de siglo |
+| P13 | 500 a. C.–1 d. C. | ~180 | en P24 |
+| P14 | 1–600 | ~200 | en P24 |
+| P15 | 600–1000 | ~180 | en P24 |
+| P16 | 1000–1450 | ~250 | en P24 |
+| P17 | 1450–1650 | ~260 | en P24 |
+| P18 | 1650–1789 | ~220 | en P24 |
+| P19 | 1789–1914 | ~280 | en P24 |
+| P20 | 1914–1945 | ~260 | en P24 |
+| P21 | 1945–2026 | ~300 | en P24 |
 | P22 | Fichas de dirigentes y entidades | miles de fichas generadas | — |
 | P23 | Temas transversales | ~80 | — |
-| P24 | Revisión y cierre | — | — |
+| P24 | Anales: «El mundo en *año*» | — | 2.526 (500 a. C.–2026) |
+| P25 | Revisión y cierre | — | — |
 
-Los anales del 3000 a. C. al 2026 suman 5.026 páginas. En la Antigüedad remota se agrupan apoyándose en el panorama de su década o siglo y sin inventar hechos.
+Los anales tienen fase propia (P24, decisión del propietario del 21/12/2026): del 500 a. C. al 2026 son 2.526 páginas (no hay año 0). Del 3000 al 501 a. C. los años siguen cubiertos por los panoramas de siglo y de época, sin inventar hechos.
 
 ---
 
@@ -219,16 +220,14 @@ Los anales del 3000 a. C. al 2026 suman 5.026 páginas. En la Antigüedad remota
 
 Cada fase histórica entrega para su intervalo:
 
-1. **Anales:** una página «El mundo en *año*» por cada año, con política, guerras, economía, sociedad, religión, ciencia, cultura, clima y catástrofes, desglosado por regiones. Ruta: `enciclopedia/contextos/anales/<siglo>/<año>.md`, id `anales-<año>`, tipo `contexto`.
+1. **Anales (se escriben todos juntos en P24, no en cada fase):** una página «El mundo en *año*» por cada año, con política, guerras, economía, sociedad, religión, ciencia, cultura, clima y catástrofes, desglosado por regiones. Ruta: `enciclopedia/contextos/anales/<siglo>/<año>.md`, id `anales-<año>`, tipo `contexto`.
 2. **Contextos:** panoramas de década, siglo y época por regiones (Europa, Mediterráneo, Oriente Próximo, África, Asia meridional, Asia oriental, América y Oceanía).
 3. **Entidades:** imperios, reinos y estados del mapa del intervalo, enlazados a sus claves de `Países/`.
 4. **Personas:** biografías de dirigentes y de figuras imprescindibles, nombradas por QID de Wikidata.
 5. **Eventos y obras:** guerras, batallas, revoluciones, pandemias, tratados y monumentos.
 
 **Infraestructura previa a P11** (dentro de P11-0):
-- [ ] Plantilla y compilador de anales: componentes «dirigentes activos ese año», «entidades del mapa ese año» y «eventos fechados».
 - [ ] Enlace desde las fichas de país del mapa (dirigente, entidad) a su página.
-- [ ] Generación de borradores de anales a partir de los datos (dirigentes, entidades y eventos), revisados y redactados después.
 - [x] Desplegable «Historia» en el índice, con portada y subdesplegables por regiones (0.80.0).
 
 ### P11 · 3500–1200 a. C. ✅ (0.80.0–0.85.0 · 147 páginas, ≈ 624.000 palabras)
@@ -262,17 +261,17 @@ Cada fase histórica entrega para su intervalo:
 - [x] P12-G · Grandes procesos y panoramas (0.92.0, 13 páginas: difusión del hierro, alfabeto y escrituras, imperios universales, era axial; 2 panoramas de época y 7 de siglo, XII–VI a. C.). Sin anales anuales (decisión por defecto, como en P11).
 - [x] P12-H · Personas: Homero, Zoroastro, Buda, Confucio, Lao-Tse y Solón, tratados en sus páginas regionales (P12-C a E).
 
-### P13 · 500 a. C.–1 d. C. 🟡 (~180 + 500 anales)
+### P13 · 500 a. C.–1 d. C. 🟡 (~180)
 
 - [x] P13-A · Guerras Médicas, Atenas clásica, Esparta, Guerra del Peloponeso (0.93.0, 18 páginas: síntesis de la Grecia clásica, Guerras Médicas, Atenas de Pericles, democracia, Partenón, Esparta clásica, Peloponeso, Heródoto y Tucídides, siglo IV, sofistas y Sócrates, Platón, Aristóteles, ciencia y medicina, teatro, arte, santuarios y Sicilia clásica).
-- [ ] P13-B · Macedonia, Alejandro Magno, reinos helenísticos y diádocos.
+- [x] P13-B · Macedonia, Alejandro Magno, reinos helenísticos y diádocos (0.94.0, 23 páginas: síntesis, Filipo II, Alejandro y sus campañas, diádocos, Macedonia antigónida y ligas, Egipto persa y ptolemaico, piedra de Rosetta, Cleopatra, Alejandría y su Biblioteca, seléucidas, Judea helenística, Pérgamo y Anatolia, grecobactrianos; Euclides, Arquímedes, astronomía, medicina y técnica, filosofía, arte, literatura, sociedad y economía).
 - [ ] P13-C · República romana, Guerras Púnicas, Hispania romana (Numancia), guerras civiles, Julio César, Augusto.
 - [ ] P13-D · Maurya (Chandragupta, Ashoka), Reinos Combatientes, Qin Shi Huang, Han occidental.
 - [ ] P13-E · Partia, Nabatea, Meroe, Axum temprano; mesoamericanos preclásicos.
-- [ ] P13-F · Anales 500–1 a. C.
-- [ ] P13-G · Personas y obras: (Pericles, Sócrates, Platón, Aristóteles y el Partenón ya hechos en P13-A) Aníbal, Escipión; Partenón, Gran Muralla, guerreros de terracota.
+- [ ] P13-F · Panoramas del 500 al 1 a. C.: épocas y siglos V–I a. C. (los anales anuales pasan a P24).
+- [ ] P13-G · Personas y obras: (Pericles, Sócrates, Platón, Aristóteles y el Partenón ya hechos en P13-A; Alejandro, Arquímedes, Cleopatra y la piedra de Rosetta, en P13-B) Aníbal, Escipión; Gran Muralla, guerreros de terracota.
 
-### P14 · 1–600 ⬜ (~200 + 600 anales)
+### P14 · 1–600 ⬜ (~200)
 
 - [ ] P14-A · Alto Imperio romano (Julio-Claudios, Flavios, Antoninos: Tiberio, Trajano, Adriano, Marco Aurelio).
 - [ ] P14-B · Crisis del siglo III, Diocleciano, Constantino, cristianismo, caída de Occidente.
@@ -281,18 +280,18 @@ Cada fase histórica entrega para su intervalo:
 - [ ] P14-E · Sasánidas, Axum, reinos árabes preislámicos.
 - [ ] P14-F · Teotihuacán, maya clásico temprano, Moche, Nazca.
 - [ ] P14-G · Justiniano y la plaga de Justiniano.
-- [ ] P14-H · Anales 1–600.
+- [ ] P14-H · Panoramas de época y de siglo, 1–600 (los anales anuales pasan a P24).
 
-### P15 · 600–1000 ⬜ (~180 + 400 anales)
+### P15 · 600–1000 ⬜ (~180)
 
 - [ ] P15-A · Mahoma, califato ortodoxo, omeyas, Al-Ándalus, abasíes.
 - [ ] P15-B · Bizancio medio, búlgaros, Rus de Kiev.
 - [ ] P15-C · Carolingios y Carlomagno, vikingos, reinos cristianos peninsulares.
 - [ ] P15-D · Sui y Tang, Silla, Nara y Heian, Tíbet, imperios de las estepas.
 - [ ] P15-E · Ghana, Swahili, Kanem; maya clásico tardío, Tiahuanaco y Wari.
-- [ ] P15-F · Anales 600–1000.
+- [ ] P15-F · Panoramas de época y de siglo, 600–1000 (los anales anuales pasan a P24).
 
-### P16 · 1000–1450 ⬜ (~250 + 450 anales); posible división en P16a y P16b
+### P16 · 1000–1450 ⬜ (~250); posible división en P16a y P16b
 
 - [ ] P16-A · Cruzadas, Sacro Imperio, papado, Francia e Inglaterra.
 - [ ] P16-B · Península ibérica: reinos de taifas, Castilla, Aragón, Navarra, Portugal, Granada nazarí.
@@ -301,9 +300,9 @@ Cada fase histórica entrega para su intervalo:
 - [ ] P16-E · Mali (Mansa Musa), Gran Zimbabue, Etiopía salomónica.
 - [ ] P16-F · Peste Negra, Guerra de los Cien Años.
 - [ ] P16-G · Mexicas (Tenochtitlan), incas tempranos, Cahokia.
-- [ ] P16-H · Anales 1000–1450.
+- [ ] P16-H · Panoramas de época y de siglo, 1000–1450 (los anales anuales pasan a P24).
 
-### P17 · 1450–1650 ⬜ (~260 + 200 anales); posible división
+### P17 · 1450–1650 ⬜ (~260); posible división
 
 - [ ] P17-A · Caída de Constantinopla, Imperio otomano (Mehmed II, Solimán).
 - [ ] P17-B · Reyes Católicos, Monarquía Hispánica (Carlos V, Felipe II), Portugal.
@@ -311,9 +310,9 @@ Cada fase histórica entrega para su intervalo:
 - [ ] P17-D · Renacimiento, Reforma y Contrarreforma, Guerra de los Treinta Años.
 - [ ] P17-E · Ming, Japón Sengoku y Tokugawa, Mogoles (Babur, Akbar), Safávidas.
 - [ ] P17-F · Songhai, Kongo, trata atlántica.
-- [ ] P17-G · Anales 1450–1650.
+- [ ] P17-G · Panoramas de época y de siglo, 1450–1650 (los anales anuales pasan a P24).
 
-### P18 · 1650–1789 ⬜ (~220 + 139 anales)
+### P18 · 1650–1789 ⬜ (~220)
 
 - [ ] P18-A · Luis XIV y el absolutismo, Revolución Gloriosa, Guerra de Sucesión española.
 - [ ] P18-B · Rusia de Pedro I y Catalina II, Prusia, Austria.
@@ -321,9 +320,9 @@ Cada fase histórica entrega para su intervalo:
 - [ ] P18-D · Guerra de los Siete Años; independencia de EE. UU.
 - [ ] P18-E · Qing (Kangxi, Qianlong), Mogoles tardíos, Japón Edo.
 - [ ] P18-F · América colonial, Oceanía (Cook).
-- [ ] P18-G · Anales 1650–1789.
+- [ ] P18-G · Panoramas de época y de siglo, 1650–1789 (los anales anuales pasan a P24).
 
-### P19 · 1789–1914 ⬜ (~280 + 125 anales); posible división
+### P19 · 1789–1914 ⬜ (~280); posible división
 
 - [ ] P19-A · Revolución francesa, Napoleón, Congreso de Viena.
 - [ ] P19-B · Independencias americanas y repúblicas.
@@ -332,18 +331,18 @@ Cada fase histórica entrega para su intervalo:
 - [ ] P19-E · Restauración Meiji; China Qing tardía (guerras del Opio, Taiping).
 - [ ] P19-F · Imperialismo y reparto de África; India británica.
 - [ ] P19-G · España del siglo XIX.
-- [ ] P19-H · Anales 1789–1914.
+- [ ] P19-H · Panoramas de época y de siglo, 1789–1914 (los anales anuales pasan a P24).
 
-### P20 · 1914–1945 ⬜ (~260 + 31 anales muy detallados)
+### P20 · 1914–1945 ⬜ (~260)
 
 - [ ] P20-A · Primera Guerra Mundial (frentes, batallas, tratados).
 - [ ] P20-B · Revolución rusa y URSS; gripe de 1918.
 - [ ] P20-C · Entreguerras: crisis de 1929, fascismos, Guerra Civil española.
 - [ ] P20-D · Segunda Guerra Mundial, año a año y por frentes; Holocausto.
 - [ ] P20-E · Asia: China republicana, Japón imperial, guerra del Pacífico.
-- [ ] P20-F · Anales 1914–1945.
+- [ ] P20-F · Panoramas de época y de siglo, 1914–1945 (los anales anuales pasan a P24).
 
-### P21 · 1945–2026 ⬜ (~300 + 82 anales); posible división
+### P21 · 1945–2026 ⬜ (~300); posible división
 
 - [ ] P21-A · Guerra Fría, bloques, OTAN y Pacto de Varsovia.
 - [ ] P21-B · Descolonización de Asia y África.
@@ -351,7 +350,7 @@ Cada fase histórica entrega para su intervalo:
 - [ ] P21-D · Carrera espacial (Luna 1969).
 - [ ] P21-E · Fin de la URSS; Europa (UE); España de la Transición.
 - [ ] P21-F · Globalización, siglo XXI, conflictos y crisis hasta 2026.
-- [ ] P21-G · Anales 1945–2026.
+- [ ] P21-G · Panoramas de época y de siglo, 1945–2026 (los anales anuales pasan a P24).
 
 ---
 
@@ -377,7 +376,22 @@ Cada fase histórica entrega para su intervalo:
 - [ ] Formas de gobierno.
 - [ ] Clima histórico (Óptimo medieval, Pequeña Edad de Hielo).
 
-### P24 · Revisión integral y cierre ⬜
+### P24 · Anales: «El mundo en *año*» ⬜ (2.526 páginas, 500 a. C.–2026)
+
+Decisión del propietario (21/12/2026): los anales anuales se hacen todos seguidos, después de los temas y antes de la revisión final. Así cada año enlaza monografías que ya existen, y todos comparten plantilla, criterio y tono. Donde un año antiguo tenga pocos hechos fechados, la página lo dice y se apoya en el panorama de su siglo.
+
+- [ ] P24-0 · Plantilla, compilador y borradores a partir de los datos (dirigentes activos, entidades del mapa y hechos fechados de las páginas de la enciclopedia).
+- [ ] P24-A · 500–1 a. C. (500).
+- [ ] P24-B · 1–600.
+- [ ] P24-C · 601–1000.
+- [ ] P24-D · 1001–1450.
+- [ ] P24-E · 1451–1650.
+- [ ] P24-F · 1651–1789.
+- [ ] P24-G · 1790–1914.
+- [ ] P24-H · 1915–1945.
+- [ ] P24-I · 1946–2026.
+
+### P25 · Revisión integral y cierre ⬜
 
 - [ ] Auditoría de enlaces, repeticiones, fechas y fuentes, incluida la revisión de las dudas factuales anotadas en `agentes.md` §90–98.
 - [ ] Rendimiento (tamaño del índice, carga diferida) y accesibilidad (teclado, lectores de pantalla, móvil).

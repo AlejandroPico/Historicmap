@@ -189,7 +189,7 @@ Paleolítico superior y arte rupestre, Último Máximo Glacial, poblamiento de A
 ### Bloque 4 · Historia: «El mundo en…», entidades, personas y eventos
 
 Cada fase histórica entrega cinco cosas para su intervalo:
-1. **Anales año a año** (requisito del propietario, 7/11/2026): una página «El mundo en *año*» para **cada año** desde el 3000 a. C. hasta hoy, con la situación mundial en todos sus aspectos (política, guerras, economía, sociedad, religión, ciencia, cultura, clima y catástrofes) desglosada por regiones. En la Antigüedad remota, donde muchos años no tienen hechos fechados, la página anual se apoya en el panorama de su década o siglo y recoge todo lo fechado que exista, sin inventar sucesos; desde la época clásica, y sobre todo desde la Edad Media, cada año tiene contenido propio.
+1. **Anales año a año** (se escriben juntos en la fase P24, del 500 a. C. a 2026; decisión del 21/12/2026) (requisito del propietario, 7/11/2026): una página «El mundo en *año*» para **cada año** desde el 3000 a. C. hasta hoy, con la situación mundial en todos sus aspectos (política, guerras, economía, sociedad, religión, ciencia, cultura, clima y catástrofes) desglosada por regiones. En la Antigüedad remota, donde muchos años no tienen hechos fechados, la página anual se apoya en el panorama de su década o siglo y recoge todo lo fechado que exista, sin inventar sucesos; desde la época clásica, y sobre todo desde la Edad Media, cada año tiene contenido propio.
 2. **Contextos** de década, siglo y época con desglose por regiones (Europa, Mediterráneo, Oriente Próximo, África, Asia meridional, Asia oriental, América, Oceanía).
 3. **Entidades**: imperios, reinos y estados del mapa en ese intervalo.
 4. **Personas**: biografías A/B de los dirigentes y figuras clave (no solo gobernantes: también Aristóteles, Confucio, Colón, Newton… cuando sean imprescindibles para el contexto).
@@ -217,7 +217,10 @@ Fichas B/C para todos los dirigentes y entidades que no tengan monografía: comp
 **P23 · Temas transversales**
 Pandemias a lo largo de la historia (lista y páginas), religiones, escritura, ciencia y técnica, comercio (Ruta de la Seda…), exploraciones, maravillas del mundo, demografía mundial con gráfico de población, evolución de las formas de gobierno.
 
-**P24 · Revisión integral y cierre**
+**P24 · Anales «El mundo en *año*»**
+Una página por año del 500 a. C. al 2026 (2.526), escritas seguidas con una misma plantilla y enlazadas a las monografías ya hechas. Detalle en `PLAN.md` de la raíz.
+
+**P25 · Revisión integral y cierre**
 Auditoría de enlaces, repeticiones, fechas y fuentes; rendimiento; accesibilidad y móvil; actualización completa de `agentes.md`, `tareas.md`, `CHANGELOG.md`; versión mayor.
 
 ### Fases opcionales (a decidir)
@@ -225,7 +228,7 @@ Auditoría de enlaces, repeticiones, fechas y fuentes; rendimiento; accesibilida
 - **P-X1 · Fichas de país simplificadas**: fichas del mapa escuetas y elegantes (nombre, bandera, dirigentes con enlace a la enciclopedia, capital, dos datos), con lo técnico movido a la enciclopedia. Puede adelantarse si se prefiere.
 - **P-X2 · Idiomas**: traducción de la interfaz y, por niveles, de la enciclopedia (ca, es, en, fr, de, pt, it y los idiomas de ampliación).
 
-**Total: 25 fases (P00–P24) + 2 opcionales.** Volumen estimado al final: ~3.000–4.500 páginas temáticas escritas (A/B), **más ~5.000 páginas de anales anuales** (3000 a. C.–2026), más fichas generadas para todos los dirigentes y entidades. Las fases de historia con más volumen (P16–P21) podrán dividirse en subpartes (por ejemplo P20a, P20b) para entregarlas por tandas sin perder profundidad.
+**Total: 26 fases (P00–P25) + 2 opcionales.** Volumen estimado al final: ~3.000–4.500 páginas temáticas escritas (A/B), **más ~2.500 páginas de anales anuales** (500 a. C.–2026), más fichas generadas para todos los dirigentes y entidades. Las fases de historia con más volumen (P16–P21) podrán dividirse en subpartes (por ejemplo P20a, P20b) para entregarlas por tandas sin perder profundidad.
 
 ---
 
@@ -280,5 +283,5 @@ Abrir http://127.0.0.1:5173/ . Para pararlo, `Ctrl+C`. No ejecutar `npm run buil
 | P10 | ✅ Prehistoria reciente completa (6/12/2026) · versiones 0.76.0–0.79.0 · 169 páginas, ≈ 824.000 palabras |
 | P11 | ✅ Historia del 3500 al 1200 a. C. completa (18/12/2026) · versiones 0.80.0–0.85.0 · 147 páginas, ≈ 624.000 palabras · 0.80.0: infraestructura de historia y Mesopotamia (25 páginas, ≈ 91.000 palabras) · 0.81.0: Egipto y Nubia (30 páginas, ≈ 139.000 palabras) · 0.82.0: Levante, Anatolia, Egeo, Indo, Irán y Asia central (33 páginas, ≈ 138.000 palabras) · 0.83.0: China, Europa, Iberia, América, África, Asia oriental y Pacífico (29 páginas, ≈ 102.000 palabras) · 0.84.0: grandes procesos (8 páginas, ≈ 53.000 palabras) · 0.85.0: panoramas (22 páginas, ≈ 65.000 palabras) |
 | P12 | ✅ Historia del 1200 al 500 a. C. completa (20/12/2026) · versiones 0.86.0–0.92.0 · 86 páginas, ≈ 382.000 palabras · 0.86.0: Asiria, Babilonia, Urartu, Elam y medos (13 páginas, ≈ 50.000 palabras) · 0.87.0: Levante del Hierro (11 páginas, ≈ 46.500 palabras) · 0.88.0: Grecia, Italia, Hallstatt e Iberia (24 páginas, ≈ 110.000 palabras) · 0.89.0: Persia, Egipto tardío y Kush, China e India (18 páginas, ≈ 85.000 palabras) · 0.90.0: América, África, Arabia y Pacífico (7 páginas, ≈ 35.000 palabras) |
-| P13 | 🟡 Historia del 500 a. C. al 1 d. C. · 0.93.0: Grecia clásica (18 páginas, ≈ 95.000 palabras) |
-| P14–P24 | Pendientes |
+| P13 | 🟡 Historia del 500 a. C. al 1 d. C. · 0.93.0: Grecia clásica (18 páginas, ≈ 95.000 palabras) · 0.94.0: Alejandro y el mundo helenístico (23 páginas, ≈ 110.000 palabras) |
+| P14–P25 | Pendientes |
