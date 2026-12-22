@@ -1,5 +1,12 @@
 # Historial de versiones
 
+## 0.96.0 · 22 de diciembre de 2026
+
+- Enciclopedia P13-C, 2.ª parte · Hispania: 16 páginas (≈ 80.000 palabras).
+  - Los pueblos: la Iberia prerromana, los íberos clásicos, el arte ibérico, las escrituras paleohispánicas, celtíberos, vetones y vacceos, los pueblos del norte, Ampurias, las Baleares y Ebusus.
+  - La conquista: los Bárcidas, la conquista romana, Viriato y los lusitanos, Numancia, Sertorio, las guerras cántabras, la Hispania republicana y la Hispania de Augusto.
+- Cierre de P13-C · Roma e Hispania: 43 páginas.
+
 ## 0.95.0 · 22 de diciembre de 2026
 
 - Enciclopedia P13-C, 1.ª parte · Roma y Cartago: 27 páginas (≈ 130.000 palabras).

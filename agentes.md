@@ -2034,3 +2034,10 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - DOI comprobados en Crossref con `doicheck.py` (código y coincidencia de título o autor).
 - Por revisar en P25: citas de libro y capítulo y estimaciones modernas citadas de memoria (Rosenstein, Hopkins, Tchernia, Hinard); hallazgos de 2024–2026 conocidos por prensa (muro del puerto circular de Cartago, muro de Craso en Calabria, máscara del tofet); McColl et al. 2026, resumido desde la prepublicación.
 - Mapa: la mancha de los germanos se centra en Escandinavia y no cubre Jastorf; no hay manchas de íberos, lusitanos, cántabros ni vascones.
+
+## 122. Enciclopedia · P13-C (2) · Hispania · 0.96.0 · 22/12/2026
+
+- 16 páginas en `iberia/`: orden 20–27 (`iberia-prerromana` es la síntesis y el padre; `baleares-ebusus` cuelga de `talayotico`) y 30–37. Medios en `medios/historia-p13c5…c6/`. P13-C cerrada con 43 páginas.
+- No hay manchas del mapa de íberos, lusitanos, cántabros ni vascones: se usan CULTURE-CELTIBERIANS, ROMAN-REPUBLIC-CLASSICAL y HIST-Q2429397, y puntos con coordenadas.
+- Por revisar en P25: hallazgos de 2025–2026 conocidos por prensa o notas (Cartagena, Irulegi, Ullastret, La Albufereta, La Ercina, Kissa en Valls); tabla de gobernadores de 155–139 a. C. (contrastar con Broughton); superficies de oppida, que varían según el autor (Numancia 7,6 u 8,36 ha); críticas a la lectura de la Mano de Irulegi (dosier de *Fontes Linguae Vasconum*).
+- Las Médulas: la explotación sistemática se fecha después de Augusto (siglos I–II); se desarrollará en P14.
