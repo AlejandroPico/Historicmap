@@ -1,5 +1,14 @@
 # Historial de versiones
 
+## 0.95.0 · 22 de diciembre de 2026
+
+- Enciclopedia P13-C, 1.ª parte · Roma y Cartago: 27 páginas (≈ 130.000 palabras).
+  - La República: síntesis, instituciones, conquista de Italia, Roma en el Mediterráneo, ejército, sociedad y economía.
+  - Cartago y las guerras púnicas: la Cartago clásica, las tres guerras, Aníbal y Escipión el Africano.
+  - La crisis: los Gracos, Mario y Sila, Espartaco, Pompeyo y Cicerón, la guerra de las Galias, Julio César y el final de la República.
+  - Augusto y la Roma augústea; literatura latina, religión, ciudad de Roma, ciencia, técnica y derecho; galos de La Tène y germanos.
+- Índice de la enciclopedia: nuevo subdesplegable «Roma» dentro de Historia.
+
 ## 0.94.0 · 22 de diciembre de 2026
 
 - Enciclopedia P13-B · Macedonia, Alejandro y el mundo helenístico: 23 páginas (≈ 110.000 palabras).

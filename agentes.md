@@ -2027,3 +2027,10 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Por revisar en P25: citas de libro y capítulo de autores antiguos y cifras secundarias (tonelaje del *Siracusia*, demografía seléucida y de Delos) no están cotejadas una a una con las ediciones.
 - Pérgamo: el museo de Berlín anuncia la reapertura de la sala del altar para el 4 de junio de 2027; actualizar la página después.
 - **Anales (decisión del propietario, 21/12/2026):** fase propia P24, del 500 a. C. al 2026 (2.526 páginas); P25 es la revisión y el cierre.
+
+## 121. Enciclopedia · P13-C (1) · Roma y Cartago · 0.95.0 · 22/12/2026
+
+- 27 páginas: carpeta nueva `historia/roma/` (22; `republica-romana` es la síntesis y el padre), `africa/cartago-clasica` y `africa/anibal`, `europa/galos-la-tene` y `europa/germanos-antiguos`. Medios en `medios/historia-p13c1…c4/`. Para añadir una región al índice: `histFolders` en `src/encyclopedia.ts` y clave `historia<Región>` en `i18n/es/enciclopedia.json`.
+- DOI comprobados en Crossref con `doicheck.py` (código y coincidencia de título o autor).
+- Por revisar en P25: citas de libro y capítulo y estimaciones modernas citadas de memoria (Rosenstein, Hopkins, Tchernia, Hinard); hallazgos de 2024–2026 conocidos por prensa (muro del puerto circular de Cartago, muro de Craso en Calabria, máscara del tofet); McColl et al. 2026, resumido desde la prepublicación.
+- Mapa: la mancha de los germanos se centra en Escandinavia y no cubre Jastorf; no hay manchas de íberos, lusitanos, cántabros ni vascones.
