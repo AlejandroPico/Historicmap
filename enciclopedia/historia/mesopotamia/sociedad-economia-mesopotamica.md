@@ -21,7 +21,7 @@ ficha:
 relacionados: [historia-mesopotamia, historia-babilonia-paleobabilonica, historia-codigo-hammurabi, historia-mitanni, historia-religion-mesopotamica, historia-kasitas, historia-asiria-media, historia-uruk, historia-ur-iii, historia-sumer-dinastico-arcaico, historia-escritura-cuneiforme, historia-isin-larsa, historia-asiria-antigua, historia-mari, cultura-ciudades-y-reinos-del-bronce-en-el-proximo-oriente, prehistoria-metalurgia-temprana]
 fuentes:
   - titulo: Jacobsen, T. y Adams, R. McC. (1958) · Salt and silt in ancient Mesopotamian agriculture. Science 128, 1251–1258
-    url: https://doi.org/10.1126/science.128.3334.1251
+    doi: 10.1126/science.128.3334.1251
   - titulo: Powell, M. A. (1985) · Salt, seed, and yields in Sumerian agriculture. A critique of the theory of progressive salinization. Zeitschrift für Assyriologie 75, 7–38
     url: https://en.wikipedia.org/wiki/Soil_salinity
   - titulo: Postgate, J. N. (1992) · Early Mesopotamia. Society and Economy at the Dawn of History. Londres, Routledge

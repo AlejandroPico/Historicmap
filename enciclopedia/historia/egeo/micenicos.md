@@ -37,7 +37,7 @@ fuentes:
   - titulo: Kelder, J. M. (2010) · The Kingdom of Mycenae. A Great Kingdom in the Late Bronze Age Aegean. Bethesda, CDL Press
     url: https://en.wikipedia.org/wiki/Ahhiyawa
   - titulo: Lazaridis, I. et al. (2017) · Genetic origins of the Minoans and Mycenaeans. Nature 548, 214–218
-    url: https://doi.org/10.1038/nature23310
+    doi: 10.1038/nature23310
   - titulo: Lazaridis, I. et al. (2022) · The genetic history of the Southern Arc. A bridge between West Asia and Europe. Science 377, eabm4247
     url: https://en.wikipedia.org/wiki/Mycenaean_Greece
   - titulo: Knauss, J. (1987) · Die Melioration des Kopaisbeckens durch die Minyer im 2. Jt. v. Chr. Múnich, Technische Universität

@@ -27,19 +27,19 @@ fuentes:
   - titulo: Silva, A. C. F. da (1986; 2.ª ed. 2007) · A cultura castreja no Noroeste de Portugal. Paços de Ferreira
     url: https://pt.wikipedia.org/wiki/Cultura_castreja
   - titulo: Currás, B. X. y Sastre, I. (2019) · Segmentary societies. A theoretical approach from European Iron Age archaeology. En Alternative Iron Ages. Londres, Routledge, 127–148
-    url: https://doi.org/10.4324/9781351012119-8
+    doi: 10.4324/9781351012119-8
   - titulo: Lemos, F. S. y Cruz, G. (2006) · Citânia de Briteiros. Programa de investigação e valorização do monumento. Forum 39, 3–40
     url: https://revistas.uminho.pt/index.php/forum/article/view/2035
   - titulo: García Quintela, M. V. (2016) · Sobre las saunas de la Edad del Hierro en la Península ibérica. Novedades, tipologías e interpretaciones. Complutum 27 (1), 109–130
-    url: https://doi.org/10.5209/CMPL.53219
+    doi: 10.5209/CMPL.53219
   - titulo: Villa Valdés, Á. (2012) · Santuarios urbanos en la protohistoria cantábrica. Algunas consideraciones sobre el significado y función de las saunas castreñas
     url: https://www.castrosdeasturias.es/descargas/257-villa-valdes-a.-2012.-santuarios-protohistoricos.pdf
   - titulo: Rodríguez-Corral, J. (2012) · Las imágenes como un modo de acción. Las estatuas de guerreros castreños. Archivo Español de Arqueología 85, 79–100
-    url: https://doi.org/10.3989/aespa.085.012.005
+    doi: 10.3989/aespa.085.012.005
   - titulo: Ríos González, S. (2021) · Las estatuas galaico lusitanas en posición de parada, I. Distribución espacial, emplazamientos y epigrafía asociada. Portvgalia, nova série, 42, 19–48
     url: https://ojs.letras.up.pt/index.php/Port/article/view/10890
   - titulo: García-Vuelta, Ó., Montero Ruiz, I. y Villa Valdés, Á. (2020) · Orfebrería castreña en el Museo Arqueológico de Asturias (Oviedo). Trabajos de Prehistoria 77 (1), 163–183
-    url: https://doi.org/10.3989/tp.2020.12252
+    doi: 10.3989/tp.2020.12252
   - titulo: Torres-Martínez, J. F., Serna Gancedo, A. y Domínguez-Solera, S. D. (2011) · El ataque y destrucción del oppidum de Monte Bernorio y el establecimiento del castellum romano. Habis 42, 127–149
     url: https://core.ac.uk/download/51394226.pdf
   - titulo: Cisneros Cunchillos, M. (2004) · El oppidum de La Ulaña en la frontera meridional de los cántabros. Palaeohispanica 4, 89–109
@@ -47,7 +47,7 @@ fuentes:
   - titulo: Ruiz Gutiérrez, A. (2018) · Alteridad de las mujeres bárbaras en el mundo romano. La visión de Estrabón. En Marginación y mujer en el Imperio romano. Roma, Quasar
     url: https://www.migra.unican.es/wp-content/uploads/2019/12/2018_Mujeres-Estrabón.pdf
   - titulo: Aiestaran, M. et al. (2024) · A Vasconic inscription on a bronze hand. Antiquity 98, 66–84
-    url: https://doi.org/10.15184/aqy.2023.199
+    doi: 10.15184/aqy.2023.199
   - titulo: Diario de León (26 de enero de 2026) · Un complejo religioso de la Edad del Hierro en La Peña del Castro
     url: https://www.diariodeleon.es/cultura/260126/2073523/vadinienses-creian-alla-tenian-iglesia-ercina.html
 ---

@@ -33,7 +33,7 @@ fuentes:
   - titulo: Dickinson, O. (2006) · The Aegean from Bronze Age to Iron Age. Continuity and Change between the Twelfth and Eighth Centuries BC. Londres, Routledge
     url: https://en.wikipedia.org/wiki/Greek_Dark_Ages
   - titulo: Popham, M. R., Touloupa, E. y Sackett, L. H. (1982) · The hero of Lefkandi. Antiquity 56, 169–174
-    url: https://doi.org/10.1017/s0003598x00054648
+    doi: 10.1017/s0003598x00054648
   - titulo: Popham, M. R., Calligas, P. G. y Sackett, L. H. (eds.) (1993) · Lefkandi II. The Protogeometric Building at Toumba. Part 2. The Excavation, Architecture and Finds. Londres, British School at Athens
     url: https://en.wikipedia.org/wiki/Lefkandi
   - titulo: Mazarakis Ainian, A. (1997) · From Rulers' Dwellings to Temples. Architecture, Religion and Society in Early Iron Age Greece (1100–700 B.C.). Jonsered, Paul Åströms Förlag
@@ -43,11 +43,11 @@ fuentes:
   - titulo: Morris, I. (1987) · Burial and Ancient Society. The Rise of the Greek City-State. Cambridge, Cambridge University Press
     url: https://en.wikipedia.org/wiki/Greek_Dark_Ages
   - titulo: Whitley, J. (1991) · Social diversity in Dark Age Greece. Annual of the British School at Athens 86, 341–365
-    url: https://doi.org/10.1017/s0068245400014994
+    doi: 10.1017/s0068245400014994
   - titulo: Coldstream, J. N. (1976) · Hero-cults in the age of Homer. Journal of Hellenic Studies 96, 8–17
-    url: https://doi.org/10.2307/631220
+    doi: 10.2307/631220
   - titulo: Kotsonas, A. (2016) · Politics of periodization and the archaeology of early Greece. American Journal of Archaeology 120, 239–270
-    url: https://doi.org/10.3764/aja.120.2.0239
+    doi: 10.3764/aja.120.2.0239
   - titulo: Hall, J. M. (1997) · Ethnic Identity in Greek Antiquity. Cambridge, Cambridge University Press
     url: https://en.wikipedia.org/wiki/Dorian_invasion
   - titulo: Chadwick, J. (1976) · Who were the Dorians? La Parola del Passato 31, 103–117

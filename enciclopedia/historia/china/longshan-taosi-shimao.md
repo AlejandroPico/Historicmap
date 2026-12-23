@@ -31,9 +31,9 @@ fuentes:
   - titulo: Jaang, L., Sun, Z., Shao, J. y Li, M. (2018) · When peripheries were centres. A preliminary study of the Shimao-centred polity in the loess highland, China. Antiquity 92, 1008–1022
     url: https://en.wikipedia.org/wiki/Shimao
   - titulo: Liu, B., Wang, N., Chen, M. et al. (2017) · Earliest hydraulic enterprise in China, 5,100 years ago. PNAS 114, 13637–13642
-    url: https://doi.org/10.1073/pnas.1710516114
+    doi: 10.1073/pnas.1710516114
   - titulo: Wu, Q., Zhao, Z., Liu, L. et al. (2016) · Outburst flood at 1920 BCE supports historicity of China's Great Flood and the Xia dynasty. Science 353, 579–582
-    url: https://doi.org/10.1126/science.aaf0842
+    doi: 10.1126/science.aaf0842
   - titulo: UNESCO · Archaeological Ruins of Liangzhu City (2019)
     url: https://whc.unesco.org/en/list/1592
   - titulo: Wikipedia · Cultura de Longshan

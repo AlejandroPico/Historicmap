@@ -31,19 +31,19 @@ fuentes:
   - titulo: Piggott, S. (1983) · The Earliest Wheeled Transport. From the Atlantic Coast to the Caspian Sea. Londres, Thames and Hudson
     url: https://en.wikipedia.org/wiki/Wheel
   - titulo: Librado, P. et al. (2021) · The origins and spread of domestic horses from the Western Eurasian steppes. Nature 598, 634–640
-    url: https://doi.org/10.1038/s41586-021-04018-9
+    doi: 10.1038/s41586-021-04018-9
   - titulo: Librado, P. et al. (2024) · Widespread horse-based mobility arose around 2200 BCE in Eurasia. Nature 631, 819–825
-    url: https://doi.org/10.1038/s41586-024-07597-5
+    doi: 10.1038/s41586-024-07597-5
   - titulo: Gaunitz, C. et al. (2018) · Ancient genomes revisit the ancestry of domestic and Przewalski's horses. Science 360, 111–114
-    url: https://doi.org/10.1126/science.aao3297
+    doi: 10.1126/science.aao3297
   - titulo: Outram, A. K. et al. (2009) · The earliest horse harnessing and milking. Science 323, 1332–1335
-    url: https://doi.org/10.1126/science.1168594
+    doi: 10.1126/science.1168594
   - titulo: Taylor, W. T. T. y Barrón-Ortiz, C. I. (2021) · Rethinking the evidence for early horse domestication at Botai. Scientific Reports 11, 7440
-    url: https://doi.org/10.1038/s41598-021-86832-9
+    doi: 10.1038/s41598-021-86832-9
   - titulo: Bennett, E. A. et al. (2022) · The genetic identity of the earliest human-made hybrid animals, the kungas of Syro-Mesopotamia. Science Advances 8, eabm0218
-    url: https://doi.org/10.1126/sciadv.abm0218
+    doi: 10.1126/sciadv.abm0218
   - titulo: Chechushkov, I. V. y Epimakhov, A. V. (2018) · Eurasian steppe chariots and social complexity during the Bronze Age. Journal of World Prehistory 31, 435–483
-    url: https://doi.org/10.1007/s10963-018-9124-0
+    doi: 10.1007/s10963-018-9124-0
   - titulo: Drews, R. (2004) · Early Riders. The Beginnings of Mounted Warfare in Asia and Europe. Nueva York, Routledge
     url: https://en.wikipedia.org/wiki/Cavalry
   - titulo: Kammenhuber, A. (1961) · Hippologia hethitica. Wiesbaden, Harrassowitz (edición del texto de Kikkuli)

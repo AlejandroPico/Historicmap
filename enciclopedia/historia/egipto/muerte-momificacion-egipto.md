@@ -25,7 +25,7 @@ fuentes:
   - titulo: Assmann, J. (2005) · Death and Salvation in Ancient Egypt. Ithaca, Cornell University Press
     url: https://en.wikipedia.org/wiki/Ancient_Egyptian_afterlife_beliefs
   - titulo: Rageot, M., Hussein, R. B., Beck, S. et al. (2023) · Biomolecular analyses enable new insights into ancient Egyptian embalming. Nature 614, 287–293
-    url: https://doi.org/10.1038/s41586-022-05663-4
+    doi: 10.1038/s41586-022-05663-4
   - titulo: Jones, J., Higham, T. F. G., Chivall, D. et al. (2018) · A prehistoric Egyptian mummy. Evidence for an «embalming recipe» and the evolution of early formative funerary treatments. Journal of Archaeological Science 100, 191–200
     url: https://en.wikipedia.org/wiki/Gebelein_predynastic_mummies
   - titulo: Faulkner, R. O. (1973–1978) · The Ancient Egyptian Coffin Texts. 3 vols., Warminster, Aris and Phillips

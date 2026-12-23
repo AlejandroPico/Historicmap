@@ -31,9 +31,9 @@ fuentes:
   - titulo: Celestino, S. y López-Ruiz, C. (2016) · Tartessos and the Phoenicians in Iberia. Oxford, Oxford University Press
     url: https://en.wikipedia.org/wiki/Tartessos
   - titulo: González de Canales, F., Serrano, L. y Llompart, J. (2006) · The pre-colonial Phoenician emporium of Huelva ca. 900–770 BC. BABesch 81, 13–29
-    url: https://doi.org/10.2143/bab.81.0.2014422
+    doi: 10.2143/bab.81.0.2014422
   - titulo: Nijboer, A. J. y van der Plicht, J. (2006) · An interpretation of the radiocarbon determinations of the oldest indigenous-Phoenician stratum thus far, excavated at Huelva, Tartessos (south-west Spain). BABesch 81, 31–36
-    url: https://doi.org/10.2143/bab.81.0.2014423
+    doi: 10.2143/bab.81.0.2014423
   - titulo: Ruiz Zapatero, G. (1985) · Los Campos de Urnas del NE de la Península Ibérica. Madrid, Universidad Complutense
     url: https://es.wikipedia.org/wiki/Campos_de_urnas
   - titulo: Lorrio, A. J. (1997) · Los celtíberos. Complutum Extra 7. Madrid y Alicante, Universidad Complutense y Universidad de Alicante
@@ -45,9 +45,9 @@ fuentes:
   - titulo: Untermann, J. (1975–2000) · Monumenta Linguarum Hispanicarum, I–IV. Wiesbaden, Reichert
     url: https://es.wikipedia.org/wiki/Escrituras_paleohispánicas
   - titulo: Olalde, I. et al. (2019) · The genomic history of the Iberian Peninsula over the past 8000 years. Science 363, 1230–1234
-    url: https://doi.org/10.1126/science.aav4040
+    doi: 10.1126/science.aav4040
   - titulo: Eshel, T., Erel, Y., Yahalom-Mack, N., Tirosh, O. y Gilboa, A. (2019) · Lead isotopes in silver reveal earliest Phoenician quest for metals in the west Mediterranean. PNAS 116, 6007–6012
-    url: https://doi.org/10.1073/pnas.1817951116
+    doi: 10.1073/pnas.1817951116
   - titulo: Wikipedia · Prerromanos de la península ibérica
     url: https://es.wikipedia.org/wiki/Pueblos_prerromanos_de_la_península_ibérica
 ---

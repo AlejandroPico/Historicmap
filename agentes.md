@@ -2041,3 +2041,11 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - No hay manchas del mapa de íberos, lusitanos, cántabros ni vascones: se usan CULTURE-CELTIBERIANS, ROMAN-REPUBLIC-CLASSICAL y HIST-Q2429397, y puntos con coordenadas.
 - Por revisar en P25: hallazgos de 2025–2026 conocidos por prensa o notas (Cartagena, Irulegi, Ullastret, La Albufereta, La Ercina, Kissa en Valls); tabla de gobernadores de 155–139 a. C. (contrastar con Broughton); superficies de oppida, que varían según el autor (Numancia 7,6 u 8,36 ha); críticas a la lectura de la Mano de Irulegi (dosier de *Fontes Linguae Vasconum*).
 - Las Médulas: la explotación sistemática se fecha después de Augusto (siglos I–II); se desarrollará en P14.
+
+## 123. Enciclopedia · P13-D · India, China y la estepa · 0.97.0 · 23/12/2026
+
+- 24 páginas: `india/` orden 30–36, `china/` 30–35 y 40–45, `asia-oriental/` 20–22 (xiongnu, nanyue-dong-son, corea-yayoi), `iran/estepa-escitas-sacas` (60) y `procesos/ruta-seda-origenes` (14). Medios en `medios/historia-p13d1…d4/`.
+- **Fuentes:** un DOI va siempre en `doi:`, nunca como `url: https://doi.org/…`. Así lo ve la comprobación en Crossref. Unificadas 117 páginas y revisados 368 DOI; dos estaban mal.
+- `sourcesFromMeta` (src/encyclopedia.ts) descartaba las fuentes sin `url`: 1.574 no se veían. Ahora `doi` tiene prioridad sobre `url`, y una obra sin ninguno se muestra sin enlace.
+- Mapa: Kalinga (−185…−171) y Satavahana (−225…−171) siguen la cronología alta; las páginas explican la baja. No hay manchas de Dong Son, Dian ni Sa Huynh.
+- Por revisar en P25: cifras del *Shiji* y del *Han shu* citadas de memoria (seda entregada a los xiongnu, censo del 2 d. C., oro de Haihun); fosa de Changping (informe de *Wenwu* 1996/6 conocido por prensa); Keezhadi (informe de la ASI en revisión); hombre de oro de Issyk (artículo de 2026 conocido por prensa).

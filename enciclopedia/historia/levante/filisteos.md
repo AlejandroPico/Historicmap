@@ -27,7 +27,7 @@ fuentes:
   - titulo: Yasur-Landau, A. (2010) · The Philistines and Aegean Migration at the End of the Late Bronze Age. Cambridge, Cambridge University Press
     url: https://en.wikipedia.org/wiki/Philistines
   - titulo: Feldman, M., Master, D. M., Bianco, R. A. et al. (2019) · Ancient DNA Sheds Light on the Genetic Origins of Early Iron Age Philistines. Science Advances 5, eaax0061
-    url: https://doi.org/10.1126/sciadv.aax0061
+    doi: 10.1126/sciadv.aax0061
   - titulo: Gitin, S., Dothan, T. y Naveh, J. (1997) · A Royal Dedicatory Inscription from Ekron. Israel Exploration Journal 47, 1–16
     url: https://en.wikipedia.org/wiki/Ekron_Royal_Dedicatory_Inscription
   - titulo: Gitin, S. (1997) · The Neo-Assyrian Empire and Its Western Periphery. The Levant, with a Focus on Philistine Ekron. En Parpola, S. y Whiting, R. M. (eds.), Assyria 1995, 77–103. Helsinki, Neo-Assyrian Text Corpus Project

@@ -26,9 +26,9 @@ fuentes:
   - titulo: Young, R. S. (1981) · Three Great Early Tumuli. The Gordion Excavations Final Reports I. Filadelfia, University Museum
     url: https://en.wikipedia.org/wiki/Midas_Mound
   - titulo: McGovern, P. E., Glusker, D. L., Moreau, R. A. et al. (1999) · A funerary feast fit for King Midas. Nature 402, 863–864
-    url: https://doi.org/10.1038/47217
+    doi: 10.1038/47217
   - titulo: Manning, S. W., Kromer, B., Kuniholm, P. I. y Newton, M. W. (2001) · Anatolian tree rings and a new chronology for the East Mediterranean Bronze–Iron Ages. Science 294, 2532–2535
-    url: https://doi.org/10.1126/science.1066112
+    doi: 10.1126/science.1066112
   - titulo: Voigt, M. M. (2005) · Old problems and new solutions. Recent excavations at Gordion. En L. Kealhofer (ed.), The Archaeology of Midas and the Phrygians, 22–35
     url: https://en.wikipedia.org/wiki/Gordion
   - titulo: Brixhe, C. y Lejeune, M. (1984) · Corpus des inscriptions paléo-phrygiennes. París, Éditions Recherche sur les Civilisations

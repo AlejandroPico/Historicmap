@@ -31,9 +31,9 @@ fuentes:
   - titulo: Marée, M. (ed.) (2010) · The Second Intermediate Period (Thirteenth–Seventeenth Dynasties). Current Research, Future Prospects. Lovaina, Peeters
     url: https://en.wikipedia.org/wiki/Seventeenth_Dynasty_of_Egypt
   - titulo: Stantis, C., Kharobi, A., Maaranen, N. et al. (2020) · Who were the Hyksos? Challenging traditional narratives using strontium isotope (87Sr/86Sr) analysis of human remains from ancient Egypt. PLoS ONE 15 (7), e0235414
-    url: https://doi.org/10.1371/journal.pone.0235414
+    doi: 10.1371/journal.pone.0235414
   - titulo: Saleem, S. N. y Hawass, Z. (2021) · Computed tomography study of the mummy of King Seqenenre Taa II. New insights into his violent death. Frontiers in Medicine 8, 637527
-    url: https://doi.org/10.3389/fmed.2021.637527
+    doi: 10.3389/fmed.2021.637527
   - titulo: Bietak, M., Marinatos, N. y Palyvou, C. (2007) · Taureador Scenes in Tell el-Dab'a (Avaris) and Knossos. Viena, Österreichische Akademie der Wissenschaften
     url: https://en.wikipedia.org/wiki/Tell_el-Dab%27a
   - titulo: Habachi, L. (1972) · The Second Stela of Kamose and his Struggle against the Hyksos Ruler and his Capital. Glückstadt, J. J. Augustin

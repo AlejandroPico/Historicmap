@@ -27,13 +27,13 @@ fuentes:
   - titulo: Bellah, R. N. (2011) · Religion in Human Evolution. From the Paleolithic to the Axial Age. Cambridge (Mass.), Belknap Press
     url: https://en.wikipedia.org/wiki/Religion_in_Human_Evolution
   - titulo: Bellah, R. N. y Joas, H. (eds.) (2012) · The Axial Age and Its Consequences. Cambridge (Mass.), Harvard University Press
-    url: https://doi.org/10.4159/harvard.9780674067400
+    doi: 10.4159/harvard.9780674067400
   - titulo: Arnason, J. P., Eisenstadt, S. N. y Wittrock, B. (eds.) (2005) · Axial Civilizations and World History. Leiden, Brill
     url: https://en.wikipedia.org/wiki/Axial_Age
   - titulo: Baumard, N., Hyafil, A., Morris, I. y Boyer, P. (2015) · Increased affluence explains the emergence of ascetic wisdoms and moralizing religions. Current Biology 25, 10–15
-    url: https://doi.org/10.1016/j.cub.2014.10.063
+    doi: 10.1016/j.cub.2014.10.063
   - titulo: Mullins, D. A., Hoyer, D., Collins, C. et al. (2018) · A systematic assessment of «Axial Age» proposals using global comparative historical evidence. American Sociological Review 83, 596–626
-    url: https://doi.org/10.1177/0003122418772567
+    doi: 10.1177/0003122418772567
   - titulo: Hoyer, D. y Reddish, J. (eds.) (2019) · Seshat History of the Axial Age. Chaplin, Beresta Books
     url: https://en.wikipedia.org/wiki/Seshat_(project)
   - titulo: Provan, I. (2013) · Convenient Myths. The Axial Age, Dark Green Religion, and the World That Never Was. Waco, Baylor University Press

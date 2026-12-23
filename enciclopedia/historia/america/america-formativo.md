@@ -27,21 +27,21 @@ fuentes:
   - titulo: Hoopes, J. W. y Barnett, W. K. (eds.) (1995) · The Emergence of Pottery. Technology and Innovation in Ancient Societies. Washington, Smithsonian Institution Press
     url: https://en.wikipedia.org/wiki/Pottery_of_the_Americas
   - titulo: Roosevelt, A. C., Housley, R. A., Imazio da Silveira, M. et al. (1991) · Eighth millennium pottery from a prehistoric shell midden in the Brazilian Amazon. Science 254, 1621–1624
-    url: https://doi.org/10.1126/science.254.5038.1621
+    doi: 10.1126/science.254.5038.1621
   - titulo: Oyuela-Caycedo, A. y Bonzani, R. M. (2005) · San Jacinto 1. A Historical Ecological Approach to an Archaic Site in Colombia. Tuscaloosa, University of Alabama Press
     url: https://en.wikipedia.org/wiki/San_Jacinto_(archaeological_site)
   - titulo: Kennett, D. J., Prufer, K. M., Culleton, B. J. et al. (2020) · Early isotopic evidence for maize as a staple grain in the Americas. Science Advances 6, eaba3245
-    url: https://doi.org/10.1126/sciadv.aba3245
+    doi: 10.1126/sciadv.aba3245
   - titulo: Spooner, D. M., McLean, K., Ramsay, G. et al. (2005) · A single domestication for potato based on multilocus amplified fragment length polymorphism genotyping. PNAS 102, 14694–14699
-    url: https://doi.org/10.1073/pnas.0507400102
+    doi: 10.1073/pnas.0507400102
   - titulo: Smith, B. D. (2006) · Eastern North America as an independent center of plant domestication. PNAS 103, 12223–12228
-    url: https://doi.org/10.1073/pnas.0604335103
+    doi: 10.1073/pnas.0604335103
   - titulo: Saunders, J. W., Mandel, R. D., Saucier, R. T. et al. (1997) · A mound complex in Louisiana at 5400–5000 years before the present. Science 277, 1796–1799
-    url: https://doi.org/10.1126/science.277.5333.1796
+    doi: 10.1126/science.277.5333.1796
   - titulo: Haas, J., Creamer, W. y Ruiz, A. (2004) · Dating the Late Archaic occupation of the Norte Chico region in Peru. Nature 432, 1020–1023
-    url: https://doi.org/10.1038/nature03146
+    doi: 10.1038/nature03146
   - titulo: Arriaza, B. T. (1995) · Chinchorro bioarchaeology. Chronology and mummy seriation. Latin American Antiquity 6, 35–55
-    url: https://doi.org/10.2307/971599
+    doi: 10.2307/971599
   - titulo: Lathrap, D. W. (1970) · The Upper Amazon. Londres, Thames and Hudson
     url: https://en.wikipedia.org/wiki/Donald_Lathrap
   - titulo: Meggers, B. J., Evans, C. y Estrada, E. (1965) · Early Formative Period of Coastal Ecuador. The Valdivia and Machalilla Phases. Washington, Smithsonian Institution

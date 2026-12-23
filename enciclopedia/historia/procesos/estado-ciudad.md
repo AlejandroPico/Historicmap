@@ -24,21 +24,21 @@ fuentes:
   - titulo: Wikipedia · Urban revolution
     url: https://en.wikipedia.org/wiki/Urban_revolution
   - titulo: Childe, V. G. (1950) · The urban revolution. Town Planning Review 21, 3–17
-    url: https://doi.org/10.3828/tpr.21.1.k853061t614q42qh
+    doi: 10.3828/tpr.21.1.k853061t614q42qh
   - titulo: Service, E. R. (1962) · Primitive Social Organization. Nueva York, Random House; (1975) Origins of the State and Civilization. Nueva York, Norton
     url: https://en.wikipedia.org/wiki/Elman_Service
   - titulo: Fried, M. H. (1967) · The Evolution of Political Society. Nueva York, Random House
     url: https://en.wikipedia.org/wiki/Morton_Fried
   - titulo: Flannery, K. V. (1972) · The cultural evolution of civilizations. Annual Review of Ecology and Systematics 3, 399–426
-    url: https://doi.org/10.1146/annurev.es.03.110172.002151
+    doi: 10.1146/annurev.es.03.110172.002151
   - titulo: Wright, H. T. y Johnson, G. A. (1975) · Population, exchange, and early state formation in southwestern Iran. American Anthropologist 77, 267–289
     url: https://en.wikipedia.org/wiki/Henry_T._Wright
   - titulo: Wittfogel, K. A. (1957) · Oriental Despotism. A Comparative Study of Total Power. New Haven, Yale University Press
     url: https://en.wikipedia.org/wiki/Hydraulic_empire
   - titulo: Carneiro, R. L. (1970) · A theory of the origin of the state. Science 169, 733–738
-    url: https://doi.org/10.1126/science.169.3947.733
+    doi: 10.1126/science.169.3947.733
   - titulo: Spencer, C. S. (2010) · Territorial expansion and primary state formation. Proceedings of the National Academy of Sciences 107, 7119–7126
-    url: https://doi.org/10.1073/pnas.1002470107
+    doi: 10.1073/pnas.1002470107
   - titulo: Trigger, B. G. (2003) · Understanding Early Civilizations. A Comparative Study. Cambridge University Press
     url: https://en.wikipedia.org/wiki/Bruce_Trigger
   - titulo: Yoffee, N. (2005) · Myths of the Archaic State. Evolution of the Earliest Cities, States, and Civilizations. Cambridge University Press
@@ -48,9 +48,9 @@ fuentes:
   - titulo: Graeber, D. y Wengrow, D. (2021) · The Dawn of Everything. A New History of Humanity. Londres, Allen Lane
     url: https://en.wikipedia.org/wiki/The_Dawn_of_Everything
   - titulo: Kohler, T. A. et al. (2017) · Greater post-Neolithic wealth disparities in Eurasia than in North America and Mesoamerica. Nature 551, 619–622
-    url: https://doi.org/10.1038/nature24646
+    doi: 10.1038/nature24646
   - titulo: Reba, M., Reitsma, F. y Seto, K. C. (2016) · Spatializing 6,000 years of global urbanization from 3700 BC to AD 2000. Scientific Data 3, 160034
-    url: https://doi.org/10.1038/sdata.2016.34
+    doi: 10.1038/sdata.2016.34
   - titulo: Adams, R. McC. (1981) · Heartland of Cities. Surveys of Ancient Settlement and Land Use on the Central Floodplain of the Euphrates. University of Chicago Press
     url: https://en.wikipedia.org/wiki/Robert_McCormick_Adams_Jr.
   - titulo: Algaze, G. (2008) · Ancient Mesopotamia at the Dawn of Civilization. The Evolution of an Urban Landscape. University of Chicago Press

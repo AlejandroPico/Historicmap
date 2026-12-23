@@ -29,9 +29,9 @@ fuentes:
   - titulo: Almagro Basch, M. (1958) · Depósito de la Ría de Huelva. Inventaria Archaeologica, España, fasc. 1–4. Madrid
     url: https://es.wikipedia.org/wiki/Depósito_de_la_ría_de_Huelva
   - titulo: Ferrer Albelda, E., García Fernández, F. J., González Acuña, D., Muñoz García, E. y Moro Berraquero, F. J. (1997) · Dos notas sobre el depósito de la Ría de Huelva. SPAL 6, 67–85
-    url: https://doi.org/10.12795/spal.1997.i6.05
+    doi: 10.12795/spal.1997.i6.05
   - titulo: Mederos Martín, A. (2008) · Las espadas de tipo Huelva y los inicios de la presencia fenicia en Occidente durante el Bronce Final IIC-IIIA. Cuadernos de Prehistoria y Arqueología de la Universidad Autónoma de Madrid 34
-    url: https://doi.org/10.15366/cupauam2008.34.003
+    doi: 10.15366/cupauam2008.34.003
   - titulo: Brandherm, D. (2007) · Las espadas del Bronce Final en la Península Ibérica y Baleares. Prähistorische Bronzefunde IV, 16. Stuttgart, Franz Steiner
     url: https://en.wikipedia.org/wiki/Carp%27s_tongue_sword
   - titulo: Almagro Basch, M. (1966) · Las estelas decoradas del Suroeste peninsular. Bibliotheca Praehistorica Hispana 8. Madrid, CSIC

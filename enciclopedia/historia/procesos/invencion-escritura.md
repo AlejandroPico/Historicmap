@@ -34,25 +34,25 @@ fuentes:
   - titulo: Woods, C. (ed.) (2010) · Visible Language. Inventions of Writing in the Ancient Middle East and Beyond. Chicago, Oriental Institute Museum Publications 32
     url: https://isac.uchicago.edu/research/publications/oimp/oimp-32-visible-language-inventions-writing-ancient-middle-east-and-beyond
   - titulo: Schmandt-Besserat, D. (1978) · The earliest precursor of writing. Scientific American 238 (6), 50–59
-    url: https://doi.org/10.1038/scientificamerican0678-50
+    doi: 10.1038/scientificamerican0678-50
   - titulo: Schmandt-Besserat, D. (1992) · Before Writing. 2 vols., Austin, University of Texas Press
     url: https://en.wikipedia.org/wiki/Denise_Schmandt-Besserat
   - titulo: Goody, J. (1977) · The Domestication of the Savage Mind. Cambridge University Press
     url: https://en.wikipedia.org/wiki/Jack_Goody
   - titulo: Kroeber, A. L. (1940) · Stimulus diffusion. American Anthropologist 42, 1–20
-    url: https://doi.org/10.1525/aa.1940.42.1.02a00020
+    doi: 10.1525/aa.1940.42.1.02a00020
   - titulo: Houston, S., Baines, J. y Cooper, J. (2003) · Last writing. Script obsolescence in Egypt, Mesopotamia, and Mesoamerica. Comparative Studies in Society and History 45, 430–479
-    url: https://doi.org/10.1017/S0010417503000227
+    doi: 10.1017/S0010417503000227
   - titulo: Baines, J. y Eyre, C. J. (1983) · Four notes on literacy. Göttinger Miszellen 61, 65–96
     url: https://en.wikipedia.org/wiki/Literacy_in_ancient_Egypt
   - titulo: Rodríguez Martínez, M. del C. et al. (2006) · Oldest writing in the New World. Science 313, 1610–1614
-    url: https://doi.org/10.1126/science.1131492
+    doi: 10.1126/science.1131492
   - titulo: Saturno, W. A., Stuart, D. y Beltrán, B. (2006) · Early Maya writing at San Bartolo, Guatemala. Science 311, 1281–1283
-    url: https://doi.org/10.1126/science.1121745
+    doi: 10.1126/science.1121745
   - titulo: Stuart, D. et al. (2022) · An early Maya calendar record from San Bartolo, Guatemala. Science Advances 8, eabl9290
-    url: https://doi.org/10.1126/sciadv.abl9290
+    doi: 10.1126/sciadv.abl9290
   - titulo: Desset, F., Tabibzadeh, K., Kervran, M., Basello, G. P. y Marchesi, G. (2022) · The decipherment of Linear Elamite writing. Zeitschrift für Assyriologie 112, 11–60
-    url: https://doi.org/10.1515/za-2022-0003
+    doi: 10.1515/za-2022-0003
   - titulo: Englund, R. K. (1998) · Texts from the Late Uruk period. En J. Bauer, R. K. Englund y M. Krebernik, Mesopotamien. Späturuk-Zeit und Frühdynastische Zeit (OBO 160/1), Friburgo y Gotinga, 15–233
     url: https://en.wikipedia.org/wiki/Proto-cuneiform
   - titulo: Robinson, A. (2002) · Lost Languages. The Enigma of the World's Undeciphered Scripts. Nueva York, McGraw-Hill

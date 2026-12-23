@@ -36,7 +36,7 @@ fuentes:
   - titulo: Salomon, R. (1998) · Indian Epigraphy. Nueva York, Oxford University Press
     url: https://en.wikipedia.org/wiki/Brahmi_script
   - titulo: Coningham, R. A. E., Allchin, F. R., Batt, C. M. y Lucy, D. (1996) · Passage to India? Anuradhapura and the early use of the Brahmi script. Cambridge Archaeological Journal 6, 73–97
-    url: https://doi.org/10.1017/S0959774300001608
+    doi: 10.1017/S0959774300001608
   - titulo: de Hoz, J. (2010–2011) · Historia lingüística de la Península Ibérica en la Antigüedad. 2 vols. Madrid, CSIC
     url: https://es.wikipedia.org/wiki/Escrituras_paleohisp%C3%A1nicas
   - titulo: Ferrer i Jané, J. (2005) · Novetats sobre el sistema dual de diferenciació gràfica de les oclusives sordes i sonores. Palaeohispanica 5, 957–982
@@ -44,7 +44,7 @@ fuentes:
   - titulo: Hawkins, J. D. (2000) · Corpus of Hieroglyphic Luwian Inscriptions, vol. I. Inscriptions of the Iron Age. Berlín, De Gruyter
     url: https://en.wikipedia.org/wiki/Anatolian_hieroglyphs
   - titulo: Rodríguez Martínez, M. del C., Ortiz Ceballos, P., Coe, M. D. et al. (2006) · Oldest writing in the New World. Science 313, 1610–1614
-    url: https://doi.org/10.1126/science.1131492
+    doi: 10.1126/science.1131492
   - titulo: Harris, W. V. (1989) · Ancient Literacy. Cambridge (Mass.), Harvard University Press
     url: https://en.wikipedia.org/wiki/Literacy
   - titulo: Wikipedia · Phoenician alphabet

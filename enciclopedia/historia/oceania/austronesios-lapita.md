@@ -28,33 +28,33 @@ fuentes:
   - titulo: Kirch, P. V. y Green, R. C. (2001) · Hawaiki, Ancestral Polynesia. An Essay in Historical Anthropology. Cambridge, Cambridge University Press
     url: https://en.wikipedia.org/wiki/Hawaiki
   - titulo: Gray, R. D., Drummond, A. J. y Greenhill, S. J. (2009) · Language phylogenies reveal expansion pulses and pauses in Pacific settlement. Science 323, 479–483
-    url: https://doi.org/10.1126/science.1166858
+    doi: 10.1126/science.1166858
   - titulo: Hung, H.-c. et al. (2007) · Ancient jades map 3,000 years of prehistoric exchange in Southeast Asia. PNAS 104, 19745–19750
-    url: https://doi.org/10.1073/pnas.0707304104
+    doi: 10.1073/pnas.0707304104
   - titulo: Hung, H.-c. et al. (2011) · The first settlement of Remote Oceania. The Philippines to the Marianas. Antiquity 85, 909–926
-    url: https://doi.org/10.1017/S0003598X00068393
+    doi: 10.1017/S0003598X00068393
   - titulo: Donohue, M. y Denham, T. (2010) · Farming and language in Island Southeast Asia. Reframing Austronesian history. Current Anthropology 51, 223–256
-    url: https://doi.org/10.1086/650991
+    doi: 10.1086/650991
   - titulo: Soares, P. A. et al. (2016) · Resolving the ancestry of Austronesian-speaking populations. Human Genetics 135, 309–326
-    url: https://doi.org/10.1007/s00439-015-1620-z
+    doi: 10.1007/s00439-015-1620-z
   - titulo: Yang, M. A. et al. (2020) · Ancient DNA indicates human population shifts and admixture in northern and southern China. Science 369, 282–288
-    url: https://doi.org/10.1126/science.aba0909
+    doi: 10.1126/science.aba0909
   - titulo: Lipson, M. et al. (2014) · Reconstructing Austronesian population history in Island Southeast Asia. Nature Communications 5, 4689
-    url: https://doi.org/10.1038/ncomms5689
+    doi: 10.1038/ncomms5689
   - titulo: Denham, T., Bronk Ramsey, C. y Specht, J. (2012) · Dating the appearance of Lapita pottery in the Bismarck Archipelago and its dispersal to Remote Oceania. Archaeology in Oceania 47, 39–46
-    url: https://doi.org/10.1002/j.1834-4453.2012.tb00113.x
+    doi: 10.1002/j.1834-4453.2012.tb00113.x
   - titulo: Bedford, S., Spriggs, M. y Regenvanu, R. (2006) · The Teouma Lapita site and the early human settlement of the Pacific Islands. Antiquity 80, 812–828
-    url: https://doi.org/10.1017/S0003598X00094448
+    doi: 10.1017/S0003598X00094448
   - titulo: Skoglund, P. et al. (2016) · Genomic insights into the peopling of the Southwest Pacific. Nature 538, 510–513
-    url: https://doi.org/10.1038/nature19844
+    doi: 10.1038/nature19844
   - titulo: Lipson, M. et al. (2018) · Population turnover in Remote Oceania shortly after initial settlement. Current Biology 28, 1157–1165
-    url: https://doi.org/10.1016/j.cub.2018.02.051
+    doi: 10.1016/j.cub.2018.02.051
   - titulo: Posth, C. et al. (2018) · Language continuity despite population replacement in Remote Oceania. Nature Ecology & Evolution 2, 731–740
-    url: https://doi.org/10.1038/s41559-018-0498-2
+    doi: 10.1038/s41559-018-0498-2
   - titulo: Pugach, I. et al. (2021) · Ancient DNA from Guam and the peopling of the Pacific. PNAS 118, e2022112118
-    url: https://doi.org/10.1073/pnas.2022112118
+    doi: 10.1073/pnas.2022112118
   - titulo: Burley, D., Edinborough, K., Weisler, M. y Zhao, J.-x. (2012) · High precision U/Th dating of first Polynesian settlement. PLoS ONE 7, e48769
-    url: https://doi.org/10.1371/journal.pone.0048769
+    doi: 10.1371/journal.pone.0048769
   - titulo: Wikipedia · Austronesian peoples; Lapita culture
     url: https://en.wikipedia.org/wiki/Lapita_culture
 ---

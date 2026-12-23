@@ -27,7 +27,7 @@ fuentes:
   - titulo: Koldewey, R. (1913) · Das wieder erstehende Babylon. Leipzig, J. C. Hinrichs
     url: https://en.wikipedia.org/wiki/Robert_Koldewey
   - titulo: Dalley, S. (1994) · Nineveh, Babylon and the Hanging Gardens. Cuneiform and Classical Sources Reconciled. Iraq 56, 45–58
-    url: https://doi.org/10.2307/4200384
+    doi: 10.2307/4200384
   - titulo: Dalley, S. (2013) · The Mystery of the Hanging Garden of Babylon. An Elusive World Wonder Traced. Oxford, Oxford University Press
     url: https://en.wikipedia.org/wiki/Hanging_Gardens_of_Babylon
   - titulo: George, A. R. (2005–2006) · The Tower of Babel. Archaeology, History and Cuneiform Texts. Archiv für Orientforschung 51, 75–95

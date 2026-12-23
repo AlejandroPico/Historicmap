@@ -27,11 +27,11 @@ fuentes:
   - titulo: González Lauck, R. (1996) · La Venta. An Olmec capital. En Benson, E. P. y de la Fuente, B. (eds.), Olmec Art of Ancient Mexico. Washington, National Gallery of Art
     url: https://en.wikipedia.org/wiki/La_Venta
   - titulo: Rust, W. F. y Sharer, R. J. (1988) · Olmec settlement data from La Venta, Tabasco, Mexico. Science 242, 102–104
-    url: https://doi.org/10.1126/science.242.4875.102
+    doi: 10.1126/science.242.4875.102
   - titulo: Pohl, M. E. D., Pope, K. O. y von Nagy, C. (2002) · Olmec origins of Mesoamerican writing. Science 298, 1984–1987
-    url: https://doi.org/10.1126/science.1078474
+    doi: 10.1126/science.1078474
   - titulo: Rodríguez Martínez, M. del C., Ortiz Ceballos, P., Coe, M. D., Diehl, R. A., Houston, S. D., Taube, K. A. y Delgado Calderón, A. (2006) · Oldest writing in the New World. Science 313, 1610–1614
-    url: https://doi.org/10.1126/science.1131492
+    doi: 10.1126/science.1131492
   - titulo: Pool, C. A. (2007) · Olmec Archaeology and Early Mesoamerica. Cambridge, Cambridge University Press
     url: https://en.wikipedia.org/wiki/Olmecs
   - titulo: Diehl, R. A. (2004) · The Olmecs. America's First Civilization. Londres, Thames and Hudson
@@ -43,7 +43,7 @@ fuentes:
   - titulo: Martínez Donjuán, G. (1994) · Los olmecas en el estado de Guerrero. En Clark, J. E. (ed.), Los olmecas en Mesoamérica. México, El Equilibrista
     url: https://es.wikipedia.org/wiki/Teopantecuanitl%C3%A1n
   - titulo: Inomata, T. et al. (2021) · Origins and spread of formal ceremonial complexes in the Olmec and Maya regions revealed by airborne lidar. Nature Human Behaviour 5, 1487–1501
-    url: https://doi.org/10.1038/s41562-021-01218-1
+    doi: 10.1038/s41562-021-01218-1
   - titulo: Wikipedia · La Venta; Tres Zapotes; Mesoamerican Long Count calendar
     url: https://en.wikipedia.org/wiki/Tres_Zapotes
 ---

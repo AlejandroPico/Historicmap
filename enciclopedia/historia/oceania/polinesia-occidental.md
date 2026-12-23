@@ -25,13 +25,13 @@ fuentes:
   - titulo: Burley, D. V. y Dickinson, W. R. (2001) · Origin and significance of a founding settlement in Polynesia. PNAS 98, 11829–11831
     url: https://en.wikipedia.org/wiki/Nukuleka
   - titulo: Burley, D., Weisler, M. I. y Zhao, J.-x. (2012) · High precision U/Th dating of first Polynesian settlement. PLoS ONE 7, e48769
-    url: https://doi.org/10.1371/journal.pone.0048769
+    doi: 10.1371/journal.pone.0048769
   - titulo: Rieth, T. M. y Hunt, T. L. (2008) · A radiocarbon chronology for Sāmoan prehistory. Journal of Archaeological Science 35, 1901–1927
-    url: https://doi.org/10.1016/j.jas.2007.12.001
+    doi: 10.1016/j.jas.2007.12.001
   - titulo: Anderson, A., Chappell, J., Gagan, M. y Grove, R. (2006) · Prehistoric maritime migration in the Pacific islands. An hypothesis of ENSO forcing. The Holocene 16, 1–6
-    url: https://doi.org/10.1191/0959683606hl901ft
+    doi: 10.1191/0959683606hl901ft
   - titulo: Montenegro, Á., Callaghan, R. T. y Fitzpatrick, S. M. (2016) · Using seafaring simulations and shortest-hop trajectories to model the prehistoric colonization of Remote Oceania. PNAS 113, 12685–12690
-    url: https://doi.org/10.1073/pnas.1612426113
+    doi: 10.1073/pnas.1612426113
   - titulo: Dickinson, W. R. (2003) · Impact of mid-Holocene hydro-isostatic highstand in regional sea level on habitability of islands in Pacific Oceania. Journal of Coastal Research 19, 489–502
     url: https://en.wikipedia.org/wiki/Polynesian_navigation
   - titulo: Irwin, G. (1992) · The Prehistoric Exploration and Colonisation of the Pacific. Cambridge, Cambridge University Press
@@ -39,13 +39,13 @@ fuentes:
   - titulo: Spriggs, M. (1997) · The Island Melanesians. Oxford, Blackwell
     url: https://en.wikipedia.org/wiki/Matthew_Spriggs
   - titulo: Skoglund, P., Posth, C., Sirak, K. et al. (2016) · Genomic insights into the peopling of the Southwest Pacific. Nature 538, 510–513
-    url: https://doi.org/10.1038/nature19844
+    doi: 10.1038/nature19844
   - titulo: Lipson, M., Skoglund, P., Spriggs, M. et al. (2018) · Population turnover in Remote Oceania shortly after initial settlement. Current Biology 28, 1157–1165
-    url: https://doi.org/10.1016/j.cub.2018.02.051
+    doi: 10.1016/j.cub.2018.02.051
   - titulo: Kayser, M., Brauer, S., Cordaux, R. et al. (2006) · Melanesian and Asian origins of Polynesians. mtDNA and Y chromosome gradients across the Pacific. Molecular Biology and Evolution 23, 2234–2244
-    url: https://doi.org/10.1093/molbev/msl093
+    doi: 10.1093/molbev/msl093
   - titulo: Pugach, I., Hübner, A., Hung, H.-c. et al. (2021) · Ancient DNA from Guam and the peopling of the Pacific. PNAS 118, e2022112118
-    url: https://doi.org/10.1073/pnas.2022112118
+    doi: 10.1073/pnas.2022112118
   - titulo: Lewis, D. (1972) · We, the Navigators. The Ancient Art of Landfinding in the Pacific. Honolulu, University Press of Hawaii
     url: https://en.wikipedia.org/wiki/David_Henry_Lewis
   - titulo: Finney, B. (1994) · Voyage of Rediscovery. A Cultural Odyssey through Polynesia. Berkeley, University of California Press

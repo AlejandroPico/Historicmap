@@ -26,11 +26,11 @@ fuentes:
   - titulo: Applebaum, S. (1979) · Jews and Greeks in Ancient Cyrene. Leiden, Brill; Heródoto, Historias IV, 145–205
     url: https://en.wikipedia.org/wiki/Cyrene,_Libya
   - titulo: Fregel, R. et al. (2018) · Ancient genomes from North Africa evidence prehistoric migrations to the Maghreb from both the Levant and Europe. PNAS 115 (26)
-    url: https://doi.org/10.1073/pnas.1800851115
+    doi: 10.1073/pnas.1800851115
   - titulo: Simões, L. G. et al. (2023) · Northwest African Neolithic initiated by migrants from Iberia and Levant. Nature 618
-    url: https://doi.org/10.1038/s41586-023-06166-6
+    doi: 10.1038/s41586-023-06166-6
   - titulo: Henn, B. M. et al. (2012) · Genomic Ancestry of North Africans Supports Back-to-Africa Migrations. PLoS Genetics 8 (1)
-    url: https://doi.org/10.1371/journal.pgen.1002397
+    doi: 10.1371/journal.pgen.1002397
   - titulo: Kossmann, M. (2013) · The Arabic Influence on Northern Berber. Leiden, Brill (introducción sobre la historia del bereber)
     url: https://en.wikipedia.org/wiki/Berber_languages
 ---

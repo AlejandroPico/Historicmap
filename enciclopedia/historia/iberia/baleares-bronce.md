@@ -34,7 +34,7 @@ fuentes:
   - titulo: Calvo Trias, M., Guerrero Ayuso, V. M. y Salvà Simonet, B. (2011) · Los orígenes del poblamiento balear. Una discusión no acabada. Complutum 22, 7–55
     url: https://en.wikipedia.org/wiki/Prehistory_of_the_Balearic_Islands
   - titulo: Fernandes, D. M. et al. (2020) · The spread of steppe and Iranian-related ancestry in the islands of the western Mediterranean. Nature Ecology & Evolution 4, 334–345
-    url: https://doi.org/10.1038/s41559-020-1102-0
+    doi: 10.1038/s41559-020-1102-0
   - titulo: Guerra-Doce, E., Rihuete-Herrada, C., Micó, R., Risch, R., Lull, V. y Niemeyer, H. M. (2023) · Direct evidence of the use of multiple drugs in Bronze Age Menorca (Western Mediterranean) from human hair analysis. Scientific Reports 13, 4782
     url: https://en.wikipedia.org/wiki/Cova_des_Càrritx
   - titulo: UNESCO · Talayotic Menorca (2023)

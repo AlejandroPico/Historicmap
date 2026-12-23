@@ -40,9 +40,9 @@ fuentes:
   - titulo: Celestino Pérez, S. (ed.) (2003) · Cancho Roano IX. Los materiales arqueológicos II. Mérida, Museo de Cancho Roano
     url: https://es.wikipedia.org/wiki/Cancho_Roano
   - titulo: Rodríguez González, E. y Celestino Pérez, S. (2017) · Las estancias de los dioses. La habitación 100 del yacimiento de Casas del Turuñuelo (Guareña, Badajoz). Cuadernos de Prehistoria y Arqueología de la Universidad Autónoma de Madrid 43
-    url: https://doi.org/10.15366/cupauam2017.43.006
+    doi: 10.15366/cupauam2017.43.006
   - titulo: Celestino Pérez, S. y Rodríguez González, E. (2019) · Un espacio para el sacrificio. El patio del yacimiento tartésico de Casas del Turuñuelo (Guareña, Badajoz). Complutum 30, 343–366
-    url: https://doi.org/10.5209/cmpl.66337
+    doi: 10.5209/cmpl.66337
   - titulo: Hoz, J. de (2010) · Historia lingüística de la Península Ibérica en la Antigüedad. I. Preliminares y mundo meridional prerromano. Madrid, CSIC
     url: https://es.wikipedia.org/wiki/Escritura_del_suroeste
   - titulo: Untermann, J. (1997) · Monumenta Linguarum Hispanicarum IV. Die tartessischen, keltiberischen und lusitanischen Inschriften. Wiesbaden, Reichert

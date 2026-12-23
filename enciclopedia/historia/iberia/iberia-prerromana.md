@@ -31,19 +31,19 @@ fuentes:
   - titulo: Cruz Andreotti, G. y Mora Serrano, B. (coords.) (2004) · Identidades étnicas, identidades políticas en el mundo prerromano hispano. Málaga, Universidad de Málaga
     url: https://es.wikipedia.org/wiki/Pueblos_prerromanos_de_la_península_ibérica
   - titulo: Cuesta-Aguirre, D. R. et al. (2026) · The genetic landscape of northeastern Iberian communities from the early to late Iron Age. iScience 29, 116186
-    url: https://doi.org/10.1016/j.isci.2026.116186
+    doi: 10.1016/j.isci.2026.116186
   - titulo: Estrabón · Geografía, libro III
     url: https://es.wikipedia.org/wiki/Geografía_(Estrabón)
   - titulo: Fernández-Crespo, T., Ordoño, J., Llanos, A. y Schulting, R. J. (2020) · Make a desert and call it peace. Massacre at the Iberian Iron Age village of La Hoya. Antiquity 94, 1245–1262
-    url: https://doi.org/10.15184/aqy.2020.161
+    doi: 10.15184/aqy.2020.161
   - titulo: Gracia Alonso, F. (coord.) (2008) · De Iberia a Hispania. Barcelona, Ariel
     url: https://es.wikipedia.org/wiki/Hispania_romana
   - titulo: Hoz, J. de (2010–2011) · Historia lingüística de la Península Ibérica en la Antigüedad, I–II. Madrid, CSIC
     url: https://es.wikipedia.org/wiki/Lenguas_paleohispánicas
   - titulo: Olalde, I. et al. (2019) · The genomic history of the Iberian Peninsula over the past 8000 years. Science 363, 1230–1234
-    url: https://doi.org/10.1126/science.aav4040
+    doi: 10.1126/science.aav4040
   - titulo: Sinner, A. G. y Velaza, J. (eds.) (2019) · Palaeohispanic Languages and Epigraphies. Oxford, Oxford University Press
-    url: https://doi.org/10.1093/oso/9780198790822.001.0001
+    doi: 10.1093/oso/9780198790822.001.0001
   - titulo: Untermann, J. (1961) · Sprachräume und Sprachbewegungen im vorrömischen Hispanien. Wiesbaden, Harrassowitz
     url: https://es.wikipedia.org/wiki/Jürgen_Untermann
   - titulo: Hesperia · Banco de datos de lenguas paleohispánicas

@@ -37,7 +37,7 @@ fuentes:
   - titulo: Finkelstein, I. y Silberman, N. A. (2001) · The Bible Unearthed. Nueva York, Free Press
     url: https://en.wikipedia.org/wiki/Origins_of_Judaism
   - titulo: Agranat-Tamir, L., Waldman, S., Martin, M. A. S. et al. (2020) · The Genomic History of the Bronze Age Southern Levant. Cell 181, 1146–1157
-    url: https://doi.org/10.1016/j.cell.2020.04.024
+    doi: 10.1016/j.cell.2020.04.024
   - titulo: Wikipedia · Canaán
     url: https://es.wikipedia.org/wiki/Cana%C3%A1n
 ---

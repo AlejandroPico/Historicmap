@@ -32,19 +32,19 @@ fuentes:
   - titulo: Ruiz Zapatero, G. y Álvarez-Sanchís, J. R. (1995) · Las Cogotas. Oppida and the roots of urbanism in the Spanish Meseta. Proceedings of the British Academy 86, 209–235
     url: https://www.britac.ac.uk/documents/3969/86p209.pdf
   - titulo: Álvarez-Sanchís, J., Rodríguez-Hernández, J. y Ruiz Zapatero, G. (2021) · El askos de Ulaca (Solosancho, Ávila) y el simbolismo del toro entre los vettones. Trabajos de Prehistoria 78 (2), 355–365
-    url: https://doi.org/10.3989/tp.2021.12281
+    doi: 10.3989/tp.2021.12281
   - titulo: Almagro-Gorbea, M. y Álvarez-Sanchís, J. R. (1993) · La «sauna» de Ulaca. Saunas y baños iniciáticos en el mundo céltico. Cuadernos de Arqueología de la Universidad de Navarra 1, 177–253
     url: https://revistas.unav.edu/index.php/cuadernos-de-arqueologia/article/view/27839
   - titulo: Sanz Mínguez, C. (1997) · Los vacceos. Cultura y ritos funerarios de un pueblo prerromano del valle medio del Duero. La necrópolis de Las Ruedas. Valladolid, Junta de Castilla y León
     url: https://es.wikipedia.org/wiki/Pintia
   - titulo: Sanz Mínguez, C. y Rodríguez Gutiérrez, E. (2021) · Investigaciones arqueológicas en la necrópolis vaccea de Las Ruedas de Pintia. Valladolid, Centro de Estudios Vacceos Federico Wattenberg
-    url: https://doi.org/10.69531/ekba-6955-pntv
+    doi: 10.69531/ekba-6955-pntv
   - titulo: Salinas de Frías, M. (2004) · Los vacceos en la Biblioteca histórica de Diodoro de Sicilia. Conimbriga 43, 47–62
     url: https://dl.uc.pt/bitstream/10316.2/37700/1/los_vacceos_en_la_biblioteca_historica_de_diodoro_de_sicilia.pdf
   - titulo: Sánchez Moreno, E. (1998) · De ganados, movimientos y contactos. Revisando la cuestión trashumante en la protohistoria hispana. Studia Historica. Historia Antigua 16, 53–84
     url: https://revistas.usal.es/index.php/0213-2052/article/view/6277
   - titulo: Beltrán Lloris, F. y Jordán Cólera, C. (2020) · Celtibérico. Palaeohispanica 20, 631–688
-    url: https://doi.org/10.36707/palaeohispanica.v0i20.395
+    doi: 10.36707/palaeohispanica.v0i20.395
   - titulo: Almagro-Gorbea, M. y Dávila, A. F. (1995) · El área superficial de los oppida en la Hispania «céltica». Complutum 6, 209–233
     url: https://revistas.ucm.es/index.php/CMPL/article/download/CMPL9595120209A/29936
 ---

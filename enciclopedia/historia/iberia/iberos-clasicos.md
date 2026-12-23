@@ -28,23 +28,23 @@ fuentes:
   - titulo: Bonet Rosado, H. y Vives-Ferrándiz Sánchez, J. (eds.) (2011) · La Bastida de les Alcusses. 1928–2010. Valencia, Diputación de Valencia
     url: https://es.wikipedia.org/wiki/Bastida_de_les_Alcusses
   - titulo: Vives-Ferrándiz, J. et al. (2015) · Ofrendas para una entrada. Un depósito ritual en la Puerta Oeste de la Bastida de les Alcusses. Trabajos de Prehistoria 72 (2), 282–303
-    url: https://doi.org/10.3989/tp.2015.12155
+    doi: 10.3989/tp.2015.12155
   - titulo: Quesada Sanz, F. (1997) · El armamento ibérico. Estudio tipológico, geográfico, funcional, social y simbólico. Montagnac, Monique Mergoil
     url: https://es.wikipedia.org/wiki/Falcata
   - titulo: Rueda Galán, C. (2008) · Las imágenes de los santuarios de Cástulo. Los exvotos ibéricos en bronce de Collado de los Jardines y Los Altos del Sotillo. Palaeohispanica 8, 55–87
-    url: https://doi.org/10.36707/palaeohispanica.v0i8.257
+    doi: 10.36707/palaeohispanica.v0i8.257
   - titulo: Pérez Gutiérrez, M., Ruiz, A. y Molinos, M. (2016) · The Iberian urban sanctuary of Puente Tablas (Jaén, Spain). Mediterranean Archaeology and Archaeometry 16 (4), 313–319
     url: https://zenodo.org/records/220952
   - titulo: Ruiz, A., Molinos, M., Esteban, C., Yanes, M. y Lechuga, M. Á. (2025) · Paisaje, camino y liturgia en el mito del héroe de Iltiraka. Complutum 36 (1), 77–95
-    url: https://doi.org/10.5209/cmpl.102416
+    doi: 10.5209/cmpl.102416
   - titulo: Grau Mira, I. (2019) · Power on the hills. Warfare, symbolic violence and landscape in the eastern Iberian Iron Age. Journal of Anthropological Archaeology 53, 147–160
-    url: https://doi.org/10.1016/j.jaa.2018.12.004
+    doi: 10.1016/j.jaa.2018.12.004
   - titulo: Fuente-Seoane, R. de la et al. (2025) · Territorialisation and human mobility during the Iron Age in NE Iberia. An approach through isotope analyses of the severed heads. Journal of Archaeological Science, Reports 62, 105035
-    url: https://doi.org/10.1016/j.jasrep.2025.105035
+    doi: 10.1016/j.jasrep.2025.105035
   - titulo: Cuesta-Aguirre, D. R. et al. (2026) · The genetic landscape of northeastern Iberian communities from the early to late Iron Age. iScience 29, 116186
-    url: https://doi.org/10.1016/j.isci.2026.116186
+    doi: 10.1016/j.isci.2026.116186
   - titulo: Amorós López, I. y Vives-Ferrándiz Sánchez, J. (2022) · De las políticas comensales a las relaciones sociales. Cerámicas áticas en La Bastida de les Alcusses. Archivo Español de Arqueología 95, e03
-    url: https://doi.org/10.3989/aespa.095.022.03
+    doi: 10.3989/aespa.095.022.03
   - titulo: Ayuntamiento de Alicante (28 de julio de 2026) · Descubren una necrópolis ibérica con numerosas armas y un pebetero
     url: https://www.alicante.es/es/noticias/descubren-necropolis-iberica-numerosas-armas-y-pebetero-diosa-tanit
 ---

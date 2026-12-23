@@ -24,7 +24,7 @@ fuentes:
   - titulo: Finkelstein, I. (1988) · The Archaeology of the Israelite Settlement. Jerusalén, Israel Exploration Society
     url: https://en.wikipedia.org/wiki/Israelites
   - titulo: Finkelstein, I. (1996) · The Archaeology of the United Monarchy. An Alternative View. Levant 28, 177–187
-    url: https://doi.org/10.1179/lev.1996.28.1.177
+    doi: 10.1179/lev.1996.28.1.177
   - titulo: Finkelstein, I. y Silberman, N. A. (2001) · The Bible Unearthed. Archaeology's New Vision of Ancient Israel and the Origin of Its Sacred Texts. Nueva York, Free Press
     url: https://en.wikipedia.org/wiki/The_Bible_Unearthed
   - titulo: Finkelstein, I. y Mazar, A. (2007) · The Quest for the Historical Israel. Debating Archaeology and the History of Early Israel. Atlanta, Society of Biblical Literature
@@ -48,7 +48,7 @@ fuentes:
   - titulo: Schniedewind, W. M. (2004) · How the Bible Became a Book. The Textualization of Ancient Israel. Cambridge, Cambridge University Press
     url: https://en.wikipedia.org/wiki/Dating_the_Bible
   - titulo: Faigenbaum-Golovin, S., Shaus, A., Sober, B. et al. (2016) · Algorithmic Handwriting Analysis of Judah's Military Correspondence Sheds Light on Composition of Biblical Texts. PNAS 113, 4664–4669
-    url: https://doi.org/10.1073/pnas.1522200113
+    doi: 10.1073/pnas.1522200113
   - titulo: Davies, P. R. (1992) · In Search of «Ancient Israel». Sheffield, JSOT Press
     url: https://en.wikipedia.org/wiki/Biblical_minimalism
   - titulo: Wikipedia · History of ancient Israel and Judah

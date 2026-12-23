@@ -34,9 +34,9 @@ fuentes:
   - titulo: Steingräber, S. (2006) · Abundance of Life. Etruscan Wall Painting. Los Ángeles, J. Paul Getty Museum
     url: https://en.wikipedia.org/wiki/Etruscan_art
   - titulo: Posth, C., Zaro, V., Spyrou, M. A. et al. (2021) · The origin and legacy of the Etruscans through a 2000-year archeogenomic time transect. Science Advances 7, eabi7673
-    url: https://doi.org/10.1126/sciadv.abi7673
+    doi: 10.1126/sciadv.abi7673
   - titulo: Antonio, M. L., Gao, Z., Moots, H. M. et al. (2019) · Ancient Rome. A genetic crossroads of Europe and the Mediterranean. Science 366, 708–714
-    url: https://doi.org/10.1126/science.aay6826
+    doi: 10.1126/science.aay6826
   - titulo: Heródoto · Historias I, 94; Dionisio de Halicarnaso · Antigüedades romanas I, 25–30
     url: https://es.wikipedia.org/wiki/Origen_de_los_etruscos
   - titulo: UNESCO · Necrópolis etruscas de Cerveteri y Tarquinia (2004)

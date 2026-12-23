@@ -23,19 +23,19 @@ ficha:
 relacionados: [historia-america-formativo, historia-formativo-andino, prehistoria-andes-amazonia-neolitica, cultura-valdivia-norte-chico-y-chinchorro, cultura-culturas-andinas-paracas-nazca-moche-y-senorios, historia-piramides-guiza, historia-uruk]
 fuentes:
   - titulo: Shady Solís, R., Haas, J. y Creamer, W. (2001) · Dating Caral, a preceramic site in the Supe Valley on the central coast of Peru. Science 292, 723–726
-    url: https://doi.org/10.1126/science.1059519
+    doi: 10.1126/science.1059519
   - titulo: Haas, J., Creamer, W. y Ruiz, A. (2004) · Dating the Late Archaic occupation of the Norte Chico region in Peru. Nature 432, 1020–1023
-    url: https://doi.org/10.1038/nature03146
+    doi: 10.1038/nature03146
   - titulo: Haas, J., Creamer, W., Huamán Mesía, L. et al. (2013) · Evidence for maize (Zea mays) in the Late Archaic (3000–1800 B.C.) in the Norte Chico region of Peru. PNAS 110, 4945–4949
-    url: https://doi.org/10.1073/pnas.1219425110
+    doi: 10.1073/pnas.1219425110
   - titulo: Shady Solís, R. y Leyva, C. (eds.) (2003) · La ciudad sagrada de Caral-Supe. Los orígenes de la civilización andina y la formación del Estado prístino en el antiguo Perú. Lima, Instituto Nacional de Cultura
     url: https://es.wikipedia.org/wiki/Caral
   - titulo: Moseley, M. E. (1975) · The Maritime Foundations of Andean Civilization. Menlo Park, Cummings
     url: https://en.wikipedia.org/wiki/Norte_Chico_civilization
   - titulo: Sandweiss, D. H., Shady Solís, R., Moseley, M. E. et al. (2009) · Environmental change and economic development in coastal Peru between 5,800 and 3,600 years ago. PNAS 106, 1359–1363
-    url: https://doi.org/10.1073/pnas.0812645106
+    doi: 10.1073/pnas.0812645106
   - titulo: Sandweiss, D. H. (2009) · Early fishing and inland monuments. Challenging the maritime foundations of Andean civilization? En Marcus, J. y Williams, P. R. (eds.), Andean Civilization. A Tribute to Michael E. Moseley. Los Ángeles, Cotsen Institute
-    url: https://doi.org/10.2307/j.ctvdmwx3h.5
+    doi: 10.2307/j.ctvdmwx3h.5
   - titulo: Haas, J. y Creamer, W. (2006) · Crucible of Andean civilization. The Peruvian coast from 3000 to 1800 BC. Current Anthropology 47, 745–775
     url: https://en.wikipedia.org/wiki/Norte_Chico_civilization
   - titulo: Feldman, R. A. (1985) · Preceramic corporate architecture. Evidence for the development of non-egalitarian social systems in Peru. En Donnan, C. B. (ed.), Early Ceremonial Architecture in the Andes. Washington, Dumbarton Oaks

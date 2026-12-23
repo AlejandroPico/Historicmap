@@ -37,9 +37,9 @@ fuentes:
   - titulo: Ivantchik, A. I. (2001) · Kimmerier und Skythen. Kulturhistorische und chronologische Probleme der Archäologie der osteuropäischen Steppen und Kaukasiens in vor- und frühskythischer Zeit. Moscú, Paleograph
     url: https://en.wikipedia.org/wiki/Cimmerians
   - titulo: Krzewińska, M. et al. (2018) · Ancient genomes suggest the eastern Pontic-Caspian steppe as the source of western Iron Age nomads. Science Advances 4, eaat4457
-    url: https://doi.org/10.1126/sciadv.aat4457
+    doi: 10.1126/sciadv.aat4457
   - titulo: Patterson, N. et al. (2022) · Large-scale migration into Britain during the Middle to Late Bronze Age. Nature 601, 588–594
-    url: https://doi.org/10.1038/s41586-021-04287-4
+    doi: 10.1038/s41586-021-04287-4
   - titulo: Eogan, G. (1994) · The Accomplished Art. Gold and Gold-Working in Britain and Ireland during the Bronze Age. Oxford, Oxbow
     url: https://en.wikipedia.org/wiki/Mooghaun_North_Hoard
   - titulo: Knight, M. et al. (2024) · Must Farm Pile-Dwelling Settlement. Cambridge, McDonald Institute for Archaeological Research

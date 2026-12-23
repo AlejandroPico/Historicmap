@@ -27,11 +27,11 @@ fuentes:
   - titulo: Bernabò Brea, M., Cardarelli, A. y Cremaschi, M. (eds.) (1997) · Le Terramare. La più antica civiltà padana. Milán, Electa
     url: https://en.wikipedia.org/wiki/Terramare_culture
   - titulo: Cremaschi, M., Pizzi, C. y Valsecchi, V. (2006) · Water management and land use in the terramare and a possible climatic co-factor in their abandonment. The case study of the terramara of Poviglio Santa Rosa. Quaternary International 151, 87–98
-    url: https://doi.org/10.1016/j.quaint.2006.01.020
+    doi: 10.1016/j.quaint.2006.01.020
   - titulo: Cardarelli, A. (2009) · The collapse of the Terramare culture and growth of new economic and social systems during the Late Bronze Age in Italy. Scienze dell'Antichità 15, 449–520
     url: https://en.wikipedia.org/wiki/Terramare_culture
   - titulo: Cavazzuti, C. et al. (2019) · Flows of people in villages and large centres in Bronze Age Italy through strontium and oxygen isotopes. PLoS ONE 14, e0209693
-    url: https://doi.org/10.1371/journal.pone.0209693
+    doi: 10.1371/journal.pone.0209693
   - titulo: Sørensen, M. L. S. y Rebay-Salisbury, K. (2023) · Embodied Lives. Figuring Past Bodies in Bronze Age Europe. Cambridge, Cambridge University Press
     url: https://en.wikipedia.org/wiki/Urnfield_culture
   - titulo: Kimmig, W. (1964) · Seevölkerbewegung und Urnenfelderkultur. En Studien aus Alteuropa I. Colonia, Böhlau

@@ -36,7 +36,7 @@ fuentes:
   - titulo: Riva, C. (2010) · The Urbanisation of Etruria. Funerary Practices and Social Change, 700–600 BC. Cambridge, Cambridge University Press
     url: https://en.wikipedia.org/wiki/Orientalizing_period
   - titulo: Antonio, M. L., Gao, Z., Moots, H. M. et al. (2019) · Ancient Rome. A genetic crossroads of Europe and the Mediterranean. Science 366, 708–714
-    url: https://doi.org/10.1126/science.aay6826
+    doi: 10.1126/science.aay6826
   - titulo: Wikipedia · Prima età del ferro in Italia
     url: https://it.wikipedia.org/wiki/Et%C3%A0_del_ferro_in_Italia
 ---

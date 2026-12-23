@@ -26,17 +26,17 @@ fuentes:
   - titulo: Kaul, F. (1998) · Ships on Bronzes. A Study in Bronze Age Religion and Iconography. Copenhague, Museo Nacional
     url: https://en.wikipedia.org/wiki/Trundholm_sun_chariot
   - titulo: Frei, K. M., Mannering, U., Kristiansen, K. et al. (2015) · Tracing the dynamic life story of a Bronze Age female. Scientific Reports 5, 10431
-    url: https://doi.org/10.1038/srep10431
+    doi: 10.1038/srep10431
   - titulo: Thomsen, E. y Andreasen, R. (2019) · Agricultural lime disturbs natural strontium isotope variations. Implications for provenance and migration studies. Science Advances 5, eaav8083
-    url: https://doi.org/10.1126/sciadv.aav8083
+    doi: 10.1126/sciadv.aav8083
   - titulo: Varberg, J., Gratuze, B. y Kaul, F. (2015) · Between Egypt, Mesopotamia and Scandinavia. Late Bronze Age glass beads found in Denmark. Journal of Archaeological Science 54, 168–181
-    url: https://doi.org/10.1016/j.jas.2014.11.036
+    doi: 10.1016/j.jas.2014.11.036
   - titulo: Ling, J., Stos-Gale, Z., Grandin, L. et al. (2014) · Moving metals II. Provenancing Scandinavian Bronze Age artefacts by lead isotope and elemental analyses. Journal of Archaeological Science 41, 106–132
-    url: https://doi.org/10.1016/j.jas.2013.07.018
+    doi: 10.1016/j.jas.2013.07.018
   - titulo: Montelius, O. (1885) · Om tidsbestämning inom bronsåldern med särskildt afseende på Skandinavien. Estocolmo
     url: https://en.wikipedia.org/wiki/Oscar_Montelius
   - titulo: Mukherjee, A. J., Roßberger, E., James, M. A. et al. (2008) · The Qatna lion. Scientific confirmation of Baltic amber in late Bronze Age Syria. Antiquity 82, 49–59
-    url: https://doi.org/10.1017/S0003598X00096423
+    doi: 10.1017/S0003598X00096435
   - titulo: Ling, J. (2008) · Elevated Rock Art. Towards a Maritime Understanding of Bronze Age Rock Art in Northern Bohuslän, Sweden. Gotemburgo, Universidad de Gotemburgo
     url: https://en.wikipedia.org/wiki/Rock_Carvings_in_Tanum
   - titulo: UNESCO · Rock Carvings in Tanum (1994)

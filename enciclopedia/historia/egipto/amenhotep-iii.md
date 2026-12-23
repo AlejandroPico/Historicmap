@@ -36,7 +36,7 @@ fuentes:
   - titulo: Moran, W. L. (1992) · The Amarna Letters. Baltimore, Johns Hopkins University Press
     url: https://en.wikipedia.org/wiki/Amarna_letters
   - titulo: Hawass, Z. et al. (2010) · Ancestry and pathology in King Tutankhamun's family. Journal of the American Medical Association 303, 638–647
-    url: https://doi.org/10.1001/jama.2010.121
+    doi: 10.1001/jama.2010.121
   - titulo: Cline, E. H. (1987) · Amenhotep III and the Aegean. A reassessment of Egypto-Aegean relations in the 14th century B.C. Orientalia 56, 1–36
     url: https://en.wikipedia.org/wiki/Mortuary_Temple_of_Amenhotep_III
   - titulo: Wikipedia · Amenofis III

@@ -23,9 +23,9 @@ fuentes:
   - titulo: Zimansky, P. E. (1985) · Ecology and Empire. The Structure of the Urartian State. Studies in Ancient Oriental Civilization 41. Chicago, Oriental Institute
     url: https://isac.uchicago.edu/research/publications/saoc/saoc-41-ecology-and-empire-structure-urartian-state
   - titulo: Zimansky, P. E. (1995) · Urartian Material Culture as State Assemblage. An Anomaly in the Archaeology of Empire. Bulletin of the American Schools of Oriental Research 299–300, 103–115
-    url: https://doi.org/10.2307/1357348
+    doi: 10.2307/1357348
   - titulo: Zimansky, P. E. (2012) · Urartian and the Urartians. En S. R. Steadman y G. McMahon (eds.), The Oxford Handbook of Ancient Anatolia. Oxford, Oxford University Press
-    url: https://doi.org/10.1093/oxfordhb/9780195376142.013.0024
+    doi: 10.1093/oxfordhb/9780195376142.013.0024
   - titulo: Salvini, M. (1995) · Geschichte und Kultur der Urartäer. Darmstadt, Wissenschaftliche Buchgesellschaft
     url: https://en.wikipedia.org/wiki/Urartu
   - titulo: Salvini, M. (2008–2018) · Corpus dei testi urartei. 5 vols. Roma, CNR

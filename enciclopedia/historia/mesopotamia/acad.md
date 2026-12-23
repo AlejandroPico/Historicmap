@@ -33,9 +33,9 @@ fuentes:
   - titulo: Cooper, J. S. (1983) · The Curse of Agade. Baltimore, Johns Hopkins University Press
     url: https://etcsl.orinst.ox.ac.uk/section2/tr215.htm
   - titulo: Weiss, H., Courty, M.-A., Wetterstrom, W. et al. (1993) · The genesis and collapse of third millennium north Mesopotamian civilization. Science 261, 995–1004
-    url: https://doi.org/10.1126/science.261.5124.995
+    doi: 10.1126/science.261.5124.995
   - titulo: Cullen, H. M., deMenocal, P. B., Hemming, S. et al. (2000) · Climate change and the collapse of the Akkadian empire. Evidence from the deep sea. Geology 28, 379–382
-    url: https://doi.org/10.1130/0091-7613(2000)28<379:CCATCO>2.0.CO;2
+    doi: 10.1130/0091-7613(2000)28<379:CCATCO>2.0.CO;2
   - titulo: Weiss, H. (ed.) (2017) · Megadrought and Collapse. From Early Agriculture to Angkor. Oxford, Oxford University Press
     url: https://en.wikipedia.org/wiki/4.2-kiloyear_event
   - titulo: Wikipedia · Imperio acadio

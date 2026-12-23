@@ -31,21 +31,21 @@ fuentes:
   - titulo: Franke, G. (2016) · A chronology of the Central Nigerian Nok Culture, 1500 BC to the beginning of the Common Era. Journal of African Archaeology 14 (3), 257–289
     url: https://en.wikipedia.org/wiki/Nok_culture
   - titulo: Dunne, J., Höhn, A., Franke, G. et al. (2021) · Honey-collecting in prehistoric West Africa from 3500 years ago. Nature Communications 12, 2227
-    url: https://doi.org/10.1038/s41467-021-22425-4
+    doi: 10.1038/s41467-021-22425-4
   - titulo: Alpern, S. B. (2005) · Did they or didn't they invent it? Iron in sub-Saharan Africa. History in Africa 32, 41–94
-    url: https://doi.org/10.1353/hia.2005.0003
+    doi: 10.1353/hia.2005.0003
   - titulo: Holl, A. F. C. (2009) · Early West African metallurgies. New data and old orthodoxy. Journal of World Prehistory 22, 415–438
-    url: https://doi.org/10.1007/s10963-009-9030-6
+    doi: 10.1007/s10963-009-9030-6
   - titulo: Killick, D. (2015) · Invention and innovation in African iron-smelting technologies. Cambridge Archaeological Journal 25, 307–319
-    url: https://doi.org/10.1017/S0959774314001176
+    doi: 10.1017/S0959774314001176
   - titulo: Bocoum, H. (ed.) (2002) · Aux origines de la métallurgie du fer en Afrique. Une ancienneté méconnue. París, UNESCO
     url: https://en.wikipedia.org/wiki/Iron_metallurgy_in_Africa
   - titulo: Schmidt, P. y Avery, D. H. (1978) · Complex iron smelting and prehistoric culture in Tanzania. Science 201, 1085–1089
-    url: https://doi.org/10.1126/science.201.4361.1085
+    doi: 10.1126/science.201.4361.1085
   - titulo: Bayon, G., Dennielou, B., Etoubleau, J. et al. (2012) · Intensifying weathering and land use in Iron Age Central Africa. Science 335, 1219–1222
-    url: https://doi.org/10.1126/science.1215400
+    doi: 10.1126/science.1215400
   - titulo: Garcin, Y., Deschamps, P., Ménot, G. et al. (2018) · Early anthropogenic impact on Western Central African rainforests 2,600 y ago. PNAS 115, 3261–3266
-    url: https://doi.org/10.1073/pnas.1715336115
+    doi: 10.1073/pnas.1715336115
   - titulo: McIntosh, S. K. (ed.) (1995) · Excavations at Jenné-jeno, Hambarketolo and Kaniana (Inland Niger Delta, Mali). Berkeley, University of California Press
     url: https://en.wikipedia.org/wiki/Djenn%C3%A9-Djenno
   - titulo: Phillipson, D. W. (2005) · African Archaeology. 3.ª ed. Cambridge, Cambridge University Press

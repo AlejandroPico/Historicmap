@@ -32,13 +32,13 @@ fuentes:
   - titulo: Harris, R. (1975) · Ancient Sippar. A Demographic Study of an Old-Babylonian City (1894–1595 B.C.). Estambul, Nederlands Historisch-Archaeologisch Instituut
     url: https://en.wikipedia.org/wiki/Naditu
   - titulo: Robson, E. (2001) · Neither Sherlock Holmes nor Babylon. A reassessment of Plimpton 322. Historia Mathematica 28, 167–206
-    url: https://doi.org/10.1006/hmat.2001.2317
+    doi: 10.1006/hmat.2001.2317
   - titulo: Robson, E. (2001) · The tablet house. A scribal school in Old Babylonian Nippur. Revue d'assyriologie 95, 39–66
     url: https://en.wikipedia.org/wiki/Edubba
   - titulo: Neugebauer, O. y Sachs, A. (1945) · Mathematical Cuneiform Texts. American Oriental Series 29. New Haven
     url: https://en.wikipedia.org/wiki/Plimpton_322
   - titulo: Fowler, D. y Robson, E. (1998) · Square root approximations in Old Babylonian mathematics. YBC 7289 in context. Historia Mathematica 25, 366–378
-    url: https://doi.org/10.1006/hmat.1998.2209
+    doi: 10.1006/hmat.1998.2209
   - titulo: Stone, E. C. (1987) · Nippur Neighborhoods. Studies in Ancient Oriental Civilization 44. Chicago, Oriental Institute
     url: https://en.wikipedia.org/wiki/Nippur
   - titulo: Richardson, S. (2010) · Texts from the Late Old Babylonian Period. Journal of Cuneiform Studies Supplemental Series 2. Boston, ASOR

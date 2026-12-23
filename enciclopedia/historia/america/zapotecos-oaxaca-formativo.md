@@ -27,15 +27,15 @@ fuentes:
   - titulo: Flannery, K. V. y Marcus, J. (2015) · Excavations at San José Mogote 2. The Cognitive Archaeology of a Prehistoric Village. Memoirs of the Museum of Anthropology 58. Ann Arbor, University of Michigan
     url: https://en.wikipedia.org/wiki/San_Jos%C3%A9_Mogote
   - titulo: Marcus, J. y Flannery, K. V. (2004) · The coevolution of ritual and society. New 14C dates from ancient Mexico. Proceedings of the National Academy of Sciences 101, 18257–18261
-    url: https://doi.org/10.1073/pnas.0408551102
+    doi: 10.1073/pnas.0408551102
   - titulo: Blanton, R. E. (1978) · Monte Albán. Settlement Patterns at the Ancient Zapotec Capital. Nueva York, Academic Press
     url: https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n
   - titulo: Blanton, R. E., Kowalewski, S. A., Feinman, G. M. y Finsten, L. M. (1993) · Ancient Mesoamerica. A Comparison of Change in Three Regions. 2.ª ed. Cambridge, Cambridge University Press
     url: https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n
   - titulo: Spencer, C. S. y Redmond, E. M. (2004) · Primary state formation in Mesoamerica. Annual Review of Anthropology 33, 173–199
-    url: https://doi.org/10.1146/annurev.anthro.33.070203.143823
+    doi: 10.1146/annurev.anthro.33.070203.143823
   - titulo: Spencer, C. S. (2010) · Territorial expansion and primary state formation. Proceedings of the National Academy of Sciences 107, 7119–7126
-    url: https://doi.org/10.1073/pnas.1002470107
+    doi: 10.1073/pnas.1002470107
   - titulo: Urcid Serrano, J. (2001) · Zapotec Hieroglyphic Writing. Studies in Pre-Columbian Art and Archaeology 34. Washington, Dumbarton Oaks
     url: https://en.wikipedia.org/wiki/Zapotec_script
   - titulo: Caso, A. (1928) · Las estelas zapotecas. México, Talleres Gráficos de la Nación

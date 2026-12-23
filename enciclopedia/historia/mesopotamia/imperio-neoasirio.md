@@ -36,13 +36,13 @@ fuentes:
   - titulo: Fales, F. M. (2010) · Guerre et paix en Assyrie. Religion et impérialisme. París, Cerf
     url: https://en.wikipedia.org/wiki/Neo-Assyrian_Empire
   - titulo: Frahm, E. (ed.) (2017) · A Companion to Assyria. Hoboken, Wiley-Blackwell
-    url: https://doi.org/10.1002/9781118325216
+    doi: 10.1002/9781118325216
   - titulo: Radner, K. (2015) · Ancient Assyria. A Very Short Introduction. Oxford University Press
-    url: https://doi.org/10.1093/actrade/9780198715900.001.0001
+    doi: 10.1093/actrade/9780198715900.001.0001
   - titulo: Sinha, A. et al. (2019) · Role of climate in the rise and fall of the Neo-Assyrian Empire. Science Advances 5, eaax6656
-    url: https://doi.org/10.1126/sciadv.aax6656
+    doi: 10.1126/sciadv.aax6656
   - titulo: Schneider, A. W. y Adalı, S. F. (2014) · «No harvest was reaped». Demographic and climatic factors in the decline of the Neo-Assyrian Empire. Climatic Change 127, 435–446
-    url: https://doi.org/10.1007/s10584-014-1269-y
+    doi: 10.1007/s10584-014-1269-y
   - titulo: Liverani, M. (2017) · Assyria. The Imperial Mission. Winona Lake, Eisenbrauns
     url: https://en.wikipedia.org/wiki/Neo-Assyrian_Empire
   - titulo: Wikipedia · Neo-Assyrian Empire

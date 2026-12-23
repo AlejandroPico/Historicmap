@@ -38,7 +38,7 @@ fuentes:
   - titulo: Van De Mieroop, M. (2016) · A History of the Ancient Near East, ca. 3000–323 BC. 3.ª ed., Chichester, Wiley-Blackwell
     url: https://en.wikipedia.org/wiki/Ancient_Near_East
   - titulo: Weiss, H. et al. (1993) · The genesis and collapse of third millennium North Mesopotamian civilization. Science 261, 995–1004
-    url: https://doi.org/10.1126/science.261.5124.995
+    doi: 10.1126/science.261.5124.995
 ---
 
 **Shamshi-Adad I** (en acadio *Šamšī-Adad*, en su forma amorrea *Samsī-Addu*, «mi sol es Adad») fue un jefe amorreo que, a finales del siglo XIX a. C., construyó en el norte de Mesopotamia el primer gran reino territorial de la región. Partió de la ciudad de Ekallatum, en el Tigris, tomó [[historia-asiria-antigua|Assur]], conquistó [[historia-mari|Mari]] y dominó toda la Yazira, desde los Zagros hasta el Éufrates. Gobernó desde una nueva capital, **Shubat-Enlil**, y repartió el reino con sus dos hijos. Es el primer soberano mesopotámico cuya personalidad se conoce por cartas privadas, y la tradición asiria posterior lo convirtió en uno de sus reyes, aunque no fuera asirio de origen.

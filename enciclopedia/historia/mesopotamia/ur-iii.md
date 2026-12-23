@@ -38,7 +38,7 @@ fuentes:
   - titulo: Electronic Text Corpus of Sumerian Literature (ETCSL) · The lament for Urim, 2.2.2
     url: https://etcsl.orinst.ox.ac.uk/section2/tr222.htm
   - titulo: Jacobsen, T. y Adams, R. McC. (1958) · Salt and silt in ancient Mesopotamian agriculture. Science 128, 1251–1258
-    url: https://doi.org/10.1126/science.128.3334.1251
+    doi: 10.1126/science.128.3334.1251
   - titulo: Woolley, C. L. (1939) · Ur Excavations V. The Ziggurat and its Surroundings. Londres y Filadelfia, British Museum y University of Pennsylvania
     url: https://en.wikipedia.org/wiki/Ziggurat_of_Ur
   - titulo: Cuneiform Digital Library Initiative (CDLI) · Ur III administrative texts

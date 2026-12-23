@@ -28,15 +28,15 @@ fuentes:
   - titulo: di Lernia, S. (2013) · The emergence and spread of herding in Northern Africa. A critical reappraisal. En Mitchell, P. y Lane, P. (eds.), The Oxford Handbook of African Archaeology. Oxford, 527–540
     url: https://en.wikipedia.org/wiki/Takarkori_rock_shelter
   - titulo: di Lernia, S., Tafuri, M. A. et al. (2013) · Inside the «African cattle complex». Animal burials in the Holocene central Sahara. PLoS ONE 8, e56879
-    url: https://doi.org/10.1371/journal.pone.0056879
+    doi: 10.1371/journal.pone.0056879
   - titulo: Dunne, J., Evershed, R. P. et al. (2012) · First dairying in green Saharan Africa in the fifth millennium BC. Nature 486, 390–394
-    url: https://doi.org/10.1038/nature11186
+    doi: 10.1038/nature11186
   - titulo: Salem, N., van de Loosdrecht, M. S. et al. (2025) · Ancient DNA from the Green Sahara reveals ancestral North African lineage. Nature 641, 144–150
-    url: https://doi.org/10.1038/s41586-025-08793-7
+    doi: 10.1038/s41586-025-08793-7
   - titulo: Sereno, P. C. et al. (2008) · Lakeside cemeteries in the Sahara. 5000 years of Holocene population and environmental change. PLoS ONE 3, e2995
-    url: https://doi.org/10.1371/journal.pone.0002995
+    doi: 10.1371/journal.pone.0002995
   - titulo: Kuper, R. y Kröpelin, S. (2006) · Climate-controlled Holocene occupation in the Sahara. Motor of Africa's evolution. Science 313, 803–807
-    url: https://doi.org/10.1126/science.1130989
+    doi: 10.1126/science.1130989
   - titulo: Keenan, J. (2002) · The lesser gods of the Sahara. Public Archaeology 2, 131–150
     url: https://en.wikipedia.org/wiki/Tassili_n%27Ajjer
   - titulo: Soukopova, J. (2012) · Round Heads. The Earliest Rock Paintings in the Sahara. Newcastle, Cambridge Scholars

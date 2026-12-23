@@ -27,7 +27,7 @@ fuentes:
   - titulo: Reeves, N. (1990) · The Complete Tutankhamun. The King, the Tomb, the Royal Treasure. Londres, Thames and Hudson
     url: https://en.wikipedia.org/wiki/Tutankhamun
   - titulo: Hawass, Z. et al. (2010) · Ancestry and pathology in King Tutankhamun's family. JAMA 303 (7), 638–647
-    url: https://doi.org/10.1001/jama.2010.121
+    doi: 10.1001/jama.2010.121
   - titulo: Eaton-Krauss, M. (2016) · The Unknown Tutankhamun. Londres, Bloomsbury
     url: https://en.wikipedia.org/wiki/Tutankhamun
   - titulo: Bennett, J. (1939) · The restoration inscription of Tut'ankhamūn. Journal of Egyptian Archaeology 25, 8–15
@@ -35,7 +35,7 @@ fuentes:
   - titulo: Comelli, D. et al. (2016) · The meteoritic origin of Tutankhamun's iron dagger blade. Meteoritics and Planetary Science 51, 1301–1309
     url: https://en.wikipedia.org/wiki/Tutankhamun%27s_meteoric_iron_dagger
   - titulo: Nelson, M. R. (2002) · The mummy's curse: historical cohort study. BMJ 325, 1482–1484
-    url: https://doi.org/10.1136/bmj.325.7378.1482
+    doi: 10.1136/bmj.325.7378.1482
   - titulo: Reeves, N. (2015) · The Burial of Nefertiti? Amarna Royal Tombs Project, Valley of the Kings, Occasional Paper 1
     url: https://en.wikipedia.org/wiki/KV62
   - titulo: Griffith Institute · Tutankhamun: Anatomy of an Excavation. Archivo de Howard Carter

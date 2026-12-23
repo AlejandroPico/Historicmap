@@ -28,9 +28,9 @@ fuentes:
   - titulo: Gener Basallote, J. M.ª, Navarro García, M. A., Pajuelo Sáez, J. M., Torres Ortiz, M. y Domínguez-Bella, S. (2014) · Arquitectura y urbanismo de la Gadir fenicia. El yacimiento del «Teatro Cómico» de Cádiz. En Botto, M. (ed.), Los Fenicios en la Bahía de Cádiz. Pisa y Roma, Fabrizio Serra
     url: https://es.wikipedia.org/wiki/Yacimiento_arqueológico_Gadir
   - titulo: Estaca Gómez, V., Yravedra Sainz de los Terreros, J. y Gener Basallote, J. M.ª (2014) · Zooarqueología de los macrovertebrados del yacimiento fenicio del Teatro Cómico (Cádiz). SPAL 24, 55–76
-    url: https://doi.org/10.12795/spal.2015i24.03
+    doi: 10.12795/spal.2015i24.03
   - titulo: Mederos Martín, A. (2011) · La fundación de la ciudad de Gadir y su primer santuario urbano de Astarté-Afrodita. ISIMU 13
-    url: https://doi.org/10.15366/isimu2011.13.011
+    doi: 10.15366/isimu2011.13.011
   - titulo: Schubart, H. y Niemeyer, H. G. (1976) · Trayamar. Los hipogeos fenicios y el asentamiento en la desembocadura del río Algarrobo. Excavaciones Arqueológicas en España 90. Madrid
     url: https://es.wikipedia.org/wiki/Necrópolis_de_Trayamar
   - titulo: Niemeyer, H. G. y Schubart, H. (1969) · Toscanos. Die altpunische Faktorei an der Mündung des Río de Vélez. Madrider Forschungen 6. Berlín, De Gruyter
@@ -42,7 +42,7 @@ fuentes:
   - titulo: Pellicer Catalán, M. (1962) · Excavaciones en la necrópolis púnica «Laurita» del Cerro de San Cristóbal (Almuñécar, Granada). Excavaciones Arqueológicas en España 17. Madrid
     url: https://es.wikipedia.org/wiki/Necrópolis_Laurita
   - titulo: Eshel, T., Erel, Y., Yahalom-Mack, N., Tirosh, O. y Gilboa, A. (2019) · Lead isotopes in silver reveal earliest Phoenician quest for metals in the west Mediterranean. PNAS 116, 6007–6012
-    url: https://doi.org/10.1073/pnas.1817951116
+    doi: 10.1073/pnas.1817951116
   - titulo: Ferrer Albelda, E. (ed.) (2002) · Ex Oriente Lux. Las religiones orientales antiguas en la península ibérica. Sevilla, Universidad de Sevilla
     url: https://es.wikipedia.org/wiki/Templo_de_Melqart_(Gadir)
   - titulo: Wikipedia · Gadir

@@ -21,23 +21,23 @@ ficha:
 relacionados: [historia-iberia-prerromana, historia-iberos-clasicos, historia-iberos-arcaicos, historia-arte-iberico, historia-celtiberos-vetones-vacceos, historia-tartessos, historia-alfabeto, historia-ampurias-griegos-iberia, historia-celtas-meseta, historia-pyrgi-lenguas-italia, historia-sertorio, cultura-vascones, cultura-celtas-continentales]
 fuentes:
   - titulo: Sinner, A. G. y Velaza, J. (eds.) (2019) · Palaeohispanic Languages and Epigraphies. Oxford, Oxford University Press
-    url: https://doi.org/10.1093/oso/9780198790822.001.0001
+    doi: 10.1093/oso/9780198790822.001.0001
   - titulo: Beltrán Lloris, F. y Jordán Cólera, C. (2020) · Celtibérico. Palaeohispanica 20, 631–688
-    url: https://doi.org/10.36707/palaeohispanica.v0i20.395
+    doi: 10.36707/palaeohispanica.v0i20.395
   - titulo: Beltrán Lloris, F., Jordán Cólera, C., Díaz Ariño, B. y Simón Cornago, I. (2021) · The Novallas bronze tablet. An inscription in the Celtiberian language and the Latin alphabet from Spain. Journal of Roman Archaeology 34, 713–733
-    url: https://doi.org/10.1017/S1047759421000635
+    doi: 10.1017/S1047759421000635
   - titulo: Aiestaran, M., Velaza, J., Gorrochategui, J. et al. (2024) · A Vasconic inscription on a bronze hand. Writing and rituality in the Iron Age Irulegi settlement in the Ebro Valley. Antiquity 98, 66–84
-    url: https://doi.org/10.15184/aqy.2023.199
+    doi: 10.15184/aqy.2023.199
   - titulo: Gorrochategui, J. y Velaza, J. (2023) · La mano de Irulegi. Edición y comentarios epigráficos y lingüísticos. Fontes Linguae Vasconum 136, 491–502
-    url: https://doi.org/10.35462/flv136.9_1
+    doi: 10.35462/flv136.9_1
   - titulo: Ferrer i Jané, J. (2023) · La inscripción vascónica de la mano de Irulegi desde la perspectiva ibérica. Fontes Linguae Vasconum 136, 515–538
-    url: https://doi.org/10.35462/flv136.9_3
+    doi: 10.35462/flv136.9_3
   - titulo: Orduña Aznar, E. (2023) · Observaciones sobre la inscripción de la mano de bronce de Irulegi. Fontes Linguae Vasconum 136, 539–549
-    url: https://doi.org/10.35462/flv136.9_4
+    doi: 10.35462/flv136.9_4
   - titulo: Manterola, J. y Mounole, C. (2023) · An assessment of the Basque Interpretation Hypothesis on the inscription contained in the hand of Irulegi. Fontes Linguae Vasconum 136, 583–595
-    url: https://doi.org/10.35462/flv136.9_7
+    doi: 10.35462/flv136.9_7
   - titulo: Martínez-Areta, M. (2023) · ¿Es la lengua de la mano de Irulegi la antecesora directa del euskera histórico? Fontes Linguae Vasconum 136, 617–637
-    url: https://doi.org/10.35462/flv136.9_9
+    doi: 10.35462/flv136.9_9
   - titulo: Ayuntamiento de Pamplona (junio de 2026) · Una inscripción hallada en un resto cerámico del poblado de Irulegi podría ser testimonio del primer numeral vascónico
     url: https://www.pamplona.es/en/node/78494
   - titulo: CSIC (11 de junio de 2024) · Un abecedario en la tablilla de pizarra del yacimiento de Casas del Turuñuelo

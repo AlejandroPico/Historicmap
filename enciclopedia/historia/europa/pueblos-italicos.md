@@ -39,9 +39,9 @@ fuentes:
   - titulo: Heurgon, J. (1957) · Trois études sur le «ver sacrum». Bruselas, Latomus (Collection Latomus 26)
     url: https://en.wikipedia.org/wiki/Ver_sacrum
   - titulo: Antonio, M. L. et al. (2019) · Ancient Rome: A genetic crossroads of Europe and the Mediterranean. Science 366, 708–714
-    url: https://doi.org/10.1126/science.aay6826
+    doi: 10.1126/science.aay6826
   - titulo: Posth, C. et al. (2021) · The origin and legacy of the Etruscans through a 2000-year archeogenomic time transect. Science Advances 7, eabi7673
-    url: https://doi.org/10.1126/sciadv.abi7673
+    doi: 10.1126/sciadv.abi7673
   - titulo: Wikipedia · Pueblos itálicos
     url: https://es.wikipedia.org/wiki/Pueblos_it%C3%A1licos
 ---

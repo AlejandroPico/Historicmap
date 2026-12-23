@@ -31,7 +31,7 @@ fuentes:
   - titulo: Torczyner, H. (1938) · Lachish I. The Lachish Letters. Londres, Oxford University Press
     url: https://en.wikipedia.org/wiki/Lachish_letters
   - titulo: Frumkin, A., Shimron, A. y Rosenbaum, J. (2003) · Radiometric Dating of the Siloam Tunnel, Jerusalem. Nature 425, 169–171
-    url: https://doi.org/10.1038/nature01875
+    doi: 10.1038/nature01875
   - titulo: Avigad, N. y Sass, B. (1997) · Corpus of West Semitic Stamp Seals. Jerusalén, Israel Academy of Sciences and Humanities
     url: https://en.wikipedia.org/wiki/Bulla_(seal)
   - titulo: Mazar, E. (2015) · Is This the Prophet Isaiah's Signature? y King Hezekiah's Seal Bears Phoenician Imagery. Biblical Archaeology Review 41
@@ -41,7 +41,7 @@ fuentes:
   - titulo: Rollston, C. A. (2003) · Non-Provenanced Epigraphs I. Pillaged Antiquities, Northwest Semitic Forgeries, and Protocols for Laboratory Tests. Maarav 10, 135–193
     url: https://en.wikipedia.org/wiki/Jehoash_inscription
   - titulo: Faigenbaum-Golovin, S., Shaus, A., Sober, B. et al. (2016) · Algorithmic Handwriting Analysis of Judah's Military Correspondence Sheds Light on Composition of Biblical Texts. PNAS 113, 4664–4669
-    url: https://doi.org/10.1073/pnas.1522200113
+    doi: 10.1073/pnas.1522200113
   - titulo: Wikipedia · Reino de Judá
     url: https://es.wikipedia.org/wiki/Reino_de_Jud%C3%A1
 ---

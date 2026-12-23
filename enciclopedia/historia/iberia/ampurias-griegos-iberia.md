@@ -26,9 +26,9 @@ fuentes:
   - titulo: Santos Retolaza, M. (2008) · L'arqueologia grega a Empúries. Un discurs en construcció. Annals de l'Institut d'Estudis Empordanesos 39, 49–78
     url: https://raco.cat/index.php/AnnalsEmpordanesos/article/view/122073
   - titulo: Sanmartí-Grego, E. y Santiago, R. A. (1989) · Une nouvelle plaquette de plomb trouvée à Emporion. Zeitschrift für Papyrologie und Epigraphik 77, 36–38
-    url: https://doi.org/10.29091/2747-6448/077/010
+    doi: 10.29091/2747-6448/077/010
   - titulo: Santiago, R. A. (1990) · Encore une fois sur la lettre sur plomb d'Emporion (1985). Zeitschrift für Papyrologie und Epigraphik 80, 79–80
-    url: https://doi.org/10.29091/2747-6448/080/011
+    doi: 10.29091/2747-6448/080/011
   - titulo: Puig, A. M. (2006) · Rhode. Caracterització del jaciment i de les produccions dels seus tallers ceràmics. Tesis doctoral, Universitat de Girona
     url: https://tdx.cat/handle/10803/7847
   - titulo: Martín, G. (1968) · La supuesta colonia griega de Hemeroskopeion. Estudio arqueológico de la zona Denia-Jávea. Saguntum 3
@@ -38,7 +38,7 @@ fuentes:
   - titulo: Puccio, L. (2010) · Les cultes isiaques à Emporion. Pallas 84
     url: https://orbi.uliege.be/bitstream/2268/135639/1/PuccioPallas.pdf
   - titulo: Olalde, I. et al. (2019) · The genomic history of the Iberian Peninsula over the past 8000 years. Science 363, 1230–1234
-    url: https://doi.org/10.1126/science.aav4040
+    doi: 10.1126/science.aav4040
   - titulo: VilaWeb (31 de julio de 2025) · El santuari de Demèter d'Empúries es va mantenir actiu durant sis segles
     url: https://www.vilaweb.cat/noticies/el-santuari-de-demeter-dempuries-es-va-mantenir-actiu-durant-sis-segles/
   - titulo: 3Cat (2021) · Troben una cuina grega al jaciment d'Empúries

@@ -25,9 +25,9 @@ fuentes:
   - titulo: Lemaire, A. (1994) · «House of David» Restored in Moabite Inscription. Biblical Archaeology Review 20 (3), 30–37
     url: https://en.wikipedia.org/wiki/Mesha_Stele
   - titulo: Finkelstein, I., Na'aman, N. y Römer, T. (2019) · Restoring Line 31 in the Mesha Stele. The «House of David» or Biblical Balak? Tel Aviv 46, 3–11
-    url: https://doi.org/10.1080/03344355.2019.1586378
+    doi: 10.1080/03344355.2019.1586378
   - titulo: Levy, T. E., Higham, T., Bronk Ramsey, C. et al. (2008) · High-Precision Radiocarbon Dating and Historical Biblical Archaeology in Southern Jordan. PNAS 105, 16460–16465
-    url: https://doi.org/10.1073/pnas.0804950105
+    doi: 10.1073/pnas.0804950105
   - titulo: Levy, T. E., Najjar, M. y Ben-Yosef, E. (eds.) (2014) · New Insights into the Iron Age Archaeology of Edom, Southern Jordan. Los Ángeles, Cotsen Institute of Archaeology Press
     url: https://en.wikipedia.org/wiki/Khirbat_en-Nahas
   - titulo: Bienkowski, P. (ed.) (1992) · Early Edom and Moab. The Beginning of the Iron Age in Southern Jordan. Sheffield, J. R. Collis

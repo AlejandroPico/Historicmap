@@ -24,15 +24,15 @@ fuentes:
   - titulo: Burger, R. L. (1992) · Chavín and the Origins of Andean Civilization. Londres, Thames and Hudson
     url: https://en.wikipedia.org/wiki/Chav%C3%ADn_culture
   - titulo: Burger, R. L. y Salazar-Burger, L. (1991) · The second season of investigations at the Initial Period center of Cardal, Peru. Journal of Field Archaeology 18, 275–296
-    url: https://doi.org/10.1179/009346991791548654
+    doi: 10.1179/009346991791548654
   - titulo: Burger, R. L. y Gordon, R. B. (1998) · Early Central Andean metalworking from Mina Perdida, Peru. Science 282, 1108–1111
-    url: https://doi.org/10.1126/science.282.5391.1108
+    doi: 10.1126/science.282.5391.1108
   - titulo: Izumi, S. y Terada, K. (1972) · Andes 4. Excavations at Kotosh, Peru, 1963 and 1966. Tokio, University of Tokyo Press
     url: https://es.wikipedia.org/wiki/Kotosh
   - titulo: Grieder, T., Bueno Mendoza, A., Smith, C. E. y Malina, R. M. (1988) · La Galgada, Peru. A Preceramic Culture in Transition. Austin, University of Texas Press
     url: https://en.wikipedia.org/wiki/La_Galgada
   - titulo: Fuchs, P. R., Patzschke, R., Yenque, G. y Briceño, J. (2009) · Del Arcaico Tardío al Formativo Temprano. Las investigaciones en Sechín Bajo, valle de Casma. Boletín de Arqueología PUCP 13, 55–86
-    url: https://doi.org/10.18800/boletindearqueologiapucp.200901.002
+    doi: 10.18800/boletindearqueologiapucp.200901.002
   - titulo: Pozorski, S. y Pozorski, T. (1987) · Early Settlement and Subsistence in the Casma Valley, Peru. Iowa City, University of Iowa Press
     url: https://en.wikipedia.org/wiki/Sech%C3%ADn_Alto
   - titulo: Quilter, J. (1985) · Architecture and chronology at El Paraíso, Peru. Journal of Field Archaeology 12, 279–297

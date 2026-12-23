@@ -26,29 +26,29 @@ fuentes:
   - titulo: UNESCO · Jomon Prehistoric Sites in Northern Japan (Patrimonio Mundial, 2021)
     url: https://whc.unesco.org/en/list/1632
   - titulo: Gakuhari, T. et al. (2020) · Ancient Jomon genome sequence analysis sheds light on migration patterns of early East Asian populations. Communications Biology 3, 437
-    url: https://doi.org/10.1038/s42003-020-01162-2
+    doi: 10.1038/s42003-020-01162-2
   - titulo: Cooke, N. P. et al. (2021) · Ancient genomics reveals tripartite origins of Japanese populations. Science Advances 7, eabh2419
-    url: https://doi.org/10.1126/sciadv.abh2419
+    doi: 10.1126/sciadv.abh2419
   - titulo: Robbeets, M. et al. (2021) · Triangulation supports agricultural spread of the Transeurasian languages. Nature 599, 616–621
-    url: https://doi.org/10.1038/s41586-021-04108-8
+    doi: 10.1038/s41586-021-04108-8
   - titulo: Lee, G.-A. (2011) · The transition from foraging to farming in prehistoric Korea. Current Anthropology 52, S307–S329
-    url: https://doi.org/10.1086/658488
+    doi: 10.1086/658488
   - titulo: Ahn, S.-M. (2010) · The emergence of rice agriculture in Korea. Archaeobotanical perspectives. Archaeological and Anthropological Sciences 2, 89–98
-    url: https://doi.org/10.1007/s12520-010-0029-9
+    doi: 10.1007/s12520-010-0029-9
   - titulo: Nelson, S. M. (1993) · The Archaeology of Korea. Cambridge, Cambridge University Press
     url: https://en.wikipedia.org/wiki/Mumun_pottery_period
   - titulo: Higham, C. (2014) · Early Mainland Southeast Asia. From First Humans to Angkor. Bangkok, River Books
     url: https://en.wikipedia.org/wiki/Charles_Higham_(archaeologist)
   - titulo: Higham, C., Higham, T., Ciarla, R., Douka, K., Kijngam, A. y Rispoli, F. (2011) · The origins of the Bronze Age of Southeast Asia. Journal of World Prehistory 24, 227–274
-    url: https://doi.org/10.1007/s10963-011-9054-6
+    doi: 10.1007/s10963-011-9054-6
   - titulo: White, J. C. y Hamilton, E. G. (2009) · The transmission of early bronze technology to Thailand. New perspectives. Journal of World Prehistory 22, 357–397
-    url: https://doi.org/10.1007/s10963-009-9029-z
+    doi: 10.1007/s10963-009-9029-z
   - titulo: Weber, S., Lehman, H., Barela, T., Hawks, S. y Harriman, D. (2010) · Rice or millets. Early farming strategies in prehistoric central Thailand. Archaeological and Anthropological Sciences 2, 79–88
-    url: https://doi.org/10.1007/s12520-010-0030-3
+    doi: 10.1007/s12520-010-0030-3
   - titulo: McColl, H. et al. (2018) · The prehistoric peopling of Southeast Asia. Science 361, 88–92
-    url: https://doi.org/10.1126/science.aat3628
+    doi: 10.1126/science.aat3628
   - titulo: Lipson, M. et al. (2018) · Ancient genomes document multiple waves of migration in Southeast Asian prehistory. Science 361, 92–95
-    url: https://doi.org/10.1126/science.aat3188
+    doi: 10.1126/science.aat3188
   - titulo: Wikipedia · Ban Chiang; Mumun pottery period; Jōmon period
     url: https://en.wikipedia.org/wiki/Ban_Chiang
 ---

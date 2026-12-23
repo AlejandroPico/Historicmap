@@ -34,7 +34,7 @@ fuentes:
   - titulo: Adams, R. McC. (1981) · Heartland of Cities. Surveys of Ancient Settlement and Land Use on the Central Floodplain of the Euphrates. University of Chicago Press
     url: https://en.wikipedia.org/wiki/Robert_McCormick_Adams_Jr.
   - titulo: Jacobsen, T. y Adams, R. McC. (1958) · Salt and silt in ancient Mesopotamian agriculture. Science 128, 1251–1258
-    url: https://doi.org/10.1126/science.128.3334.1251
+    doi: 10.1126/science.128.3334.1251
   - titulo: Liverani, M. (2014) · The Ancient Near East. History, Society and Economy. Londres, Routledge
     url: https://en.wikipedia.org/wiki/Mario_Liverani
   - titulo: Wikipedia · Sumerian King List
@@ -46,7 +46,7 @@ fuentes:
   - titulo: Larsen, M. T. (1996) · The Conquest of Assyria. Excavations in an Antique Land 1840–1860. Londres, Routledge
     url: https://en.wikipedia.org/wiki/Austen_Henry_Layard
   - titulo: Kennett, D. J. y Kennett, J. P. (2006) · Early state formation in southern Mesopotamia - sea levels, shorelines, and climate change. Journal of Island and Coastal Archaeology 1, 67–99
-    url: https://doi.org/10.1080/15564890600586283
+    doi: 10.1080/15564890600586283
 ---
 
 **Mesopotamia** es el nombre con el que se conoce la región del Próximo Oriente regada por el **Tigris** y el **Éufrates**, que corresponde en su mayor parte al Irak actual, con el noreste de Siria y el sureste de Turquía. Allí surgieron, entre el IV y el III milenio a. C., la primera ciudad, la primera escritura, los primeros Estados con burocracia y los primeros imperios territoriales del mundo. Durante tres milenios, sus habitantes escribieron sobre arcilla en sumerio y en acadio, y sus archivos, recuperados desde mediados del siglo XIX, permiten seguir su historia con un detalle que pocas regiones antiguas igualan: se conocen contratos de compraventa, cartas entre hermanos, juicios por adulterio, recetas de cerveza, listas de raciones de obreros y cálculos de astrónomos.

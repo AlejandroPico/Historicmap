@@ -26,7 +26,7 @@ fuentes:
   - titulo: Lichtheim, M. (1976) · Ancient Egyptian Literature II. The New Kingdom. Berkeley, University of California Press (autobiografía de Ahmose hijo de Abana)
     url: https://en.wikipedia.org/wiki/Ahmose,_son_of_Ebana
   - titulo: Ritner, R. K. y Moeller, N. (2014) · The Ahmose «Tempest Stela», Thera and comparative chronology. Journal of Near Eastern Studies 73, 1–19
-    url: https://doi.org/10.1086/675069
+    doi: 10.1086/675069
   - titulo: Wiener, M. H. y Allen, J. P. (1998) · Separate lives. The Ahmose Tempest Stela and the Theran eruption. Journal of Near Eastern Studies 57, 1–28
     url: https://en.wikipedia.org/wiki/Tempest_Stela
   - titulo: Harvey, S. P. (1998) · The Cults of King Ahmose at Abydos. Tesis doctoral, University of Pennsylvania
@@ -34,7 +34,7 @@ fuentes:
   - titulo: Bietak, M. (1996) · Avaris, the Capital of the Hyksos. Recent Excavations at Tell el-Dab'a. Londres, British Museum Press
     url: https://en.wikipedia.org/wiki/Avaris
   - titulo: Friedrich, W. L. et al. (2006) · Santorini eruption radiocarbon dated to 1627–1600 B.C. Science 312, 548
-    url: https://doi.org/10.1126/science.1125087
+    doi: 10.1126/science.1125087
   - titulo: Wikipedia · Ahmose I
     url: https://es.wikipedia.org/wiki/Ahmose_I
 ---

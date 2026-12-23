@@ -20,79 +20,79 @@ ficha:
 relacionados: [geo-Meghalayan, geo-Northgrippian, geo-Holocene, clima-milankovitch, historia-colapso-bronce-final, historia-cronologia-absoluta, historia-estado-ciudad, historia-acad, historia-imperio-antiguo, historia-primer-periodo-intermedio, historia-declive-indo, historia-longshan-taosi-shimao, historia-iberia-bronce, historia-motillas-mancha, historia-africa-bronce, historia-sahara-pastores, historia-levante, historia-grecia-heladico-antiguo-medio, historia-troya, historia-tera-akrotiri-lineal-a, historia-iran-bronce, prehistoria-bronce-antiguo, prehistoria-sahel-sahara-neolitico]
 fuentes:
   - titulo: Weiss, H., Courty, M.-A., Wetterstrom, W. et al. (1993) · The genesis and collapse of third millennium north Mesopotamian civilization. Science 261, 995–1004
-    url: https://doi.org/10.1126/science.261.5124.995
+    doi: 10.1126/science.261.5124.995
   - titulo: Dalfes, H. N., Kukla, G. y Weiss, H. (eds.) (1997) · Third Millennium BC Climate Change and Old World Collapse. NATO ASI Series I, 49. Berlín, Springer
     url: https://en.wikipedia.org/wiki/4.2-kiloyear_event
   - titulo: Weiss, H. (ed.) (2017) · Megadrought and Collapse. From Early Agriculture to Angkor. Oxford, Oxford University Press
     url: https://en.wikipedia.org/wiki/4.2-kiloyear_event
   - titulo: Cullen, H. M., deMenocal, P. B., Hemming, S. et al. (2000) · Climate change and the collapse of the Akkadian empire. Evidence from the deep sea. Geology 28, 379–382
-    url: https://doi.org/10.1130/0091-7613(2000)28<379:CCATCO>2.0.CO;2
+    doi: 10.1130/0091-7613(2000)28<379:CCATCO>2.0.CO;2
   - titulo: Staubwasser, M., Sirocko, F., Grootes, P. M. y Segl, M. (2003) · Climate change at the 4.2 ka BP termination of the Indus valley civilization and Holocene south Asian monsoon variability. Geophysical Research Letters 30, 1425
-    url: https://doi.org/10.1029/2002GL016822
+    doi: 10.1029/2002GL016822
   - titulo: Staubwasser, M. y Weiss, H. (2006) · Holocene climate and cultural evolution in late prehistoric–early historic West Asia. Quaternary Research 66, 372–387
-    url: https://doi.org/10.1016/j.yqres.2006.09.001
+    doi: 10.1016/j.yqres.2006.09.001
   - titulo: Thompson, L. G. et al. (2002) · Kilimanjaro ice core records. Evidence of Holocene climate change in tropical Africa. Science 298, 589–593
-    url: https://doi.org/10.1126/science.1073198
+    doi: 10.1126/science.1073198
   - titulo: Bar-Matthews, M. y Ayalon, A. (2011) · Mid-Holocene climate variations revealed by high-resolution speleothem records from Soreq Cave, Israel and their correlation with cultural changes. The Holocene 21, 163–171
-    url: https://doi.org/10.1177/0959683610384165
+    doi: 10.1177/0959683610384165
   - titulo: Kathayat, G. et al. (2018) · Evaluating the timing and structure of the 4.2 ka event in the Indian summer monsoon domain from an annually resolved speleothem record from Northeast India. Climate of the Past 14, 1869–1879
-    url: https://doi.org/10.5194/cp-14-1869-2018
+    doi: 10.5194/cp-14-1869-2018
   - titulo: Carolin, S. A. et al. (2019) · Precise timing of abrupt increase in dust activity in the Middle East coincident with 4.2 ka social change. PNAS 116, 67–72
-    url: https://doi.org/10.1073/pnas.1808103115
+    doi: 10.1073/pnas.1808103115
   - titulo: Dixit, Y., Hodell, D. A. y Petrie, C. A. (2014) · Abrupt weakening of the summer monsoon in northwest India ~4100 yr ago. Geology 42, 339–342
-    url: https://doi.org/10.1130/G35236.1
+    doi: 10.1130/G35236.1
   - titulo: Drysdale, R. et al. (2006) · Late Holocene drought responsible for the collapse of Old World civilizations is recorded in an Italian cave flowstone. Geology 34, 101–104
-    url: https://doi.org/10.1130/G22103.1
+    doi: 10.1130/G22103.1
   - titulo: Fleitmann, D. et al. (2003) · Holocene forcing of the Indian monsoon recorded in a stalagmite from southern Oman. Science 300, 1737–1739
-    url: https://doi.org/10.1126/science.1083130
+    doi: 10.1126/science.1083130
   - titulo: Railsback, L. B. et al. (2018) · The timing, two-pulsed nature, and variable climatic expression of the 4.2 ka event. A review and new high-resolution stalagmite data from Namibia. Quaternary Science Reviews 186, 78–90
-    url: https://doi.org/10.1016/j.quascirev.2018.02.015
+    doi: 10.1016/j.quascirev.2018.02.015
   - titulo: Bini, M. et al. (2019) · The 4.2 ka BP Event in the Mediterranean region. An overview. Climate of the Past 15, 555–577
-    url: https://doi.org/10.5194/cp-15-555-2019
+    doi: 10.5194/cp-15-555-2019
   - titulo: Finné, M., Holmgren, K., Sundqvist, H. S., Weiberg, E. y Lindblom, M. (2011) · Climate in the eastern Mediterranean, and adjacent regions, during the past 6000 years. A review. Journal of Archaeological Science 38, 3153–3173
-    url: https://doi.org/10.1016/j.jas.2011.05.007
+    doi: 10.1016/j.jas.2011.05.007
   - titulo: Finné, M. et al. (2017) · Late Bronze Age climate change and the destruction of the Mycenaean Palace of Nestor at Pylos. PLOS ONE 12, e0189447
-    url: https://doi.org/10.1371/journal.pone.0189447
+    doi: 10.1371/journal.pone.0189447
   - titulo: Ön, Z. B., Greaves, A. M., Akçer-Ön, S. y Özeren, M. S. (2021) · A Bayesian test for the 4.2 ka BP abrupt climatic change event in southeast Europe and southwest Asia using structural time series analysis of paleoclimate data. Climatic Change 165, 7
-    url: https://doi.org/10.1007/s10584-021-03010-6
+    doi: 10.1007/s10584-021-03010-6
   - titulo: Ön, Z. B. (2023) · A Bayesian change point analysis re-examines the 4.2 ka BP event in southeast Europe and southwest Asia. Quaternary Science Reviews 312, 108163
-    url: https://doi.org/10.1016/j.quascirev.2023.108163
+    doi: 10.1016/j.quascirev.2023.108163
   - titulo: McKay, N. P., Kaufman, D. S., Arcusa, S. H. et al. (2024) · The 4.2 ka event is not remarkable in the context of Holocene climate variability. Nature Communications 15, 6555
-    url: https://doi.org/10.1038/s41467-024-50886-w
+    doi: 10.1038/s41467-024-50886-w
   - titulo: Middleton, G. D. (2017) · Understanding Collapse. Ancient History and Modern Myths. Cambridge, Cambridge University Press
     url: https://en.wikipedia.org/wiki/Societal_collapse
   - titulo: Middleton, G. D. (2018) · Bang or whimper? Science 361, 1204–1205
-    url: https://doi.org/10.1126/science.aau8834
+    doi: 10.1126/science.aau8834
   - titulo: Riehl, S., Pustovoytov, K. E., Weippert, H., Klett, S. y Hole, F. (2014) · Drought stress variability in ancient Near Eastern agricultural systems evidenced by δ13C in barley grain. PNAS 111, 12348–12353
-    url: https://doi.org/10.1073/pnas.1409516111
+    doi: 10.1073/pnas.1409516111
   - titulo: Wilkinson, T. J. (1994) · The structure and dynamics of dry-farming states in Upper Mesopotamia. Current Anthropology 35, 483–520
-    url: https://doi.org/10.1086/204314
+    doi: 10.1086/204314
   - titulo: deMenocal, P. et al. (2000) · Abrupt onset and termination of the African Humid Period. Rapid climate responses to gradual insolation forcing. Quaternary Science Reviews 19, 347–361
-    url: https://doi.org/10.1016/S0277-3791(99)00081-5
+    doi: 10.1016/S0277-3791(99)00081-5
   - titulo: Kuper, R. y Kröpelin, S. (2006) · Climate-controlled Holocene occupation in the Sahara. Motor of Africa's evolution. Science 313, 803–807
-    url: https://doi.org/10.1126/science.1130989
+    doi: 10.1126/science.1130989
   - titulo: Kröpelin, S. et al. (2008) · Climate-driven ecosystem succession in the Sahara. The past 6000 years. Science 320, 765–768
-    url: https://doi.org/10.1126/science.1154913
+    doi: 10.1126/science.1154913
   - titulo: Shanahan, T. M. et al. (2015) · The time-transgressive termination of the African Humid Period. Nature Geoscience 8, 140–144
-    url: https://doi.org/10.1038/ngeo2329
+    doi: 10.1038/ngeo2329
   - titulo: Tierney, J. E., Pausata, F. S. R. y deMenocal, P. B. (2017) · Rainfall regimes of the Green Sahara. Science Advances 3, e1601503
-    url: https://doi.org/10.1126/sciadv.1601503
+    doi: 10.1126/sciadv.1601503
   - titulo: Claussen, M. et al. (1999) · Simulation of an abrupt change in Saharan vegetation in the Mid-Holocene. Geophysical Research Letters 26, 2037–2040
-    url: https://doi.org/10.1029/1999GL900494
+    doi: 10.1029/1999GL900494
   - titulo: Kaniewski, D., Van Campo, E., Guiot, J., Le Burel, S., Otto, T. y Baeteman, C. (2015) · Drought and societal collapse 3200 years ago in the Eastern Mediterranean. A review. WIREs Climate Change 6, 369–382
-    url: https://doi.org/10.1002/wcc.345
+    doi: 10.1002/wcc.345
   - titulo: Manning, S. W. et al. (2023) · Severe multi-year drought coincident with Hittite collapse around 1198–1196 BC. Nature 614, 719–724
-    url: https://doi.org/10.1038/s41586-022-05693-y
+    doi: 10.1038/s41586-022-05693-y
   - titulo: Pearson, C. et al. (2022) · Geochemical ice-core constraints on the timing and climatic impact of Aniakchak II (1628 BCE) and Thera (Minoan) volcanic eruptions. PNAS Nexus 1, pgac048
-    url: https://doi.org/10.1093/pnasnexus/pgac048
+    doi: 10.1093/pnasnexus/pgac048
   - titulo: Haldon, J. et al. (2018) · History meets palaeoscience. Consilience and collaboration in studying past societal responses to environmental change. PNAS 115, 3210–3218
-    url: https://doi.org/10.1073/pnas.1716912115
+    doi: 10.1073/pnas.1716912115
   - titulo: Degroot, D. et al. (2021) · Towards a rigorous understanding of societal responses to climate change. Nature 591, 539–550
-    url: https://doi.org/10.1038/s41586-021-03190-2
+    doi: 10.1038/s41586-021-03190-2
   - titulo: Butzer, K. W. (2012) · Collapse, environment, and society. PNAS 109, 3632–3639
-    url: https://doi.org/10.1073/pnas.1114845109
+    doi: 10.1073/pnas.1114845109
   - titulo: Hulme, M. (2011) · Reducing the future to climate. A story of climate determinism and reductionism. Osiris 26, 245–266
-    url: https://doi.org/10.1086/661274
+    doi: 10.1086/661274
   - titulo: Höflmayer, F. (ed.) (2017) · The Late Third Millennium in the Ancient Near East. Chronology, C14, and Climate Change. Chicago, Oriental Institute Seminars 11
     url: https://en.wikipedia.org/wiki/4.2-kiloyear_event
   - titulo: Wikipedia · 4.2-kiloyear event

@@ -24,9 +24,9 @@ fuentes:
   - titulo: Lanfranchi, G. B., Roaf, M. y Rollinger, R. (eds.) (2003) · Continuity of Empire (?). Assyria, Media, Persia. Padua, S.A.R.G.O.N.
     url: https://en.wikipedia.org/wiki/Median_kingdom
   - titulo: Radner, K. (2013) · Assyria and the Medes. En D. T. Potts (ed.), The Oxford Handbook of Ancient Iran. Oxford, Oxford University Press
-    url: https://doi.org/10.1093/oxfordhb/9780199733309.013.0032
+    doi: 10.1093/oxfordhb/9780199733309.013.0032
   - titulo: Stephenson, F. R. y Fatoohi, L. J. (1997) · Thales's Prediction of a Solar Eclipse. Journal for the History of Astronomy 28, 279–282
-    url: https://doi.org/10.1177/002182869702800401
+    doi: 10.1177/002182869702800401
   - titulo: Diakonoff, I. M. (1985) · Media. En I. Gershevitch (ed.), The Cambridge History of Iran II. Cambridge, Cambridge University Press, 36–148
     url: https://en.wikipedia.org/wiki/Medes
   - titulo: Stronach, D. y Roaf, M. (2007) · Nush-i Jan I. The Major Buildings of the Median Settlement. Londres, British Institute of Persian Studies

@@ -35,7 +35,7 @@ fuentes:
   - titulo: Singh, U. (2008) · A History of Ancient and Early Medieval India. From the Stone Age to the 12th Century. Delhi, Pearson Longman
     url: https://en.wikipedia.org/wiki/Vedic_period
   - titulo: Tewari, R. (2003) · The origins of iron working in India. New evidence from the Central Ganga Plain and the Eastern Vindhyas. Antiquity 77, 536–544
-    url: https://doi.org/10.1017/S0003598X00092590
+    doi: 10.1017/S0003598X00092590
   - titulo: Lal, B. B. (1955) · Excavation at Hastinapura and other explorations in the Upper Ganga and Sutlej basins, 1950–52. Ancient India 10–11, 5–151
     url: https://en.wikipedia.org/wiki/Painted_Grey_Ware_culture
   - titulo: Kuiper, F. B. J. (1991) · Aryans in the Rigveda. Ámsterdam, Rodopi
@@ -43,9 +43,9 @@ fuentes:
   - titulo: Emeneau, M. B. (1956) · India as a linguistic area. Language 32 (1), 3–16
     url: https://en.wikipedia.org/wiki/Indian_subcontinent_linguistic_area
   - titulo: Narasimhan, V. M., Patterson, N., Moorjani, P. et al. (2019) · The formation of human populations in South and Central Asia. Science 365, eaat7487
-    url: https://doi.org/10.1126/science.aat7487
+    doi: 10.1126/science.aat7487
   - titulo: Moorjani, P., Thangaraj, K., Patterson, N. et al. (2013) · Genetic evidence for recent population mixture in India. American Journal of Human Genetics 93, 422–438
-    url: https://doi.org/10.1016/j.ajhg.2013.07.006
+    doi: 10.1016/j.ajhg.2013.07.006
   - titulo: UNESCO · La tradición del canto védico (Lista representativa del patrimonio cultural inmaterial, 2008; proclamada en 2003)
     url: https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062
   - titulo: Wikipedia · Vedic period; Painted Grey Ware culture; Northern Black Polished Ware

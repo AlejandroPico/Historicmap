@@ -31,7 +31,7 @@ fuentes:
   - titulo: Kenoyer, J. M. (1991) · Urban process in the Indus Tradition. A preliminary model from Harappa. En R. H. Meadow (ed.), Harappa Excavations 1986–1990. Madison, Prehistory Press
     url: https://www.harappa.com/
   - titulo: Valentine, B., Kamenov, G. D., Kenoyer, J. M. et al. (2015) · Evidence for patterns of selective urban migration in the Greater Indus Valley (2600–1900 BC). A lead and strontium isotope mortuary analysis. PLoS ONE 10, e0123103
-    url: https://doi.org/10.1371/journal.pone.0123103
+    doi: 10.1371/journal.pone.0123103
   - titulo: Possehl, G. L. (2002) · The Indus Civilization. A Contemporary Perspective. Walnut Creek, AltaMira Press
     url: https://en.wikipedia.org/wiki/Harappa
   - titulo: Wikipedia · Harappa

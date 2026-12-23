@@ -40,11 +40,11 @@ fuentes:
   - titulo: Avanzini, A. (2016) · By Land and by Sea. A History of South Arabia before Islam Recounted from Inscriptions. Roma, L'Erma di Bretschneider
     url: https://en.wikipedia.org/wiki/Ancient_South_Arabian_script
   - titulo: Almathen, F., Charruau, P., Mohandesan, E. et al. (2016) · Ancient and modern DNA reveal dynamics of domestication and cross-continental dispersal of the dromedary. PNAS 113, 6707–6712
-    url: https://doi.org/10.1073/pnas.1519508113
+    doi: 10.1073/pnas.1519508113
   - titulo: Sapir-Hen, L. y Ben-Yosef, E. (2013) · The introduction of domestic camels to the southern Levant. Evidence from the Aravah Valley. Tel Aviv 40, 277–285
-    url: https://doi.org/10.1179/033443513X13753505864089
+    doi: 10.1179/033443513X13753505864089
   - titulo: Arie, E., Rosen, B. y Namdar, D. (2020) · Cannabis and frankincense at the Judahite shrine of Arad. Tel Aviv 47, 5–28
-    url: https://doi.org/10.1080/03344355.2020.1732046
+    doi: 10.1080/03344355.2020.1732046
   - titulo: Bulliet, R. W. (1975) · The Camel and the Wheel. Cambridge (Mass.), Harvard University Press
     url: https://en.wikipedia.org/wiki/Dromedary
   - titulo: Hausleiter, A. y Eichmann, R. (eds.) (2018) · Tayma I. Archaeological Exploration, Palaeoenvironment, Cultural Contacts. Oxford, Archaeopress

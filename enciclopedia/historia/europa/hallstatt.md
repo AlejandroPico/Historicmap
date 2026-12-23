@@ -24,11 +24,11 @@ fuentes:
   - titulo: Kern, A., Kowarik, K., Rausch, A. W. y Reschreiter, H. (eds.) (2009) · Kingdom of Salt. 7000 Years of Hallstatt. Viena, Naturhistorisches Museum
     url: https://en.wikipedia.org/wiki/Hallstatt
   - titulo: Maixner, F. et al. (2021) · Hallstatt miners consumed blue cheese and beer during the Iron Age and retained a non-Westernized gut microbiome until the Baroque period. Current Biology 31, 5149–5162
-    url: https://doi.org/10.1016/j.cub.2021.09.031
+    doi: 10.1016/j.cub.2021.09.031
   - titulo: Kimmig, W. (1969) · Zum Problem späthallstättischer Adelssitze. En Siedlung, Burg und Stadt (Festschrift P. Grimm). Berlín, Akademie-Verlag
     url: https://en.wikipedia.org/wiki/Heuneburg
   - titulo: Fernández-Götz, M. y Krausse, D. (2013) · Rethinking Early Iron Age urbanisation in Central Europe: the Heuneburg site and its archaeological environment. Antiquity 87, 473–487
-    url: https://doi.org/10.1017/S0003598X00049073
+    doi: 10.1017/S0003598X00049073
   - titulo: Biel, J. (1985) · Der Keltenfürst von Hochdorf. Stuttgart, Theiss
     url: https://en.wikipedia.org/wiki/Hochdorf_Chieftain%27s_Grave
   - titulo: Rolley, C. (ed.) (2003) · La tombe princière de Vix. París, Picard
@@ -36,9 +36,9 @@ fuentes:
   - titulo: Koch, J. T. y Cunliffe, B. (eds.) (2010) · Celtic from the West. Alternative Perspectives from Archaeology, Genetics, Language and Literature. Oxford, Oxbow
     url: https://en.wikipedia.org/wiki/Celtic_from_the_West
   - titulo: Sims-Williams, P. (2020) · An Alternative to 'Celtic from the East' and 'Celtic from the West'. Cambridge Archaeological Journal 30, 511–529
-    url: https://doi.org/10.1017/S0959774320000098
+    doi: 10.1017/S0959774320000098
   - titulo: Patterson, N. et al. (2022) · Large-scale migration into Britain during the Middle to Late Bronze Age. Nature 601, 588–594
-    url: https://doi.org/10.1038/s41586-021-04287-4
+    doi: 10.1038/s41586-021-04287-4
   - titulo: Fernández-Götz, M. (2014) · Identity and Power. The Transformation of Iron Age Societies in Northeast Gaul. Ámsterdam, Amsterdam University Press
     url: https://en.wikipedia.org/wiki/Hallstatt_culture
   - titulo: Wikipedia · Cultura de Hallstatt

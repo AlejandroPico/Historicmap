@@ -39,7 +39,7 @@ fuentes:
   - titulo: Kahl, J. (2007) · Ra is my Lord. Searching for the Rise of the Sun God at the Dawn of Egyptian History. Wiesbaden, Harrassowitz
     url: https://en.wikipedia.org/wiki/Second_Dynasty_of_Egypt
   - titulo: Dee, M., Wengrow, D., Shortland, A. et al. (2013) · An absolute chronology for early Egypt using radiocarbon dating and Bayesian statistical modelling. Proceedings of the Royal Society A 469, 20130395
-    url: https://doi.org/10.1098/rspa.2013.0395
+    doi: 10.1098/rspa.2013.0395
   - titulo: Wikipedia · First Dynasty of Egypt
     url: https://en.wikipedia.org/wiki/First_Dynasty_of_Egypt
   - titulo: Wikipedia · Second Dynasty of Egypt

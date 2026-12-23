@@ -162,6 +162,8 @@ test('political map links after 300 BC resolve the catalogue key', async ({ page
   await page.locator('#encyclopedia-index summary[data-encyclopedia-intro="historia"]').click();
   await page.locator('#encyclopedia-article [data-encyclopedia-entry="historia-mundo-helenistico"]').first().click();
   await expect(page.locator('#encyclopedia')).toHaveAttribute('data-article', 'historia-mundo-helenistico');
+  // Las fuentes que solo llevan DOI también se muestran, con su enlace.
+  await expect(page.locator('#encyclopedia-article .encyclopedia-references a[href^="https://doi.org/10."]').first()).toBeVisible();
   await page.locator('#encyclopedia-article .enc-maplink[data-encyclopedia-site="SELEUCID-EMPIRE"]').first().click();
   await expect(page.locator('#map')).toHaveAttribute('data-focused-site', 'SELEUCID-EMPIRE', { timeout: 90000 });
   expect(errors).toEqual([]);

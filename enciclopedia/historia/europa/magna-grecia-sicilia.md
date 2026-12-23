@@ -23,7 +23,7 @@ fuentes:
   - titulo: Dunbabin, T. J. (1948) · The Western Greeks. The History of Sicily and South Italy from the Foundation of the Greek Colonies to 480 B.C. Oxford, Clarendon Press
     url: https://en.wikipedia.org/wiki/Magna_Graecia
   - titulo: De Angelis, F. (2016) · Archaic and Classical Greek Sicily. A Social and Economic History. Nueva York, Oxford University Press
-    url: https://doi.org/10.1093/acprof:oso/9780195170474.001.0001
+    doi: 10.1093/acprof:oso/9780195170474.001.0001
   - titulo: Carter, J. C. (2006) · Discovering the Greek Countryside at Metaponto. Ann Arbor, University of Michigan Press
     url: https://en.wikipedia.org/wiki/Metapontum
   - titulo: Pugliese Carratelli, G. (ed.) (1996) · I Greci in Occidente. Milán, Bompiani

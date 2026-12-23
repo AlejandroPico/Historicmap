@@ -26,13 +26,13 @@ fuentes:
   - titulo: Meller, H. y Michel, K. (2018) · Die Himmelsscheibe von Nebra. Der Schlüssel zu einer untergegangenen Kultur im Herzen Europas. Berlín, Propyläen
     url: https://de.wikipedia.org/wiki/Himmelsscheibe_von_Nebra
   - titulo: Pernicka, E., Adam, J., Borg, G. et al. (2020) · Why the Nebra Sky Disc dates to the Early Bronze Age. An overview of the interdisciplinary results. Archaeologia Austriaca 104, 89–122
-    url: https://doi.org/10.1553/archaeologia104s89
+    doi: 10.1553/archaeologia104s89
   - titulo: Gebhard, R. y Krause, R. (2020) · Kritische Anmerkungen zum Fundkomplex der sogenannten Himmelsscheibe von Nebra. Archäologische Informationen 43, 325–346
     url: https://de.wikipedia.org/wiki/Himmelsscheibe_von_Nebra
   - titulo: Haustein, M., Gillis, C. y Pernicka, E. (2010) · Tin isotopy. A new method for solving old questions. Archaeometry 52, 816–832
-    url: https://doi.org/10.1111/j.1475-4754.2010.00515.x
+    doi: 10.1111/j.1475-4754.2010.00515.x
   - titulo: Ehser, A., Borg, G. y Pernicka, E. (2011) · Provenance of the gold of the Early Bronze Age Nebra Sky Disk, central Germany. Geochemical characterization of natural gold from Cornwall. European Journal of Mineralogy 23, 895–910
-    url: https://doi.org/10.1127/0935-1221/2011/0023-2140
+    doi: 10.1127/0935-1221/2011/0023-2140
   - titulo: Hansen, R. (2007) · Die Himmelsscheibe von Nebra. Neu interpretiert. Archäologie in Sachsen-Anhalt 4, 289–304
     url: https://en.wikipedia.org/wiki/Nebra_sky_disc
   - titulo: UNESCO · Nebra Sky Disc. Memory of the World Register (2013)

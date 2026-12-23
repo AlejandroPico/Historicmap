@@ -38,7 +38,7 @@ fuentes:
   - titulo: Ayad, M. F. (2009) · God's Wife, God's Servant. The God's Wife of Amun (c. 740–525 BC). Londres, Routledge
     url: https://en.wikipedia.org/wiki/God%27s_Wife_of_Amun
   - titulo: Bronk Ramsey, C. et al. (2010) · Radiocarbon-Based Chronology for Dynastic Egypt. Science 328
-    url: https://doi.org/10.1126/science.1189395
+    doi: 10.1126/science.1189395
   - titulo: Wikipedia · Tercer periodo intermedio de Egipto
     url: https://es.wikipedia.org/wiki/Tercer_periodo_intermedio_de_Egipto
 ---

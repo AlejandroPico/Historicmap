@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.96.0.
-- **Enciclopedia:** 932 páginas, ≈ 3,60 millones de palabras y ≈ 28.900 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.97.0.
+- **Enciclopedia:** 956 páginas, ≈ 3,71 millones de palabras y ≈ 29.500 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 en curso (P13-A, B y C hechas) |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 en curso (P13-A a D hechas) |
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P13-D · India maurya, Reinos Combatientes, Qin Shi Huang y Han occidental.
+**Siguiente paso:** P13-E · Partia, Nabatea, Meroe, Axum temprano y América preclásica.
 
 ---
 
@@ -268,10 +268,10 @@ Cada fase histórica entrega para su intervalo:
 - [x] P13-C · Roma e Hispania (43 páginas).
   - [x] Roma (0.95.0, 27 páginas, región nueva «Roma» en el índice): síntesis e instituciones, conquista de Italia y del Mediterráneo, ejército, sociedad y economía; Cartago, las tres guerras púnicas, Aníbal y Escipión; Gracos, Mario y Sila, Espartaco, Pompeyo y Cicerón, Galias, César, fin de la República; Augusto y su Roma, literatura, religión, ciudad, ciencia y derecho; galos y germanos.
   - [x] Hispania (0.96.0, 16 páginas): síntesis de la Iberia prerromana, íberos clásicos y su arte, escrituras paleohispánicas, celtíberos, vetones y vacceos, pueblos del norte, Ampurias, Baleares y Ebusus; Bárcidas, conquista, Viriato, Numancia, Sertorio, guerras cántabras, Hispania republicana y de Augusto.
-- [ ] P13-D · Maurya (Chandragupta, Ashoka), Reinos Combatientes, Qin Shi Huang, Han occidental.
+- [x] P13-D · Maurya (Chandragupta, Ashoka), Reinos Combatientes, Qin Shi Huang, Han occidental (0.97.0, 24 páginas: India 7, China 12, Asia oriental 3, estepa y sacas, orígenes de la Ruta de la Seda).
 - [ ] P13-E · Partia, Nabatea, Meroe, Axum temprano; mesoamericanos preclásicos.
 - [ ] P13-F · Panoramas del 500 al 1 a. C.: épocas y siglos V–I a. C. (los anales anuales pasan a P24).
-- [ ] P13-G · Personas y obras: (Pericles, Sócrates, Platón, Aristóteles y el Partenón ya hechos en P13-A; Alejandro, Arquímedes, Cleopatra y la piedra de Rosetta, en P13-B; Aníbal, Escipión, César y Augusto, en P13-C) Gran Muralla, guerreros de terracota.
+- [x] P13-G · Personas y obras: (Pericles, Sócrates, Platón, Aristóteles y el Partenón ya hechos en P13-A; Alejandro, Arquímedes, Cleopatra y la piedra de Rosetta, en P13-B; Aníbal, Escipión, César y Augusto, en P13-C; Ashoka, Qin Shi Huang, Sima Qian, la Gran Muralla y los guerreros de terracota, en P13-D). Sin pendientes propios: se cierra con P13-F.
 
 ### P14 · 1–600 ⬜ (~200)
 

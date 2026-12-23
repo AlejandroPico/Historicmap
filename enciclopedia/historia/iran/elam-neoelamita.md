@@ -22,7 +22,7 @@ fuentes:
   - titulo: Waters, M. W. (2000) · A Survey of Neo-Elamite History. State Archives of Assyria Studies 12. Helsinki, Neo-Assyrian Text Corpus Project
     url: https://en.wikipedia.org/wiki/Elam
   - titulo: Potts, D. T. (2016) · The Archaeology of Elam. Formation and Transformation of an Ancient Iranian State. 2.ª ed., Cambridge, Cambridge University Press
-    url: https://doi.org/10.1017/cbo9781316148501
+    doi: 10.1017/cbo9781316148501
   - titulo: Henkelman, W. F. M. (2008) · The Other Gods Who Are. Studies in Elamite-Iranian Acculturation Based on the Persepolis Fortification Texts. Achaemenid History 14. Leiden, Nederlands Instituut voor het Nabije Oosten
     url: https://en.wikipedia.org/wiki/Persepolis_Administrative_Archives
   - titulo: Álvarez-Mon, J. (2010) · The Arjan Tomb. At the Crossroads of the Elamite and the Persian Empires. Acta Iranica 49. Lovaina, Peeters

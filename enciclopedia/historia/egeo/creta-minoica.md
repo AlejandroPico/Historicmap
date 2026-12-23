@@ -39,7 +39,7 @@ fuentes:
   - titulo: Broodbank, C. (2004) · Minoanisation. Proceedings of the Cambridge Philological Society 50, 46–91
     url: https://en.wikipedia.org/wiki/Minoan_civilization
   - titulo: Lazaridis, I., Mittnik, A., Patterson, N. et al. (2017) · Genetic origins of the Minoans and Mycenaeans. Nature 548, 214–218
-    url: https://doi.org/10.1038/nature23310
+    doi: 10.1038/nature23310
   - titulo: Skourtanioti, E., Ringbauer, H., Gnecchi Ruscone, G. A. et al. (2023) · Ancient DNA reveals admixture history and endogamy in the prehistoric Aegean. Nature Ecology and Evolution 7, 290–303
     url: https://en.wikipedia.org/wiki/Minoan_civilization
   - titulo: Sakellarakis, Y. y Sapouna-Sakellaraki, E. (1981) · Drama of death in a Minoan temple. National Geographic 159, 205–222

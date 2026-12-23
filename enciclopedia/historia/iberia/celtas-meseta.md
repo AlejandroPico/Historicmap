@@ -40,7 +40,7 @@ fuentes:
   - titulo: Koch, J. T. y Cunliffe, B. (eds.) (2010) · Celtic from the West. Alternative perspectives from archaeology, genetics, language and literature. Oxford, Oxbow
     url: https://en.wikipedia.org/wiki/Celtic_from_the_West
   - titulo: Olalde, I. et al. (2019) · The genomic history of the Iberian Peninsula over the past 8000 years. Science 363, 1230–1234
-    url: https://doi.org/10.1126/science.aav4040
+    doi: 10.1126/science.aav4040
   - titulo: Villar, F. (2000) · Indoeuropeos y no indoeuropeos en la Hispania prerromana. Salamanca, Universidad de Salamanca
     url: https://es.wikipedia.org/wiki/Lengua_lusitana
   - titulo: Álvarez-Sanchís, J. R. (1999) · Los vettones. Madrid, Real Academia de la Historia

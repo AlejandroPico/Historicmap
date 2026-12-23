@@ -21,9 +21,9 @@ fuentes:
   - titulo: Chapa Brunet, T. (1985) · La escultura ibérica zoomorfa. Madrid, Ministerio de Cultura
     url: https://es.wikipedia.org/wiki/Escultura_ibérica
   - titulo: Luxán, M. P., Prada, J. L., Dorrego, F. y Dorrego, J. F. (2011) · Human bone ashes found in the Dama de Elche (V–IV century B.C.) reveal its use as an ancient cinerary urn. Journal of Cultural Heritage 12 (3), 310–316
-    url: https://doi.org/10.1016/j.culher.2010.12.006
+    doi: 10.1016/j.culher.2010.12.006
   - titulo: Moratalla Jávega, J. (2021) · La Dama de Elche (La Alcudia, Alicante) y sus contextos arqueológicos. Trabajos de Prehistoria 78 (2), 366–380
-    url: https://doi.org/10.3989/tp.2021.12282
+    doi: 10.3989/tp.2021.12282
   - titulo: Olmos, R. y Tortosa, T. (1996) · Reseña crítica de Art Forgery. The Case of the Lady of Elche. Archivo Español de Arqueología 69, 219–226
     url: https://aespa.revistas.csic.es/index.php/aespa/article/view/240
   - titulo: Moffitt, J. F. (1995) · Art Forgery. The Case of the Lady of Elche. Gainesville, University Press of Florida
@@ -31,15 +31,15 @@ fuentes:
   - titulo: Chapa, T. e Izquierdo, I. (coords.) (2010) · La Dama de Baza. Un viaje femenino al más allá. Madrid, Ministerio de Cultura
     url: https://es.wikipedia.org/wiki/Dama_de_Baza
   - titulo: Caballero, A. y Blánquez, J. (2022) · La tumba de la Dama de Baza 50 años después. Estratigrafía y estructura. Cuadernos de Prehistoria y Arqueología de la Universidad de Granada 32
-    url: https://doi.org/10.30827/CPAG.v32i0.23973
+    doi: 10.30827/CPAG.v32i0.23973
   - titulo: Quesada Sanz, F. (2010) · Las armas en la sepultura 155 de la necrópolis de Baza. En La Dama de Baza. Un viaje femenino al más allá
     url: https://www.uam.es/FyL/documento/1446794703229/Dama-de-Baza-Quesada.pdf
   - titulo: Chapa Brunet, T. (2012) · Las esculturas ibéricas del Cerro de los Santos en la Exposición Universal de Viena (1873)
     url: https://core.ac.uk/download/32318548.pdf
   - titulo: Sanmartí, J., Asensio, D., Miró, M. T. y Jornet, R. (2012) · El Castellet de Banyoles (Tivissa). Una ciudad ibérica en el curso inferior del río Ebro. Archivo Español de Arqueología 85, 43–63
-    url: https://doi.org/10.3989/aespa.085.012.003
+    doi: 10.3989/aespa.085.012.003
   - titulo: Grau Mira, I., Amorós López, I. y Segura Martí, J. M. (2022) · Rituales agrarios en la iconografía ibérica de época tardía. A propósito de un excepcional vaso figurado del Cabeço de Mariola. Complutum 33
-    url: https://doi.org/10.5209/cmpl.80894
+    doi: 10.5209/cmpl.80894
   - titulo: Bonet Rosado, H. (1995) · El Tossal de Sant Miquel de Llíria. La antigua Edeta y su territorio. Valencia, Diputación de Valencia
     url: https://es.wikipedia.org/wiki/Edeta
   - titulo: Tortosa Rocamora, T. (2006) · Los estilos y grupos pictóricos de la cerámica ibérica figurada de la Contestania. Mérida, CSIC

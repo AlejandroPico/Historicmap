@@ -33,7 +33,7 @@ fuentes:
   - titulo: Sachs, A. J. y Hunger, H. (1988) · Astronomical Diaries and Related Texts from Babylonia. Vol. I, Diaries from 652 B.C. to 262 B.C. Viena, Österreichische Akademie der Wissenschaften
     url: https://en.wikipedia.org/wiki/Babylonian_astronomical_diaries
   - titulo: Beaulieu, P.-A. (2018) · A History of Babylon, 2200 BC – AD 75. Hoboken, Wiley-Blackwell
-    url: https://doi.org/10.1002/9781119257561
+    doi: 10.1002/9781119257561
   - titulo: Cole, S. W. (1996) · Nippur in Late Assyrian Times, c. 755–612 BC. State Archives of Assyria Studies 4. Helsinki
     url: https://en.wikipedia.org/wiki/Nippur
   - titulo: Wikipedia · Nebuchadnezzar I

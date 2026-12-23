@@ -21,19 +21,19 @@ ficha:
 relacionados: [historia-olmecas-la-venta, historia-olmecas-san-lorenzo, historia-america-formativo, prehistoria-mesoamerica-neolitica, cultura-mesoamerica-arcaica-y-olmeca, historia-invencion-escritura, historia-zapotecos-oaxaca-formativo]
 fuentes:
   - titulo: Inomata, T., Triadan, D., Aoyama, K., Castillo, V. y Yonenobu, H. (2013) · Early ceremonial constructions at Ceibal, Guatemala, and the origins of lowland Maya civilization. Science 340, 467–471
-    url: https://doi.org/10.1126/science.1234493
+    doi: 10.1126/science.1234493
   - titulo: Inomata, T., Triadan, D., Vázquez López, V. A., Fernández-Díaz, J. C. et al. (2020) · Monumental architecture at Aguada Fénix and the rise of Maya civilization. Nature 582, 530–533
-    url: https://doi.org/10.1038/s41586-020-2343-4
+    doi: 10.1038/s41586-020-2343-4
   - titulo: Inomata, T., Fernández-Díaz, J. C., Triadan, D., García Mollinedo, M. et al. (2021) · Origins and spread of formal ceremonial complexes in the Olmec and Maya regions revealed by airborne lidar. Nature Human Behaviour 5, 1487–1501
-    url: https://doi.org/10.1038/s41562-021-01218-1
+    doi: 10.1038/s41562-021-01218-1
   - titulo: Inomata, T., Triadan, D., MacLellan, J. et al. (2017) · High-precision radiocarbon dating of political collapse and dynastic origins at the Maya site of Ceibal, Guatemala. Proceedings of the National Academy of Sciences 114, 1293–1298
-    url: https://doi.org/10.1073/pnas.1618022114
+    doi: 10.1073/pnas.1618022114
   - titulo: Kennett, D. J., Prufer, K. M., Culleton, B. J. et al. (2020) · Early isotopic evidence for maize as a staple grain in the Americas. Science Advances 6, eaba3245
-    url: https://doi.org/10.1126/sciadv.aba3245
+    doi: 10.1126/sciadv.aba3245
   - titulo: Saturno, W. A., Stuart, D. y Beltrán, B. (2006) · Early Maya writing at San Bartolo, Guatemala. Science 311, 1281–1283
-    url: https://doi.org/10.1126/science.1121745
+    doi: 10.1126/science.1121745
   - titulo: Stuart, D., Hurst, H., Beltrán, B. y Saturno, W. (2022) · An early Maya calendar record from San Bartolo, Guatemala. Science Advances 8, eabl9290
-    url: https://doi.org/10.1126/sciadv.abl9290
+    doi: 10.1126/sciadv.abl9290
   - titulo: Hammond, N. (ed.) (1991) · Cuello. An Early Maya Community in Belize. Cambridge, Cambridge University Press
     url: https://en.wikipedia.org/wiki/Cuello
   - titulo: Hansen, R. D. (1998) · Continuity and disjunction. The Pre-Classic antecedents of Classic Maya architecture. En Houston, S. D. (ed.), Function and Meaning in Classic Maya Architecture. Washington, Dumbarton Oaks

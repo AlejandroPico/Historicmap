@@ -19,21 +19,21 @@ ficha:
 relacionados: [historia-civilizacion-indo, historia-harappa, historia-mohenjo-daro, historia-lothal-dholavira, historia-escritura-indo, historia-acad, historia-isin-larsa, cultura-india-vedica-y-reinos-del-ganges, geo-Meghalayan, prehistoria-bronce-antiguo, historia-bmac, historia-indoarios]
 fuentes:
   - titulo: Giosan, L., Clift, P. D., Macklin, M. G. et al. (2012) · Fluvial landscapes of the Harappan civilization. Proceedings of the National Academy of Sciences 109, E1688–E1694
-    url: https://doi.org/10.1073/pnas.1112743109
+    doi: 10.1073/pnas.1112743109
   - titulo: Singh, A., Thomsen, K. J., Sinha, R. et al. (2017) · Counter-intuitive influence of Himalayan river morphodynamics on Indus Civilisation urban settlements. Nature Communications 8, 1617
-    url: https://doi.org/10.1038/s41467-017-01643-9
+    doi: 10.1038/s41467-017-01643-9
   - titulo: Dixit, Y., Hodell, D. A. y Petrie, C. A. (2014) · Abrupt weakening of the summer monsoon in northwest India ~4100 yr ago. Geology 42, 339–342
-    url: https://doi.org/10.1130/G35236.1
+    doi: 10.1130/G35236.1
   - titulo: Staubwasser, M., Sirocko, F., Grootes, P. M. y Segl, M. (2003) · Climate change at the 4.2 ka BP termination of the Indus valley civilization and Holocene south Asian monsoon variability. Geophysical Research Letters 30, 1425
-    url: https://doi.org/10.1029/2002GL016822
+    doi: 10.1029/2002GL016822
   - titulo: Giesche, A., Staubwasser, M., Petrie, C. A. y Hodell, D. A. (2019) · Indian winter and summer monsoon strength over the 4.2 ka BP event in foraminifer isotope records from the Indus River delta in the Arabian Sea. Climate of the Past 15, 73–90
-    url: https://doi.org/10.5194/cp-15-73-2019
+    doi: 10.5194/cp-15-73-2019
   - titulo: Robbins Schug, G., Blevins, K. E., Cox, B. et al. (2013) · Infection, disease, and biosocial processes at the end of the Indus Civilization. PLoS ONE 8, e84814
-    url: https://doi.org/10.1371/journal.pone.0084814
+    doi: 10.1371/journal.pone.0084814
   - titulo: Possehl, G. L. (1997) · The transformation of the Indus Civilization. Journal of World Prehistory 11, 425–472
-    url: https://doi.org/10.1007/BF02220556
+    doi: 10.1007/BF02220556
   - titulo: Petrie, C. A. et al. (2017) · Adaptation to variable environments, resilience to climate change. Investigating Land, Water and Settlement in Indus Northwest India. Current Anthropology 58, 1–30
-    url: https://doi.org/10.1086/690112
+    doi: 10.1086/690112
   - titulo: Kenoyer, J. M. (1998) · Ancient Cities of the Indus Valley Civilization. Karachi, Oxford University Press
     url: https://www.harappa.com/
   - titulo: Dales, G. F. (1964) · The mythical massacre at Mohenjo-daro. Expedition 6 (3), 36–43

@@ -32,9 +32,9 @@ fuentes:
   - titulo: Tykot, R. H. (1994) · Sea peoples in Etruria? Italian contacts with the eastern Mediterranean in the Late Bronze Age. Etruscan Studies 1, 59–83
     url: https://en.wikipedia.org/wiki/Sea_Peoples
   - titulo: Marcus, J. H., Posth, C., Ringbauer, H. et al. (2020) · Genetic history from the Middle Neolithic to present on the Mediterranean island of Sardinia. Nature Communications 11, 939
-    url: https://doi.org/10.1038/s41467-020-14523-6
+    doi: 10.1038/s41467-020-14523-6
   - titulo: Fernandes, D. M., Mittnik, A., Olalde, I. et al. (2020) · The spread of steppe and Iranian-related ancestry in the islands of the western Mediterranean. Nature Ecology and Evolution 4, 334–345
-    url: https://doi.org/10.1038/s41559-020-1102-0
+    doi: 10.1038/s41559-020-1102-0
   - titulo: Usai, A. y Zucca, R. (eds.) (2015) · Le sculture di Mont'e Prama. Contesto, scavi e materiali. Roma, Gangemi
     url: https://en.wikipedia.org/wiki/Giants_of_Mont%27e_Prama
   - titulo: Grosjean, R. (1966) · La Corse avant l'histoire. París, Klincksieck

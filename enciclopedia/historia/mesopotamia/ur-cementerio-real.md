@@ -40,7 +40,7 @@ fuentes:
   - titulo: Zettler, R. L. y Horne, L. (eds.) (1998) · Treasures from the Royal Tombs of Ur. Filadelfia, University of Pennsylvania Museum
     url: https://www.penn.museum/collections/highlights/near-east/ur.php
   - titulo: Baadsgaard, A., Monge, J., Cox, S. y Zettler, R. L. (2011) · Human sacrifice and intentional corpse preservation in the Royal Cemetery of Ur. Antiquity 85, 27–42
-    url: https://doi.org/10.1017/S0003598X00067405
+    doi: 10.1017/S0003598X00067417
   - titulo: Pollock, S. (1991) · Of priestesses, princes and poor relations. The dead in the Royal Cemetery of Ur. Cambridge Archaeological Journal 1, 171–189
     url: https://en.wikipedia.org/wiki/Royal_Cemetery_at_Ur
   - titulo: Dickson, D. B. (2006) · Public transcripts expressed in theatres of cruelty. The Royal Graves at Ur in Mesopotamia. Cambridge Archaeological Journal 16, 123–144

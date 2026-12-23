@@ -41,7 +41,7 @@ fuentes:
   - titulo: Van der Perre, A. (2014) · The year 16 graffito of Akhenaten in Dayr Abū Ḥinnis. Journal of Egyptian History 7, 67–108
     url: https://en.wikipedia.org/wiki/Nefertiti
   - titulo: Hawass, Z. et al. (2010) · Ancestry and pathology in King Tutankhamun's family. JAMA 303 (7), 638–647
-    url: https://doi.org/10.1001/jama.2010.121
+    doi: 10.1001/jama.2010.121
   - titulo: Rose, J. y Dabbs, G. (2013 y ss.) · Informes del South Tombs Cemetery. Amarna Project
     url: https://www.amarnaproject.com/pages/recent_projects/excavation/south_tombs_cemetery/
   - titulo: Wikipedia · Akenatón

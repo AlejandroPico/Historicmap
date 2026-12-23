@@ -21,25 +21,25 @@ ficha:
 relacionados: [historia-talayotico, historia-iberia-prerromana, historia-baleares-bronce, historia-cartago-clasica, historia-cartago-arcaica, historia-gadir-fenicios-peninsula, historia-iberos-clasicos, historia-ampurias-griegos-iberia, historia-primera-guerra-punica, historia-segunda-guerra-punica, historia-destruccion-cartago, historia-conquista-romana-hispania, historia-sertorio, historia-hispania-augusto]
 fuentes:
   - titulo: Costa, B. y Fernández, J. H. (1997) · Ebusus Phoenissa et Poena. La isla de Ibiza en época fenicio-púnica. Espacio, Tiempo y Forma, serie I, 10, 391–445
-    url: https://doi.org/10.5944/etfi.10.1997.4661
+    doi: 10.5944/etfi.10.1997.4661
   - titulo: Costa, B. (2019) · Ibiza. En The Oxford Handbook of the Phoenician and Punic Mediterranean. Oxford, Oxford University Press, 568–583
-    url: https://doi.org/10.1093/oxfordhb/9780190499341.013.37
+    doi: 10.1093/oxfordhb/9780190499341.013.37
   - titulo: Marín Ceballos, M. C., Belén Deamos, M. y Jiménez Flores, A. M. (2010) · El proyecto de estudio de los materiales de la cueva de Es Culleram. Mainake 32 (1), 133–157
     url: https://core.ac.uk/download/51391616.pdf
   - titulo: Gómez Bellard, C., Marí i Costa, V. y Puig Moragón, R. M. (2005) · Evolución del poblamiento rural en el NE de Ibiza en época púnica y romana. Saguntum 37, 27–43
     url: https://ojs.uv.es/index.php/saguntum/article/view/1026
   - titulo: Prados Martínez, F., Jiménez Vialás, H. y Torres Gomariz, O. (2021) · Un nuevo hito para el estudio de la poliorcética púnica. El acceso en codo de Son Catlar. Gladius 41, 25–43
-    url: https://doi.org/10.3989/gladius.2021.02
+    doi: 10.3989/gladius.2021.02
   - titulo: Jiménez Vialás, H. y Torres Gomariz, O. (2021) · De la Protohistoria a la Historia en Menorca. Arquitectura y organización espacial en Son Catlar. Archivo Español de Arqueología 94, e17
-    url: https://doi.org/10.3989/aespa.094.021.17
+    doi: 10.3989/aespa.094.021.17
   - titulo: Vallori Márquez, B. et al. (2023) · El fuerte romano republicano de Ses Salines (Mallorca). Aportaciones a sus características y cronología. Gladius 43, 33–52
-    url: https://doi.org/10.3989/gladius.2023.03
+    doi: 10.3989/gladius.2023.03
   - titulo: Valenzuela, A., Alcover, J. A. y Cau, M. Á. (2017) · The impact of Roman conquest on the pattern of livestock exploitation on the Balearic Islands. Archaeofauna 26, 127–142
-    url: https://doi.org/10.15366/archaeofauna2017.26.009
+    doi: 10.15366/archaeofauna2017.26.009
   - titulo: Orfila, M., Arribas, A. y Cau, M. Á. (1999) · La ciudad romana de Pollentia. El foro. Archivo Español de Arqueología 72, 99–118
     url: https://aespa.revistas.csic.es/index.php/aespa/article/view/298
   - titulo: Carbonell Pastor, S. (2025) · Visibility and spatial organization in the prehistoric rock-cut tomb necropolis of Menorca. Virtual Archaeology Review 17, 73–94
-    url: https://doi.org/10.4995/var.2026.24409
+    doi: 10.4995/var.2026.24409
   - titulo: UNESCO (1999) · Ibiza, biodiversidad y cultura
     url: https://whc.unesco.org/es/list/417
   - titulo: UNESCO (2023) · Menorca talayótica

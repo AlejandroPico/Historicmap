@@ -24,15 +24,15 @@ fuentes:
   - titulo: Marinatos, S. (1939) · The volcanic destruction of Minoan Crete. Antiquity 13, 425–439
     url: https://en.wikipedia.org/wiki/Spyridon_Marinatos
   - titulo: Friedrich, W. L., Kromer, B., Friedrich, M. et al. (2006) · Santorini eruption radiocarbon dated to 1627–1600 B.C. Science 312, 548
-    url: https://doi.org/10.1126/science.1125087
+    doi: 10.1126/science.1125087
   - titulo: Manning, S. W., Bronk Ramsey, C., Kutschera, W. et al. (2006) · Chronology for the Aegean Late Bronze Age 1700–1400 B.C. Science 312, 565–569
-    url: https://doi.org/10.1126/science.1125682
+    doi: 10.1126/science.1125682
   - titulo: Pearson, C. L., Brewer, P. W., Brown, D. et al. (2018) · Annual radiocarbon record indicates 16th century BCE date for the Thera eruption. Science Advances 4, eaar8241
-    url: https://doi.org/10.1126/sciadv.aar8241
+    doi: 10.1126/sciadv.aar8241
   - titulo: Manning, S. W. (2022) · Second Intermediate Period date for the Thera (Santorini) eruption and historical implications. PLoS ONE 17, e0274835
-    url: https://doi.org/10.1371/journal.pone.0274835
+    doi: 10.1371/journal.pone.0274835
   - titulo: Şahoğlu, V., Sterba, J. H., Katz, T. et al. (2022) · Volcanic ash, victims, and tsunami debris from the Late Bronze Age Thera eruption discovered at Çeşme-Bağlararası (Turkey). PNAS 119, e2114213118
-    url: https://doi.org/10.1073/pnas.2114213118
+    doi: 10.1073/pnas.2114213118
   - titulo: Karstens, J., Preine, J., Crutchley, G. J. et al. (2023) · Revised Minoan eruption volume as benchmark for large volcanic eruptions. Nature Communications 14, 2497
     url: https://en.wikipedia.org/wiki/Minoan_eruption
   - titulo: Bietak, M. (2003) · Science versus archaeology. Problems and consequences of high Aegean chronology. En M. Bietak (ed.), The Synchronisation of Civilisations in the Eastern Mediterranean in the Second Millennium B.C. II. Viena, Österreichische Akademie der Wissenschaften

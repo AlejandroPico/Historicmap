@@ -25,7 +25,7 @@ fuentes:
   - titulo: Hornung, E., Krauss, R. y Warburton, D. A. (eds.) (2006) · Ancient Egyptian Chronology. Leiden, Brill
     url: https://en.wikipedia.org/wiki/Egyptian_chronology
   - titulo: Bronk Ramsey, C., Dee, M. W., Rowland, J. M. et al. (2010) · Radiocarbon-based chronology for dynastic Egypt. Science 328, 1554–1557
-    url: https://doi.org/10.1126/science.1189395
+    doi: 10.1126/science.1189395
   - titulo: Strudwick, N. (2005) · Texts from the Pyramid Age. Writings from the Ancient World 16. Atlanta, Society of Biblical Literature
     url: https://en.wikipedia.org/wiki/Autobiography_of_Weni
   - titulo: Strudwick, N. (1985) · The Administration of Egypt in the Old Kingdom. The Highest Titles and their Holders. Londres, KPI

@@ -35,9 +35,9 @@ fuentes:
   - titulo: Reich, D., Thangaraj, K., Patterson, N., Price, A. L. y Singh, L. (2009) · Reconstructing Indian population history. Nature 461, 489–494
     url: https://en.wikipedia.org/wiki/Genetics_and_archaeogenetics_of_South_Asia
   - titulo: Narasimhan, V. M., Patterson, N., Moorjani, P. et al. (2019) · The formation of human populations in South and Central Asia. Science 365, eaat7487
-    url: https://doi.org/10.1126/science.aat7487
+    doi: 10.1126/science.aat7487
   - titulo: Shinde, V., Narasimhan, V. M., Rohland, N. et al. (2019) · An ancient Harappan genome lacks ancestry from steppe pastoralists or Iranian farmers. Cell 179, 729–735
-    url: https://doi.org/10.1016/j.cell.2019.08.048
+    doi: 10.1016/j.cell.2019.08.048
   - titulo: Lubotsky, A. (2001) · The Indo-Iranian substratum. En C. Carpelan, A. Parpola y P. Koskikallio (eds.), Early Contacts between Uralic and Indo-European. Helsinki, Société Finno-Ougrienne
     url: https://en.wikipedia.org/wiki/Proto-Indo-Iranian_language
   - titulo: Witzel, M. y Farmer, S. (2000) · Horseplay in Harappa. The Indus Valley decipherment hoax. Frontline 17 (20)

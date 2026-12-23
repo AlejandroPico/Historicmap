@@ -24,7 +24,7 @@ fuentes:
   - titulo: Polignac, F. de (1984) · La naissance de la cité grecque. Cultes, espace et société, VIIIe–VIIe siècles avant J.-C. París, La Découverte
     url: https://en.wikipedia.org/wiki/Polis
   - titulo: Snodgrass, A. M. (1965) · The hoplite reform and history. Journal of Hellenic Studies 85, 110–122
-    url: https://doi.org/10.2307/628813
+    doi: 10.2307/628813
   - titulo: van Wees, H. (2004) · Greek Warfare. Myths and Realities. Londres, Duckworth
     url: https://en.wikipedia.org/wiki/Hoplite
   - titulo: Echeverría Rey, F. (2008) · Ciudadanos, campesinos y soldados. El nacimiento de la «pólis» griega y la teoría de la «revolución hoplita». Madrid, CSIC
@@ -32,7 +32,7 @@ fuentes:
   - titulo: Gagarin, M. (1986) · Early Greek Law. Berkeley, University of California Press
     url: https://en.wikipedia.org/wiki/Draco_(lawgiver)
   - titulo: Kraay, C. M. (1964) · Hoards, small change and the origin of coinage. Journal of Hellenic Studies 84, 76–91
-    url: https://doi.org/10.2307/627696
+    doi: 10.2307/627696
   - titulo: Burkert, W. (1992) · The Orientalizing Revolution. Near Eastern Influence on Greek Culture in the Early Archaic Age. Cambridge (Mass.), Harvard University Press
     url: https://en.wikipedia.org/wiki/Orientalizing_period
   - titulo: Kirk, G. S., Raven, J. E. y Schofield, M. (1983) · The Presocratic Philosophers. 2.ª ed. Cambridge, Cambridge University Press

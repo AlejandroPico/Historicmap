@@ -24,15 +24,15 @@ fuentes:
   - titulo: Gibson, J. L. (2000) · The Ancient Mounds of Poverty Point. Place of Rings. Gainesville, University Press of Florida
     url: https://en.wikipedia.org/wiki/Poverty_Point
   - titulo: Ortmann, A. L. y Kidder, T. R. (2013) · Building Mound A at Poverty Point, Louisiana. Monumental public architecture, ritual practice, and implications for hunter-gatherer complexity. Geoarchaeology 28, 66–86
-    url: https://doi.org/10.1002/gea.21430
+    doi: 10.1002/gea.21430
   - titulo: Saunders, J. W., Mandel, R. D., Saucier, R. T. et al. (1997) · A mound complex in Louisiana at 5400–5000 years before the present. Science 277, 1796–1799
-    url: https://doi.org/10.1126/science.277.5333.1796
+    doi: 10.1126/science.277.5333.1796
   - titulo: Saunders, J. W., Mandel, R. D., Sampson, C. G. et al. (2005) · Watson Brake, a Middle Archaic mound complex in northeast Louisiana. American Antiquity 70, 631–668
     url: https://en.wikipedia.org/wiki/Watson_Brake
   - titulo: Sassaman, K. E. (2005) · Poverty Point as structure, event, process. Journal of Archaeological Method and Theory 12, 335–364
-    url: https://doi.org/10.1007/s10816-005-8460-4
+    doi: 10.1007/s10816-005-8460-4
   - titulo: Kidder, T. R. (2006) · Climate change and the Archaic to Woodland transition (3000–2500 cal B.P.) in the Mississippi River basin. American Antiquity 71, 195–231
-    url: https://doi.org/10.2307/40035903
+    doi: 10.2307/40035903
   - titulo: Russo, M. (2006) · Archaic shell rings of the Southeast U.S. National Historic Landmarks Historic Context. Tallahassee, National Park Service
     url: https://en.wikipedia.org/wiki/Shell_ring
   - titulo: Sassaman, K. E. y Anderson, D. G. (eds.) (1996) · Archaeology of the Mid-Holocene Southeast. Gainesville, University Press of Florida

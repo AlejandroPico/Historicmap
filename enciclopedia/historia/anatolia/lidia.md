@@ -27,7 +27,7 @@ fuentes:
   - titulo: Cahill, N. D. (ed.) (2010) · Lidyalılar ve Dünyaları / The Lydians and Their World. Estambul, Yapı Kredi
     url: https://en.wikipedia.org/wiki/Lydia
   - titulo: Cahill, N. D. y Kroll, J. H. (2005) · New Archaic coin finds at Sardis. American Journal of Archaeology 109, 589–617
-    url: https://doi.org/10.3764/aja.109.4.589
+    doi: 10.3764/aja.109.4.589
   - titulo: Ramage, A. y Craddock, P. (2000) · King Croesus' Gold. Excavations at Sardis and the History of Gold Refining. Londres, British Museum Press
     url: https://en.wikipedia.org/wiki/Croesus
   - titulo: Kerschner, M. y Konuk, K. (2020) · Electrum coins and their archaeological context. The case of the Artemision of Ephesus. En P. van Alfen y U. Wartenberg (eds.), White Gold. Studies in Early Electrum Coinage. Nueva York y Jerusalén, ANS e Israel Museum

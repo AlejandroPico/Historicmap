@@ -25,15 +25,15 @@ fuentes:
   - titulo: Petrie, W. M. F. (1883) · The Pyramids and Temples of Gizeh. Londres, Field and Tuer
     url: https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza
   - titulo: Morishima, K., Kuno, M., Nishio, A. et al. (2017) · Discovery of a big void in Khufu's Pyramid by observation of cosmic-ray muons. Nature 552, 386–390
-    url: https://doi.org/10.1038/nature24647
+    doi: 10.1038/nature24647
   - titulo: Procureur, S., Morishima, K., Elkarmoty, M. et al. (2023) · Precise characterization of a corridor-shaped structure in Khufu's Pyramid by observation of cosmic-ray muons. Nature Communications 14, 1144
-    url: https://doi.org/10.1038/s41467-023-36351-0
+    doi: 10.1038/s41467-023-36351-0
   - titulo: Lehner, M. (2002) · The Pyramid Age settlement of the southern mount at Giza. Journal of the American Research Center in Egypt 39, 27–74
     url: https://en.wikipedia.org/wiki/Heit_el-Ghurab
   - titulo: Fall, A., Weber, B., Pakpour, M. et al. (2014) · Sliding friction on wet and dry sand. Physical Review Letters 112, 175502
-    url: https://doi.org/10.1103/PhysRevLett.112.175502
+    doi: 10.1103/PhysRevLett.112.175502
   - titulo: Ghoneim, E., Ralph, T. J., Onstine, S. et al. (2024) · The Egyptian pyramid chain was built along the now abandoned Ahramat Nile Branch. Communications Earth & Environment 5, 233
-    url: https://doi.org/10.1038/s43247-024-01379-7
+    doi: 10.1038/s43247-024-01379-7
   - titulo: Reisner, G. A. (1931) · Mycerinus. The Temples of the Third Pyramid at Giza. Cambridge (Mass.), Harvard University Press
     url: https://en.wikipedia.org/wiki/Pyramid_of_Menkaure
   - titulo: Lehner, M. (1997) · The Complete Pyramids. Londres, Thames and Hudson

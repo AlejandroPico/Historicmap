@@ -40,9 +40,9 @@ fuentes:
   - titulo: Özgüç, T. (2003) · Kültepe Kaniš/Neša. The Earliest International Trade Center and the Oldest Capital City of the Hittites. Estambul, Middle Eastern Culture Center in Japan
     url: https://en.wikipedia.org/wiki/Tahsin_%C3%96zg%C3%BC%C3%A7
   - titulo: Manning, S. W. et al. (2016) · Integrated tree-ring-radiocarbon high-resolution timeframe to resolve earlier second millennium BCE Mesopotamian chronology. PLoS ONE 11, e0157144
-    url: https://doi.org/10.1371/journal.pone.0157144
+    doi: 10.1371/journal.pone.0157144
   - titulo: Barjamovic, G., Chaney, T., Coşar, K. y Hortaçsu, A. (2019) · Trade, merchants, and the lost cities of the Bronze Age. The Quarterly Journal of Economics 134, 1455–1503
-    url: https://doi.org/10.1093/qje/qjz009
+    doi: 10.1093/qje/qjz009
 ---
 
 En la primera mitad del II milenio a. C., **Assur** era una ciudad pequeña sobre un espolón rocoso del **Tigris**, en el norte del actual Irak, sin un territorio agrícola extenso ni un ejército notable. Sin embargo, durante unos dos siglos sus habitantes organizaron una de las redes comerciales más complejas de la Antigüedad: compraban **estaño** llegado del este y **tejidos** de lana fabricados en la propia ciudad o en Babilonia, los transportaban en caravanas de asnos a lo largo de unos 1.000 km hasta la **Anatolia** central y los cambiaban por **plata** y **oro**. Su centro en Anatolia era el barrio de mercaderes (*kārum*) de **Kanesh**, en la colina de **Kültepe**, cerca de Kayseri, donde se han recuperado unas **23.000 tablillas** en asirio antiguo: cartas comerciales y familiares, contratos, juicios y cuentas. Son la mayor documentación privada de la Edad del Bronce y la primera que permite estudiar una economía mercantil desde dentro.

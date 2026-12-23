@@ -20,21 +20,21 @@ ficha:
 relacionados: [historia-bronce-estano, historia-colapso-bronce-final, prehistoria-metalurgia-temprana, historia-tutankamon, historia-hititas, historia-hattusa, historia-chipre-hierro, historia-filisteos, historia-grecia-edad-oscura, historia-imperio-neoasirio, historia-urartu, historia-india-vedica, historia-mahajanapadas, historia-primaveras-otonos, historia-zhou-occidentales, historia-hallstatt, historia-villanoviano-etruscos, historia-europa-hierro-norte-este, historia-iberia-hierro, historia-bronce-final-atlantico, historia-nok-hierro-africano, historia-napata-meroe-temprano, historia-cartago-arcaica, historia-alfabeto-escrituras-hierro, historia-imperios-universales, historia-era-axial, historia-panorama-hierro-temprano, historia-panorama-hierro-imperios]
 fuentes:
   - titulo: Erb-Satullo, N. L. (2019) · The innovation and adoption of iron in the ancient Near East. Journal of Archaeological Research 27, 557–607
-    url: https://doi.org/10.1007/s10814-019-09129-6
+    doi: 10.1007/s10814-019-09129-6
   - titulo: Yahalom-Mack, N. y Eliyahu-Behar, A. (2015) · The transition from bronze to iron in Canaan. Chronology, technology, and context. Radiocarbon 57, 285–305
-    url: https://doi.org/10.2458/azu_rc.57.18563
+    doi: 10.2458/azu_rc.57.18563
   - titulo: Jambon, A. (2017) · Bronze Age iron. Meteoritic or not? A chemical strategy. Journal of Archaeological Science 88, 47–53
-    url: https://doi.org/10.1016/j.jas.2017.09.008
+    doi: 10.1016/j.jas.2017.09.008
   - titulo: Comelli, D. et al. (2016) · The meteoritic origin of Tutankhamun's iron dagger blade. Meteoritics & Planetary Science 51, 1301–1309
-    url: https://doi.org/10.1111/maps.12664
+    doi: 10.1111/maps.12664
   - titulo: Rehren, Th., Belgya, T., Jambon, A. et al. (2013) · 5,000 years old Egyptian iron beads made from hammered meteoritic iron. Journal of Archaeological Science 40, 4785–4792
-    url: https://doi.org/10.1016/j.jas.2013.06.002
+    doi: 10.1016/j.jas.2013.06.002
   - titulo: Roberts, B. W., Thornton, C. P. y Pigott, V. C. (2009) · Development of metallurgy in Eurasia. Antiquity 83, 1012–1022
-    url: https://doi.org/10.1017/S0003598X00099312
+    doi: 10.1017/S0003598X00099312
   - titulo: Tewari, R. (2003) · The origins of iron working in India. New evidence from the Central Ganga Plain and the Eastern Vindhyas. Antiquity 77, 536–544
-    url: https://doi.org/10.1017/S0003598X00092590
+    doi: 10.1017/S0003598X00092590
   - titulo: Alpern, S. B. (2005) · Did they or didn't they invent it? Iron in sub-Saharan Africa. History in Africa 32, 41–94
-    url: https://doi.org/10.1353/hia.2005.0003
+    doi: 10.1353/hia.2005.0003
   - titulo: Snodgrass, A. M. (1980) · Iron and early metallurgy in the Mediterranean. En Wertime, T. A. y Muhly, J. D. (eds.), The Coming of the Age of Iron. New Haven, Yale University Press, 335–374
     url: https://en.wikipedia.org/wiki/Iron_Age
   - titulo: Waldbaum, J. C. (1978) · From Bronze to Iron. The Transition from the Bronze Age to the Iron Age in the Eastern Mediterranean. Gotemburgo, Åström

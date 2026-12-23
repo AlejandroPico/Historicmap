@@ -31,7 +31,7 @@ fuentes:
   - titulo: Bakels, C. C. (2003) · The contents of ceramic vessels in the Bactria-Margiana Archaeological Complex, Turkmenistan. Electronic Journal of Vedic Studies 9 (1)
     url: https://en.wikipedia.org/wiki/Haoma
   - titulo: Narasimhan, V. M., Patterson, N., Moorjani, P. et al. (2019) · The formation of human populations in South and Central Asia. Science 365, eaat7487
-    url: https://doi.org/10.1126/science.aat7487
+    doi: 10.1126/science.aat7487
   - titulo: Lubotsky, A. (2001) · The Indo-Iranian substratum. En C. Carpelan, A. Parpola y P. Koskikallio (eds.), Early Contacts between Uralic and Indo-European. Helsinki, Société Finno-Ougrienne
     url: https://en.wikipedia.org/wiki/Bactria%E2%80%93Margiana_Archaeological_Complex
   - titulo: Kohl, P. L. (2007) · The Making of Bronze Age Eurasia. Cambridge, Cambridge University Press

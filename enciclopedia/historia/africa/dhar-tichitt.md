@@ -28,11 +28,11 @@ fuentes:
   - titulo: Holl, A. (1986) · Économie et société néolithique du Dhar Tichitt (Mauritanie). París, Éditions Recherche sur les Civilisations
     url: https://fr.wikipedia.org/wiki/Dhar_Tichitt
   - titulo: Holl, A. F. C. (2009) · Coping with uncertainty. Neolithic life in the Dhar Tichitt-Walata, Mauritania (ca. 4000–2300 BP). Comptes Rendus Geoscience 341, 703–712
-    url: https://doi.org/10.1016/j.crte.2009.04.005
+    doi: 10.1016/j.crte.2009.04.005
   - titulo: Amblard, S. (1984) · Tichitt-Walata (R. I. Mauritanie). Civilisation et industrie lithique. París, Éditions Recherche sur les Civilisations
     url: https://fr.wikipedia.org/wiki/Dhar_Tichitt
   - titulo: MacDonald, K. C., Vernet, R., Martinón-Torres, M. y Fuller, D. Q. (2009) · Dhar Néma. From early agriculture to metallurgy in southeastern Mauritania. Azania 44, 3–48
-    url: https://doi.org/10.1080/00671990902811330
+    doi: 10.1080/00671990902811330
   - titulo: MacDonald, K. C. (2011) · Betwixt Tichitt and the IND. The pottery of the Faïta facies, Tichitt Tradition. Azania 46, 49–69
     url: https://en.wikipedia.org/wiki/Tichitt_culture
   - titulo: McIntosh, R. J. (2005) · Ancient Middle Niger. Urbanism and the Self-Organizing Landscape. Cambridge, Cambridge University Press

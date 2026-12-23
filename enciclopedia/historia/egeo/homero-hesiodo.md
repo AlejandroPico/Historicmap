@@ -25,11 +25,11 @@ fuentes:
   - titulo: Lord, A. B. (1960) · The Singer of Tales. Cambridge (Mass.), Harvard University Press
     url: https://en.wikipedia.org/wiki/The_Singer_of_Tales
   - titulo: Kirk, G. S. (1961) · Dark Age and oral poet. Proceedings of the Cambridge Philological Society 7, 34–48
-    url: https://doi.org/10.1017/s0068673500002996
+    doi: 10.1017/s0068673500002996
   - titulo: Finley, M. I. (1954) · The World of Odysseus. Nueva York, Viking (trad. esp. El mundo de Odiseo, México, FCE, 1961)
     url: https://en.wikipedia.org/wiki/The_World_of_Odysseus
   - titulo: Morris, I. (1986) · The use and abuse of Homer. Classical Antiquity 5, 81–138
-    url: https://doi.org/10.2307/25010840
+    doi: 10.2307/25010840
   - titulo: Janko, R. (1982) · Homer, Hesiod and the Hymns. Diachronic Development in Epic Diction. Cambridge, Cambridge University Press
     url: https://en.wikipedia.org/wiki/Homeric_Question
   - titulo: West, M. L. (1995) · The date of the Iliad. Museum Helveticum 52, 203–219

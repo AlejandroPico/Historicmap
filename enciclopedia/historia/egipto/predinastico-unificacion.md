@@ -37,7 +37,7 @@ fuentes:
   - titulo: Quibell, J. E. y Green, F. W. (1902) · Hierakonpolis II. Londres, Egyptian Research Account
     url: https://en.wikipedia.org/wiki/Tomb_100
   - titulo: Dee, M., Wengrow, D., Shortland, A. et al. (2013) · An absolute chronology for early Egypt using radiocarbon dating and Bayesian statistical modelling. Proceedings of the Royal Society A 469, 20130395
-    url: https://doi.org/10.1098/rspa.2013.0395
+    doi: 10.1098/rspa.2013.0395
   - titulo: Tallet, P. y Laisney, D. (2012) · Iry-Hor et Narmer au Sud-Sinaï (Ouadi 'Ameyra). Un complément à la chronologie des expéditions minières égyptiennes. Bulletin de l'Institut français d'archéologie orientale 112, 381–398
     url: https://en.wikipedia.org/wiki/Iry-Hor
   - titulo: Wikipedia · Dynasty 0 of Egypt

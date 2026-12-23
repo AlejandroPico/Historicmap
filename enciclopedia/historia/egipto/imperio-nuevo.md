@@ -25,7 +25,7 @@ fuentes:
   - titulo: Hornung, E., Krauss, R. y Warburton, D. A. (eds.) (2006) · Ancient Egyptian Chronology. Handbook of Oriental Studies 83. Leiden, Brill
     url: https://en.wikipedia.org/wiki/Egyptian_chronology
   - titulo: Bronk Ramsey, C., Dee, M. W., Rowland, J. M. et al. (2010) · Radiocarbon-based chronology for dynastic Egypt. Science 328, 1554–1557
-    url: https://doi.org/10.1126/science.1189395
+    doi: 10.1126/science.1189395
   - titulo: Kemp, B. J. (2018) · Ancient Egypt. Anatomy of a Civilization. 3.ª ed., Londres, Routledge
     url: https://en.wikipedia.org/wiki/Barry_Kemp
   - titulo: Redford, D. B. (1992) · Egypt, Canaan, and Israel in Ancient Times. Princeton, Princeton University Press
@@ -45,7 +45,7 @@ fuentes:
   - titulo: Cline, E. H. (2014) · 1177 B.C. The Year Civilization Collapsed. Princeton, Princeton University Press
     url: https://en.wikipedia.org/wiki/Sea_Peoples
   - titulo: Hawass, Z. et al. (2012) · Revisiting the harem conspiracy and death of Ramesses III. British Medical Journal 345, e8268
-    url: https://doi.org/10.1136/bmj.e8268
+    doi: 10.1136/bmj.e8268
   - titulo: Wikipedia · Imperio Nuevo de Egipto
     url: https://es.wikipedia.org/wiki/Imperio_Nuevo_de_Egipto
 ---

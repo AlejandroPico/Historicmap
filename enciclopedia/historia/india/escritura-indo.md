@@ -31,9 +31,9 @@ fuentes:
   - titulo: Farmer, S., Sproat, R. y Witzel, M. (2004) · The collapse of the Indus-script thesis. The myth of a literate Harappan civilization. Electronic Journal of Vedic Studies 11 (2), 19–57
     url: https://en.wikipedia.org/wiki/Indus_script
   - titulo: Rao, R. P. N., Yadav, N., Vahia, M. N., Joglekar, H., Adhikari, R. y Mahadevan, I. (2009) · Entropic evidence for linguistic structure in the Indus script. Science 324, 1165
-    url: https://doi.org/10.1126/science.1170391
+    doi: 10.1126/science.1170391
   - titulo: Sproat, R. (2014) · A statistical comparison of written language and nonlinguistic symbol systems. Language 90, 457–481
-    url: https://doi.org/10.1353/lan.2014.0031
+    doi: 10.1353/lan.2014.0031
   - titulo: Wells, B. K. (2015) · The Archaeology and Epigraphy of Indus Writing. Oxford, Archaeopress
     url: https://en.wikipedia.org/wiki/Indus_script
   - titulo: Kenoyer, J. M. (2000) · Wealth and socio-economic hierarchies of the Indus Valley Civilization. En J. Richards y M. Van Buren (eds.), Order, Legitimacy and Wealth in Early States. Cambridge, Cambridge University Press

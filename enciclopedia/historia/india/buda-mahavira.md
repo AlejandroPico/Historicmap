@@ -23,7 +23,7 @@ fuentes:
   - titulo: Bechert, H. (ed.) (1991–1997) · The Dating of the Historical Buddha / Die Datierung des historischen Buddha. 3 vols. Gotinga, Vandenhoeck & Ruprecht
     url: https://en.wikipedia.org/wiki/Gautama_Buddha
   - titulo: Coningham, R. A. E., Acharya, K. P., Strickland, K. M. et al. (2013) · The earliest Buddhist shrine. Excavating the birthplace of the Buddha, Lumbini (Nepal). Antiquity 87, 1104–1123
-    url: https://doi.org/10.1017/S0003598X00049899
+    doi: 10.1017/S0003598X00049899
   - titulo: Gombrich, R. (1992) · Dating the Buddha. A red herring revealed. En H. Bechert (ed.), The Dating of the Historical Buddha, vol. 2. Gotinga, Vandenhoeck & Ruprecht
     url: https://en.wikipedia.org/wiki/Gautama_Buddha
   - titulo: Gombrich, R. (2009) · What the Buddha Thought. Londres, Equinox
@@ -45,9 +45,9 @@ fuentes:
   - titulo: Bellah, R. N. y Joas, H. (eds.) (2012) · The Axial Age and Its Consequences. Cambridge (Mass.), Harvard University Press
     url: https://en.wikipedia.org/wiki/Axial_Age
   - titulo: Baumard, N., Hyafil, A., Morris, I. y Boyer, P. (2015) · Increased affluence explains the emergence of ascetic wisdoms and moralizing religions. Current Biology 25, 10–15
-    url: https://doi.org/10.1016/j.cub.2014.10.063
+    doi: 10.1016/j.cub.2014.10.063
   - titulo: Mullins, D. A., Hoyer, D., Collins, C. et al. (2018) · A systematic assessment of «Axial Age» proposals using global comparative historical evidence. American Sociological Review 83, 596–626
-    url: https://doi.org/10.1177/0003122418772567
+    doi: 10.1177/0003122418772567
   - titulo: Wikipedia · Gautama Buddha; Mahavira; Śramaṇa
     url: https://en.wikipedia.org/wiki/%C5%9Arama%E1%B9%87a
 ---

@@ -34,7 +34,7 @@ fuentes:
   - titulo: Cooney, K. (2014) · The Woman Who Would Be King. Hatshepsut's Rise to Power in Ancient Egypt. Nueva York, Crown
     url: https://en.wikipedia.org/wiki/Hatshepsut
   - titulo: Dominy, N. J. et al. (2020) · Mummified baboons reveal the far land of Punt. eLife 9, e60860
-    url: https://doi.org/10.7554/eLife.60860
+    doi: 10.7554/eLife.60860
   - titulo: Wikipedia · Hatshepsut
     url: https://es.wikipedia.org/wiki/Hatshepsut
 ---

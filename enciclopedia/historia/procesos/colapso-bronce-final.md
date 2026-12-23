@@ -31,7 +31,7 @@ fuentes:
   - titulo: Killebrew, A. E. y Lehmann, G. (eds.) (2013) · The Philistines and Other «Sea Peoples» in Text and Archaeology. Atlanta, Society of Biblical Literature
     url: https://en.wikipedia.org/wiki/Philistines
   - titulo: Knapp, A. B. y Manning, S. W. (2016) · Crisis in context. The end of the Late Bronze Age in the eastern Mediterranean. American Journal of Archaeology 120, 99–149
-    url: https://doi.org/10.3764/aja.120.1.0099
+    doi: 10.3764/aja.120.1.0099
   - titulo: Middleton, G. D. (2017) · Understanding Collapse. Ancient History and Modern Myths. Cambridge, Cambridge University Press
     url: https://en.wikipedia.org/wiki/Societal_collapse
   - titulo: Middleton, G. D. (ed.) (2020) · Collapse and Transformation. The Late Bronze Age to Early Iron Age in the Aegean. Oxford, Oxbow
@@ -39,21 +39,21 @@ fuentes:
   - titulo: Millek, J. M. (2023) · Destruction and Its Impact on Ancient Societies at the End of the Bronze Age. Columbus, Lockwood Press
     url: https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse
   - titulo: Langgut, D., Finkelstein, I. y Litt, T. (2013) · Climate and the Late Bronze collapse. New evidence from the southern Levant. Tel Aviv 40, 149–175
-    url: https://doi.org/10.1179/033443513X13753505864205
+    doi: 10.1179/033443513X13753505864205
   - titulo: Kaniewski, D. et al. (2010) · Late second–early first millennium BC abrupt climate changes in coastal Syria and their possible significance for the history of the Eastern Mediterranean. Quaternary Research 74, 207–215
-    url: https://doi.org/10.1016/j.yqres.2010.07.010
+    doi: 10.1016/j.yqres.2010.07.010
   - titulo: Kaniewski, D. et al. (2011) · The Sea Peoples, from cuneiform tablets to carbon dating. PLOS ONE 6, e20232
-    url: https://doi.org/10.1371/journal.pone.0020232
+    doi: 10.1371/journal.pone.0020232
   - titulo: Kaniewski, D. et al. (2013) · Environmental roots of the Late Bronze Age crisis. PLOS ONE 8, e71004
-    url: https://doi.org/10.1371/journal.pone.0071004
+    doi: 10.1371/journal.pone.0071004
   - titulo: Drake, B. L. (2012) · The influence of climatic change on the Late Bronze Age collapse and the Greek Dark Ages. Journal of Archaeological Science 39, 1862–1870
-    url: https://doi.org/10.1016/j.jas.2012.01.029
+    doi: 10.1016/j.jas.2012.01.029
   - titulo: Manning, S. W. et al. (2023) · Severe multi-year drought coincident with Hittite collapse around 1198–1196 BC. Nature 614, 719–724
-    url: https://doi.org/10.1038/s41586-022-05693-y
+    doi: 10.1038/s41586-022-05693-y
   - titulo: Nur, A. y Cline, E. H. (2000) · Poseidon's horses. Plate tectonics and earthquake storms in the Late Bronze Age Aegean and Eastern Mediterranean. Journal of Archaeological Science 27, 43–63
-    url: https://doi.org/10.1006/jasc.1999.0431
+    doi: 10.1006/jasc.1999.0431
   - titulo: Feldman, M. et al. (2019) · Ancient DNA sheds light on the genetic origins of early Iron Age Philistines. Science Advances 5, eaax0061
-    url: https://doi.org/10.1126/sciadv.aax0061
+    doi: 10.1126/sciadv.aax0061
   - titulo: Liverani, M. (1987) · The collapse of the Near Eastern regional system at the end of the Bronze Age. The case of Syria. En M. Rowlands, M. T. Larsen y K. Kristiansen (eds.), Centre and Periphery in the Ancient World. Cambridge, Cambridge University Press
     url: https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse
   - titulo: Tainter, J. A. (1988) · The Collapse of Complex Societies. Cambridge, Cambridge University Press

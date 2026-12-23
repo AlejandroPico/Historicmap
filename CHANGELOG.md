@@ -1,5 +1,14 @@
 # Historial de versiones
 
+## 0.97.0 · 23 de diciembre de 2026
+
+- Enciclopedia P13-D · India, China y la estepa: 24 páginas (≈ 118.000 palabras).
+  - India: el imperio maurya, Chandragupta y Kautilya, Ashoka, sus edictos, la expansión del budismo y el jainismo, la India posmaurya, y la épica y el hinduismo antiguo.
+  - China: los Reinos Combatientes, las cien escuelas, el imperio Qin, Qin Shi Huang, los guerreros de terracota, el origen de la Gran Muralla, los Han occidentales, el emperador Wu, Sima Qian, Mawangdui, sociedad y economía, ciencia y técnica.
+  - Estepa y Asia oriental: los xiongnu, escitas y sacas, los orígenes de la Ruta de la Seda, Nanyue y Dong Son, Corea y el Yayoi.
+- Fuentes: los DOI que estaban escritos como enlace en 117 páginas de Historia pasan al campo «doi» y se han comprobado todos en Crossref; corregidos dos equivocados (Mukherjee et al. 2008 y Baadsgaard et al. 2011).
+- Corregido: el visor de la enciclopedia ocultaba las fuentes que solo llevaban DOI o que no tenían enlace (1.574 en total). Ahora se muestran todas, y el DOI es un enlace.
+
 ## 0.96.0 · 22 de diciembre de 2026
 
 - Enciclopedia P13-C, 2.ª parte · Hispania: 16 páginas (≈ 80.000 palabras).

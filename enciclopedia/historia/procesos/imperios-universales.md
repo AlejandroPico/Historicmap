@@ -20,23 +20,23 @@ ficha:
 relacionados: [historia-imperio-neoasirio, historia-imperio-neobabilonico, historia-medos, historia-ciro-imperio-persa, historia-cambises-dario, historia-persepolis-administracion, historia-tiglat-pileser-iii-sargon-ii, historia-assurnasirpal-salmanasar, historia-senaquerib-asarhadon, historia-asurbanipal-biblioteca, historia-nabucodonosor-ii, historia-exilio-babilonico, historia-arte-palacios-asirios, historia-zhou-occidentales, historia-primaveras-otonos, historia-mahajanapadas, historia-zoroastro-religion-irania, historia-lidia, historia-urartu, historia-diplomacia-bronce-final, historia-estado-ciudad, historia-edad-hierro-difusion, historia-alfabeto-escrituras-hierro, historia-era-axial, historia-panorama-hierro-imperios]
 fuentes:
   - titulo: Taagepera, R. (1978) · Size and duration of empires. Systematics of size. Social Science Research 7, 108–127
-    url: https://doi.org/10.1016/0049-089X(78)90007-8
+    doi: 10.1016/0049-089X(78)90007-8
   - titulo: Taagepera, R. (1979) · Size and duration of empires. Growth-decline curves, 600 B.C. to 600 A.D. Social Science History 3, 115–138
-    url: https://doi.org/10.2307/1170959
+    doi: 10.2307/1170959
   - titulo: Doyle, M. W. (1986) · Empires. Ithaca, Cornell University Press
     url: https://en.wikipedia.org/wiki/Empire
   - titulo: Morris, I. y Scheidel, W. (eds.) (2009) · The Dynamics of Ancient Empires. State Power from Assyria to Byzantium. Nueva York, Oxford University Press
     url: https://en.wikipedia.org/wiki/Walter_Scheidel
   - titulo: Turchin, P. (2009) · A theory for formation of large empires. Journal of Global History 4, 191–217
-    url: https://doi.org/10.1017/S174002280900312X
+    doi: 10.1017/S174002280900312X
   - titulo: Turchin, P., Adams, J. M. y Hall, T. D. (2006) · East-West orientation of historical empires and modern states. Journal of World-Systems Research 12, 219–229
-    url: https://doi.org/10.5195/jwsr.2006.369
+    doi: 10.5195/jwsr.2006.369
   - titulo: Turchin, P., Currie, T. E., Turner, E. A. L. y Gavrilets, S. (2013) · War, space, and the evolution of Old World complex societies. PNAS 110, 16384–16389
-    url: https://doi.org/10.1073/pnas.1308825110
+    doi: 10.1073/pnas.1308825110
   - titulo: Postgate, J. N. (1992) · The land of Assur and the yoke of Assur. World Archaeology 23, 247–263
-    url: https://doi.org/10.1080/00438243.1992.9980178
+    doi: 10.1080/00438243.1992.9980178
   - titulo: Kuhrt, A. (1983) · The Cyrus Cylinder and Achaemenid imperial policy. Journal for the Study of the Old Testament 8, 83–97
-    url: https://doi.org/10.1177/030908928300802507
+    doi: 10.1177/030908928300802507
   - titulo: Briant, P. (2002) · From Cyrus to Alexander. A History of the Persian Empire. Winona Lake, Eisenbrauns
     url: https://en.wikipedia.org/wiki/Achaemenid_Empire
   - titulo: Kuhrt, A. (2007) · The Persian Empire. A Corpus of Sources from the Achaemenid Period. Londres, Routledge

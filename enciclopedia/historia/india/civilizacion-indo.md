@@ -35,13 +35,13 @@ fuentes:
   - titulo: Ratnagar, S. (2004) · Trading Encounters. From the Euphrates to the Indus in the Bronze Age. Nueva Delhi, Oxford University Press
     url: https://en.wikipedia.org/wiki/Meluhha
   - titulo: Shinde, V. et al. (2019) · An ancient Harappan genome lacks ancestry from steppe pastoralists or Iranian farmers. Cell 179, 729–735
-    url: https://doi.org/10.1016/j.cell.2019.08.048
+    doi: 10.1016/j.cell.2019.08.048
   - titulo: Narasimhan, V. M. et al. (2019) · The formation of human populations in South and Central Asia. Science 365, eaat7487
-    url: https://doi.org/10.1126/science.aat7487
+    doi: 10.1126/science.aat7487
   - titulo: Petrie, C. A. et al. (2017) · Adaptation to variable environments, resilience to climate change. Investigating Land, Water and Settlement in Indus Northwest India. Current Anthropology 58, 1–30
-    url: https://doi.org/10.1086/690112
+    doi: 10.1086/690112
   - titulo: Green, A. S. (2021) · Killing the priest-king. Addressing egalitarianism in the Indus civilization. Journal of Archaeological Research 29, 153–202
-    url: https://doi.org/10.1007/s10814-020-09147-9
+    doi: 10.1007/s10814-020-09147-9
   - titulo: Parpola, A. (2015) · The Roots of Hinduism. The Early Aryans and the Indus Civilization. Nueva York, Oxford University Press
     url: https://en.wikipedia.org/wiki/Asko_Parpola
   - titulo: Wikipedia · Civilización del valle del Indo

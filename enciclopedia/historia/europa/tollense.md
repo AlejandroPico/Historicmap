@@ -22,19 +22,19 @@ ficha:
 relacionados: [historia-europa-bronce, historia-tumulos-campos-urnas, historia-bronce-nordico, historia-disco-nebra, cultura-edad-del-bronce-europea-campaniforme-unetice-y-campos-de-urnas, historia-batalla-kadesh, historia-micenicos, historia-troya]
 fuentes:
   - titulo: Jantzen, D., Brinker, U., Orschiedt, J. et al. (2011) · A Bronze Age battlefield? Weapons and trauma in the Tollense Valley, north-eastern Germany. Antiquity 85, 417–433
-    url: https://doi.org/10.1017/S0003598X00067843
+    doi: 10.1017/S0003598X00067843
   - titulo: Brinker, U., Schramm, A., Flohr, S. et al. (2018) · Perimortem lesions on human bones from the Bronze Age battlefield in the Tollense Valley. Patterns and implications. En Dolfini, A. et al. (eds.), Prehistoric Warfare and Violence. Cham, Springer
     url: https://en.wikipedia.org/wiki/Tollense_valley_battlefield
   - titulo: Price, T. D., Frei, R., Brinker, U. et al. (2019) · Multi-isotope proveniencing of human remains from a Bronze Age battlefield in the Tollense Valley in northeast Germany. Archaeological and Anthropological Sciences 11, 33–49
-    url: https://doi.org/10.1007/s12520-017-0529-y
+    doi: 10.1007/s12520-017-0529-y
   - titulo: Burger, J., Link, V., Blöcher, J. et al. (2020) · Low prevalence of lactase persistence in Bronze Age Europe indicates ongoing strong selection over the last 3,000 years. Current Biology 30, 4307–4315
-    url: https://doi.org/10.1016/j.cub.2020.08.033
+    doi: 10.1016/j.cub.2020.08.033
   - titulo: Uhlig, T., Krüger, J., Lidke, G. et al. (2019) · Lost in combat? A scrap metal find from the Bronze Age battlefield site at Tollense. Antiquity 93, 1211–1230
     url: https://en.wikipedia.org/wiki/Tollense_valley_battlefield
   - titulo: Lidke, G., Jantzen, D., Lorenz, S. y Terberger, T. (2017) · Das bronzezeitliche Schlachtfeld im Tollensetal. Fehde, Krieg oder Elitenkonflikt? En Meller, H. y Schefzik, M. (eds.), Krieg. Eine archäologische Spurensuche. Halle
     url: https://en.wikipedia.org/wiki/Tollense_valley_battlefield
   - titulo: Curry, A. (2016) · Slaughter at the bridge. Uncovering a colossal Bronze Age battle. Science 351, 1384–1389
-    url: https://doi.org/10.1126/science.351.6280.1384
+    doi: 10.1126/science.351.6280.1384
   - titulo: Wikipedia · Tollense valley battlefield
     url: https://en.wikipedia.org/wiki/Tollense_valley_battlefield
 ---

@@ -32,15 +32,15 @@ fuentes:
   - titulo: Diehl, R. A. (2004) · The Olmecs. America's First Civilization. Londres, Thames and Hudson
     url: https://en.wikipedia.org/wiki/Olmec_colossal_heads
   - titulo: Hill, W. D., Blake, M. y Clark, J. E. (1998) · Ball court design dates back 3,400 years. Nature 392, 878–879
-    url: https://doi.org/10.1038/31837
+    doi: 10.1038/31837
   - titulo: Clark, J. E. y Blake, M. (1994) · The power of prestige. Competitive generosity and the emergence of rank societies in lowland Mesoamerica. En Brumfiel, E. M. y Fox, J. W. (eds.), Factional Competition and Political Development in the New World. Cambridge, Cambridge University Press
     url: https://en.wikipedia.org/wiki/Paso_de_la_Amada
   - titulo: Ortiz, P. y Rodríguez, M. del C. (1999) · Olmec ritual behavior at El Manatí. A sacred space. En Grove, D. C. y Joyce, R. A. (eds.), Social Patterns in Pre-Classic Mesoamerica. Washington, Dumbarton Oaks
     url: https://en.wikipedia.org/wiki/El_Manat%C3%AD
   - titulo: Hosler, D., Burkett, S. L. y Tarkanian, M. J. (1999) · Prehistoric polymers. Rubber processing in ancient Mesoamerica. Science 284, 1988–1991
-    url: https://doi.org/10.1126/science.284.5422.1988
+    doi: 10.1126/science.284.5422.1988
   - titulo: Blomster, J. P., Neff, H. y Glascock, M. D. (2005) · Olmec pottery production and export in ancient Mexico determined through elemental analysis. Science 307, 1068–1072
-    url: https://doi.org/10.1126/science.1107599
+    doi: 10.1126/science.1107599
   - titulo: Flannery, K. V. y Marcus, J. (2000) · Formative Mexican chiefdoms and the myth of the «mother culture». Journal of Anthropological Archaeology 19, 1–37
     url: https://en.wikipedia.org/wiki/Olmecs
   - titulo: Joralemon, P. D. (1971) · A Study of Olmec Iconography. Studies in Pre-Columbian Art and Archaeology 7. Washington, Dumbarton Oaks

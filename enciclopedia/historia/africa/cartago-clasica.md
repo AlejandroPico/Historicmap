@@ -39,7 +39,7 @@ fuentes:
   - titulo: Schwartz, J. H., Houghton, F., Bondioli, L. y Macchiarelli, R. (2017) · Two tales of one city. Data, inference and Carthaginian infant sacrifice. Antiquity 91
     doi: 10.15184/aqy.2016.270
   - titulo: Duday, H., Ben Jerbania, I., Peña, V. et al. (2025) · New Archaeological and Bio-Archaeological Research in the Sanctuary of Tanit and Ba'al Hammon in Carthage. ARYS 23, 417–469
-    url: https://doi.org/10.20318/arys.2025.9211
+    doi: 10.20318/arys.2025.9211
   - titulo: Ringbauer, H. et al. (2025) · Punic people were genetically diverse with almost no Levantine ancestors. Nature 643, 139–147
     doi: 10.1038/s41586-025-08913-3
   - titulo: Delile, H. et al. (2019) · Economic resilience of Carthage during the Punic Wars. Insights from sediments of the Medjerda delta around Utica (Tunisia). PNAS 116, 9764–9769

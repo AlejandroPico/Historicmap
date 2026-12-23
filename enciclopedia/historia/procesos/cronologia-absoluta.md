@@ -29,15 +29,15 @@ fuentes:
   - titulo: Wikipedia · Radiocarbon calibration
     url: https://en.wikipedia.org/wiki/Radiocarbon_calibration
   - titulo: Reimer, P. J. et al. (2020) · The IntCal20 Northern Hemisphere radiocarbon age calibration curve (0–55 cal kBP). Radiocarbon 62, 725–757
-    url: https://doi.org/10.1017/RDC.2020.41
+    doi: 10.1017/RDC.2020.41
   - titulo: Bronk Ramsey, C. et al. (2010) · Radiocarbon-based chronology for dynastic Egypt. Science 328, 1554–1557
-    url: https://doi.org/10.1126/science.1189395
+    doi: 10.1126/science.1189395
   - titulo: Dee, M. et al. (2013) · An absolute chronology for early Egypt using radiocarbon dating and Bayesian statistical modelling. Proceedings of the Royal Society A 469, 20130395
-    url: https://doi.org/10.1098/rspa.2013.0395
+    doi: 10.1098/rspa.2013.0395
   - titulo: Kuniholm, P. I. et al. (1996) · Anatolian tree rings and the absolute chronology of the eastern Mediterranean, 2220–718 BC. Nature 381, 780–783
-    url: https://doi.org/10.1038/381780a0
+    doi: 10.1038/381780a0
   - titulo: Manning, S. W. et al. (2016) · Integrated tree-ring-radiocarbon high-resolution timeframe to resolve earlier second millennium BCE Mesopotamian chronology. PLOS ONE 11, e0157144
-    url: https://doi.org/10.1371/journal.pone.0157144
+    doi: 10.1371/journal.pone.0157144
   - titulo: Gasche, H., Armstrong, J. A., Cole, S. W. y Gurzadyan, V. G. (1998) · Dating the Fall of Babylon. A Reappraisal of Second-Millennium Chronology. Gante y Chicago, Mesopotamian History and Environment, Memoirs 4
     url: https://en.wikipedia.org/wiki/Chronology_of_the_ancient_Near_East
   - titulo: Huber, P. J. (1982) · Astronomical Dating of Babylon I and Ur III. Malibú, Undena (Monographic Journals of the Near East, Occasional Papers 1/4)
@@ -51,13 +51,13 @@ fuentes:
   - titulo: Shaw, I. (ed.) (2000) · The Oxford History of Ancient Egypt. Oxford University Press
     url: https://en.wikipedia.org/wiki/Egyptian_chronology
   - titulo: de Jong, T. y van Soldt, W. H. (1989) · The earliest known solar eclipse record redated. Nature 338, 238–240
-    url: https://doi.org/10.1038/338238a0
+    doi: 10.1038/338238a0
   - titulo: Friedrich, W. L. et al. (2006) · Santorini eruption radiocarbon dated to 1627–1600 B.C. Science 312, 548
-    url: https://doi.org/10.1126/science.1125087
+    doi: 10.1126/science.1125087
   - titulo: Manning, S. W. et al. (2006) · Chronology for the Aegean Late Bronze Age 1700–1400 B.C. Science 312, 565–569
-    url: https://doi.org/10.1126/science.1125682
+    doi: 10.1126/science.1125682
   - titulo: Pearson, C. L. et al. (2018) · Annual radiocarbon record indicates 16th century BCE date for the Thera eruption. Science Advances 4, eaar8241
-    url: https://doi.org/10.1126/sciadv.aar8241
+    doi: 10.1126/sciadv.aar8241
   - titulo: Pankenier, D. W. (2015) · Astrology and Cosmology in Early China. Conforming Earth to Heaven. Cambridge University Press
     url: https://en.wikipedia.org/wiki/Xia%E2%80%93Shang%E2%80%93Zhou_Chronology_Project
   - titulo: Pruzsinszky, R. (2009) · Mesopotamian Chronology of the 2nd Millennium B.C. An Introduction to the Textual Evidence and Related Chronological Issues. Viena, Österreichische Akademie der Wissenschaften

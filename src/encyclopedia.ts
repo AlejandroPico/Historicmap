@@ -156,7 +156,11 @@ function infoboxFromMeta(meta?: Record<string, unknown>): [string, string][] {
   return Object.entries(f).map(([k, v]) => [esc(k), renderMarkdown(String(Array.isArray(v) ? v.join(', ') : v), renderOptions()).html.replace(/^<p>|<\/p>$/g, '')]);
 }
 function sourcesFromMeta(meta?: Record<string, unknown>): Source[] {
-  return ((meta?.fuentes as { titulo?: string; url?: string }[] | undefined) ?? []).filter(s => s && s.url).map(s => ({ title: s.titulo ?? s.url!, url: s.url! }));
+  // El DOI es el enlace estable; una obra sin DOI ni dirección se cita igualmente, sin enlace.
+  return ((meta?.fuentes as { titulo?: string; url?: string; doi?: string }[] | undefined) ?? []).filter(s => s && (s.titulo || s.doi || s.url)).map(s => {
+    const url = s.doi ? `https://doi.org/${encodeURI(s.doi).replace(/[?#]/g, encodeURIComponent)}` : s.url ?? '';
+    return { title: s.titulo ?? url, url };
+  });
 }
 
 async function markdownPage(p: IndexPage): Promise<Page | undefined> {
@@ -444,7 +448,7 @@ ${toc.length > 1 ? `<nav class="encyclopedia-contents" aria-label="${tx('encyclo
 <div class="enc-body">${page.html}</div>
 ${composeAll ? `<div class="enc-composition">${composed}</div>` : page.children.length ? `<section id="enc-contenido"><h2>Contenido</h2><div class="enc-children">${page.children.map(c => `<button data-encyclopedia-entry="${esc(c.id)}"><strong>${esc(c.title)}</strong>${c.meta ? `<small>${esc(c.meta)}</small>` : ''}${c.summary ? `<span>${esc(c.summary)}</span>` : ''}</button>`).join('')}</div></section>` : ''}
 ${related.length ? `<section><h2>${tx('encyclopedia.continuaExplorando')}</h2><div class="encyclopedia-related">${related.map(r => `<button data-encyclopedia-entry="${esc(r.id)}">${esc(r.title!)} →</button>`).join('')}</div></section>` : ''}
-${page.sources.length || page.note ? `<section class="encyclopedia-references"><h2>Fuentes</h2>${page.sources.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>`).join('')}${page.note ? `<p>${esc(page.note)}</p>` : ''}</section>` : ''}
+${page.sources.length || page.note ? `<section class="encyclopedia-references"><h2>Fuentes</h2>${page.sources.map(s => s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>` : `<span>${esc(s.title)}</span>`).join('')}${page.note ? `<p>${esc(page.note)}</p>` : ''}</section>` : ''}
 </div></div>
 </article>`;
   dialog.dataset.article = page.id;

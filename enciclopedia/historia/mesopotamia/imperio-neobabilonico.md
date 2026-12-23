@@ -22,9 +22,9 @@ ficha:
 relacionados: [historia-nabucodonosor-ii, historia-imperio-neoasirio, historia-babilonia-1200-626, historia-medos, historia-elam-neoelamita, historia-urartu, historia-mesopotamia, historia-religion-mesopotamica, historia-sociedad-economia-mesopotamica, historia-cronologia-absoluta, historia-kasitas]
 fuentes:
   - titulo: Beaulieu, P.-A. (2018) · A History of Babylon, 2200 BC – AD 75. Hoboken, Wiley-Blackwell
-    url: https://doi.org/10.1002/9781119257561
+    doi: 10.1002/9781119257561
   - titulo: Beaulieu, P.-A. (1989) · The Reign of Nabonidus, King of Babylon 556–539 B.C. Yale Near Eastern Researches 10. New Haven, Yale University Press
-    url: https://doi.org/10.2307/j.ctt2250wnt
+    doi: 10.2307/j.ctt2250wnt
   - titulo: Jursa, M. (2010) · Aspects of the Economic History of Babylonia in the First Millennium BC. Alter Orient und Altes Testament 377. Münster, Ugarit-Verlag
     url: https://en.wikipedia.org/wiki/Neo-Babylonian_Empire
   - titulo: Wiseman, D. J. (1956) · Chronicles of Chaldaean Kings (626–556 B.C.) in the British Museum. Londres, British Museum

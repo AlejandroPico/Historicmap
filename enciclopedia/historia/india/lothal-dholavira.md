@@ -21,9 +21,9 @@ fuentes:
   - titulo: Rao, S. R. (1979–1985) · Lothal. A Harappan Port Town (1955–62). Memoirs of the Archaeological Survey of India 78. 2 vols. Nueva Delhi
     url: https://en.wikipedia.org/wiki/Lothal
   - titulo: Leshnik, L. S. (1968) · The Harappan «port» at Lothal. Another view. American Anthropologist 70, 911–922
-    url: https://doi.org/10.1525/aa.1968.70.5.02a00070
+    doi: 10.1525/aa.1968.70.5.02a00070
   - titulo: Khadkikar, A. S., Rajshekhar, C. y Kumaran, K. P. N. (2004) · Palaeogeography around the Harappan port of Lothal, Gujarat, western India. Antiquity 78, 896–903
-    url: https://doi.org/10.1017/S0003598X00113535
+    doi: 10.1017/S0003598X00113535
   - titulo: Bisht, R. S. (2015) · Excavations at Dholavira (1989–90 to 2004–2005). Nueva Delhi, Archaeological Survey of India
     url: https://en.wikipedia.org/wiki/Dholavira
   - titulo: UNESCO · Dholavira. A Harappan City
@@ -31,7 +31,7 @@ fuentes:
   - titulo: Possehl, G. L. (1992) · The Harappan cultural mosaic. Ecology revisited. En C. Jarrige (ed.), South Asian Archaeology 1989. Madison, Prehistory Press
     url: https://en.wikipedia.org/wiki/Indus_Valley_Civilisation
   - titulo: Shinde, V. et al. (2019) · An ancient Harappan genome lacks ancestry from steppe pastoralists or Iranian farmers. Cell 179, 729–735
-    url: https://doi.org/10.1016/j.cell.2019.08.048
+    doi: 10.1016/j.cell.2019.08.048
   - titulo: Wikipedia · Rakhigarhi
     url: https://es.wikipedia.org/wiki/Rakhigarhi
 ---

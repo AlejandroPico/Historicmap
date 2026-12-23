@@ -25,21 +25,21 @@ fuentes:
   - titulo: Veenhof, K. R. (1972) · Aspects of Old Assyrian Trade and Its Terminology. Leiden, Brill
     url: https://en.wikipedia.org/wiki/Old_Assyrian_period
   - titulo: Barjamovic, G., Chaney, T., Coşar, K. y Hortaçsu, A. (2019) · Trade, merchants, and the lost cities of the Bronze Age. The Quarterly Journal of Economics 134, 1455–1503
-    url: https://doi.org/10.1093/qje/qjz009
+    doi: 10.1093/qje/qjz009
   - titulo: Berger, D., Soles, J. S., Giumlia-Mair, A. R. et al. (2019) · Isotope systematics and chemical composition of tin ingots from Mochlos (Crete) and other Late Bronze Age sites in the eastern Mediterranean Sea. An ultimate key to tin provenance? PLOS ONE 14, e0218326
-    url: https://doi.org/10.1371/journal.pone.0218326
+    doi: 10.1371/journal.pone.0218326
   - titulo: Powell, W., Frachetti, M., Pulak, C. et al. (2022) · Tin from Uluburun shipwreck shows small-scale commodity exchange fueled continental tin supply across Late Bronze Age Eurasia. Science Advances 8, eabq3766
-    url: https://doi.org/10.1126/sciadv.abq3766
+    doi: 10.1126/sciadv.abq3766
   - titulo: Radivojević, M., Roberts, B. W., Pernicka, E. et al. (2019) · The provenance, use, and circulation of metals in the European Bronze Age. The state of debate. Journal of Archaeological Research 27, 131–185
-    url: https://doi.org/10.1007/s10814-018-9123-9
+    doi: 10.1007/s10814-018-9123-9
   - titulo: Earle, T., Ling, J., Uhnér, C. et al. (2015) · The political economy and metal trade in Bronze Age Europe. European Journal of Archaeology 18, 633–657
-    url: https://doi.org/10.1179/1461957115Y.0000000008
+    doi: 10.1179/1461957115Y.0000000008
   - titulo: Ialongo, N., Hermann, R. y Rahmstorf, L. (2021) · Bronze Age weight systems as a measure of market integration in Western Eurasia. PNAS 118, e2105873118
-    url: https://doi.org/10.1073/pnas.2105873118
+    doi: 10.1073/pnas.2105873118
   - titulo: Kuijpers, M. H. G. y Popa, C. N. (2021) · The origins of money. Calculation of similarity indexes demonstrates the earliest development of commodity money in prehistoric Central Europe. PLOS ONE 16, e0240462
-    url: https://doi.org/10.1371/journal.pone.0240462
+    doi: 10.1371/journal.pone.0240462
   - titulo: Comelli, D. et al. (2016) · The meteoritic origin of Tutankhamun's iron dagger blade. Meteoritics & Planetary Science 51, 1301–1309
-    url: https://doi.org/10.1111/maps.12664
+    doi: 10.1111/maps.12664
   - titulo: Yener, K. A. (2000) · The Domestication of Metals. The Rise of Complex Metal Industries in Anatolia. Leiden, Brill
     url: https://en.wikipedia.org/wiki/Kestel_mine
   - titulo: Muhly, J. D. (1985) · Sources of tin and the beginnings of bronze metallurgy. American Journal of Archaeology 89, 275–291

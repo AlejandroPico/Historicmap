@@ -35,13 +35,13 @@ fuentes:
   - titulo: Molloy, B. et al. (2023) · Early chariots and religion in south-east Europe and the Late Bronze Age collapse; y Molloy, B. (2016) · Nought may endure but mutability. Eclectic encounters and material change in the 13th to 11th centuries BC Aegean. Gotinga
     url: https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse
   - titulo: Knipper, C., Mittnik, A. et al. (2017) · Female exogamy and gene pool diversification at the transition from the Final Neolithic to the Early Bronze Age in central Europe. PNAS 114, 10083–10088
-    url: https://doi.org/10.1073/pnas.1706355114
+    doi: 10.1073/pnas.1706355114
   - titulo: Papac, L. et al. (2021) · Dynamic changes in genomic and social structures in third millennium BCE central Europe. Science Advances 7, eabi6941
-    url: https://doi.org/10.1126/sciadv.abi6941
+    doi: 10.1126/sciadv.abi6941
   - titulo: Patterson, N. et al. (2022) · Large-scale migration into Britain during the Middle to Late Bronze Age. Nature 601, 588–594
-    url: https://doi.org/10.1038/s41586-021-04287-4
+    doi: 10.1038/s41586-021-04287-4
   - titulo: Ling, J., Stos-Gale, Z. et al. (2014) · Moving metals II. Provenancing Scandinavian Bronze Age artefacts by lead isotope and elemental analyses. Journal of Archaeological Science 41, 106–132
-    url: https://doi.org/10.1016/j.jas.2013.07.018
+    doi: 10.1016/j.jas.2013.07.018
   - titulo: Wikipedia · Edad del Bronce en Europa
     url: https://es.wikipedia.org/wiki/Edad_del_Bronce
 ---

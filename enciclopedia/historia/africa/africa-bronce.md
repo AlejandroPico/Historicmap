@@ -25,33 +25,33 @@ fuentes:
   - titulo: Mitchell, P. y Lane, P. (eds.) (2013) · The Oxford Handbook of African Archaeology. Oxford, Oxford University Press
     url: https://en.wikipedia.org/wiki/Archaeology_of_Africa
   - titulo: Kuper, R. y Kröpelin, S. (2006) · Climate-controlled Holocene occupation in the Sahara. Motor of Africa's evolution. Science 313, 803–807
-    url: https://doi.org/10.1126/science.1130989
+    doi: 10.1126/science.1130989
   - titulo: deMenocal, P. et al. (2000) · Abrupt onset and termination of the African Humid Period. Rapid climate responses to gradual insolation forcing. Quaternary Science Reviews 19, 347–361
-    url: https://doi.org/10.1016/S0277-3791(99)00081-5
+    doi: 10.1016/S0277-3791(99)00081-5
   - titulo: Kröpelin, S. et al. (2008) · Climate-driven ecosystem succession in the Sahara. The past 6000 years. Science 320, 765–768
-    url: https://doi.org/10.1126/science.1154913
+    doi: 10.1126/science.1154913
   - titulo: Shanahan, T. M. et al. (2015) · The time-transgressive termination of the African Humid Period. Nature Geoscience 8, 140–144
-    url: https://doi.org/10.1038/ngeo2329
+    doi: 10.1038/ngeo2329
   - titulo: Dominy, N. J. et al. (2020) · Mummified baboons reveal the far reach of early Egyptian mariners. eLife 9, e60860
-    url: https://doi.org/10.7554/eLife.60860
+    doi: 10.7554/eLife.60860
   - titulo: Bard, K. A. y Fattovich, R. (2018) · Seafaring Expeditions to Punt in the Middle Kingdom. Excavations at Mersa/Wadi Gawasis, Egypt. Leiden, Brill
     url: https://en.wikipedia.org/wiki/Mersa_Gawasis
   - titulo: Grollemund, R. et al. (2015) · Bantu expansion shows that habitat alters the route and pace of human dispersals. PNAS 112, 13296–13301
-    url: https://doi.org/10.1073/pnas.1503793112
+    doi: 10.1073/pnas.1503793112
   - titulo: Bostoen, K. et al. (2015) · Middle to Late Holocene paleoclimatic change and the early Bantu expansion in the rain forests of western Central Africa. Current Anthropology 56, 354–384
-    url: https://doi.org/10.1086/681436
+    doi: 10.1086/681436
   - titulo: Patin, E. et al. (2017) · Dispersals and genetic adaptation of Bantu-speaking populations in Africa and North America. Science 356, 543–546
-    url: https://doi.org/10.1126/science.aal1988
+    doi: 10.1126/science.aal1988
   - titulo: Fortes-Lima, C. A. et al. (2024) · The genetic legacy of the expansion of Bantu-speaking peoples in Africa. Nature 625, 540–547
-    url: https://doi.org/10.1038/s41586-023-06770-6
+    doi: 10.1038/s41586-023-06770-6
   - titulo: Lipson, M. et al. (2020) · Ancient West African foragers in the context of African population history. Nature 577, 665–670
-    url: https://doi.org/10.1038/s41586-020-1929-1
+    doi: 10.1038/s41586-020-1929-1
   - titulo: Prendergast, M. E. et al. (2019) · Ancient DNA reveals a multistep spread of the first herders into sub-Saharan Africa. Science 365, eaaw6275
-    url: https://doi.org/10.1126/science.aaw6275
+    doi: 10.1126/science.aaw6275
   - titulo: Skoglund, P. et al. (2017) · Reconstructing prehistoric African population structure. Cell 171, 59–71
-    url: https://doi.org/10.1016/j.cell.2017.08.049
+    doi: 10.1016/j.cell.2017.08.049
   - titulo: Alpern, S. B. (2005) · Did they or didn't they invent it? Iron in Sub-Saharan Africa. History in Africa 32, 41–94
-    url: https://doi.org/10.1353/hia.2005.0003
+    doi: 10.1353/hia.2005.0003
   - titulo: Hildebrand, E. A. et al. (2018) · A monumental cemetery built by eastern Africa's first herders near Lake Turkana, Kenya. PNAS 115, 8942–8947
     url: https://en.wikipedia.org/wiki/Lothagam_North_Pillar_Site
   - titulo: Fregel, R. et al. (2018) · Ancient genomes from North Africa evidence prehistoric migrations to the Maghreb from both the Levant and Europe. PNAS 115, 6774–6779

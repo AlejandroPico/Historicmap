@@ -24,11 +24,11 @@ fuentes:
   - titulo: Lull, V., Micó, R., Rihuete Herrada, C. y Risch, R. (2013) · Bronze Age Iberia. En Fokkens, H. y Harding, A. (eds.), The Oxford Handbook of the European Bronze Age. Oxford University Press, 594–616
     url: https://en.wikipedia.org/wiki/Bronze_Age_Iberia
   - titulo: Lull, V., Micó, R., Rihuete Herrada, C., Risch, R., Celdrán Beltrán, E., Fregeiro, M. I., Oliart, C. y Velasco Felipe, C. (2021) · Emblems and spaces of power during the Argaric Bronze Age at La Almoloya, Murcia. Antiquity 95, 329–348
-    url: https://doi.org/10.15184/aqy.2021.8
+    doi: 10.15184/aqy.2021.8
   - titulo: Olalde, I. et al. (2019) · The genomic history of the Iberian Peninsula over the past 8000 years. Science 363, 1230–1234
-    url: https://doi.org/10.1126/science.aav4040
+    doi: 10.1126/science.aav4040
   - titulo: Villalba-Mouco, V. et al. (2021) · Genomic transformation and social organization during the Copper Age–Bronze Age transition in southern Iberia. Science Advances 7, eabi7038
-    url: https://doi.org/10.1126/sciadv.abi7038
+    doi: 10.1126/sciadv.abi7038
   - titulo: Lull, V. (1983) · La «cultura» de El Argar. Un modelo para el estudio de las formaciones económico-sociales prehistóricas. Madrid, Akal
     url: https://es.wikipedia.org/wiki/Cultura_de_El_Argar
   - titulo: Gilman, A. (1981) · The development of social stratification in Bronze Age Europe. Current Anthropology 22, 1–23
