@@ -2049,3 +2049,10 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - `sourcesFromMeta` (src/encyclopedia.ts) descartaba las fuentes sin `url`: 1.574 no se veían. Ahora `doi` tiene prioridad sobre `url`, y una obra sin ninguno se muestra sin enlace.
 - Mapa: Kalinga (−185…−171) y Satavahana (−225…−171) siguen la cronología alta; las páginas explican la baja. No hay manchas de Dong Son, Dian ni Sa Huynh.
 - Por revisar en P25: cifras del *Shiji* y del *Han shu* citadas de memoria (seda entregada a los xiongnu, censo del 2 d. C., oro de Haihun); fosa de Changping (informe de *Wenwu* 1996/6 conocido por prensa); Keezhadi (informe de la ASI en revisión); hombre de oro de Issyk (artículo de 2026 conocido por prensa).
+
+## 124. Enciclopedia · P13-E · Partia, Arabia, África y América · 0.98.0 · 23/12/2026
+
+- 13 páginas: `iran/` 70–71, `anatolia/armenia-caucaso-antiguo` (60), `levante/` 41, 51 y 60, `egipto/meroe-clasica` (60), `africa/` 13 y 30, `america/` 30–33. Medios en `medios/historia-p13e1…e2/`.
+- Mapa: los garamantes no tienen mancha. El atlas muestra Main y Qataban hasta −67 (Avanzini adelanta su final al siglo II a. C.; la página lo explica).
+- Por revisar en P25: tumba bajo el Tesoro de Petra (2024, conocida por prensa); datación lunar de los textos zapotecos (Justeson y Lowry 2026); reyes de Meroe (décadas de margen; Shanakdakhete, siglo I d. C.); volumen de La Danta; medidas y cifras de Josefo y Plinio sin cotejar.
+- P14 retoma desde aquí Partia, Petra, Meroe, Axum, Teotihuacán, mayas y Nazca.

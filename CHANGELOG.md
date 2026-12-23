@@ -1,5 +1,13 @@
 # Historial de versiones
 
+## 0.98.0 · 23 de diciembre de 2026
+
+- Enciclopedia P13-E · Partia, Arabia, África y América: 13 páginas (≈ 65.000 palabras).
+  - Oriente: la Partia arsácida, Carras y las guerras con Roma, Armenia y el Cáucaso, los nabateos y Petra, la Judea de Herodes y los reinos caravaneros de Arabia.
+  - África: Meroe, los orígenes de Axum, Numidia y Mauritania (con los garamantes).
+  - América: los mayas del Preclásico tardío, Monte Albán y los comienzos de Teotihuacán, Paracas y los comienzos de Nazca, y Adena y Hopewell.
+- La ficha de Teotihuacán recoge la nueva fecha propuesta para la erupción del Popocatépetl.
+
 ## 0.97.0 · 23 de diciembre de 2026
 
 - Enciclopedia P13-D · India, China y la estepa: 24 páginas (≈ 118.000 palabras).

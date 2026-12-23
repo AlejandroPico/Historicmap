@@ -76,7 +76,7 @@ Las manchas proceden de **Historical Basemaps** y son áreas de consulta, no fro
 
 ### Orígenes
 
-En el Formativo tardío, la ciudad más grande de la cuenca de México era **Cuicuilco**, en el sur, con su pirámide circular. La erupción del volcán **Xitle**, que cubrió Cuicuilco con un manto de lava, fue fechada por **Claus Siebe** en 2000 hacia el 245–315 d. C., cuando la ciudad ya estaba en declive, pero erupciones anteriores del **Popocatépetl**, en el siglo I d. C., afectaron gravemente al valle de Puebla y pudieron empujar a muchas poblaciones hacia el valle de Teotihuacan. En la fase **Patlachique** (≈ 150–1 a. C.), Teotihuacan era ya un gran asentamiento; en la fase **Tzacualli** (≈ 1–150 d. C.) se construyeron la **pirámide del Sol** y las primeras fases de la **pirámide de la Luna**, y la ciudad alcanzó varias decenas de miles de habitantes.
+En el Formativo tardío, la ciudad más grande de la cuenca de México era **Cuicuilco**, en el sur, con su pirámide circular. La erupción del volcán **Xitle**, que cubrió Cuicuilco con un manto de lava, fue fechada por **Claus Siebe** en 2000 hacia el 245–315 d. C., cuando la ciudad ya estaba en declive, pero erupciones anteriores del **Popocatépetl**, en el siglo I d. C. (hacia el 40 a. C. según la revisión de Siebe y otros de 2024), afectaron gravemente al valle de Puebla y pudieron empujar a muchas poblaciones hacia el valle de Teotihuacan. En la fase **Patlachique** (≈ 150–1 a. C.), Teotihuacan era ya un gran asentamiento; en la fase **Tzacualli** (≈ 1–150 d. C.) se construyeron la **pirámide del Sol** y las primeras fases de la **pirámide de la Luna**, y la ciudad alcanzó varias decenas de miles de habitantes.
 
 ### La ciudad
 
