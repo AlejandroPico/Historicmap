@@ -208,7 +208,7 @@ Más allá de los Vindhya, el Decán y el sur de la India siguieron otra trayect
 -600 / -400 | Repúblicas de los Vajji, los Shakyas y los Mallas
 -550 / -520 | Gandhara pasa al imperio aqueménida (Ciro o Darío I)
 -518 | Darío I conquista el valle del Indo (Hinduš)
--500 / -450 | Reinado de Bimbisara en Magadha (fecha intermedia entre las cronologÃ­as larga y corta); conquista de Anga
+-500 / -450 | Reinado de Bimbisara en Magadha (fecha intermedia entre las cronologías larga y corta); conquista de Anga
 -480 / -420 | Ajatashatru: guerras contra Kosala y los Vajji; fortificación de Pataligrama
 -450 / -400 | Udayin traslada la capital a Pataliputra
 -450 / -350 | Primeras monedas de plata marcadas a punzón (fecha discutida)

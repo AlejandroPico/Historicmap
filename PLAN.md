@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.98.0.
-- **Enciclopedia:** 969 páginas, ≈ 3,78 millones de palabras y ≈ 29.800 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.99.0.
+- **Enciclopedia:** 976 páginas, ≈ 3,81 millones de palabras y ≈ 30.700 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 en curso (P13-A a E hechas; falta P13-F) |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); sigue P14 |
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P13-F · Panoramas del 500 al 1 a. C. (2 de época y 5 de siglo) y cierre de P13.
+**Siguiente paso:** P14 · Historia del 1 al 600 (apartado 5), empezando por P14-A.
 
 ---
 
@@ -261,7 +261,7 @@ Cada fase histórica entrega para su intervalo:
 - [x] P12-G · Grandes procesos y panoramas (0.92.0, 13 páginas: difusión del hierro, alfabeto y escrituras, imperios universales, era axial; 2 panoramas de época y 7 de siglo, XII–VI a. C.). Sin anales anuales (decisión por defecto, como en P11).
 - [x] P12-H · Personas: Homero, Zoroastro, Buda, Confucio, Lao-Tse y Solón, tratados en sus páginas regionales (P12-C a E).
 
-### P13 · 500 a. C.–1 d. C. 🟡 (~180)
+### P13 · 500 a. C.–1 d. C. ✅ (0.93.0–0.99.0 · 128 páginas, ≈ 625.000 palabras)
 
 - [x] P13-A · Guerras Médicas, Atenas clásica, Esparta, Guerra del Peloponeso (0.93.0, 18 páginas: síntesis de la Grecia clásica, Guerras Médicas, Atenas de Pericles, democracia, Partenón, Esparta clásica, Peloponeso, Heródoto y Tucídides, siglo IV, sofistas y Sócrates, Platón, Aristóteles, ciencia y medicina, teatro, arte, santuarios y Sicilia clásica).
 - [x] P13-B · Macedonia, Alejandro Magno, reinos helenísticos y diádocos (0.94.0, 23 páginas: síntesis, Filipo II, Alejandro y sus campañas, diádocos, Macedonia antigónida y ligas, Egipto persa y ptolemaico, piedra de Rosetta, Cleopatra, Alejandría y su Biblioteca, seléucidas, Judea helenística, Pérgamo y Anatolia, grecobactrianos; Euclides, Arquímedes, astronomía, medicina y técnica, filosofía, arte, literatura, sociedad y economía).
@@ -270,7 +270,7 @@ Cada fase histórica entrega para su intervalo:
   - [x] Hispania (0.96.0, 16 páginas): síntesis de la Iberia prerromana, íberos clásicos y su arte, escrituras paleohispánicas, celtíberos, vetones y vacceos, pueblos del norte, Ampurias, Baleares y Ebusus; Bárcidas, conquista, Viriato, Numancia, Sertorio, guerras cántabras, Hispania republicana y de Augusto.
 - [x] P13-D · Maurya (Chandragupta, Ashoka), Reinos Combatientes, Qin Shi Huang, Han occidental (0.97.0, 24 páginas: India 7, China 12, Asia oriental 3, estepa y sacas, orígenes de la Ruta de la Seda).
 - [x] P13-E · Partia, Nabatea, Meroe, Axum temprano; América preclásica (0.98.0, 13 páginas: Partia, Carras, Armenia y el Cáucaso, nabateos, Judea de Herodes, reinos de Arabia; Meroe, Axum, Numidia y Mauritania; mayas del Preclásico tardío, Monte Albán y Teotihuacán, Paracas y Nazca, Adena y Hopewell).
-- [ ] P13-F · Panoramas del 500 al 1 a. C.: épocas y siglos V–I a. C. (los anales anuales pasan a P24).
+- [x] P13-F · Panoramas del 500 al 1 a. C. (0.99.0, 7 páginas: 2 de época —mundo clásico; mundo helenístico y romano— y 5 de siglo, V–I a. C., con tablas de fechas casi año a año para P24).
 - [x] P13-G · Personas y obras: (Pericles, Sócrates, Platón, Aristóteles y el Partenón ya hechos en P13-A; Alejandro, Arquímedes, Cleopatra y la piedra de Rosetta, en P13-B; Aníbal, Escipión, César y Augusto, en P13-C; Ashoka, Qin Shi Huang, Sima Qian, la Gran Muralla y los guerreros de terracota, en P13-D). Sin pendientes propios: se cierra con P13-F.
 
 ### P14 · 1–600 ⬜ (~200)

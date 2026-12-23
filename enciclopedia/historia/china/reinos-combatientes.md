@@ -200,8 +200,6 @@ El **canal de Zheng Guo**, iniciado en **246 a. C.** al norte del Wei, tiene una
 
 En 1977, unas obras militares en **Leigudun** (Suizhou, Hubei) dejaron al descubierto la tumba intacta del marqués **Yi de Zeng**, señor de un pequeño estado satélite de Chu que los textos llaman Sui. Se excavó en 1978. Una campana regalada por el rey Hui de Chu en el año 56 de su reinado permite fechar el entierro en **433 a. C.** o poco después. Cuatro cámaras de madera reproducían los espacios de un palacio: residencia, sala de ceremonias, arsenal y alojamiento del séquito. Con el marqués fueron enterradas 21 mujeres jóvenes, ocho en su misma cámara, además de un perro.
 
-![Campanas del marqués Yi de Zeng](medios/historia-p13d2/campanas-zeng-hou-yi.jpg "Conjunto de campanas (bianzhong) de la tumba del marqués Yi de Zeng, hacia 433 a. C., en su soporte de madera lacada y bronce. Museo Provincial de Hubei, Wuhan. Foto: Windmemories, CC BY-SA 4.0")
-
 La sala central conservaba **65 campanas** en tres niveles, 64 del conjunto y la donada por Chu. Cada una da dos notas, según se golpee en el centro o en el lateral; el conjunto abarca unas cinco octavas y sus inscripciones, de miles de caracteres, comparan los nombres de los tonos en Zeng, Chu, Zhou, Qi y Jin. Son el mejor documento sobre la teoría musical china antigua y completan lo dicho en [[historia-literatura-pensamiento-zhou|los textos y la música del mundo Zhou]]. En la tumba había además un cofre lacado con los nombres de las **28 mansiones lunares**, 240 tiras escritas sobre los carros del cortejo y un *zun* con su plato de bordes calados, obra maestra de la fundición a la cera perdida.
 
 ### Baoshan y la vida de un funcionario de Chu

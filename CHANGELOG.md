@@ -1,5 +1,11 @@
 # Historial de versiones
 
+## 0.99.0 · 23 de diciembre de 2026
+
+- Enciclopedia P13-F · Panoramas del 500 al 1 a. C.: 7 páginas (≈ 28.000 palabras): el mundo clásico, el mundo helenístico y romano, y los siglos V a I a. C., por regiones y con sus fechas. Salen solos en «El mundo en *año*».
+- Repaso de coherencia entre páginas: unificadas las fechas de Cancho Roano, Chavín, la tumba de Vix, la guerra de Samos, la muerte de Fraates II, Serviliano, Pollentia, la expedición de Elio Galo y otras.
+- Cierre de la fase P13 · Historia del 500 a. C. al 1 d. C.: 128 páginas (≈ 625.000 palabras).
+
 ## 0.98.0 · 23 de diciembre de 2026
 
 - Enciclopedia P13-E · Partia, Arabia, África y América: 13 páginas (≈ 65.000 palabras).

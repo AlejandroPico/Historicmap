@@ -192,7 +192,7 @@ países: YEM, SAU, OMN, ERI, ETH
 -715 | Itamra de Saba paga tributo a Sargón II
 -685 | Karibilu de Saba envía regalos a Senaquerib
 -700 / -600 | Karib'il Watar y la hegemonía sabea; templo de Yeha
--450 / -350 | Qatabán y Ma'in se emancipan de Saba
+-450 / -400 | Qatabán y Ma'in se emancipan de Saba
 -300 / -150 | Apogeo minaeo y colonia de Dedán
 -220 | Eratóstenes describe los cuatro pueblos de la Arabia Feliz
 -150 | Minaeos dedican un altar en Delos

@@ -80,7 +80,7 @@ Las **lenguas celtas** forman una rama de la familia indoeuropea, caracterizada,
 
 En 1846, el director de las salinas de **Hallstatt**, en los Alpes austriacos, **Johann Georg Ramsauer**, comenzó a excavar una necrópolis junto a las minas de sal, de la que extrajo hasta 1863 cerca de un millar de tumbas con espadas, vasos de bronce y adornos. En 1857, en la orilla del lago de Neuchâtel, en Suiza, el pescador **Hansli Kopp** sacó del agua en el lugar llamado **La Tène** decenas de espadas de hierro, lanzas y fíbulas. En 1872, el sueco **Hans Hildebrand** dividió la Edad del Hierro europea en dos periodos con esos nombres, y desde entonces **Hallstatt** (≈ 800–450 a. C. en su fase de hierro, Hallstatt C y D) y **La Tène** (≈ 450–25 a. C.) son la columna vertebral de la cronología de la Europa templada.
 
-El Hallstatt final se caracteriza por los **centros principescos** del oeste, entre Borgoña y el sur de Alemania: la **Heuneburg**, junto al Danubio, con una muralla de adobe de inspiración mediterránea de hacia el 600 a. C.; la tumba de **Hochdorf** (≈ 530 a. C.), descubierta intacta en 1977, con un caldero griego y un diván de bronce; y la tumba de **Vix** (≈ 500 a. C.), en Borgoña, la de una mujer enterrada con una crátera griega de bronce de 1,64 m de altura. La Tène nació hacia el 450 a. C. en el Rin medio, el Marne y Bohemia, con tumbas de carro y un arte nuevo de curvas, palmetas y rostros estilizados que transformó los modelos griegos y etruscos. El mapa muestra el legado de Hallstatt en Europa central en [[@REFERENCE-HALLSTATT-LEGACY -350|el 350 a. C.]], y sus antecedentes de los Campos de Urnas en [[@CULTURE-URNFIELD-CULTURES-2F3EF157 -900|el 900 a. C.]]
+El Hallstatt final se caracteriza por los **centros principescos** del oeste, entre Borgoña y el sur de Alemania: la **Heuneburg**, junto al Danubio, con una muralla de adobe de inspiración mediterránea de hacia el 600 a. C.; la tumba de **Hochdorf** (≈ 530 a. C.), descubierta intacta en 1977, con un caldero griego y un diván de bronce; y la tumba de **Vix** (≈ 480 a. C.), en Borgoña, la de una mujer enterrada con una crátera griega de bronce de 1,64 m de altura. La Tène nació hacia el 450 a. C. en el Rin medio, el Marne y Bohemia, con tumbas de carro y un arte nuevo de curvas, palmetas y rostros estilizados que transformó los modelos griegos y etruscos. El mapa muestra el legado de Hallstatt en Europa central en [[@REFERENCE-HALLSTATT-LEGACY -350|el 350 a. C.]], y sus antecedentes de los Campos de Urnas en [[@CULTURE-URNFIELD-CULTURES-2F3EF157 -900|el 900 a. C.]]
 
 ### La expansión del siglo IV a. C.
 
@@ -185,7 +185,7 @@ países: FRA, DEU, AUT, CHE, ITA, CZE, ESP, PRT, GBR, IRL
 -800 / -450 | Hallstatt C y D; centros principescos
 -600 | Primeras inscripciones lepónticas
 -530 | Tumba de Hochdorf
--500 | Tumba de Vix
+-480 | Tumba de Vix
 -450 / -25 | Cultura de La Tène
 -400 | Los boyos y otros galos se asientan en la llanura del Po
 -390 | Saqueo de Roma por los galos de Breno

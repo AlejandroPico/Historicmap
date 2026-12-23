@@ -52,7 +52,8 @@ Encargo del propietario (7/11/2026): enciclopedia monumental, técnica, autocomp
 - [x] P13-C, 1.ª parte (0.95.0): Roma y Cartago, 27 páginas.
 - [x] P13-C, 2.ª parte (0.96.0): Hispania, 16 páginas. P13-C cerrada (43 páginas).
 - [x] P13-D (0.97.0): India maurya, Reinos Combatientes, Qin, Han occidental, estepa y Asia oriental, 24 páginas.
-- [x] P13-E (0.98.0): Partia, Arabia, Judea, África y América, 13 páginas. Siguiente: P13-F, panoramas y cierre de P13.
+- [x] P13-E (0.98.0): Partia, Arabia, Judea, África y América, 13 páginas.
+- [x] P13-F (0.99.0): 7 panoramas de época y siglo. P13 cerrada (128 páginas). Siguiente: P14 (plan en PLAN.md).
 - [x] 0.91.0: estrellas en el globo en todas las épocas, superficie glacial del Pleistoceno y tierras emergidas por la bajada del mar.
 - [x] P10-G (29/11/2026): primeros metales, 6 páginas. P10-H en curso: 112 fichas de familias de culturas del mapa.
 - [x] P08 · «Tectónica de placas y cratones» rehecha con cortes interactivos (0.69.0).

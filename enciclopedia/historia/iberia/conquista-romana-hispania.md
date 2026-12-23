@@ -206,7 +206,7 @@ La tabla selecciona los mandos mejor documentados. Los títulos variaban, porque
 | 151–150 | L. Licinio Lúculo (cónsul) | Ser. Sulpicio Galba | Cauca; matanza de lusitanos |
 | 147–145 | Claudio Unimano, C. Nigidio | C. Vetilio, C. Plaucio | Victorias de Viriato |
 | 145–143 | C. Lelio | Q. Fabio Máximo Emiliano | Recuperación romana |
-| 143–141 | Q. Cecilio Metelo Macedónico | Q. Fabio Máximo Serviliano (142–140) | Arévacos sometidos; paz con Viriato |
+| 143–141 | Q. Cecilio Metelo Macedónico | Q. Fabio Máximo Serviliano (142–140; su campaña contra Viriato, en el 141) | Arévacos sometidos; paz con Viriato |
 | 141–139 | Q. Pompeyo | Q. Servilio Cepión (140–138) | Fracaso ante Numancia; muerte de Viriato |
 | 139–137 | M. Popilio Lenas | D. Junio Bruto (138–133) | Valentia; paso del Limia |
 | 137–135 | C. Hostilio Mancino, M. Emilio Lépido, L. Furio Filo, Q. Calpurnio Pisón | D. Junio Bruto | Rendición de Mancino; derrota de Palantia |
@@ -246,7 +246,7 @@ La República fundó muy poco, y casi siempre por iniciativa de un general. No h
 | **Corduba** (Córdoba) | 169–168 o 152–151 | M. Claudio Marcelo | Romanos e indígenas escogidos (Estrabón III, 2, 1) |
 | **Brutóbriga** (sin localizar) | hacia 138 | D. Junio Bruto | Conocida por monedas |
 | **Valentia** (Valencia) | 138 | D. Junio Bruto | Veteranos «que habían combatido en tiempos de Viriato»; colonia, probablemente latina |
-| **Palma y Pollentia** (Mallorca) | 123–122 | Q. Cecilio Metelo Baleárico | 3.000 romanos traídos de Iberia (Estrabón III, 5, 1) |
+| **Palma y Pollentia** (Mallorca) | 123–122 según Estrabón | Q. Cecilio Metelo Baleárico | 3.000 romanos traídos de Iberia (III, 5, 1); los restos urbanos de Pollentia no son anteriores al 70–60 |
 
 **Carteia** es la primera **colonia latina** fuera de Italia. Los hijos de legionarios y de hispanas, con las que no había derecho de matrimonio, no eran ciudadanos ni pertenecían a ningún lugar. Pidieron una ciudad (Livio XLIII, 3). Se les dio la antigua plaza fenicia de la bahía de Algeciras, donde los habitantes que lo desearon pudieron permanecer, y se llamó de los *libertini*. **Fernando Wulff** y otros han discutido si hubo una manumisión formal. La mención de cuatro mil jóvenes prueba, en cualquier caso, lo pronto que se mezclaron las poblaciones.
 

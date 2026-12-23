@@ -223,7 +223,7 @@ En el invierno del 64/63, Pompeyo repartió la región: unió la costa del Ponto
 -183 | Farnaces I toma Sinope; muerte de Aníbal en Bitinia
 -170 | Construcción del Gran Altar | Fecha aproximada
 -133 | Átalo III lega su reino a Roma
--133 / -129 | Revuelta de Aristónico
+-133 / -129 | Revuelta de Aristónico (la guerra con Roma, 131–129)
 -120 | Mitrídates VI, rey del Ponto
 -88 | Vísperas asiáticas
 -74 | Bitinia, legada a Roma

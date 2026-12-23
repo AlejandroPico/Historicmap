@@ -290,7 +290,7 @@ Hacia el 9 a. C., el procónsul Paulo Fabio Máximo propuso a las ciudades de As
 -27 | Reparto de las provincias
 -26 / -19 | Guerra contra cántabros y astures
 -25 | Sumisión de los salasos; anexión de Galacia; Juba II en Mauritania
--25 / -24 | Expedición de Elio Galo a Arabia (fecha aproximada)
+-26 / -25 | Expedición de Elio Galo a Arabia (fecha aproximada)
 -20 | Los partos devuelven los estandartes
 -18 | Leyes julias sobre matrimonio y adulterio
 -17 | Juegos Seculares

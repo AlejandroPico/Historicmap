@@ -7,7 +7,7 @@ resumen: Historia de Chavín de Huántar, el gran centro religioso de la sierra 
 padre: historia-america-formativo
 orden: 21
 inicio: -1200
-fin: -400
+fin: -500
 anclaMapa: -800
 ficha:
   Capital: Chavín de Huántar (Áncash, Perú), en la confluencia de los ríos Mosna y Huachecsa, a 3.150 m de altitud, en el Callejón de Conchucos

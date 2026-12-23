@@ -168,3 +168,12 @@ test('political map links after 300 BC resolve the catalogue key', async ({ page
   await expect(page.locator('#map')).toHaveAttribute('data-focused-site', 'SELEUCID-EMPIRE', { timeout: 90000 });
   expect(errors).toEqual([]);
 });
+
+test('the classical and Hellenistic years show their panoramas', async ({ page }) => {
+  test.setTimeout(180000);
+  await page.goto('/#year=-44');
+  await expect(page.locator('#map')).toHaveAttribute('data-loaded-year', '-44', { timeout: 90000 });
+  await page.locator('#encyclopedia-button').click();
+  await expect(page.locator('#encyclopedia-article #enc-ctx-historia-panorama-siglo-1-ac')).toHaveCount(1);
+  await expect(page.locator('#encyclopedia-article #enc-ctx-historia-panorama-mundo-helenistico-romano')).toHaveCount(1);
+});

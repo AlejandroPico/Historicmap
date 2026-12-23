@@ -2056,3 +2056,11 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Mapa: los garamantes no tienen mancha. El atlas muestra Main y Qataban hasta −67 (Avanzini adelanta su final al siglo II a. C.; la página lo explica).
 - Por revisar en P25: tumba bajo el Tesoro de Petra (2024, conocida por prensa); datación lunar de los textos zapotecos (Justeson y Lowry 2026); reyes de Meroe (décadas de margen; Shanakdakhete, siglo I d. C.); volumen de La Danta; medidas y cifras de Josefo y Plinio sin cotejar.
 - P14 retoma desde aquí Partia, Petra, Meroe, Axum, Teotihuacán, mayas y Nazca.
+
+## 125. Enciclopedia · P13-F y cierre de P13 · 0.99.0 · 23/12/2026
+
+- 7 páginas en `panoramas/`: `mundo-clasico` (orden 7), `mundo-helenistico-romano` (8), `siglo-5-ac`…`siglo-1-ac` (35–39). Las tablas «Fechas del siglo» tienen 34–42 hechos: son la base de los anales de P24.
+- Contradicciones entre páginas corregidas (lista en el CHANGELOG). Los panoramas son un buen momento para buscarlas: pedir siempre al agente que las anote con archivo y línea.
+- **Lagunas detectadas:** faltan monografías de la Persia de Jerjes a Darío III y de Yehud en época persa (Nehemías, Esdras, Elefantina). Se pueden añadir como complemento de P13.
+- Imágenes repetidas en dos páginas, por resolver en P25: Fort Island, Head-Smashed-In, señuelo de Lovelock, Cooksonia. Quedan sin uso `historia-p13b2/udjahorresnet.jpg` e `historia-p13d2/campanas-zeng-hou-yi.jpg` (ya estaban en páginas de P12).
+- P13 cerrada: 128 páginas. Sin anales anuales (P24).
