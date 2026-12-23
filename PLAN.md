@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.100.0.
-- **Enciclopedia:** 990 páginas, ≈ 3,89 millones de palabras y ≈ 31.200 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.101.0.
+- **Enciclopedia:** 1.004 páginas, ≈ 3,97 millones de palabras y ≈ 31.600 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -32,7 +32,7 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P14-A, 2.ª parte · Hispania y las provincias, sociedad, cultura y primeros cristianos.
+**Siguiente paso:** P14-B · Crisis del siglo III, Diocleciano, Constantino, cristianismo y caída de Occidente.
 
 ---
 
@@ -275,9 +275,9 @@ Cada fase histórica entrega para su intervalo:
 
 ### P14 · 1–600 🟡 (~200)
 
-- [ ] P14-A · Alto Imperio romano (Julio-Claudios, Flavios, Antoninos: Tiberio, Trajano, Adriano, Marco Aurelio).
+- [x] P14-A · Alto Imperio romano (Julio-Claudios, Flavios, Antoninos: Tiberio, Trajano, Adriano, Marco Aurelio).
   - [x] 1.ª parte (0.100.0, 14 páginas): síntesis del Alto Imperio, los emperadores de Tiberio a Alejandro Severo, Pompeya y Herculano, guerras judías, ejército y fronteras, peste antonina; complemento de P13: Persia de Jerjes a Darío III y Yehud persa.
-  - [ ] 2.ª parte (0.101.0): Hispania altoimperial, provincias, ciudad de Roma, sociedad y economía, literatura y ciencia, religiones, Jesús de Nazaret y los primeros cristianos.
+  - [x] 2.ª parte (0.101.0, 14 páginas): Hispania altoimperial (síntesis, economía, ciudades, cultura y religión), Galia, Britania y Germania, África y Egipto, el Oriente romano; ciudad de Roma, sociedad y economía, literatura, ciencia, religiones, Jesús de Nazaret y los primeros cristianos.
 - [ ] P14-B · Crisis del siglo III, Diocleciano, Constantino, cristianismo, caída de Occidente.
 - [ ] P14-C · Pueblos germánicos y reinos sucesores (visigodos en Hispania, francos, ostrogodos).
 - [ ] P14-D · Han oriental, Tres Reinos, Jin, dinastías del Norte y del Sur; Kushán; Gupta.

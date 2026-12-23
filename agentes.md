@@ -2070,3 +2070,9 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - 14 páginas: `roma/` orden 40–50 (`alto-imperio-romano` es la síntesis y el padre), `levante/guerras-judias` (52), `levante/yehud-persa` (47) e `iran/persia-jerjes-dario-iii` (24). Medios en `medios/historia-p14a1…a2/`. Claves del intervalo 1–620 en `claves-p14.txt` (se generan con `politicalWindows` y `cultural-index.json`).
 - Unificado: «Aelia Capitolina»; peste antonina, del 2 % al 30 % de mortalidad; erupción del Vesubio, 24 de agosto u otoño (abierta).
 - Por revisar en P25: cifras de la peste en papiros (Duncan-Jones 2018, Rathbone); pasajes de Tácito, Suetonio y Dion citados de memoria; procedencia de la foto de la moneda YHD.
+
+## 127. Enciclopedia · P14-A (2) · Hispania, provincias, sociedad y primeros cristianos · 0.101.0 · 23/12/2026
+
+- 14 páginas: `iberia/` 40–43, `europa/galia-britania-germania-romanas` (32), `africa/africa-egipto-romanos` (14), `anatolia/oriente-romano` (61), `roma/` 51–55, `levante/jesus-nazaret` (53) y `levante/primeros-cristianos` (54). Medios en `medios/historia-p14a3…a4/`.
+- Imágenes: una foto CC BY sin autor comprobado no se usa (se retiró la de Galeno e Hipócrates). Commons limita las consultas con facilidad: pocas peticiones y con pausas.
+- Por revisar en P25: hallazgos de 2026 conocidos por prensa (foro de Barcino, cráneos de Cartagena, circo de Itálica, nueva lectura de la *ruina montium*); aforos y poblaciones urbanas; catálogos regionarios; museo del relieve de Júpiter Doliqueno (`doliqueno.jpg`).

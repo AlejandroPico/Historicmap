@@ -54,7 +54,8 @@ Encargo del propietario (7/11/2026): enciclopedia monumental, técnica, autocomp
 - [x] P13-D (0.97.0): India maurya, Reinos Combatientes, Qin, Han occidental, estepa y Asia oriental, 24 páginas.
 - [x] P13-E (0.98.0): Partia, Arabia, Judea, África y América, 13 páginas.
 - [x] P13-F (0.99.0): 7 panoramas de época y siglo. P13 cerrada (128 páginas).
-- [x] P14-A, 1.ª parte (0.100.0): emperadores del Alto Imperio, Pompeya, guerras judías, ejército, peste antonina; Persia y Yehud, 14 páginas. Siguiente: P14-A, 2.ª parte (0.101.0).
+- [x] P14-A, 1.ª parte (0.100.0): emperadores del Alto Imperio, Pompeya, guerras judías, ejército, peste antonina; Persia y Yehud, 14 páginas.
+- [x] P14-A, 2.ª parte (0.101.0): Hispania y las provincias, sociedad, cultura y primeros cristianos, 14 páginas. Siguiente: P14-B (plan en PLAN.md).
 - [x] 0.91.0: estrellas en el globo en todas las épocas, superficie glacial del Pleistoceno y tierras emergidas por la bajada del mar.
 - [x] P10-G (29/11/2026): primeros metales, 6 páginas. P10-H en curso: 112 fichas de familias de culturas del mapa.
 - [x] P08 · «Tectónica de placas y cratones» rehecha con cortes interactivos (0.69.0).

@@ -235,7 +235,7 @@ Lo que distingue a la época helenística es otra cosa: la aparición del **trat
 -90 | Delfos honra a un organista (fecha aproximada)
 -71 | Los romanos ocupan Cabira, con su molino de agua (fecha aproximada)
 -65 | Naufragio de Anticitera (entre 70 y 60 a. C.)
-62 | Eclipse citado por Herón, que permite fecharlo en el siglo I d. C.
+62 | Eclipse citado por Herón, con el que suele fecharse en el siglo I d. C. (se discute)
 1965 | Finley plantea la tesis del estancamiento técnico
 1992 | Hallazgo del órgano de Dion
 :::

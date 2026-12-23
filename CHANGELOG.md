@@ -1,5 +1,14 @@
 # Historial de versiones
 
+## 0.101.0 · 23 de diciembre de 2026
+
+- Enciclopedia P14-A, 2.ª parte · El mundo romano de los siglos I a III: 14 páginas (≈ 75.000 palabras). La enciclopedia supera las 1.000 páginas.
+  - Hispania: la Hispania altoimperial, su economía, sus ciudades, y su cultura y religión.
+  - Provincias: Galia, Britania y Germania; África y Egipto; el Oriente romano.
+  - Sociedad y cultura: la ciudad de Roma, sociedad y economía, literatura latina y griega, ciencia (Galeno y Ptolomeo) y religiones.
+  - Jesús de Nazaret como figura histórica y los primeros cristianos, con tratamiento neutral de fuentes, tradición y debates.
+- Cierre de P14-A · Alto Imperio romano: 28 páginas.
+
 ## 0.100.0 · 23 de diciembre de 2026
 
 - Enciclopedia P14-A, 1.ª parte · Alto Imperio romano: 14 páginas (≈ 72.000 palabras).
