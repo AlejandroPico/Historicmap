@@ -1,5 +1,12 @@
 # Historial de versiones
 
+## 0.100.0 · 23 de diciembre de 2026
+
+- Enciclopedia P14-A, 1.ª parte · Alto Imperio romano: 14 páginas (≈ 72.000 palabras).
+  - El Alto Imperio y sus emperadores: Tiberio, Calígula y Claudio; Nerón; los Flavios; Trajano; Adriano; los Antoninos y Marco Aurelio; los Severos.
+  - Pompeya y Herculano, las guerras judías, el ejército y las fronteras, y la peste antonina.
+  - Complemento de P13: la Persia de Jerjes a Darío III y el Yehud persa.
+
 ## 0.99.0 · 23 de diciembre de 2026
 
 - Enciclopedia P13-F · Panoramas del 500 al 1 a. C.: 7 páginas (≈ 28.000 palabras): el mundo clásico, el mundo helenístico y romano, y los siglos V a I a. C., por regiones y con sus fechas. Salen solos en «El mundo en *año*».

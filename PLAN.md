@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.99.0.
-- **Enciclopedia:** 976 páginas, ≈ 3,81 millones de palabras y ≈ 30.700 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.100.0.
+- **Enciclopedia:** 990 páginas, ≈ 3,89 millones de palabras y ≈ 31.200 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); sigue P14 |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 en curso |
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P14 · Historia del 1 al 600 (apartado 5), empezando por P14-A.
+**Siguiente paso:** P14-A, 2.ª parte · Hispania y las provincias, sociedad, cultura y primeros cristianos.
 
 ---
 
@@ -273,9 +273,11 @@ Cada fase histórica entrega para su intervalo:
 - [x] P13-F · Panoramas del 500 al 1 a. C. (0.99.0, 7 páginas: 2 de época —mundo clásico; mundo helenístico y romano— y 5 de siglo, V–I a. C., con tablas de fechas casi año a año para P24).
 - [x] P13-G · Personas y obras: (Pericles, Sócrates, Platón, Aristóteles y el Partenón ya hechos en P13-A; Alejandro, Arquímedes, Cleopatra y la piedra de Rosetta, en P13-B; Aníbal, Escipión, César y Augusto, en P13-C; Ashoka, Qin Shi Huang, Sima Qian, la Gran Muralla y los guerreros de terracota, en P13-D). Sin pendientes propios: se cierra con P13-F.
 
-### P14 · 1–600 ⬜ (~200)
+### P14 · 1–600 🟡 (~200)
 
 - [ ] P14-A · Alto Imperio romano (Julio-Claudios, Flavios, Antoninos: Tiberio, Trajano, Adriano, Marco Aurelio).
+  - [x] 1.ª parte (0.100.0, 14 páginas): síntesis del Alto Imperio, los emperadores de Tiberio a Alejandro Severo, Pompeya y Herculano, guerras judías, ejército y fronteras, peste antonina; complemento de P13: Persia de Jerjes a Darío III y Yehud persa.
+  - [ ] 2.ª parte (0.101.0): Hispania altoimperial, provincias, ciudad de Roma, sociedad y economía, literatura y ciencia, religiones, Jesús de Nazaret y los primeros cristianos.
 - [ ] P14-B · Crisis del siglo III, Diocleciano, Constantino, cristianismo, caída de Occidente.
 - [ ] P14-C · Pueblos germánicos y reinos sucesores (visigodos en Hispania, francos, ostrogodos).
 - [ ] P14-D · Han oriental, Tres Reinos, Jin, dinastías del Norte y del Sur; Kushán; Gupta.

@@ -2064,3 +2064,9 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - **Lagunas detectadas:** faltan monografías de la Persia de Jerjes a Darío III y de Yehud en época persa (Nehemías, Esdras, Elefantina). Se pueden añadir como complemento de P13.
 - Imágenes repetidas en dos páginas, por resolver en P25: Fort Island, Head-Smashed-In, señuelo de Lovelock, Cooksonia. Quedan sin uso `historia-p13b2/udjahorresnet.jpg` e `historia-p13d2/campanas-zeng-hou-yi.jpg` (ya estaban en páginas de P12).
 - P13 cerrada: 128 páginas. Sin anales anuales (P24).
+
+## 126. Enciclopedia · P14-A (1) · Alto Imperio romano · 0.100.0 · 23/12/2026
+
+- 14 páginas: `roma/` orden 40–50 (`alto-imperio-romano` es la síntesis y el padre), `levante/guerras-judias` (52), `levante/yehud-persa` (47) e `iran/persia-jerjes-dario-iii` (24). Medios en `medios/historia-p14a1…a2/`. Claves del intervalo 1–620 en `claves-p14.txt` (se generan con `politicalWindows` y `cultural-index.json`).
+- Unificado: «Aelia Capitolina»; peste antonina, del 2 % al 30 % de mortalidad; erupción del Vesubio, 24 de agosto u otoño (abierta).
+- Por revisar en P25: cifras de la peste en papiros (Duncan-Jones 2018, Rathbone); pasajes de Tácito, Suetonio y Dion citados de memoria; procedencia de la foto de la moneda YHD.
