@@ -2076,3 +2076,9 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - 14 páginas: `iberia/` 40–43, `europa/galia-britania-germania-romanas` (32), `africa/africa-egipto-romanos` (14), `anatolia/oriente-romano` (61), `roma/` 51–55, `levante/jesus-nazaret` (53) y `levante/primeros-cristianos` (54). Medios en `medios/historia-p14a3…a4/`.
 - Imágenes: una foto CC BY sin autor comprobado no se usa (se retiró la de Galeno e Hipócrates). Commons limita las consultas con facilidad: pocas peticiones y con pausas.
 - Por revisar en P25: hallazgos de 2026 conocidos por prensa (foro de Barcino, cráneos de Cartagena, circo de Itálica, nueva lectura de la *ruina montium*); aforos y poblaciones urbanas; catálogos regionarios; museo del relieve de Júpiter Doliqueno (`doliqueno.jpg`).
+
+## 128. Enciclopedia · P14-B · Imperio tardío y caída de Occidente · 0.102.0 · 24/12/2026
+
+- 14 páginas: `roma/` 60–68 (`imperio-romano-tardio` es la síntesis) y 70–71, `iberia/hispania-tardorromana` (44), `africa/agustin-hipona` (15) y `egipto/monacato-origenes` (70). Medios en `medios/historia-p14b1…b2/`.
+- Mapa: Palmira acaba en 269 y no refleja la expansión de 270–272; Zenobia lo advierte.
+- Por revisar en P25: gráfico de la plata del antoniniano y curva de Stark (valores redondeados); perímetros de murallas hispanas; cifras de víctimas de la Gran Persecución. Imágenes que convendría añadir: Disco de Teodosio, cúpula de Centcelles, templo de Bel antes de 2015, mausoleo de Gala Placidia.

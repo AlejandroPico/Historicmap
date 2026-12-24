@@ -1,5 +1,12 @@
 # Historial de versiones
 
+## 0.102.0 · 24 de diciembre de 2026
+
+- Enciclopedia P14-B · Del Imperio en crisis a la caída de Occidente: 14 páginas (≈ 76.000 palabras).
+  - Historia política: el Imperio romano tardío, la crisis del siglo III, Zenobia y Palmira, Diocleciano y la tetrarquía, Constantino, Juliano y Adrianópolis, y de Teodosio al final de Occidente.
+  - Hispania tardorromana: la diócesis, las ciudades y las villas, Prisciliano, el reparto de 411 y el fin de la administración imperial.
+  - Religión y cultura: el cristianismo de los siglos III a V y sus concilios, los Padres de la Iglesia, Agustín de Hipona, el origen del monacato, la sociedad y la economía, y la cultura y el arte de la Antigüedad tardía.
+
 ## 0.101.0 · 23 de diciembre de 2026
 
 - Enciclopedia P14-A, 2.ª parte · El mundo romano de los siglos I a III: 14 páginas (≈ 75.000 palabras). La enciclopedia supera las 1.000 páginas.

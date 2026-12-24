@@ -243,11 +243,11 @@ El modelo italiano de atrio, oscuro y con estanque, fue raro. Se prefirió el **
 
 ## De los foros a las murallas
 
-En la segunda mitad del siglo III el programa cambia. Hacia el **260–264** un grupo de **francos** que había cruzado la Galia saqueó **Tarraco**, según Aurelio Víctor, Eutropio y Orosio. Este último, siglo y medio después, enseñaba ruinas como prueba. La arqueología ha localizado incendios en suburbios y villas, y ninguna destrucción general. Otras ciudades no sufrieron nada comparable.
+En la segunda mitad del siglo III el programa cambia. Hacia el **260–264** un grupo de **francos** que había cruzado la Galia saqueó **Tarraco**, según Aurelio Víctor, Eutropio y Orosio. Este último, siglo y medio después, enseñaba ruinas como prueba. La arqueología ha localizado incendios en suburbios y villas, y ninguna destrucción general; en la ciudad baja se discute una destrucción parcial. Otras ciudades no sufrieron nada comparable.
 
 Hacia el 270–330 se levantaron recintos nuevos o se reforzaron los antiguos: **Lucus**, **Asturica**, **León**, **Bracara**, **Conímbriga**, **Barcino**, **Caesaraugusta**, **Gerunda**. Consumieron miles de lápidas, tambores de columna y estatuas. Se consideró durante décadas una reacción de pánico ante los bárbaros. Hoy se insiste en la planificación, el prestigio y la función fiscal, porque esos recintos protegían los almacenes de los impuestos que iban hacia el ejército del Rin.
 
-En el **298**, al reorganizar **Diocleciano** el Imperio, Hispania quedó dividida en cinco provincias, luego seis con la Tingitana del otro lado del Estrecho, bajo un vicario con sede en **Emérita**. La antigua capital de Lusitania se convirtió en la primera ciudad de la Península. En Corduba, un inmenso conjunto palaciego, **Cercadilla**, descubierto en 1991 al construir la estación del AVE y en gran parte destruido, pertenece a esa época. Los foros eran para entonces, en muchos lugares, canteras.
+Hacia el **298** (quizá desde el 293), al reorganizar **Diocleciano** el Imperio, Hispania se convirtió en una [[historia-hispania-tardorromana|diócesis]] de seis provincias, una de ellas la Tingitana, al otro lado del Estrecho, bajo un vicario con sede en **Emérita**. La antigua capital de Lusitania se convirtió en la primera ciudad de la Península. En Corduba, un inmenso conjunto palaciego, **Cercadilla**, descubierto en 1991 al construir la estación del AVE y en gran parte destruido, pertenece a esa época. Los foros eran para entonces, en muchos lugares, canteras.
 
 ## Otras ciudades
 
