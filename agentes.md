@@ -2089,3 +2089,10 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Mapa: no hay manchas de Irlanda ni de los pictos entre 100 y 799; los eslavos empiezan en 600; `ITALY-MEDIEVAL` (lombardos) empieza en 480, antes de su llegada a Italia (568). Las páginas lo explican.
 - Las fichas de cultura de P10 son anteriores a estas monografías: cuando se contradigan, manda la monografía y se corrige la ficha.
 - Por revisar en P25: cifras de cementerios visigodos (El Carpio, Duratón, Madrona), Parroquial suevo, tarifas de la ley sálica por manuscrito, tributos a los ávaros (Pohl). Imágenes que faltan: siliqua de Requiario, pizarras visigodas, inscripción de Hermenegildo, tablillas Albertini.
+
+## 130. Enciclopedia · P14-D · Asia del siglo I al VI · 0.104.0 · 24/12/2026
+
+- 14 páginas: `china/` 50–55, `india/` 40–42, `iran/hunos-iranios-hefthalitas` (61), `procesos/ruta-seda-siglos-i-vi` (15) y `asia-oriental/` 23–25. Medios en `medios/historia-p14d1…d2/`.
+- Grafía unificada: «Jotán» (no «Khotan»), salvo en títulos de obras.
+- Ventanas del mapa que no coinciden con la cronología: EASTERN-JIN solo 400–425 (antes, bajo WESTERN-JIN hasta 399), LATER-ZHAO desde 337 (reino desde 319), SHU-HAN y CAO-WEI desde 224, Champa desde 207, `JPN` desde 540.
+- Por revisar en P25: censos chinos del 57 al 609 y coste de las guerras qiang (de memoria); fechas de Kujula, Vima Takto y Kidara. Imágenes que faltan: estela de Gwanggaeto, coronas de Silla, murales de Goguryeo, un Buda de Gandhara, Varaha de Udayagiri, Kizil.

@@ -57,7 +57,8 @@ Encargo del propietario (7/11/2026): enciclopedia monumental, técnica, autocomp
 - [x] P14-A, 1.ª parte (0.100.0): emperadores del Alto Imperio, Pompeya, guerras judías, ejército, peste antonina; Persia y Yehud, 14 páginas.
 - [x] P14-A, 2.ª parte (0.101.0): Hispania y las provincias, sociedad, cultura y primeros cristianos, 14 páginas.
 - [x] P14-B (0.102.0): Imperio tardío, cristianismo y caída de Occidente, 14 páginas.
-- [x] P14-C (0.103.0): pueblos germánicos, hunos y reinos sucesores, 13 páginas. Siguiente: P14-D (plan en PLAN.md).
+- [x] P14-C (0.103.0): pueblos germánicos, hunos y reinos sucesores, 13 páginas.
+- [x] P14-D (0.104.0): Asia del siglo I al VI, 14 páginas. Siguiente: P14-E (plan en PLAN.md).
 - [x] 0.91.0: estrellas en el globo en todas las épocas, superficie glacial del Pleistoceno y tierras emergidas por la bajada del mar.
 - [x] P10-G (29/11/2026): primeros metales, 6 páginas. P10-H en curso: 112 fichas de familias de culturas del mapa.
 - [x] P08 · «Tectónica de placas y cratones» rehecha con cortes interactivos (0.69.0).

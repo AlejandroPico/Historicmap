@@ -198,7 +198,7 @@ Los primeros genomas nucleares Jōmon, de individuos del conchero de **Sanganji*
 
 ### Tres componentes
 
-**Niall Cooke**, **Shigeki Nakagome** y colaboradores (2021) analizaron genomas de individuos del Jōmon, del Yayoi y del periodo Kofun y propusieron un **origen tripartito** de los japoneses: una base Jōmon, una aportación del noreste de Asia llegada con el arroz en el Yayoi y una tercera aportación de Asia oriental, relacionada con las poblaciones han, en el periodo Kofun (III–VII siglo d. C.).
+**Niall Cooke**, **Shigeki Nakagome** y colaboradores (2021) analizaron genomas de individuos del Jōmon, del Yayoi y del periodo Kofun y propusieron un **origen tripartito** de los japoneses: una base Jōmon, una aportación del noreste de Asia llegada con el arroz en el Yayoi y una tercera aportación de Asia oriental, relacionada con las poblaciones han, en el periodo Kofun (siglos III–VII d. C.). Un genoma yayoi de Doigahama publicado en 2024 ya reunía las tres, lo que apunta a una sola fuente principal, la península coreana ([[historia-corea-yayoi|Corea y el Japón yayoi]]).
 
 | Población actual | Ancestría Jōmon estimada | Comentario |
 | --- | --- | --- |

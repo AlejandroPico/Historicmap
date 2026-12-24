@@ -1,5 +1,13 @@
 # Historial de versiones
 
+## 0.104.0 · 24 de diciembre de 2026
+
+- Enciclopedia P14-D · Asia del siglo I al VI: 14 páginas (≈ 74.000 palabras).
+  - China: los Han orientales, los Tres Reinos, los Jin y los dieciséis reinos, las dinastías del Norte y del Sur, el budismo y el daoísmo, y la cultura y la ciencia.
+  - India y Asia central: los kushanes y Gandhara, los Gupta, su cultura y su ciencia, y los hunos iranios y heftalitas.
+  - La Ruta de la Seda entre los siglos I y VI, la Corea de los Tres Reinos, el Japón de los kofun, y Funan, Champa y el sudeste asiático.
+- Puestas al día las páginas del Jōmon, de Bactria y del origen de la Ruta de la Seda.
+
 ## 0.103.0 · 24 de diciembre de 2026
 
 - Enciclopedia P14-C · Pueblos y reinos que suceden a Roma: 13 páginas (≈ 74.000 palabras).

@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.103.0.
-- **Enciclopedia:** 1.031 páginas, ≈ 4,11 millones de palabras y ≈ 32.200 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.104.0.
+- **Enciclopedia:** 1.045 páginas, ≈ 4,19 millones de palabras y ≈ 32.600 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -32,7 +32,7 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P14-D · Han oriental, Tres Reinos, Jin, dinastías del Norte y del Sur; Kushán; Gupta.
+**Siguiente paso:** P14-E · Sasánidas, Axum y reinos árabes preislámicos.
 
 ---
 
@@ -280,7 +280,7 @@ Cada fase histórica entrega para su intervalo:
   - [x] 2.ª parte (0.101.0, 14 páginas): Hispania altoimperial (síntesis, economía, ciudades, cultura y religión), Galia, Britania y Germania, África y Egipto, el Oriente romano; ciudad de Roma, sociedad y economía, literatura, ciencia, religiones, Jesús de Nazaret y los primeros cristianos.
 - [x] P14-B · Crisis del siglo III, Diocleciano, Constantino, cristianismo, caída de Occidente (0.102.0, 14 páginas: síntesis del Imperio tardío, crisis del siglo III, Zenobia, tetrarquía, Constantino, Juliano y Adrianópolis, de Teodosio al fin de Occidente, Hispania tardorromana; cristianismo de los siglos III a V, Padres de la Iglesia, Agustín, monacato, sociedad y economía, cultura y arte).
 - [x] P14-C · Pueblos germánicos y reinos sucesores (0.103.0, 13 páginas: síntesis de las migraciones, godos, hunos, vándalos, reino suevo, visigodos de Tolosa, Hispania visigoda del siglo VI; francos, ostrogodos, Britania posromana, Irlanda y pictos, burgundios, alamanes y otros, eslavos, ávaros y lombardos).
-- [ ] P14-D · Han oriental, Tres Reinos, Jin, dinastías del Norte y del Sur; Kushán; Gupta.
+- [x] P14-D · Han oriental, Tres Reinos, Jin, dinastías del Norte y del Sur; Kushán; Gupta (0.104.0, 14 páginas: China 6, con el budismo y el daoísmo y la cultura y la ciencia; kushanes, Gupta y su cultura, hunos iranios, la Ruta de la Seda del I al VI, Corea de los Tres Reinos, el Japón de los kofun, Funan, Champa y el sudeste asiático).
 - [ ] P14-E · Sasánidas, Axum, reinos árabes preislámicos.
 - [ ] P14-F · Teotihuacán, maya clásico temprano, Moche, Nazca.
 - [ ] P14-G · Justiniano y la plaga de Justiniano.
