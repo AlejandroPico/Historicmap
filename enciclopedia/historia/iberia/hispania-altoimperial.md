@@ -21,6 +21,8 @@ ficha:
   Sucesor: Hispania bajoimperial
 relacionados: [historia-hispania-augusto, historia-alto-imperio-romano, historia-flavios, historia-trajano, historia-adriano, historia-antoninos-marco-aurelio, historia-severos, historia-ejercito-fronteras-romanas, historia-peste-antonina, historia-numidia-mauritania]
 fuentes:
+  - titulo: Carrión, P. et al. (2026) · Contrasting demographic impacts of Roman colonization and early medieval migrations in the Iberian Peninsula. Cell
+    doi: 10.1016/j.cell.2026.09.052
   - titulo: Plinio el Viejo · Historia natural III, 7–30; IV, 110–118; XXXIII, 66–80
     url: https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/3*.html
   - titulo: Tácito · Anales IV, 13 y 45; VI, 19; Historias I, 8, 16 y 78; III, 53 y 70
@@ -257,7 +259,7 @@ La **esclavitud** pesaba en las casas, las minas del sur y los talleres, y mucho
 
 ### Moverse
 
-Los hispanos viajaban más de lo que se supone. Gentes de **Clunia** trabajaban en las minas de Vipasca, en el Alentejo. Lusitanos y vetones aparecen en Riotinto. Galaicos trasladados con su castillo de origen figuran en la Bética. A Emérita acudieron itálicos, griegos y africanos. La genética empieza a confirmarlo. El estudio de genomas antiguos coordinado por **Iñigo Olalde** en 2019 encontró en el sur y el este peninsular, en los individuos de época romana y posterior, una entrada notable de ascendencia del **Mediterráneo central y oriental y del norte de África**, anterior a la conquista islámica. En el interior y el norte la huella es menor.
+Los hispanos viajaban más de lo que se supone. Gentes de **Clunia** trabajaban en las minas de Vipasca, en el Alentejo. Lusitanos y vetones aparecen en Riotinto. Galaicos trasladados con su castillo de origen figuran en la Bética. A Emérita acudieron itálicos, griegos y africanos. La genética empieza a confirmarlo. El estudio de genomas antiguos coordinado por **Iñigo Olalde** en 2019 encontró en el sur y el este peninsular, en los individuos de época romana y posterior, una entrada notable de ascendencia del **Mediterráneo central y oriental y del norte de África**, anterior a la conquista islámica. En octubre de 2026, un trabajo mucho mayor, encabezado por **Pablo Carrión** y el propio Olalde (243 genomas de 31 yacimientos, *Cell*), confirmó que la época romana cambió la población más que las migraciones del siglo V: 55 de los 66 individuos de época romana estudiados tenían ascendencia del Mediterráneo oriental, y en los yacimientos del sur la norteafricana era casi general. Hay que leerlo con cautela: la incineración apenas deja datos entre el 200 a. C. y el 200 d. C., y el norte está mal representado.
 
 ### ¿Cuánta gente?
 

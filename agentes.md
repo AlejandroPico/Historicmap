@@ -2082,3 +2082,10 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - 14 páginas: `roma/` 60–68 (`imperio-romano-tardio` es la síntesis) y 70–71, `iberia/hispania-tardorromana` (44), `africa/agustin-hipona` (15) y `egipto/monacato-origenes` (70). Medios en `medios/historia-p14b1…b2/`.
 - Mapa: Palmira acaba en 269 y no refleja la expansión de 270–272; Zenobia lo advierte.
 - Por revisar en P25: gráfico de la plata del antoniniano y curva de Stark (valores redondeados); perímetros de murallas hispanas; cifras de víctimas de la Gran Persecución. Imágenes que convendría añadir: Disco de Teodosio, cúpula de Centcelles, templo de Bel antes de 2015, mausoleo de Gala Placidia.
+
+## 129. Enciclopedia · P14-C · Pueblos y reinos sucesores · 0.103.0 · 24/12/2026
+
+- 13 páginas: `europa/` 40–48 (`migraciones-reinos-sucesores` es la síntesis y el padre), `africa/vandalos-africa` (16) e `iberia/` 45–47. Medios en `medios/historia-p14c1…c2/`.
+- Mapa: no hay manchas de Irlanda ni de los pictos entre 100 y 799; los eslavos empiezan en 600; `ITALY-MEDIEVAL` (lombardos) empieza en 480, antes de su llegada a Italia (568). Las páginas lo explican.
+- Las fichas de cultura de P10 son anteriores a estas monografías: cuando se contradigan, manda la monografía y se corrige la ficha.
+- Por revisar en P25: cifras de cementerios visigodos (El Carpio, Duratón, Madrona), Parroquial suevo, tarifas de la ley sálica por manuscrito, tributos a los ávaros (Pohl). Imágenes que faltan: siliqua de Requiario, pizarras visigodas, inscripción de Hermenegildo, tablillas Albertini.

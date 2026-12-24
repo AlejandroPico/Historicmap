@@ -1,5 +1,13 @@
 # Historial de versiones
 
+## 0.103.0 · 24 de diciembre de 2026
+
+- Enciclopedia P14-C · Pueblos y reinos que suceden a Roma: 13 páginas (≈ 74.000 palabras).
+  - Síntesis de las migraciones y los reinos sucesores, los orígenes de los godos, los hunos y Atila, y los vándalos en África.
+  - Península ibérica: el reino suevo, los visigodos de Tolosa y la Hispania visigoda del siglo VI (Leovigildo, Recaredo y el III Concilio de Toledo).
+  - Los francos y Clodoveo, los ostrogodos y Teodorico, la Britania posromana y los anglosajones, Irlanda y los pictos, burgundios, alamanes y otros pueblos, y eslavos, ávaros y lombardos.
+- La Hispania altoimperial incorpora el estudio de 243 genomas publicado en *Cell* en octubre de 2026. Puestas al día las fichas de los pictos, los godos y los francos.
+
 ## 0.102.0 · 24 de diciembre de 2026
 
 - Enciclopedia P14-B · Del Imperio en crisis a la caída de Occidente: 14 páginas (≈ 76.000 palabras).

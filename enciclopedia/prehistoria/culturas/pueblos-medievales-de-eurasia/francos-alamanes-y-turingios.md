@@ -186,7 +186,7 @@ países: DEU, FRA, BEL, CHE
 406 | Paso del Rin por vándalos, alanos y suevos
 481 | Muerte de Childerico; Clodoveo, rey
 486 | Batalla de Soissons
-496 | Victoria franca sobre los alamanes (Tolbiac)
+496 | Victoria franca sobre los alamanes (fecha tradicional; el lugar, Tolbiac, no lo da Gregorio de Tours)
 507 | Batalla de Vouillé
 511 | Muerte de Clodoveo; reparto del reino
 531 | Los francos destruyen el reino turingio
