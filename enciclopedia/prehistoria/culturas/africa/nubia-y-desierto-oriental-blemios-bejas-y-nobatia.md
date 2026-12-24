@@ -3,7 +3,7 @@ id: cultura-nubia-y-desierto-oriental-blemios-bejas-y-nobatia
 tipo: humanidad
 titulo: "Nubia y desierto oriental: blemios, bejas y Nobatia"
 alias: [Blemios, Blemmyes, Blemyes, Bejas, Bega, Buja, Beja, Bedawiyet, To-Bedawie, Nobatia, Nobadia, Nobades, Noubades, Nobatas, Grupo X, Cultura de Ballana, Posmeroítico, Medjay, Hadendowa, Bisharin, Ababda, Beni Amer]
-resumen: Ficha de familia de las tres manchas con que el atlas representa a los pueblos del Nilo medio y del desierto oriental entre Egipto, Kush y Aksum desde el 500 a. C. hasta el 799 d. C. Los blemios, pastores nómadas de las montañas del mar Rojo que hostigaron el Egipto romano y compartieron con los nobades el culto de Isis en Filé; los bejas, sus herederos, que las fuentes aksumitas y árabes llaman Bega y Buja y que todavía hablan una lengua cusita propia; y Nobatia, el reino surgido de la Nubia posmeroítica, con las tumbas reales de Ballana y Qustul, la inscripción de Silko y la conversión al cristianismo en el siglo VI, antes de unirse a Makuria. Explica qué representan las manchas, la arqueología de la cerámica del desierto oriental y del grupo X, la genética de los nubios cristianos y los debates sobre la identidad blemia.
+resumen: Ficha de familia de las tres manchas con que el atlas representa a los pueblos del Nilo medio y del desierto oriental entre Egipto, Kush y Axum desde el 500 a. C. hasta el 799 d. C. Los blemios, pastores nómadas de las montañas del mar Rojo que hostigaron el Egipto romano y compartieron con los nobades el culto de Isis en Filé; los bejas, sus herederos, que las fuentes aksumitas y árabes llaman Bega y Buja y que todavía hablan una lengua cusita propia; y Nobatia, el reino surgido de la Nubia posmeroítica, con las tumbas reales de Ballana y Qustul, la inscripción de Silko y la conversión al cristianismo en el siglo VI, antes de unirse a Makuria. Explica qué representan las manchas, la arqueología de la cerámica del desierto oriental y del grupo X, la genética de los nubios cristianos y los debates sobre la identidad blemia.
 padre: geo-Meghalayan
 orden: 47
 inicio: -500
@@ -46,10 +46,10 @@ fuentes:
     url: https://github.com/aourednik/historical-basemaps
 ---
 
-Entre el Egipto romano, el reino de Meroe y, más tarde, el de Aksum se extendía una franja de tierras duras que los imperios nunca llegaron a dominar: el **desierto oriental**, con sus montañas de granito junto al mar Rojo, sus uadis secos y sus minas de oro, y la **Baja Nubia**, el estrecho valle del Nilo entre la primera y la tercera catarata, donde la tierra cultivable se reduce a unas franjas de pocos centenares de metros a cada orilla. Allí vivían dos pueblos de origen y lengua distintos que la historia ha unido por sus guerras, sus alianzas y su culto común a Isis: los nómadas **blemios** del desierto, antepasados de los **bejas**, y los **nobades**, nubios del valle que fundaron el reino de **Nobatia**. Esta ficha estudia las tres manchas que el atlas les dedica. La Nubia de los faraones kushitas y de Meroe, la de los reinos cristianos de Makuria y Alodia y la de Aksum tienen sus propias páginas de entidad; aquí se tratan como contexto.
+Entre el Egipto romano, el reino de Meroe y, más tarde, el de Axum se extendía una franja de tierras duras que los imperios nunca llegaron a dominar: el **desierto oriental**, con sus montañas de granito junto al mar Rojo, sus uadis secos y sus minas de oro, y la **Baja Nubia**, el estrecho valle del Nilo entre la primera y la tercera catarata, donde la tierra cultivable se reduce a unas franjas de pocos centenares de metros a cada orilla. Allí vivían dos pueblos de origen y lengua distintos que la historia ha unido por sus guerras, sus alianzas y su culto común a Isis: los nómadas **blemios** del desierto, antepasados de los **bejas**, y los **nobades**, nubios del valle que fundaron el reino de **Nobatia**. Esta ficha estudia las tres manchas que el atlas les dedica. La Nubia de los faraones kushitas y de Meroe, la de los reinos cristianos de Makuria y Alodia y la de Axum tienen sus propias páginas de entidad; aquí se tratan como contexto.
 
 :::clave
-Los **blemios** eran pastores nómadas de lengua cusita que ocupaban el desierto entre el Nilo y el mar Rojo. Desde el siglo III d. C. hostigaron el sur de Egipto, controlaron durante dos siglos la región de Kalabsha y compartieron con los nobades el derecho a llevar la imagen de Isis desde Filé. Sus herederos, los **bejas**, resistieron a Aksum y a los califas, firmaron tratados con los abasíes en el siglo IX y siguen viviendo en las montañas del mar Rojo. Los **nobades**, nubios del valle, construyeron sobre las ruinas de Meroe el reino de **Nobatia**, cuyos reyes se enterraron con caballos y coronas de plata en Ballana y Qustul. Su rey Silko derrotó a los blemios hacia el 450–500; sus sucesores se convirtieron al cristianismo hacia el 543 y, en el siglo VII, Nobatia se unió a Makuria.
+Los **blemios** eran pastores nómadas de lengua cusita que ocupaban el desierto entre el Nilo y el mar Rojo. Desde el siglo III d. C. hostigaron el sur de Egipto, controlaron durante dos siglos la región de Kalabsha y compartieron con los nobades el derecho a llevar la imagen de Isis desde Filé. Sus herederos, los **bejas**, resistieron a Axum y a los califas, firmaron tratados con los abasíes en el siglo IX y siguen viviendo en las montañas del mar Rojo. Los **nobades**, nubios del valle, construyeron sobre las ruinas de Meroe el reino de **Nobatia**, cuyos reyes se enterraron con caballos y coronas de plata en Ballana y Qustul. Su rey Silko derrotó a los blemios hacia el 450–500; sus sucesores se convirtieron al cristianismo hacia el 543 y, en el siglo VII, Nobatia se unió a Makuria.
 :::
 
 ## Qué muestra el mapa
@@ -116,9 +116,9 @@ La leyenda de los blemios sin cabeza recorrió quince siglos. De Plinio pasó a 
 
 ### De los blemios a los bejas
 
-En el siglo IV, las inscripciones del rey **Ezana** de [[entidad-HIST-Q139377|Aksum]] mencionan a los **Bega** (*Bgʾ*), a los que sometió y de los que deportó a seis reyes con sus pueblos. Desde entonces el nombre aparece en las fuentes etíopes y, desde el siglo VII, en las árabes como **al-Buja**. Hacia el siglo VI–VII, el nombre griego de blemios deja de usarse y los pueblos del desierto se conocen como bejas. La mayoría de los historiadores considera que se trata del mismo conjunto de pueblos, de lengua cusita, con divisiones internas: los blemios de las fuentes grecorromanas serían los bejas septentrionales, vecinos de Egipto.
+En el siglo IV, las inscripciones del rey **Ezana** de [[entidad-HIST-Q139377|Axum]] mencionan a los **Bega** (*Bgʾ*), a los que sometió y de los que deportó a seis reyes con sus pueblos. Desde entonces el nombre aparece en las fuentes etíopes y, desde el siglo VII, en las árabes como **al-Buja**. Hacia el siglo VI–VII, el nombre griego de blemios deja de usarse y los pueblos del desierto se conocen como bejas. La mayoría de los historiadores considera que se trata del mismo conjunto de pueblos, de lengua cusita, con divisiones internas: los blemios de las fuentes grecorromanas serían los bejas septentrionales, vecinos de Egipto.
 
-### Bejas, Aksum y los califas
+### Bejas, Axum y los califas
 
 Los geógrafos árabes del siglo IX, como **al-Yaqubi**, describen varios reinos bejas entre Asuán y Eritrea, con jefes que vivían en tiendas, grandes rebaños de camellos y una religión tradicional; algunos grupos del sur eran cristianos. La explotación árabe de las minas de oro del **uadi Allaqi** desde el siglo IX desencadenó conflictos: en el 831, bajo el califa al-Mamún, el general **Abd Allah ibn al-Jahm** firmó con el rey bejo **Kanun** un tratado de tributo y libre paso; en el 854–855, tras ataques bejas a las minas, el califa **al-Mutawakkil** envió una expedición dirigida por **Muhammad al-Qummi**, que derrotó al rey **Ali Baba**, lo llevó a Samarra y restableció el tratado. Desde entonces, tribus árabes como los **Rabia** se instalaron en la región minera, se aliaron por matrimonio con los bejas y contribuyeron a su islamización, que se completó en los siglos siguientes. El puerto de **Aidhab**, en la costa beja, fue entre los siglos XI y XIV uno de los grandes puertos del comercio con la India y de la peregrinación a La Meca.
 
@@ -189,7 +189,7 @@ El cementerio de **Kulubnarti**, en el Batn el-Hajar, al sur de la segunda catar
 22.330, 36.490 | Aidhab
 18.110, 31.200 | Dongola Vieja
 16.940, 33.750 | Meroe
-14.130, 38.720 | Aksum
+14.130, 38.720 | Axum
 países: EGY, SDN, ERI, ETH
 :::
 
@@ -199,7 +199,7 @@ países: EGY, SDN, ERI, ETH
 -23 / -22 | Campaña romana contra Kush; frontera en el Dodecaschoinos
 279 / 280 | Los blemios ocupan Coptos y Ptolemais
 298 | Diocleciano retira la frontera a Filé e instala a los nobades
-350 | Ezana de Aksum combate a los noba y somete a los bega
+350 | Ezana de Axum combate a los noba y somete a los bega
 380 / 500 | Tumbas reales de Ballana y Qustul
 394 | Última inscripción jeroglífica, en Filé
 452 / 453 | Tratado de Maximino con blemios y nobades

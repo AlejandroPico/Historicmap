@@ -112,7 +112,7 @@ En 1935, el equipo de **Ernst Herzfeld** halló en Persépolis varias losas con 
 
 Jerjes dedicó gran parte de su reinado a [[historia-persepolis-administracion|Persépolis]]: terminó la Apadana, levantó la Puerta de todas las naciones y un palacio mayor que el de su padre. Las tablillas del Tesoro registran los pagos a canteros, orfebres y carpinteros de medio imperio.
 
-Murió asesinado en su dormitorio en agosto del **465**. La versión griega, con variantes en Ctesias y Diodoro (XI, 69), culpa a un alto cortesano, **Artabano**, y a un eunuco, que habrían convencido al príncipe Artajerjes de que el culpable era su hermano mayor, Darío; Artajerjes mató al hermano y, al descubrir la trama, también a Artabano. Una tablilla babilonia dedicada a eclipses de luna se limita a anotar que a Jerjes lo mató su hijo. No dice cuál.
+Murió asesinado en su dormitorio en agosto del **465**. La versión griega, con variantes en Ctesias y Diodoro (XI, 69), culpa a un alto cortesano, **Artábano**, y a un eunuco, que habrían convencido al príncipe Artajerjes de que el culpable era su hermano mayor, Darío; Artajerjes mató al hermano y, al descubrir la trama, también a Artábano. Una tablilla babilonia dedicada a eclipses de luna se limita a anotar que a Jerjes lo mató su hijo. No dice cuál.
 
 El Asuero del libro bíblico de **Ester** debe a este rey el nombre y una imagen bastante exacta del ceremonial, el correo y los banquetes. El argumento es el de una novela de corte: Heródoto llama a la esposa de Jerjes Amestris, y ninguna fuente externa conoce a Ester ni a Amán.
 
@@ -198,7 +198,7 @@ En el invierno del **343** al 342, Egipto cayó. La operación, con jefes griego
 
 Ese mismo año, los persas ayudaron a la ciudad de **Perinto** a resistir a Filipo. El imperio había identificado bien al rival, y le quedaban seis años.
 
-Artajerjes III murió en el **338**. Diodoro (XVII, 5) asegura que lo envenenó el quiliarca **Bagoas**, un eunuco todopoderoso, que hizo reyes a su hijo **Arsés** y, dos años después, a un pariente lejano. Una tablilla astronómica babilonia (BM 71537) dice que Oco «fue a su destino», expresión que se usaba para la muerte natural. Una fórmula de escriba no demuestra que no hubiera veneno, pero obliga a leer con cautela una historia que en Diodoro es casi idéntica a la de Artabano.
+Artajerjes III murió en el **338**. Diodoro (XVII, 5) asegura que lo envenenó el quiliarca **Bagoas**, un eunuco todopoderoso, que hizo reyes a su hijo **Arsés** y, dos años después, a un pariente lejano. Una tablilla astronómica babilonia (BM 71537) dice que Oco «fue a su destino», expresión que se usaba para la muerte natural. Una fórmula de escriba no demuestra que no hubiera veneno, pero obliga a leer con cautela una historia que en Diodoro es casi idéntica a la de Artábano.
 
 ## Arsés y Darío III (338–330)
 

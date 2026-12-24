@@ -187,7 +187,7 @@ países: MEX, GTM, HND
 
 :::linea-tiempo Teotihuacan, Veracruz y los señoríos mesoamericanos
 -150 / 1 | Fase Patlachique de Teotihuacan
-1 / 150 | Fase Tzacualli: pirámide del Sol
+1 / 150 | Fase Tzacualli: pirámide del Sol (otros la fechan en 170–310)
 200 / 250 | Templo de la Serpiente Emplumada y sus sacrificios
 245 / 315 | Erupción del Xitle sobre Cuicuilco
 378 | Siyaj K'ahk' llega a Tikal

@@ -57,7 +57,7 @@ Entre los siglos I y VI, el tráfico entre los extremos de Eurasia no cesó ni f
 |---|---|---|
 | **1–100** | Los Han pierden y recuperan el Tarim; auge de Palmira | Salidas anuales de Egipto a la India; *Periplo* |
 | **100–220** | Kushanes en el centro; retirada han desde el 107, regreso parcial con Ban Yong | Muziris, Berenice; enviados de «Andun» en China (166) |
-| **220–350** | Reinos de Shanshan, Kuchá y Jotán; colonias sogdianas | Aksum y Persia ganan peso; Funan enlaza con China |
+| **220–350** | Reinos de Shanshan, Kuchá y Jotán; colonias sogdianas | Axum y Persia ganan peso; Funan enlaza con China |
 | **350–450** | Kidaritas y Wei del Norte; peregrinos budistas | Segundo auge de Berenice; Sri Lanka, nudo central |
 | **450–550** | Heftalitas; plata sasánida en Turfán | Persas en Ceilán; Cosme |
 | **550–600** | Túrquicos y sogdianos hasta Constantinopla | Persia ocupa Yemen (≈ 570) |
@@ -128,7 +128,7 @@ Las técnicas se cruzaron. Los tejedores chinos hacían los dibujos con la urdim
 
 ### Los monjes de Justiniano
 
-En Roma, la seda cruda se pagaba a precios de lujo: el edicto de **Diocleciano** del 301 fija en 12.000 denarios la libra de la blanca y en 150.000 la teñida de púrpura. El imperio de Oriente compraba a través de Persia, en puestos fronterizos señalados. **Justiniano** intentó que los etíopes de Aksum la trajeran desde la India; no pudieron, dice **Procopio**, porque los mercaderes persas ocupaban antes los fondeaderos de Ceilán. Cuando puso un tope al precio, los talleres privados de Tiro y Beirut se arruinaron.
+En Roma, la seda cruda se pagaba a precios de lujo: el edicto de **Diocleciano** del 301 fija en 12.000 denarios la libra de la blanca y en 150.000 la teñida de púrpura. El imperio de Oriente compraba a través de Persia, en puestos fronterizos señalados. **Justiniano** intentó que los etíopes de Axum la trajeran desde la India; no pudieron, dice **Procopio**, porque los mercaderes persas ocupaban antes los fondeaderos de Ceilán. Cuando puso un tope al precio, los talleres privados de Tiro y Beirut se arruinaron.
 
 Hacia el **552**, siempre según Procopio (*Guerras* VIII, 17), unos monjes llegados «de los indios», que habían vivido en **Serinda**, explicaron al emperador que la seda la hacían unos gusanos. Regresaron allí, trajeron los huevos y los incubaron en estiércol. **Teófanes de Bizancio** lo cuenta de otro modo: fue un persa, y los sacó en el hueco de un bastón.
 
@@ -162,7 +162,7 @@ La imagen de **Mortimer Wheeler**, que en 1945 excavó **Arikamedu** y vio allí
 
 En el desierto, a ochocientos kilómetros de El Cairo, **Berenice** ha conservado lo que se perdió en casi todos los puertos antiguos. En el 2018 y el 2022 aparecieron en el patio del templo de Isis las partes de un **Buda** de mármol del entorno de Constantinopla, de 71 centímetros, con el nimbo de rayos, un loto y los pliegues del manto. **Steven Sidebotham** lo fecha entre el 90 y el 140. Es la primera estatua del Buda hallada al oeste de Afganistán, y se talló en Egipto. En el mismo santuario había una inscripción en **sánscrito** y griego, de tiempos de **Filipo el Árabe** (244–249), y dos monedas satavahanas del siglo II. Los dedicantes eran indios que vivían o esperaban allí, y rezaban en el templo más importante de la ciudad.
 
-El puerto tuvo una segunda vida entre mediados del siglo IV y principios del VI, cuando la región la controlaban los blemios. La pimienta, la teca y el tráfico con Sri Lanka y Aksum continuaron. Se abandonó hacia el 550.
+El puerto tuvo una segunda vida entre mediados del siglo IV y principios del VI, cuando la región la controlaban los blemios. La pimienta, la teca y el tráfico con Sri Lanka y Axum continuaron. Se abandonó hacia el 550.
 
 ### Socotra
 
@@ -172,7 +172,7 @@ En diciembre del 2000, un grupo de espeleólogos belgas recorrió la cueva de **
 
 **Cosme Indicopleustes** comerció de joven en el mar Rojo y se retiró a un monasterio de Egipto, donde escribió hacia el 550 la *Topografía cristiana* para demostrar que la Tierra tiene forma de baúl. Entre argumentos absurdos describe el mundo que había visto o del que le hablaron. **Taprobana** (Sri Lanka) es el centro: a ella llegan barcos de la India, de Persia y de Etiopía, y la seda de Tzinista, China. Un romano, Sópatro, convenció a su rey de la superioridad de su emperador comparando una moneda de oro con una dracma de plata. Ceilán está efectivamente sembrada de miles de cobres romanos de los siglos IV y V.
 
-**Adulis**, puerto de [[historia-axum-origenes|Aksum]], había sustituido a los intermediarios egipcios. Hacia el 570, la ocupación persa de Yemen cerró el paso a los aliados de Constantinopla. El [[@HIST-Q867782 300|Funan del delta del Mekong]], última escala antes de China, ocupa su propia página, [[historia-funan-champa-sudeste|Funan, Champa y el sudeste asiático]].
+**Adulis**, puerto de [[historia-axum-origenes|Axum]], había sustituido a los intermediarios egipcios. Hacia el 570, la ocupación persa de Yemen cerró el paso a los aliados de Constantinopla. El [[@HIST-Q867782 300|Funan del delta del Mekong]], última escala antes de China, ocupa su propia página, [[historia-funan-champa-sudeste|Funan, Champa y el sudeste asiático]].
 
 ## Vidrio y plata
 

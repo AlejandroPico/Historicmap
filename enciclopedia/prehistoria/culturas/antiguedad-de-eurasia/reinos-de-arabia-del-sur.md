@@ -206,7 +206,7 @@ países: YEM, SAU, OMN, ERI, ETH
 
 ## Historia posterior
 
-En los siglos I–III d. C., cuatro poderes —Saba, Himyar, el Hadramawt y el reino etíope de [[entidad-HIST-Q139377|Aksum]], que intervenía en la costa— se disputaron el sur de Arabia. A finales del siglo III, el rey himyarí **Shammar Yuhar'ish** se proclamó «rey de Saba, dhu-Raydan, Hadramawt y Yamanat», y el sur quedó unificado bajo [[entidad-HIST-Q289577|Himyar]], que adoptó el monoteísmo y se convirtió en la gran potencia de la península hasta la invasión aksumita del 525, la dominación sasánida del 570 y la llegada del islam. La memoria de Saba sobrevivió en la Biblia, en el Corán y en las genealogías árabes, que hacían de las tribus del sur los descendientes de Qahtán, frente a los árabes del norte, descendientes de Adnán.
+En los siglos I–III d. C., cuatro poderes —Saba, Himyar, el Hadramawt y el reino etíope de [[entidad-HIST-Q139377|Axum]], que intervenía en la costa— se disputaron el sur de Arabia. A finales del siglo III, el rey himyarí **Shammar Yuhar'ish** se proclamó «rey de Saba, dhu-Raydan, Hadramawt y Yamanat», y el sur quedó unificado bajo [[entidad-HIST-Q289577|Himyar]], que adoptó el monoteísmo y se convirtió en la gran potencia de la península hasta la invasión aksumita del 525, la dominación sasánida del 570 y la llegada del islam. La memoria de Saba sobrevivió en la Biblia, en el Corán y en las genealogías árabes, que hacían de las tribus del sur los descendientes de Qahtán, frente a los árabes del norte, descendientes de Adnán.
 
 ## Importancia
 

@@ -189,7 +189,7 @@ En las piezas del Buda, muy escasas, la figura de pie levanta la mano derecha y 
 
 Al norte de Kabul, en la confluencia del Ghorband y el Panjshir, **Begram** controlaba los pasos del Hindu Kush. En 1937, **Ria Hackin** vació un cuarto tapiado; en 1939, **Joseph Hackin** halló otro. Dentro había sillas y cofres con centenares de placas de **marfil y hueso** talladas en la India, con mujeres en los jardines y bajo las puertas; **lacas** chinas de talleres Han; vidrios del Mediterráneo, uno con un relieve del **Faro de Alejandría**; bronces de Serapis-Heracles y Harpócrates; y unas cincuenta medallas de yeso, modelos de orfebrería griega.
 
-La primera interpretación fue la de un tesoro real acumulado durante siglos y escondido ante la invasión de Shapur. **Sanjyot Mehendale** ha defendido, a partir de la homogeneidad de las piezas, casi todas del siglo I, que eran existencias de un comerciante o de una casa de distribución, y que parte de los muebles se pudo montar allí. Lo que ninguna lectura cambia es la reunión en dos habitaciones de objetos salidos de talleres separados por miles de kilómetros. Los Hackin murieron en 1941, cuando su barco fue torpedeado. Entre 1992 y 1994 el Museo de Kabul fue bombardeado y saqueado; una veintena de marfiles, localizados en el mercado, se restauraron en Londres y volvieron en 2012.
+La primera interpretación fue la de un tesoro real acumulado durante siglos y escondido ante la invasión de Sapor. **Sanjyot Mehendale** ha defendido, a partir de la homogeneidad de las piezas, casi todas del siglo I, que eran existencias de un comerciante o de una casa de distribución, y que parte de los muebles se pudo montar allí. Lo que ninguna lectura cambia es la reunión en dos habitaciones de objetos salidos de talleres separados por miles de kilómetros. Los Hackin murieron en 1941, cuando su barco fue torpedeado. Entre 1992 y 1994 el Museo de Kabul fue bombardeado y saqueado; una veintena de marfiles, localizados en el mercado, se restauraron en Londres y volvieron en 2012.
 
 ### Bajo una sola moneda
 
@@ -269,14 +269,14 @@ Los sátrapas pusieron el año en sus dracmas de plata a lo largo de más de dos
 
 ## El final
 
-### Shapur en Peshawar
+### Sapor en Peshawar
 
-En enero del **230**, según el *Sanguozhi*, el rey de los Grandes Yuezhi, **Bodiao**, envió una embajada a la corte de Wei, que le concedió el título de «rey de los Grandes Yuezhi amigo de Wei». Bodiao es casi con seguridad Vasudeva. Quizá buscaba ayuda. Hacia esos años, el fundador de la nueva dinastía persa, **Ardashir I**, avanzaba por el este, y su hijo **Shapur I** proclamó en la inscripción trilingüe de Naqsh-e Rostam (≈ 262) que era señor de **Kushanshahr** hasta Peshawar, y hacia el norte hasta Kashgar, Sogdiana y los montes de Tashkent.
+En enero del **230**, según el *Sanguozhi*, el rey de los Grandes Yuezhi, **Bodiao**, envió una embajada a la corte de Wei, que le concedió el título de «rey de los Grandes Yuezhi amigo de Wei». Bodiao es casi con seguridad Vasudeva. Quizá buscaba ayuda. Hacia esos años, el fundador de la nueva dinastía persa, **Ardashir I**, avanzaba por el este, y su hijo **Sapor I** proclamó en la inscripción trilingüe de Naqsh-e Rostam (≈ 262) que era señor de **Kushanshahr** hasta Peshawar, y hacia el norte hasta Kashgar, Sogdiana y los montes de Tashkent.
 
 Bactriana y Kabul pasaron a unos príncipes que se titulaban *kushanshah*, los **kushano-sasánidas** ([[@KUSHANO-SASANIAN 300|en el atlas, hacia el 300]]). Acuñaron en oro a la manera kushán, con Oesho y su toro, y en cobre a la persa, con leyendas en bactriano y en pahlavi. Se llamaban Ardashir, Peroz, Hormizd, Kavad, Varahrán.
 
 :::debate ¿Desde cuándo hubo kushanshahs?
-**Göbl** los colocó en el siglo IV, como un gobierno instaurado por Shapur II. **Cribb** los ha hecho comenzar hacia el 230 y terminar hacia el 365, a partir de tesoros y de la secuencia de cecas; **Khodadad Rezakhani** sigue en lo esencial ese marco y los describe como una rama colateral, más kushán que persa en sus formas. La relación con los reyes de Irán fue cambiante. Un Hormizd kushanshah se rebeló hacia el 280 contra Varahrán II, según los historiadores romanos y las monedas. Las inscripciones y documentos bactrianos publicados por Sims-Williams muestran que los nombres, pesos y títulos kushanes siguieron vivos en el valle de Rob, bajo un señor tras otro, hasta el siglo VIII.
+**Göbl** los colocó en el siglo IV, como un gobierno instaurado por Sapor II. **Cribb** los ha hecho comenzar hacia el 230 y terminar hacia el 365, a partir de tesoros y de la secuencia de cecas; **Khodadad Rezakhani** sigue en lo esencial ese marco y los describe como una rama colateral, más kushán que persa en sus formas. La relación con los reyes de Irán fue cambiante. Un Hormizd kushanshah se rebeló hacia el 280 contra Varahrán II, según los historiadores romanos y las monedas. Las inscripciones y documentos bactrianos publicados por Sims-Williams muestran que los nombres, pesos y títulos kushanes siguieron vivos en el valle de Rob, bajo un señor tras otro, hasta el siglo VIII.
 :::
 
 ### Los últimos

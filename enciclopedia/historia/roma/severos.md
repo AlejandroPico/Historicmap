@@ -149,7 +149,7 @@ La consecuencia visible fue una avalancha de **Aurelios**. Los nuevos ciudadanos
 
 ### Soldado entre soldados
 
-Molía su trigo, comía en el suelo y caminaba con la tropa. En el **213** venció en el alto Meno a unos germanos que las fuentes llaman **alamanes**; sería la primera mención del nombre, si no se añadió después. En el **215** masacró a la juventud de **Alejandría**, ofendido por las burlas sobre su madre y su hermano, y suprimió las ayudas a los sabios del [[historia-alejandria-biblioteca|Museo]]. Hizo formar una falange de dieciséis mil macedonios. Pidió en matrimonio a la hija del rey parto **Artabano** y, al ser rechazado —o, en la versión de Herodiano, en plena fiesta de bodas—, atacó. En Arbela profanó las tumbas reales.
+Molía su trigo, comía en el suelo y caminaba con la tropa. En el **213** venció en el alto Meno a unos germanos que las fuentes llaman **alamanes**; sería la primera mención del nombre, si no se añadió después. En el **215** masacró a la juventud de **Alejandría**, ofendido por las burlas sobre su madre y su hermano, y suprimió las ayudas a los sabios del [[historia-alejandria-biblioteca|Museo]]. Hizo formar una falange de dieciséis mil macedonios. Pidió en matrimonio a la hija del rey parto **Artábano** y, al ser rechazado —o, en la versión de Herodiano, en plena fiesta de bodas—, atacó. En Arbela profanó las tumbas reales.
 
 En Roma dejó las **termas** del Aventino, inauguradas en el **216**. Cabían en ellas mil seiscientos bañistas a la vez. La sala central medía 58 por 24 metros, y debajo corrían galerías por las que circulaban carros de leña, con un santuario de Mitra. La estación de Pensilvania de Nueva York la copió en 1910.
 
@@ -189,7 +189,7 @@ La autoridad era frágil. Los pretorianos mataron a su prefecto, **Ulpiano**, qu
 
 ### Persia
 
-En el **224**, el príncipe de Persis **Ardacher** mató al último gran rey [[historia-partia-arsacidas|parto]], Artabano, y fundó la dinastía **sasánida**. Dion y Herodiano le atribuyen el propósito de recuperar todo lo que había sido de Ciro; se duda de si ese programa existía o era una deducción griega. En el 230 atacó Mesopotamia y sitió Nísibis.
+En el **224**, el príncipe de Persis **Ardacher** mató al último gran rey [[historia-partia-arsacidas|parto]], Artábano, y fundó la dinastía **sasánida**. Dion y Herodiano le atribuyen el propósito de recuperar todo lo que había sido de Ciro; se duda de si ese programa existía o era una deducción griega. En el 230 atacó Mesopotamia y sitió Nísibis.
 
 Alejandro partió en el **231** y al año siguiente lanzó tres columnas. La del norte pasó por Armenia con éxito; la del sur fue destruida cuando el emperador, con el centro, no avanzó. Herodiano lo atribuye al miedo de su madre. Los persas también sufrieron y se retiraron. En Roma se celebró un triunfo en el **233**. La situación anterior se había restablecido, y había en la frontera un enemigo mucho más ambicioso.
 

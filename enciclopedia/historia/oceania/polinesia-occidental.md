@@ -13,7 +13,7 @@ ficha:
   Territorio: Tonga, Samoa, Fiyi, Wallis ('Uvea), Futuna, Niuatoputapu y Niuafo'ou; con la Melanesia insular (Vanuatu, Nueva Caledonia, Salomón) y la Micronesia (Marianas, Palaos) como ámbitos vecinos
   Lenguas: protopolinesio y sus primeras ramas (tongano y polinesio nuclear); protofiyiano; lenguas oceánicas de Vanuatu, Nueva Caledonia y Salomón; chamorro y palauano en la Micronesia occidental
   Economía: taro, ñame, árbol del pan, banano, cocotero; cerdos, perros, gallinas y la rata polinesia; pesca de arrecife y de altura
-  Tecnología: canoas de balancín y de doble casco con vela; azuelas de piedra; horno de tierra; cerámica lisa hasta los primeros siglos de nuestra era
+  Tecnología: canoas de balancín y de doble casco con vela; azuelas de piedra; horno de tierra; cerámica lisa, que se abandona en Tonga hacia el 400 a. C. y en Samoa en los primeros siglos de nuestra era
   Yacimientos clave: Nukuleka (Tongatapu); Lolokoka (Niuatoputapu); Mulifanua y Falefa (Upolu); To'aga (Ofu); Bourewa y las dunas de Sigatoka (Fiyi); Erueti y Mangaasi (Vanuatu); Ritidian (Guam)
   Sucesores: sociedades de jefaturas de Tonga y Samoa; Fiyi de la cerámica impresa; colonización de la Polinesia oriental (≈ 1000 d. C.); Micronesia nuclear
 relacionados: [historia-austronesios-lapita, prehistoria-pacifico-remoto, prehistoria-wallacea-sudeste-asiatico, prehistoria-sahul, cultura-polinesios-hawai-y-rapa-nui, cultura-pueblos-papues-de-nueva-guinea, cultura-malayos-y-expansion-austronesia, cultura-austronesios-de-taiwan-y-filipinas, historia-asia-oriental-bronce, historia-clima-sociedades-bronce]
@@ -223,7 +223,7 @@ En 1973, el antropólogo **Ben Finney**, el artista **Herb Kawainui Kāne** y el
 | ≈ 500 a. C. | Vanuatu | Llegada de poblaciones con ascendencia papú |
 | ≈ 500 a. C.–1 d. C. | Polinesia occidental | Formación del protopolinesio y de la cultura polinesia ancestral |
 | ≈ siglos II–I a. C. | Fiyi | Cerámicas impresas y relieves; divergencia de Fiyi respecto de Polinesia |
-| Primeros siglos d. C. | Tonga y Samoa | Abandono de la cerámica |
+| ≈ 400 a. C. / primeros siglos d. C. | Tonga / Samoa | Abandono de la cerámica |
 | ≈ 1000 d. C. | Polinesia oriental | Fin de la larga pausa |
 
 :::linea-tiempo De Lapita a la Polinesia ancestral

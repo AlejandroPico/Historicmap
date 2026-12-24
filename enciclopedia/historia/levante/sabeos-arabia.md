@@ -18,7 +18,7 @@ ficha:
   Gobernantes destacados: Yitha'amar Watar (≈ finales del siglo VIII a. C.), Karib'il Watar (≈ comienzos del siglo VII a. C.), Sumhu'alay Yanuf y Yitha'amar Bayyin (constructores de la presa)
   Economía: agricultura de crecida en los oasis; comercio caravanero del incienso y la mirra; ganadería de dromedarios
   Predecesor: culturas de la Edad del Bronce del Yemen (Khawlan, Sabir)
-  Sucesor: Saba helenística, Qatabán y Ma'in independientes, Himyar; Aksum en Etiopía; nabateos en el norte
+  Sucesor: Saba helenística, Qatabán y Ma'in independientes, Himyar; Axum en Etiopía; nabateos en el norte
 relacionados: [historia-levante, historia-israel-juda-hierro, historia-reino-juda, historia-fenicia, historia-expansion-fenicia, historia-amon-moab-edom, historia-arameos-damasco, historia-alfabeto, historia-imperio-neoasirio, historia-tiglat-pileser-iii-sargon-ii, historia-senaquerib-asarhadon, historia-asurbanipal-biblioteca, historia-imperio-neobabilonico, historia-hatshepsut, historia-cambises-dario, cultura-reinos-de-arabia-del-sur, cultura-tribus-arabes-y-arabia-oriental, cultura-pueblos-del-cuerno-de-africa]
 fuentes:
   - titulo: Robin, C. J. (ed.) (1991) · L'Arabie antique de Karib'îl à Mahomet. Nouvelles données sur l'histoire des Arabes grâce aux inscriptions. Revue du monde musulman et de la Méditerranée 61. Aix-en-Provence, Édisud
@@ -165,7 +165,7 @@ El primer libro de los Reyes (10,1–13) y el segundo de las Crónicas (9,1–12
 
 ### Las tradiciones etíope y coránica
 
-En el **Corán** (sura 27, 20–44), una abubilla informa a Salomón de que en Saba reina una mujer que adora al Sol; Salomón la invita a someterse a Dios, hace trasladar su trono milagrosamente y la recibe en un palacio con un suelo de cristal que ella confunde con agua; la reina reconoce al Dios único. Los comentaristas posteriores la llamaron **Bilqis**. En **Etiopía**, el *Kebra Nagast* («La gloria de los reyes»), una compilación en ge'ez del siglo XIV, convierte a la reina, llamada **Makeda**, en la madre de **Menelik I**, hijo de Salomón, que habría llevado a Aksum el Arca de la Alianza y fundado la dinastía salomónica. Esta tradición legitimó a los emperadores etíopes desde 1270 hasta 1974 y fue incorporada a la constitución imperial.
+En el **Corán** (sura 27, 20–44), una abubilla informa a Salomón de que en Saba reina una mujer que adora al Sol; Salomón la invita a someterse a Dios, hace trasladar su trono milagrosamente y la recibe en un palacio con un suelo de cristal que ella confunde con agua; la reina reconoce al Dios único. Los comentaristas posteriores la llamaron **Bilqis**. En **Etiopía**, el *Kebra Nagast* («La gloria de los reyes»), una compilación en ge'ez del siglo XIV, convierte a la reina, llamada **Makeda**, en la madre de **Menelik I**, hijo de Salomón, que habría llevado a Axum el Arca de la Alianza y fundado la dinastía salomónica. Esta tradición legitimó a los emperadores etíopes desde 1270 hasta 1974 y fue incorporada a la constitución imperial.
 
 ### Lo que dice la historia
 
@@ -205,7 +205,7 @@ El historiador **Richard Bulliet** (1975) relacionó el auge político de los á
 
 ## Da'amat: Saba al otro lado del mar (anticipo)
 
-Hacia el siglo VIII–VII a. C., en las tierras altas del **Tigray** y de **Eritrea**, al otro lado del mar Rojo, apareció una cultura monumental con fuertes rasgos sabeos: templos de sillería, altares de incienso, inscripciones en alfabeto sudarábigo y dioses del panteón de Saba, sobre todo Almaqah. Algunas inscripciones mencionan a soberanos que llevaban el título de **mukarrib de D'mt (Da'amat) y de Saba**. El monumento más conocido es el **Gran Templo de Yeha**, un edificio de sillares perfectamente escuadrados que conserva sus muros hasta casi 14 metros de altura, junto al palacio de **Grat Be'al Gebri**; la misión del DAI que trabaja allí desde 2009 lo ha fechado hacia el **siglo VIII–VII a. C.** El significado de esta presencia —colonización sabea, alianza dinástica o adopción de modelos sabeos por las élites locales, que tenían raíces propias en la meseta— se discute en [[cultura-pueblos-del-cuerno-de-africa|los pueblos del Cuerno de África]]. Da'amat es el antecedente del reino de Aksum, que se tratará en fases posteriores.
+Hacia el siglo VIII–VII a. C., en las tierras altas del **Tigray** y de **Eritrea**, al otro lado del mar Rojo, apareció una cultura monumental con fuertes rasgos sabeos: templos de sillería, altares de incienso, inscripciones en alfabeto sudarábigo y dioses del panteón de Saba, sobre todo Almaqah. Algunas inscripciones mencionan a soberanos que llevaban el título de **mukarrib de D'mt (Da'amat) y de Saba**. El monumento más conocido es el **Gran Templo de Yeha**, un edificio de sillares perfectamente escuadrados que conserva sus muros hasta casi 14 metros de altura, junto al palacio de **Grat Be'al Gebri**; la misión del DAI que trabaja allí desde 2009 lo ha fechado hacia el **siglo VIII–VII a. C.** El significado de esta presencia —colonización sabea, alianza dinástica o adopción de modelos sabeos por las élites locales, que tenían raíces propias en la meseta— se discute en [[cultura-pueblos-del-cuerno-de-africa|los pueblos del Cuerno de África]]. Da'amat es el antecedente del reino de Axum, que se tratará en fases posteriores.
 
 ## Religión y sociedad
 

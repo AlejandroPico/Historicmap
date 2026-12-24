@@ -149,7 +149,7 @@ La **Huaca del Sol** es el mayor edificio de adobe de la América precolombina. 
 
 ### Sipán, la Señora de Cao y las sacerdotisas
 
-En 1987, el arqueólogo peruano **Walter Alva** excavó en **Huaca Rajada**, en Sipán (valle de Lambayeque), la tumba intacta del **Señor de Sipán**, un gobernante enterrado hacia el 250 d. C. con un extraordinario ajuar de oro, plata, cobre dorado, turquesa y conchas de *Spondylus*, acompañado de varios individuos sacrificados. Fue el hallazgo arqueológico más importante de América en décadas. En 2006, en el complejo de **El Brujo** (valle de Chicama), el equipo de **Régulo Franco** presentó la tumba de la **Señora de Cao**, una mujer enterrada hacia el 450 d. C. con atributos de poder y el cuerpo cubierto de tatuajes. En **San José de Moro** (Jequetepeque), Castillo excavó tumbas de **sacerdotisas** tardías.
+En 1987, el arqueólogo peruano **Walter Alva** excavó en **Huaca Rajada**, en Sipán (valle de Lambayeque), la tumba intacta del **Señor de Sipán**, un gobernante enterrado hacia el 250 d. C. según la cronología clásica (un estudio de 2024 con más de cuatrocientas fechas de radiocarbono retrasa el comienzo de lo moche a los siglos IV–VI y estas tumbas al VII o el VIII; véase [[historia-moche|los moche]]) con un extraordinario ajuar de oro, plata, cobre dorado, turquesa y conchas de *Spondylus*, acompañado de varios individuos sacrificados. Fue el hallazgo arqueológico más importante de América en décadas. En 2006, en el complejo de **El Brujo** (valle de Chicama), el equipo de **Régulo Franco** presentó la tumba de la **Señora de Cao**, una mujer enterrada hacia el 450 d. C. con atributos de poder y el cuerpo cubierto de tatuajes. En **San José de Moro** (Jequetepeque), Castillo excavó tumbas de **sacerdotisas** tardías.
 
 ### La ceremonia del sacrificio
 
@@ -229,7 +229,7 @@ países: PER, BOL, ECU
 -100 / 650 | Nazca
 1 / 400 | Cahuachi, centro ceremonial nasca
 100 / 850 | Moche
-250 | Tumba del Señor de Sipán
+250 | Tumba del Señor de Sipán (cronología clásica)
 450 | Tumba de la Señora de Cao
 560 / 600 | Sequía registrada en Quelccaya; crisis mochica
 600 / 1000 | Horizonte Medio: Wari y Tiwanaku

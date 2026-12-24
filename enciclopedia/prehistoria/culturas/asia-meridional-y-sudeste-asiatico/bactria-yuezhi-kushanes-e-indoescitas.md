@@ -130,7 +130,7 @@ En los territorios kushanes surgieron casi al mismo tiempo, entre el siglo I y e
 
 ### Declive
 
-Tras **Vasudeva I** (≈ 190–230), cuyo nombre es ya plenamente indio, el imperio perdió Bactria ante los **sasánidas** de Ardashir I y Shapur I, que crearon allí el gobierno de los **kushano-sasánidas** ([[entidad-KUSHANO-SASANIAN|poderes kushano-sasánidas]]). Al sur del Hindu Kush, los «kushanes menores» siguieron gobernando el Panyab y Gandhara hasta el siglo IV, cuando la inscripción de Samudragupta los menciona como tributarios. El mapa muestra el imperio en [[@CULTURE-KUSHAN-EMPIRE-177723D0 150|el 150 d. C.]]
+Tras **Vasudeva I** (≈ 190–230), cuyo nombre es ya plenamente indio, el imperio perdió Bactria ante los **sasánidas** de Ardashir I y Sapor I, que crearon allí el gobierno de los **kushano-sasánidas** ([[entidad-KUSHANO-SASANIAN|poderes kushano-sasánidas]]). Al sur del Hindu Kush, los «kushanes menores» siguieron gobernando el Panyab y Gandhara hasta el siglo IV, cuando la inscripción de Samudragupta los menciona como tributarios. El mapa muestra el imperio en [[@CULTURE-KUSHAN-EMPIRE-177723D0 150|el 150 d. C.]]
 
 ## Los principados kushanes
 

@@ -233,7 +233,7 @@ En **Hispelo**, en Umbría, los vecinos pidieron permiso para levantar un templo
 
 ### Persas, judíos, íberos y etíopes
 
-Al proclamarse protector de los cristianos adquirió intereses fuera de sus fronteras. En una carta a **Sapor II** le recomienda a los fieles de Persia. Eusebio la cita con orgullo. Al rey debió de sonarle a amenaza, y cuando estalló la guerra los persiguió como agentes de Roma. En su reinado o poco después se convirtieron la corte de **Iberia**, en el Cáucaso, y la de **Aksum**, en Etiopía, esta última por medio de un náufrago de Tiro, **Frumencio**, que había servido como preceptor del príncipe.
+Al proclamarse protector de los cristianos adquirió intereses fuera de sus fronteras. En una carta a **Sapor II** le recomienda a los fieles de Persia. Eusebio la cita con orgullo. Al rey debió de sonarle a amenaza, y cuando estalló la guerra los persiguió como agentes de Roma. En su reinado o poco después se convirtieron la corte de **Iberia**, en el Cáucaso, y la de **Axum**, en Etiopía, esta última por medio de un náufrago de Tiro, **Frumencio**, que había servido como preceptor del príncipe.
 
 Con los **judíos** la ley conservó los privilegios antiguos de los jefes de sinagoga y cambió el vocabulario. Se castigó a quienes apedreasen a un converso al cristianismo y se les prohibió circuncidar a sus esclavos. La carta sobre la fecha de la Pascua, posterior a Nicea, los trata con una hostilidad que no estaba en la legislación pagana. Algunas de esas frases tuvieron una larga posteridad.
 

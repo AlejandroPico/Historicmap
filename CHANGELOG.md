@@ -1,5 +1,13 @@
 # Historial de versiones
 
+## 0.105.0 · 24 de diciembre de 2026
+
+- Enciclopedia P14-E y F · Irán, el mar Rojo, América, África y Oceanía entre los siglos I y VI: 15 páginas (≈ 81.000 palabras).
+  - Oriente y mar Rojo: el final de Partia, los sasánidas, su religión y su cultura, Armenia y el Cáucaso, el reino de Axum, Nubia y la Arabia preislámica.
+  - América: Teotihuacán, los mayas del Clásico temprano, la escritura y el calendario mayas, Monte Albán, el occidente y el Golfo, los moche, Nazca, Lima, Recuay y Tiwanaku, y Norteamérica.
+  - África subsahariana y Oceanía.
+- Grafías unificadas (Artábano, Sapor, Axum) y fichas de los moche, Teotihuacán y la Polinesia occidental puestas al día.
+
 ## 0.104.0 · 24 de diciembre de 2026
 
 - Enciclopedia P14-D · Asia del siglo I al VI: 14 páginas (≈ 74.000 palabras).

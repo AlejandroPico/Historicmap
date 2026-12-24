@@ -122,7 +122,7 @@ La lista de los arsácidas es una reconstrucción basada en monedas, tablillas y
 | Fraates I | ≈ 176–171 o 168–165 | Somete a los mardos |
 | **Mitrídates I** | ≈ 171 o 165–132 | Conquista Media, Babilonia y Elimaida; captura a Demetrio II |
 | Fraates II | ≈ 132–127 | Vence a Antíoco VII; muere frente a los nómadas |
-| Artabano I | ≈ 127–124 | Muere en guerra con los tocarios |
+| Artábano I | ≈ 127–124 | Muere en guerra con los tocarios |
 | **Mitrídates II** | ≈ 124–91 (u 88) | Rey de reyes; interviene en Armenia; embajadas con China y con Sila |
 | Gotarces I | ≈ 91–87 (u 80) | Reconocido en Babilonia; rivales en Irán |
 | Orodes I | ≈ 80–75 | Conocido por tablillas y monedas |
@@ -156,7 +156,7 @@ No se trataba de un disfraz. Los arsácidas gobernaban a griegos, babilonios, me
 
 La herencia estuvo a punto de perderse. En el **130**, el seléucida **Antíoco VII** recuperó Babilonia y Media con un gran ejército. **Fraates II** soltó entonces a Demetrio para que disputara el trono a su hermano y esperó. En el invierno, las ciudades medas, agotadas por el alojamiento de las tropas, se levantaron el mismo día, y Antíoco murió en el combate, en el 129. Ningún seléucida volvió a cruzar el Éufrates con un ejército.
 
-El vencedor no lo disfrutó. Había contratado a mercenarios **sacas** que llegaron tarde, no quiso pagarles y ellos saquearon el país. En la batalla, los prisioneros griegos que había enrolado a la fuerza se pasaron al enemigo, y Fraates murió hacia el **127**. Su tío y sucesor, **Artabano I**, cayó pocos años después de una herida de flecha en el brazo, luchando contra los tocarios. El origen de esas migraciones, que empezaron en las fronteras de China, se cuenta en [[historia-estepa-escitas-sacas|la estepa de los escitas y los sacas]]. A la vez, **Hispaosines**, antiguo gobernador seléucida de la desembocadura del Tigris, se había proclamado rey de **Caracene** y en el 127 llegó a ocupar Babilonia. Una tablilla de esos meses está fechada por su reinado.
+El vencedor no lo disfrutó. Había contratado a mercenarios **sacas** que llegaron tarde, no quiso pagarles y ellos saquearon el país. En la batalla, los prisioneros griegos que había enrolado a la fuerza se pasaron al enemigo, y Fraates murió hacia el **127**. Su tío y sucesor, **Artábano I**, cayó pocos años después de una herida de flecha en el brazo, luchando contra los tocarios. El origen de esas migraciones, que empezaron en las fronteras de China, se cuenta en [[historia-estepa-escitas-sacas|la estepa de los escitas y los sacas]]. A la vez, **Hispaosines**, antiguo gobernador seléucida de la desembocadura del Tigris, se había proclamado rey de **Caracene** y en el 127 llegó a ocupar Babilonia. Una tablilla de esos meses está fechada por su reinado.
 
 ## Mitrídates II, rey de reyes
 
@@ -216,7 +216,7 @@ Plinio el Viejo (VI, 112) cuenta que el imperio se componía de **dieciocho rein
 | **Reinos vasallos** | Caracene, Elimaida, Pérside, Atropatene; más tarde Adiabene, Osroene y Hatra | Dinastías propias, a menudo con moneda; tributo y tropas |
 | **Ciudades autónomas** | Seleucia del Tigris, Susa (Seleucia del Euleo) | Consejo, magistrados y leyes griegas |
 
-En Susa se halló una carta del rey **Artabano II** del 21 d. C., escrita en griego, que confirma la elección de un tesorero discutida por los ciudadanos. Es la última inscripción real griega conocida en Irán y muestra cuánto duró el sistema.
+En Susa se halló una carta del rey **Artábano II** del 21 d. C., escrita en griego, que confirma la elección de un tesorero discutida por los ciudadanos. Es la última inscripción real griega conocida en Irán y muestra cuánto duró el sistema.
 
 Los óstraca de Nisa mencionan sátrapas, *marzbanes* (guardianes de frontera) y jefes de fortaleza, escalonados en una jerarquía. Las viñas pagaban en especie; algunas pertenecían a templos o a explotaciones que llevan nombres de reyes antiguos, como si financiaran su culto. Una de las anotaciones suma 6.351 *mari* de vino viejo en un almacén. Los funcionarios escribían en **parto** con letras arameas y sembraban el texto de palabras arameas enteras, que se leían en parto, un hábito heredado de la cancillería persa ([[historia-persepolis-administracion|la administración de Persépolis]]).
 

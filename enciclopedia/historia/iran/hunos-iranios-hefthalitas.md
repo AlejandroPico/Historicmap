@@ -79,11 +79,11 @@ Los nombres se cruzan en las fuentes. Los autores griegos dicen «hunos kidarita
 El nombre *huno* tenía probablemente valor político. Decía «somos los herederos del imperio de la estepa», y servía a gentes de orígenes distintos.
 :::
 
-## Los quionitas y Shapur II
+## Los quionitas y Sapor II
 
-**Amiano Marcelino**, oficial romano, vio a los primeros. En el 359, **Shapur II** sitió **Amida**, en el Tigris, con ayuda de unos aliados orientales, los *chionitae*. Su rey, **Grumbates**, era un hombre de mediana edad y cara arrugada, de gran inteligencia y famoso por sus victorias. Al acercarse a la muralla para pedir la rendición, un dardo mató a su hijo, joven y hermoso. Los quionitas lo lloraron siete días, colocaron su cuerpo armado sobre un estrado, rodeado de diez maniquíes tendidos en lechos, y lo quemaron. Amiano compara el duelo con el de las mujeres por Adonis. Las cenizas viajaron a su tierra en una vasija de plata.
+**Amiano Marcelino**, oficial romano, vio a los primeros. En el 359, **Sapor II** sitió **Amida**, en el Tigris, con ayuda de unos aliados orientales, los *chionitae*. Su rey, **Grumbates**, era un hombre de mediana edad y cara arrugada, de gran inteligencia y famoso por sus victorias. Al acercarse a la muralla para pedir la rendición, un dardo mató a su hijo, joven y hermoso. Los quionitas lo lloraron siete días, colocaron su cuerpo armado sobre un estrado, rodeado de diez maniquíes tendidos en lechos, y lo quemaron. Amiano compara el duelo con el de las mujeres por Adonis. Las cenizas viajaron a su tierra en una vasija de plata.
 
-Los nuevos aliados habían sido antes enemigos: Shapur pasó varios inviernos luchando contra ellos en el este. La alianza no duró. Hacia los años 370, según un historiador armenio, el rey persa sufrió dos derrotas frente al «rey de los kushanes», que residía en Balj. Es posible que ese rey fuera ya uno de los recién llegados.
+Los nuevos aliados habían sido antes enemigos: Sapor pasó varios inviernos luchando contra ellos en el este. La alianza no duró. Hacia los años 370, según un historiador armenio, el rey persa sufrió dos derrotas frente al «rey de los kushanes», que residía en Balj. Es posible que ese rey fuera ya uno de los recién llegados.
 
 ## Los kidaritas
 
@@ -97,7 +97,7 @@ Con Persia chocaron por el dinero. **Prisco** cuenta que **Yezdegerd II** había
 
 ### Un cuño robado
 
-Hacia el 385, la ceca de **Kabul**, que trabajaba para Shapur II y Shapur III, cayó en manos de otro grupo. Sus nuevos dueños siguieron usando los cuños persas y grabaron en ellos una palabra bactriana: ***alchono***. Más tarde sustituyeron el retrato del rey sasánida por el suyo. Son perfiles inolvidables: cráneo muy alargado, deformado desde la cuna, nariz larga, bigote, pendiente, una luna sobre la frente. **Michael Alram** ha titulado su estudio *El rostro del otro*. No hay en la India de entonces retratos más individuales.
+Hacia el 385, la ceca de **Kabul**, que trabajaba para Sapor II y Sapor III, cayó en manos de otro grupo. Sus nuevos dueños siguieron usando los cuños persas y grabaron en ellos una palabra bactriana: ***alchono***. Más tarde sustituyeron el retrato del rey sasánida por el suyo. Son perfiles inolvidables: cráneo muy alargado, deformado desde la cuna, nariz larga, bigote, pendiente, una luna sobre la frente. **Michael Alram** ha titulado su estudio *El rostro del otro*. No hay en la India de entonces retratos más individuales.
 
 El primero con nombre seguro es **Khingila** (≈ 430–490). Junto a él, otros: **Mehama**, **Javukha**, **Adomano**. El **rollo de cobre** de la colección Schøyen, un documento budista del año 492/493, los menciona a todos como señores vivos cuando se consagró una estupa en **Talagan**, acompañados de reinas e hijos: «el gran sahi Khingila, el *devaraja* Toramana, el señor de una gran *sadavikha*, el gran sahi Mehama, el sahi Javukha». Sus relaciones eran, por lo que parece, las de un grupo de reyes asociados. **Gudrun Melzer**, que lo publicó, situó Talagan en Afganistán; **Hans Bakker** la lleva al Panyab, en la sierra de la Sal, y al reino de Mehama.
 
@@ -217,7 +217,7 @@ Esta rehabilitación tiene riesgos. Las monedas y los contratos los hicieron qui
 ## Cronología
 
 :::linea-tiempo De los quionitas a los túrquicos
-350 / 358 | Shapur II combate a los quionitas en el este | Fechas aproximadas
+350 / 358 | Sapor II combate a los quionitas en el este | Fechas aproximadas
 359 | Grumbates en el sitio de Amida
 370 / 390 | Kidara en Bactriana | Fechas discutidas
 385 | Los alkhan toman la ceca de Kabul | Fecha aproximada

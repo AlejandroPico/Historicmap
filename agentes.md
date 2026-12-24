@@ -2096,3 +2096,11 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Grafía unificada: «Jotán» (no «Khotan»), salvo en títulos de obras.
 - Ventanas del mapa que no coinciden con la cronología: EASTERN-JIN solo 400–425 (antes, bajo WESTERN-JIN hasta 399), LATER-ZHAO desde 337 (reino desde 319), SHU-HAN y CAO-WEI desde 224, Champa desde 207, `JPN` desde 540.
 - Por revisar en P25: censos chinos del 57 al 609 y coste de las guerras qiang (de memoria); fechas de Kujula, Vima Takto y Kidara. Imágenes que faltan: estela de Gwanggaeto, coronas de Silla, murales de Goguryeo, un Buda de Gandhara, Varaha de Udayagiri, Kizil.
+
+## 131. Enciclopedia · P14-E y F · 0.105.0 · 24/12/2026
+
+- 15 páginas: `iran/` 72–74, `anatolia/armenia-caucaso-1-600` (62), `africa/axum-reino` (31), `egipto/nubia-1-600` (61), `levante/arabia-preislamica` (42); `america/` 40–46 y `africa/africa-subsahariana-oceania-1-600` (21). Medios en `medios/historia-p14e1/` y `historia-p14f1/`.
+- Grafías: «Artábano», «Sapor», «Ardacher», «Axum» (en títulos de obras se respeta el original).
+- Ventanas del mapa que no coinciden con la cronología: Partia hasta 237 y sasánidas desde 215 (el cambio fue en 224); Nobatia, Makuria y Alodia desde 347; gasánidas hasta 616 (su poder se rompió en 582).
+- Cronología moche: la clásica (100–850, Sipán ≈ 250) y la de Koons et al. 2024 (inicio en los siglos IV–VI, Sipán ≈ 635–745). Contrastar en P25 con el artículo, que solo se conoce por una reseña.
+- Por revisar en P25: anuncios de prensa sin artículo (La Honradez y Chochkitam, tumba 10 de Huitzo, 248 geoglifos de Nazca, tumba infantil de Huacas de Moche); medidas del Taq Kasra; guarnición de la muralla de Gorgán.
