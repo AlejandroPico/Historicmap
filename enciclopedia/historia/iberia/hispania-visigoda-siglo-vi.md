@@ -110,7 +110,7 @@ En el **548** un hombre que se fingía loco lo apuñaló en palacio. Pidió, mor
 
 Fue Atanagildo, según Isidoro, quien pidió soldados a **Justiniano**. En el **552** llegaron. Agila cayó a manos de los suyos en **Mérida** en marzo del **555**. Los partidarios de uno y otro se juntaron por miedo a que los romanos conquistaran el país con pretexto de ayudarlos, y luego no hubo manera de echarlos.
 
-**Atanagildo** murió en Toledo en el **567**, de muerte natural, cosa que las crónicas subrayan. Dejó a su viuda, **Gosvinta**, y a dos hijas casadas en la Galia. **Brunequilda** sería durante medio siglo la mujer más poderosa de [[historia-francos-clodoveo|los francos]]. A **Galsvinta** la hizo estrangular su marido, Chilperico, a los pocos meses de la boda.
+**Atanagildo** murió en Toledo en el **567**, de muerte natural, cosa que las crónicas subrayan. Dejó a su viuda, **Gosvinta**, y a dos hijas casadas en la Galia. **Brunegilda** sería durante medio siglo la mujer más poderosa de [[historia-francos-clodoveo|los francos]]. A **Galsvinta** la hizo estrangular su marido, Chilperico, a los pocos meses de la boda.
 
 ## Spania
 
@@ -206,7 +206,7 @@ Es la única ciudad de nueva planta fundada por un rey en el Occidente del siglo
 
 ### Los hechos
 
-En el **579** Leovigildo casó a su primogénito con **Ingunda**, princesa franca de doce años, hija de Brunequilda y nieta de Gosvinta. Era católica. La abuela quiso rebautizarla. Gregorio de Tours cuenta que la agarró por los pelos, la tiró al suelo, la pisoteó hasta hacerla sangrar y mandó que la echaran a un estanque.
+En el **579** Leovigildo casó a su primogénito con **Ingunda**, princesa franca de doce años, hija de Brunegilda y nieta de Gosvinta. Era católica. La abuela quiso rebautizarla. Gregorio de Tours cuenta que la agarró por los pelos, la tiró al suelo, la pisoteó hasta hacerla sangrar y mandó que la echaran a un estanque.
 
 El rey envió a la pareja a gobernar en **Sevilla**. En el mismo año Hermenegildo se sublevó «por facción de la reina Gosvinta», dice Juan de Bíclaro, y arrastró a otras ciudades. En algún momento se hizo **católico**, por influencia de su mujer y del obispo **Leandro**.
 

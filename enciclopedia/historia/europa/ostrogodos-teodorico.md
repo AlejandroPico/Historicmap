@@ -290,7 +290,7 @@ Justiniano tenía su motivo. Acababa de conquistar África en una campaña de me
 
 ## La guerra, en breve
 
-La **guerra gótica** (535–554) se estudiará con el reinado de Justiniano. Lo esencial para el reino es lo siguiente.
+La **guerra gótica** (535–554) se cuenta en [[historia-guerras-justiniano|las guerras de Justiniano]]. Lo esencial para el reino es lo siguiente.
 
 | Años | Hechos |
 |---|---|
@@ -302,7 +302,7 @@ La **guerra gótica** (535–554) se estudiará con el reinado de Justiniano. Lo
 | **552** | **Narsés** lo vence y muere en **Tagina**, o Busta Gallorum; en otoño cae su sucesor **Teya** al pie del Vesubio |
 | 554 | La Pragmática Sanción reorganiza Italia; las últimas guarniciones godas, en Verona y Brescia, resisten hasta el **561** o 562 |
 
-En el **536** Casiodoro, prefecto, escribió a su ayudante que el sol parecía azulado, que no hacían sombra los cuerpos al mediodía y que había un invierno sin tormentas y una primavera sin calor. Ordenaba abrir los graneros. Era la nube de un volcán lejano, cuyos efectos se describen en [[historia-burgundios-alamanes-otros|la página de los pueblos del norte]]. La peste llegó en el 543.
+En el **536** Casiodoro, prefecto, escribió a su ayudante que el sol parecía azulado, que no hacían sombra los cuerpos al mediodía y que había un invierno sin tormentas y una primavera sin calor. Ordenaba abrir los graneros. Era la nube de un volcán lejano, cuyos efectos se describen en [[historia-enfriamiento-536|el enfriamiento de 536]]. La peste llegó en el 543.
 
 Los godos supervivientes pidieron irse de Italia con su dinero o vivir en sus tierras como súbditos. No se vuelve a saber de ellos como grupo. Sus nombres aparecen en los documentos de Rávena durante un par de generaciones.
 

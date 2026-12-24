@@ -26,7 +26,7 @@ fuentes:
     doi: 10.1017/cbo9780511802393
   - titulo: Heather, P. (2005) · The Fall of the Roman Empire. A New History. Londres, Macmillan
   - titulo: Ward-Perkins, B. (2005) · The Fall of Rome and the End of Civilization. Oxford, Oxford University Press
-  - titulo: Cameron, A. (2011) · The Last Pagans of Rome. Nueva York, Oxford University Press
+  - titulo: Cameron, A. (2010) · The Last Pagans of Rome. Nueva York, Oxford University Press
     doi: 10.1093/acprof:oso/9780199747276.001.0001
   - titulo: McLynn, N. B. (1994) · Ambrose of Milan. Church and Court in a Christian Capital. Berkeley, University of California Press
     doi: 10.1525/9780520914551
@@ -105,7 +105,7 @@ El joven Valentiniano apareció ahorcado en Vienne el **15 de mayo del 392**. No
 :::debate ¿La última batalla del paganismo?
 Los autores cristianos contaron el Frígido como una guerra santa, con estatuas de Júpiter en los Alpes contra la cruz. La historiografía del siglo XX habló de un «renacimiento pagano» de la aristocracia romana, con **Símaco**, **Pretextato** y **Nicómaco Flaviano** a la cabeza.
 
-**Alan Cameron** dedicó novecientas páginas en 2011 a demolerlo. Eugenio era cristiano. Símaco pidió con cortesía que devolvieran al Senado el altar de la Victoria, y Ambrosio le contestó. Las ediciones de Virgilio y Livio que se atribuían al círculo pagano las hacían también cristianos. Aquellos senadores no conspiraban. Se fueron muriendo, y sus hijos se bautizaron.
+**Alan Cameron** dedicó novecientas páginas en 2010 a demolerlo. Eugenio era cristiano. Símaco pidió con cortesía que devolvieran al Senado el altar de la Victoria, y Ambrosio le contestó. Las ediciones de Virgilio y Livio que se atribuían al círculo pagano las hacían también cristianos. Aquellos senadores no conspiraban. Se fueron muriendo, y sus hijos se bautizaron.
 :::
 
 Teodosio murió en Milán el **17 de enero del 395**. Había sido emperador de todo el Imperio cuatro meses. Dejaba Oriente a **Arcadio**, de unos diecisiete años, y Occidente a **Honorio**, de diez.

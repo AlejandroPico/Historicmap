@@ -364,7 +364,7 @@ Un autor de la época describe a un rey al que le gustaba el orden de la mesa, j
 439 | Los vándalos toman Cartago
 443 | Burgundios en Sapaudia
 451 | Campos Cataláunicos
-455 | Batalla de Nedao, tras la muerte de Atila (454 o 455)
+454 | Batalla de Nedao, tras la muerte de Atila (454 o 455)
 476 | Odoacro, rey en Italia
 493 | Teodorico, dueño de Italia
 506 | Breviario de Alarico

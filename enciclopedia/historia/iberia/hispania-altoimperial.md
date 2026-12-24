@@ -353,7 +353,7 @@ En el atlas: [[@ROMAN-EMPIRE-CLASSICAL 74|el Imperio en el año del derecho lati
 73 / 74 | Vespasiano concede el derecho latino a toda Hispania
 74 | La legión VII Gémina se instala en León
 91 | Carta de Domiciano y copia de la ley de Irni
-98 | Trajano, primer emperador nacido en una provincia
+98 | Trajano, primer emperador de familia provincial
 106 | Fecha habitual del puente de Alcántara
 122 / 123 | Adriano inverna en Tarraco
 171 / 173 | Primeras incursiones de los mauri

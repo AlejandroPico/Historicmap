@@ -1,5 +1,12 @@
 # Historial de versiones
 
+## 0.106.0 · 24 de diciembre de 2026
+
+- Enciclopedia P14-G · Justiniano y su tiempo: 6 páginas (≈ 34.000 palabras): el Imperio romano de Oriente (395–602), Justiniano y Teodora, las guerras de Justiniano, el *Corpus iuris* y Santa Sofía, la plaga de Justiniano y el enfriamiento de 536.
+- Enciclopedia P14-H · Panoramas del 1 al 600: 8 páginas (≈ 32.000 palabras): el mundo de los grandes imperios, la Antigüedad tardía y cada siglo del I al VI, por regiones y con sus fechas. Salen solos en «El mundo en *año*».
+- Repaso de coherencia: corregidos el parentesco de Hilderico, la situación de Pelusio, y las fechas de Septimio Severo, Mani, Nedao y los hallazgos de Berenice, entre otras.
+- Cierre de la fase P14 · Historia del 1 al 600: 98 páginas (≈ 520.000 palabras).
+
 ## 0.105.0 · 24 de diciembre de 2026
 
 - Enciclopedia P14-E y F · Irán, el mar Rojo, América, África y Oceanía entre los siglos I y VI: 15 páginas (≈ 81.000 palabras).

@@ -59,7 +59,8 @@ Encargo del propietario (7/11/2026): enciclopedia monumental, técnica, autocomp
 - [x] P14-B (0.102.0): Imperio tardío, cristianismo y caída de Occidente, 14 páginas.
 - [x] P14-C (0.103.0): pueblos germánicos, hunos y reinos sucesores, 13 páginas.
 - [x] P14-D (0.104.0): Asia del siglo I al VI, 14 páginas.
-- [x] P14-E y F (0.105.0): sasánidas, Axum, Nubia, Arabia, América, África y Oceanía, 15 páginas. Siguiente: P14-G (plan en PLAN.md).
+- [x] P14-E y F (0.105.0): sasánidas, Axum, Nubia, Arabia, América, África y Oceanía, 15 páginas.
+- [x] P14-G y H (0.106.0): Justiniano y su plaga, y panoramas de los siglos I a VI, 14 páginas. P14 cerrada (98 páginas). Siguiente: P15 (plan en PLAN.md).
 - [x] 0.91.0: estrellas en el globo en todas las épocas, superficie glacial del Pleistoceno y tierras emergidas por la bajada del mar.
 - [x] P10-G (29/11/2026): primeros metales, 6 páginas. P10-H en curso: 112 fichas de familias de culturas del mapa.
 - [x] P08 · «Tectónica de placas y cratones» rehecha con cortes interactivos (0.69.0).

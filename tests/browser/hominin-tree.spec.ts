@@ -169,6 +169,15 @@ test('political map links after 300 BC resolve the catalogue key', async ({ page
   expect(errors).toEqual([]);
 });
 
+test('years after Christ show their century and epoch panoramas', async ({ page }) => {
+  test.setTimeout(180000);
+  await page.goto('/#year=541');
+  await expect(page.locator('#map')).toHaveAttribute('data-loaded-year', '541', { timeout: 90000 });
+  await page.locator('#encyclopedia-button').click();
+  await expect(page.locator('#encyclopedia-article #enc-ctx-historia-panorama-siglo-6-dc')).toHaveCount(1);
+  await expect(page.locator('#encyclopedia-article #enc-ctx-historia-panorama-antiguedad-tardia')).toHaveCount(1);
+});
+
 test('the classical and Hellenistic years show their panoramas', async ({ page }) => {
   test.setTimeout(180000);
   await page.goto('/#year=-44');

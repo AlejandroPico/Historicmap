@@ -157,7 +157,7 @@ En el interior, la guerra coincidió con la persecución de los cristianos, a lo
 | **Ardacher I** | 224–242 | Fundador; Mesopotamia y Hatra |
 | **Sapor I** | ≈ 240–270 | Victorias sobre Roma; Bishapur y Gundeshapur |
 | Hormizd I | ≈ 270–271 | Un año |
-| Bahram I | ≈ 271–274 | Muerte de Mani |
+| Bahram I | ≈ 271–274 | Prisión de Mani, que muere en 274 o 277 |
 | Bahram II | ≈ 274–293 | Apogeo de Kartir; relieves familiares |
 | Bahram III | 293 | Depuesto a los pocos meses |
 | **Narsés** | 293–302 | Paikuli; derrota ante Galerio |

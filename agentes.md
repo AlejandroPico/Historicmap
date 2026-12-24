@@ -2104,3 +2104,10 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Ventanas del mapa que no coinciden con la cronología: Partia hasta 237 y sasánidas desde 215 (el cambio fue en 224); Nobatia, Makuria y Alodia desde 347; gasánidas hasta 616 (su poder se rompió en 582).
 - Cronología moche: la clásica (100–850, Sipán ≈ 250) y la de Koons et al. 2024 (inicio en los siglos IV–VI, Sipán ≈ 635–745). Contrastar en P25 con el artículo, que solo se conoce por una reseña.
 - Por revisar en P25: anuncios de prensa sin artículo (La Honradez y Chochkitam, tumba 10 de Huitzo, 248 geoglifos de Nazca, tumba infantil de Huacas de Moche); medidas del Taq Kasra; guarnición de la muralla de Gorgán.
+
+## 132. Enciclopedia · P14-G, P14-H y cierre de P14 · 0.106.0 · 24/12/2026
+
+- 14 páginas: `anatolia/` 70–73, `procesos/plaga-justiniano` (16) y `procesos/enfriamiento-536` (17); `panoramas/` `imperios-1-300` (9), `antiguedad-tardia` (10) y `siglo-1-dc`…`siglo-6-dc` (40–45). Los siglos d. C. llevan el sufijo `-dc`. Medios en `medios/historia-p14g1/`, `historia-p14h1/` y `historia-p14h2/`.
+- Las imágenes muy grandes se reducen antes de entregar (≈ 1.900 px de lado mayor, JPEG 86).
+- Por revisar en P25: fecha de la fosa de Gerasa (640–659, estudio de 2026 conocido por prensa); genomas de *Yersinia pestis* por yacimiento (Keller 2019); detalles puestos de conocimiento general en los panoramas. Imágenes que faltan: murallas de Dara, hipódromo de Gerasa.
+- P14 cerrada: 98 páginas.

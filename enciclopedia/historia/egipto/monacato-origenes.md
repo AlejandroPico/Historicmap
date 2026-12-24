@@ -16,7 +16,7 @@ ficha:
   Centros: Escete, Nitria, Kellia, Tabennesi, Pbow, Atripe, Telanisos, desierto de Judea, Marmoutier, Lérins, Montecasino
   Figuras: Antonio, Pacomio, Macario, Evagrio, Sinclética, Basilio, Simeón, Shenute, Martín, Casiano, Benito
   Lenguas: copto, griego, siriaco y latín
-  Reglas: Pacomio (hacia 320–346), Basilio (hacia 360–379), Agustín (hacia 397), Cesáreo (512–534), Benito (hacia 530–547)
+  Reglas: Pacomio (hacia 320–346), Basilio (hacia 360–379), Agustín (hacia 397), Cesáreo (512–534), Benito (hacia 529–547)
 relacionados: [historia-cristianismo-siglos-iii-v, historia-padres-iglesia, historia-agustin-hipona, historia-primeros-cristianos, historia-africa-egipto-romanos, historia-sociedad-economia-tardorromana]
 fuentes:
   - titulo: Atanasio · Vida de Antonio; Paladio, Historia lausíaca; Historia de los monjes de Egipto; Apotegmas de los Padres

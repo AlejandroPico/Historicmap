@@ -89,7 +89,7 @@ Había en el territorio entre quinientas y seiscientas comunidades con autonomí
 
 La más espectacular está en la costa de Libia. **Lepcis**, puerto púnico, conservó sus magistrados, los *sufetes*, hasta que Trajano la hizo colonia hacia el **109**. Los notables que la monumentalizaron se llamaban **Annobal Tapapio Rufo**, que pagó el mercado en el 8 a. C. y el teatro en el 1–2 d. C. con letreros en latín y en púnico. Firma *ornator patriae*, amante de concordia. César había impuesto a la ciudad una multa anual de tres millones de libras de aceite, algo más de un millón de litros.
 
-En el **146** nació en ella **Septimio Severo**. Cuando llegó al trono le regaló un foro de mármol de cien metros por sesenta con cabezas de Gorgona, una basílica, una avenida con columnas, un arco de cuatro frentes y un puerto nuevo, que se llenó de arena. Los bloques llegaron de Egipto, Grecia y el mar de Mármara. La biografía del emperador está en [[historia-severos|los Severos]]. La arena que cubrió Leptis la conservó, y fue excavada por arqueólogos italianos desde los años veinte, al servicio de una colonia que buscaba allí sus títulos de propiedad.
+En el **145** nació en ella **Septimio Severo**. Cuando llegó al trono le regaló un foro de mármol de cien metros por sesenta con cabezas de Gorgona, una basílica, una avenida con columnas, un arco de cuatro frentes y un puerto nuevo, que se llenó de arena. Los bloques llegaron de Egipto, Grecia y el mar de Mármara. La biografía del emperador está en [[historia-severos|los Severos]]. La arena que cubrió Leptis la conservó, y fue excavada por arqueólogos italianos desde los años veinte, al servicio de una colonia que buscaba allí sus títulos de propiedad.
 
 ### El campo
 
@@ -236,7 +236,7 @@ Un papiro del siglo II, el de **Muziris**, contiene en una cara las condiciones 
 
 **Steven Sidebotham**, con Willeke Wendrich y más tarde con el centro polaco de arqueología, excava el lugar desde 1994. Se han hallado siete kilos y medio de **pimienta** negra en una tinaja india, madera de teca de barcos desguazados, coco, algodón, textos en una docena de lenguas y un cementerio de cerca de seiscientos animales domésticos, casi todos **gatos** con collar, además de macacos traídos de la India.
 
-En enero de **2022**, en el patio del templo de **Isis**, apareció una estatua de **Buda** de mármol, de 71 centímetros, seguramente tallada en Egipto con piedra de Anatolia para un devoto indio, en el siglo II. En el mismo patio una inscripción en **sánscrito**, acompañada de unas líneas en griego, está fechada en el sexto año del emperador **Filipo**, el 248–249. Una persona de Berenice juntó en una dedicatoria a Isis, a un emperador árabe y al Buda.
+Entre **2018** y enero de **2022**, en el patio del templo de **Isis**, aparecieron las partes de una estatua de **Buda** de mármol, de 71 centímetros, seguramente tallada en Egipto con piedra del entorno de Constantinopla para un devoto indio, hacia el 90–140. En el mismo patio una inscripción en **sánscrito**, acompañada de unas líneas en griego, está fechada en el sexto año del emperador **Filipo**, el 248–249. Una persona de Berenice juntó en una dedicatoria a Isis, a un emperador árabe y al Buda.
 
 El comercio enlazaba con Arabia, tema de [[historia-arabia-reinos-caravaneros|los reinos caravaneros]], y con el **Axum** naciente, que exportaba marfil por Adulis. Véase [[historia-axum-origenes|su página]].
 

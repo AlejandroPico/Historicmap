@@ -217,7 +217,7 @@ En **1976**, **William McNeill** propuso que las rutas habían reunido en una so
 
 **La viruela.** La primera descripción aceptable en China está en un tratado atribuido a **Ge Hong**, del siglo IV, con añadidos posteriores: pústulas blancas que cubren el cuerpo en pocos días y dejan cicatrices oscuras. El texto dice que vino con prisioneros de guerra. Los genomas antiguos de viruela conocidos hasta ahora en Europa son de los siglos VI–VII en adelante, y pertenecen a una rama distinta de la moderna.
 
-**La peste de 541.** Aquí el agente se conoce: ***Yersinia pestis***, identificada en cementerios de Baviera, Inglaterra, Francia y España, y en 2025 en una fosa de **Gerasa** (Jerash), en Jordania, cerca del primer foco. Los linajes emparentados más cercanos se encuentran en Asia central, en especial en el Tian Shan. De ahí no se sigue que una caravana la llevase a Egipto en el 541; entre la rama y el brote hay siglos sin muestras, y el puerto por el que entró, Pelusio, mira al mar Rojo. No se ha recuperado ningún genoma del siglo VI en China ni en la India.
+**La peste de 541.** Aquí el agente se conoce: ***Yersinia pestis***, identificada en cementerios de Baviera, Inglaterra, Francia y España, y en 2025 en una fosa de **Gerasa** (Jerash), en Jordania, cerca del primer foco (un segundo estudio de 2026 la fecha hacia 640–659, en un rebrote posterior). Los linajes emparentados más cercanos se encuentran en Asia central, en especial en el Tian Shan. De ahí no se sigue que una caravana la llevase a Egipto en el 541; entre la rama y el brote hay siglos sin muestras. El primer puerto afectado, Pelusio, estaba en la costa mediterránea, pero comunicado con el mar Rojo por el canal de Trajano, lo que deja abierta la vía marítima ([[historia-plaga-justiniano|la plaga de Justiniano]]). No se ha recuperado ningún genoma del siglo VI en China ni en la India.
 
 Lo prudente es decir que las rutas podían transportar infecciones, que alguna vez lo hicieron y que los paralelismos cronológicos, por sí solos, no lo demuestran.
 :::
@@ -243,7 +243,7 @@ En el 568, una caravana salió del campamento de Ishtemi con el sogdiano **Mania
 150 | Papiro de Muziris | Fecha aproximada
 166 | Enviados de «Andun» en la corte Han
 235 / 325 | Documentos kharoshthi de Niya | Fechas aproximadas
-248 | Dedicatoria sánscrita en Berenice | Reinado de Filipo
+249 | Dedicatoria sánscrita en Berenice (año sexto de Filipo, 248–249) | Reinado de Filipo
 258 | Tablilla de Abgar en Socotra
 272 / 273 | Caída de Palmira
 313 | Cartas antiguas sogdianas | Fecha aproximada

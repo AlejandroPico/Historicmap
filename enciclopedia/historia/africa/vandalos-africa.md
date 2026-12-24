@@ -120,7 +120,7 @@ Desde el 440 cada primavera la flota salía a **saquear**: Sicilia, Italia del s
 En junio del **455** saqueó Roma durante catorce días. En los años siguientes ocupó **Cerdeña**, **Córcega**, las **Baleares** y buena parte de Sicilia, y con ellas todas las escalas del Mediterráneo occidental. Destruyó dos flotas romanas, en el **460** la de Mayoriano y en el **468** la gran armada de León I junto al cabo Bon. En el **474** el emperador Zenón firmó una paz perpetua. En el 476, poco antes de morir, cedió Sicilia a Odoacro por un tributo y se reservó un puerto.
 
 :::debate ¿Quiso hundir a Roma?
-El saqueo tiene una explicación diplomática. Con el asesinato de Valentiniano III y la boda forzosa de su viuda y sus hijas con el usurpador y los suyos quedaba roto el tratado, y con él los derechos de Hunerico sobre Eudocia. Genserico se la llevó y los casó. El nieto de ambos, Hilderico, era a la vez vándalo y bisnieto de Teodosio.
+El saqueo tiene una explicación diplomática. Con el asesinato de Valentiniano III y la boda forzosa de su viuda y sus hijas con el usurpador y los suyos quedaba roto el tratado, y con él los derechos de Hunerico sobre Eudocia. Genserico se la llevó y los casó. El nieto de ambos, Hilderico, era a la vez vándalo y tataranieto de Teodosio.
 
 **Modéran** y **Merrills** insisten en que toda su política giraba en torno a ese parentesco. Reclamaba bienes de la familia imperial y apoyó a un candidato propio al trono, **Olibrio**, su consuegro. Quería un lugar dentro del Imperio, como los demás reyes. El efecto fue el contrario. Sin el trigo, el aceite y los impuestos de África no había forma de pagar un ejército en Italia.
 :::
@@ -251,7 +251,7 @@ En el triunfo de Constantinopla desfilaron los objetos que Tito había traído d
 
 Procopio opina que se habían ablandado. De todos los pueblos que conocemos, el de los vándalos es el más delicado, dice, y enumera baños, sedas, jardines, teatro, cacerías. Es un lugar común. Hay causas más concretas. Eran pocos, y desde Genserico no habían librado una guerra seria. Habían derribado las murallas de todas las ciudades menos Cartago para que no se rebelasen. Su rey era un usurpador. Los propietarios, los obispos y los comerciantes no tenían nada contra el cambio, y nadie les había dado un motivo para tenerlo.
 
-Los prisioneros fueron enrolados en cinco escuadrones de caballería y enviados a la frontera persa. Las viudas y las hijas se casaron con los soldados bizantinos, reclamaron las fincas de sus padres y provocaron con ello un motín en el **536**. Es la última noticia del pueblo. La reconquista y sus guerras, en el reinado de Justiniano, quedan para otra página.
+Los prisioneros fueron enrolados en cinco escuadrones de caballería y enviados a la frontera persa. Las viudas y las hijas se casaron con los soldados bizantinos, reclamaron las fincas de sus padres y provocaron con ello un motín en el **536**. Es la última noticia del pueblo. La reconquista y sus guerras se cuentan en [[historia-guerras-justiniano|las guerras de Justiniano]].
 
 :::linea-tiempo Los vándalos
 406 | Cruzan el Rin (o 405)

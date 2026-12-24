@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.105.0.
-- **Enciclopedia:** 1.060 páginas, ≈ 4,27 millones de palabras y ≈ 33.100 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.106.0.
+- **Enciclopedia:** 1.074 páginas, ≈ 4,33 millones de palabras y ≈ 33.900 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 en curso |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); sigue P15 |
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P14-G · Justiniano y su plaga; después, P14-H (panoramas) y cierre de P14.
+**Siguiente paso:** P15 · Historia del 600 al 1000 (apartado 5), empezando por P15-A.
 
 ---
 
@@ -273,7 +273,7 @@ Cada fase histórica entrega para su intervalo:
 - [x] P13-F · Panoramas del 500 al 1 a. C. (0.99.0, 7 páginas: 2 de época —mundo clásico; mundo helenístico y romano— y 5 de siglo, V–I a. C., con tablas de fechas casi año a año para P24).
 - [x] P13-G · Personas y obras: (Pericles, Sócrates, Platón, Aristóteles y el Partenón ya hechos en P13-A; Alejandro, Arquímedes, Cleopatra y la piedra de Rosetta, en P13-B; Aníbal, Escipión, César y Augusto, en P13-C; Ashoka, Qin Shi Huang, Sima Qian, la Gran Muralla y los guerreros de terracota, en P13-D). Sin pendientes propios: se cierra con P13-F.
 
-### P14 · 1–600 🟡 (~200)
+### P14 · 1–600 ✅ (0.100.0–0.106.0 · 98 páginas, ≈ 520.000 palabras)
 
 - [x] P14-A · Alto Imperio romano (Julio-Claudios, Flavios, Antoninos: Tiberio, Trajano, Adriano, Marco Aurelio).
   - [x] 1.ª parte (0.100.0, 14 páginas): síntesis del Alto Imperio, los emperadores de Tiberio a Alejandro Severo, Pompeya y Herculano, guerras judías, ejército y fronteras, peste antonina; complemento de P13: Persia de Jerjes a Darío III y Yehud persa.
@@ -283,8 +283,8 @@ Cada fase histórica entrega para su intervalo:
 - [x] P14-D · Han oriental, Tres Reinos, Jin, dinastías del Norte y del Sur; Kushán; Gupta (0.104.0, 14 páginas: China 6, con el budismo y el daoísmo y la cultura y la ciencia; kushanes, Gupta y su cultura, hunos iranios, la Ruta de la Seda del I al VI, Corea de los Tres Reinos, el Japón de los kofun, Funan, Champa y el sudeste asiático).
 - [x] P14-E · Sasánidas, Axum, reinos árabes preislámicos (0.105.0, 7 páginas: Partia final, sasánidas, religión y cultura sasánida, Armenia y el Cáucaso, Axum, Nubia, Arabia preislámica).
 - [x] P14-F · Teotihuacán, maya clásico temprano, Moche, Nazca (0.105.0, 8 páginas: Teotihuacán, mayas del Clásico temprano, escritura y calendario mayas, Monte Albán, occidente y Golfo, moche, Nazca, Lima, Recuay y Tiwanaku, Norteamérica; África subsahariana y Oceanía).
-- [ ] P14-G · Justiniano y la plaga de Justiniano.
-- [ ] P14-H · Panoramas de época y de siglo, 1–600 (los anales anuales pasan a P24).
+- [x] P14-G · Justiniano y la plaga de Justiniano (0.106.0, 6 páginas: Imperio de Oriente 395–602, Justiniano y Teodora, sus guerras, el *Corpus iuris* y Santa Sofía, la plaga, el enfriamiento de 536).
+- [x] P14-H · Panoramas del 1 al 600 (0.106.0, 8 páginas: 2 de época —los grandes imperios; la Antigüedad tardía— y 6 de siglo, I–VI, con tablas de 45–52 fechas para P24).
 
 ### P15 · 600–1000 ⬜ (~180)
 
