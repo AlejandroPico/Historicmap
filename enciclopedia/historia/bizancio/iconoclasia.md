@@ -201,7 +201,7 @@ Los papas defendieron las imágenes desde el primer momento. **Gregorio II** pro
 
 ### Los *Libros carolinos*
 
-En Aquisgrán se recibió una traducción latina de las actas de Nicea que era un desastre. Donde el griego distinguía veneración de adoración, la versión ponía la misma palabra, y un obispo de Chipre parecía declarar que adoraba los iconos como a la Trinidad. **Teodulfo** de Orleans, un hispano, redactó entre el **790** y el **793** una respuesta larguísima en nombre de Carlos, el ***Opus Caroli regis contra synodum***, conocido como *Libros carolinos*. Las imágenes sirven para adornar y recordar. Ni se rompen ni se adoran. La única santa es el Arca, y los griegos, unos soberbios. El concilio de **Frankfurt**, en el **794**, rechazó lo que creía que Nicea había dicho. El papa **Adriano**, que había aprobado el concilio, contestó con paciencia y archivó el asunto. **Thomas Noble** (2009) ha insistido en que los francos tenían un pensamiento propio, más interesado por la Escritura que por la visión.
+En Aquisgrán se recibió una traducción latina de las actas de Nicea que era un desastre. Donde el griego distinguía veneración de adoración, la versión ponía la misma palabra, y un obispo de Chipre parecía declarar que adoraba los iconos como a la Trinidad. **Teodulfo** de Orleans, un hispano, redactó entre el **790** y el **793** una respuesta larguísima en nombre de Carlos, el ***Opus Caroli regis contra synodum***, conocido como *Libros carolinos*. Las imágenes sirven para adornar y recordar. Ni se rompen ni se adoran. La única santa es el Arca, y los griegos, unos soberbios. El concilio de **Fráncfort**, en el **794**, rechazó lo que creía que Nicea había dicho. El papa **Adriano**, que había aprobado el concilio, contestó con paciencia y archivó el asunto. **Thomas Noble** (2009) ha insistido en que los francos tenían un pensamiento propio, más interesado por la Escritura que por la visión.
 
 ### Navidad
 
@@ -282,7 +282,7 @@ En el debate moderno sobre la destrucción de imágenes, de la Reforma a la Revo
 766 | Humillación de los monjes en el hipódromo; conjura
 787 | Segundo concilio de Nicea
 790 / 793 | Opus Caroli
-794 | Concilio de Frankfurt
+794 | Concilio de Fráncfort
 797 / 802 | Irene gobierna sola
 800 | Coronación de Carlomagno
 811 | Muerte de Nicéforo I ante Krum
@@ -310,7 +310,7 @@ En el debate moderno sobre la destrucción de imágenes, de la Reforma a la Revo
 28.556, 33.976 | Santa Catalina del Sinaí
 41.899, 12.477 | Roma
 50.776, 6.084 | Aquisgrán
-50.110, 8.682 | Frankfurt
+50.110, 8.682 | Fráncfort
 43.388, 27.133 | Pliska
 44.419, 12.196 | Rávena
 :::

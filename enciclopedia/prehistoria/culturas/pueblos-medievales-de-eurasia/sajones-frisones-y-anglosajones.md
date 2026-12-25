@@ -97,7 +97,7 @@ En el 772, **Carlomagno** tomó la fortaleza de **Eresburg** y destruyó el Irmi
 :::debate ¿Fue la conversión de los sajones una guerra de religión?
 **La interpretación tradicional.** La *Capitulatio*, la destrucción del Irminsul y la matanza de Verden se han leído como la primera guerra de religión de Europa, en la que la conquista franca y la cristianización forzosa fueron inseparables. La resistencia de Widukind se convirtió en el siglo XIX en un símbolo de la libertad germánica frente a Roma, y en el XX fue utilizada por la propaganda nacionalsocialista.
 
-**Las matizaciones.** Historiadores como **Matthias Springer** han subrayado que la guerra fue también un conflicto entre grupos de la nobleza sajona, una parte de la cual se alió pronto con los francos, y que la cifra de Verden, transmitida por una sola fuente, podría reflejar una deportación más que una ejecución; otros sostienen que el texto latino no admite esa lectura. Las fuentes carolingias, escritas por el bando vencedor, presentan la guerra como la lucha contra un pueblo «pérfido» que rompía sus juramentos, y su relato debe leerse con esa perspectiva.
+**Las matizaciones.** Historiadores como **Matthias Springer** han subrayado que la guerra fue también un conflicto entre grupos de la nobleza sajona, una parte de la cual se alió pronto con los francos, y que la cifra de Verden, transmitida por una sola fuente, podría reflejar una deportación más que una ejecución; la mayoría sostiene que los manuscritos no apoyan esa lectura, surgida en la Alemania de los años treinta. Las fuentes carolingias, escritas por el bando vencedor, presentan la guerra como la lucha contra un pueblo «pérfido» que rompía sus juramentos, y su relato debe leerse con esa perspectiva.
 :::
 
 ## Los frisones

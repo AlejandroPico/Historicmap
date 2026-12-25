@@ -1,5 +1,12 @@
 # Historial de versiones
 
+## 0.110.0 · 25 de diciembre de 2026
+
+- Enciclopedia P15-C · Europa occidental y los reinos cristianos de la península (600–1035): 14 páginas (≈ 86.000 palabras).
+  - Europa: síntesis de 600 a 1000, merovingios y carolingios, Carlomagno y su imperio, los Otones y la Europa del siglo X, la Inglaterra anglosajona, los vikingos y su expansión por el Atlántico norte.
+  - Península ibérica: los reinos cristianos entre 711 y 1035, el reino de Asturias, el de León, el origen de Castilla, Pamplona y Aragón, los condados catalanes, y la sociedad y el arte.
+- Puestas al día las fichas de los daneses y los sajones, y unificadas fechas y grafías.
+
 ## 0.109.0 · 25 de diciembre de 2026
 
 - Enciclopedia P15-B · Bizancio y la Europa del este entre los siglos VII y XI: 11 páginas (≈ 66.000 palabras).

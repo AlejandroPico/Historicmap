@@ -63,7 +63,8 @@ Encargo del propietario (7/11/2026): enciclopedia monumental, técnica, autocomp
 - [x] P14-G y H (0.106.0): Justiniano y su plaga, y panoramas de los siglos I a VI, 14 páginas. P14 cerrada (98 páginas).
 - [x] P15-A, 1.ª parte (0.107.0): el islam y los califatos, 13 páginas.
 - [x] P15-A, 2.ª parte (0.108.0): visigodos del siglo VII y Al-Ándalus, 11 páginas.
-- [x] P15-B (0.109.0): Bizancio y la Europa del este, 11 páginas. Siguiente: P15-C (plan en PLAN.md).
+- [x] P15-B (0.109.0): Bizancio y la Europa del este, 11 páginas.
+- [x] P15-C (0.110.0): Europa occidental, vikingos y reinos cristianos de la península, 14 páginas. Siguiente: P15-D (plan en PLAN.md).
 - [x] 0.91.0: estrellas en el globo en todas las épocas, superficie glacial del Pleistoceno y tierras emergidas por la bajada del mar.
 - [x] P10-G (29/11/2026): primeros metales, 6 páginas. P10-H en curso: 112 fichas de familias de culturas del mapa.
 - [x] P08 · «Tectónica de placas y cratones» rehecha con cortes interactivos (0.69.0).

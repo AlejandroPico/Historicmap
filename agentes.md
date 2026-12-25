@@ -2132,3 +2132,10 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Movidas de `anatolia/` a `bizancio/`: `imperio-oriente-395-602`, `justiniano-teodora`, `guerras-justiniano` y `corpus-iuris-santa-sofia`. Los identificadores no cambian.
 - Grafía: «Tzimiskés».
 - Por revisar en P25: población e ingresos de Bizancio (Treadgold, Laiou); estudio genético de los Piastas (2026, conocido por prensa); proporción de conquistadores magiares; detalles de la Ley Agraria y del Libro del Eparca.
+
+## 136. Enciclopedia · P15-C · Europa occidental y reinos cristianos · 0.110.0 · 25/12/2026
+
+- 14 páginas: `europa/` 60–66 y `iberia/` 70–76 (`europa-occidental-600-1000` y `reinos-cristianos-711-1035` son las síntesis). Medios en `medios/historia-p15c1…c2/`.
+- Mapa: la Francia occidental es `FRA` desde 850 (no existe WEST-FRANCIA); `NAVARRE-KINGDOM` tiene la ventana política 825…865 y `BARCELONA-COUNTY` empieza en 898; entre medias solo funciona la mancha de referencia 900…1200.
+- «Reconquista», «repoblación» y «desierto del Duero» se explican como conceptos con historia, sin usarlos como descripción.
+- Por revisar en P25: colofones y cláusulas de diplomas, fechas de condes anteriores a Fernán González, moneda NAIARA, robo de la Cámara Santa, venta de San Baudelio; asiento de Bodo; porcentajes genéticos de Islandia (Helgason).

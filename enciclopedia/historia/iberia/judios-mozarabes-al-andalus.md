@@ -189,7 +189,7 @@ En **1126** los almorávides deportaron a comunidades enteras al Magreb por habe
 
 A partir del siglo IX hubo monjes y campesinos que se instalaron en tierras de los reyes de **Asturias** y **León**. Una inscripción perdida de **San Miguel de Escalada** contaba que el abad **Alfonso** y sus compañeros, venidos de **Córdoba**, reedificaron una iglesia vieja y la terminaron en doce meses, en **913**, sin gravar al pueblo. Se conocen fundaciones parecidas en **Sahagún**, **San Martín de Castañeda** (921) y Samos. En los pergaminos leoneses del siglo X aparecen muchos nombres árabes, y pueblos como **Toldanos**, **Cordobilla** o **Coreses** recuerdan un origen.
 
-Las iglesias de **San Cebrián de Mazote**, **Santiago de Peñalba**, **San Baudelio de Berlanga** o la propia Escalada tienen arcos de herradura muy cerrados, alfiz, modillones de lóbulos y espacios compartimentados.
+Las iglesias de **San Cebrián de Mazote**, **Santiago de Peñalba**, **San Baudelio de Berlanga** (que hoy muchos llevan hacia el año 1000 o al siglo XI) o la propia Escalada tienen arcos de herradura muy cerrados, alfiz, modillones de lóbulos y espacios compartimentados.
 
 :::debate ¿Iglesias mozárabes?
 **El nombre.** **Manuel Gómez-Moreno** las reunió en **1919** en un libro magnífico, y las atribuyó a los emigrados del sur, que habrían llevado consigo la arquitectura de Córdoba.
