@@ -1,5 +1,21 @@
 # Historial de versiones
 
+## 0.108.0 · 25 de diciembre de 2026
+
+- Enciclopedia P15-A, 2.ª parte · La península entre 601 y 1031: 11 páginas (≈ 67.000 palabras).
+  - El reino visigodo de Toledo en el siglo VII, Isidoro de Sevilla y la cultura visigoda, y la arqueología y la sociedad (Recópolis, Guarrazar, las iglesias y su datación).
+  - La conquista de 711 y su historiografía, el emirato de Córdoba, el califato, y Almanzor y la fitna.
+  - Córdoba y Medina Azahara, la sociedad y la economía andalusíes, la cultura y la ciencia, y judíos y mozárabes.
+- Cierre de P15-A: 24 páginas. Corregida la fecha de la campaña de Wamba contra los vascones (673).
+
+## 0.107.0 · 24 de diciembre de 2026
+
+- Enciclopedia P15-A, 1.ª parte · El nacimiento del islam y los califatos: 13 páginas (≈ 75.000 palabras).
+  - La última guerra entre Roma y Persia y el final de los sasánidas; Mahoma y los orígenes del islam, el Corán, los primeros califas y las conquistas, los omeyas de Damasco y los abasíes.
+  - Religión y derecho, ciencia y saber, sociedad y economía, arte y arquitectura; el Magreb, Egipto y los fatimíes, y el Irán y el Asia central islámicos.
+  - Tratamiento neutral: tradición, fuentes y debate académico se exponen por separado, lo mismo que las visiones suní, chií e ibadí. Sin representaciones figurativas de Mahoma.
+- Índice de la enciclopedia: nuevo subdesplegable «Mundo islámico» dentro de Historia.
+
 ## 0.106.0 · 24 de diciembre de 2026
 
 - Enciclopedia P14-G · Justiniano y su tiempo: 6 páginas (≈ 34.000 palabras): el Imperio romano de Oriente (395–602), Justiniano y Teodora, las guerras de Justiniano, el *Corpus iuris* y Santa Sofía, la plaga de Justiniano y el enfriamiento de 536.

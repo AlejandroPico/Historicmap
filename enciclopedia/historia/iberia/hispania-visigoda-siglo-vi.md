@@ -192,7 +192,7 @@ Fue el primero, escribe **Isidoro**, que se sentó entre los suyos en un trono c
 
 En el **578**, eliminados los tiranos por todas partes, descansó y fundó una ciudad en **Celtiberia** que llamó por el nombre de su hijo. La dotó de murallas y arrabales de obra admirable y dio privilegios a sus vecinos.
 
-**Juan Catalina García** la identificó en 1893 en el cerro de la Oliva, sobre el Tajo, en **Zorita de los Canes** (Guadalajara). **Juan Cabré** excavó en 1945 la iglesia y halló bajo el baptisterio una bolsa con noventa **tremises**, los últimos de Leovigildo antes de la reforma. **Lauro Olmo**, de la Universidad de Alcalá, la dirige desde los años noventa.
+**Juan Catalina García** la identificó en 1893 en el cerro de la Oliva, sobre el Tajo, en **Zorita de los Canes** (Guadalajara). **Juan Cabré** excavó en 1945 la iglesia y halló bajo el baptisterio una bolsa con noventa **tremises**, los últimos de Leovigildo antes de la reforma. Desde 2025 se discute si la bolsa es un depósito fundacional auténtico (véase [[historia-arqueologia-sociedad-visigoda|la arqueología y la sociedad visigodas]]). **Lauro Olmo**, de la Universidad de Alcalá, la dirige desde los años noventa.
 
 - Un **conjunto palatino** en lo alto, en torno a una plaza, con un edificio alargado de más de cien metros y dos plantas.
 - Una **iglesia** cruciforme con baptisterio al otro lado, y una puerta monumental que daba a una calle con **tiendas**, talleres de vidrio y de orfebre.

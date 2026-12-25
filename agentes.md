@@ -2111,3 +2111,17 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Las imágenes muy grandes se reducen antes de entregar (≈ 1.900 px de lado mayor, JPEG 86).
 - Por revisar en P25: fecha de la fosa de Gerasa (640–659, estudio de 2026 conocido por prensa); genomas de *Yersinia pestis* por yacimiento (Keller 2019); detalles puestos de conocimiento general en los panoramas. Imágenes que faltan: murallas de Dara, hipódromo de Gerasa.
 - P14 cerrada: 98 páginas.
+
+## 133. Enciclopedia · P15-A (1) · El islam y los califatos · 0.107.0 · 24/12/2026
+
+- 13 páginas: carpeta nueva `historia/islam/` (12; `mundo-islamico-600-1000` es la síntesis y el padre; orden 1–6 y 10–15) e `iran/ultima-guerra-roma-persia` (75). Medios en `medios/historia-p15a1…a2/`. Claves del intervalo 590–1040 en `claves-p15.txt`.
+- Norma permanente: no se usan representaciones figurativas de Mahoma ni de sus compañeros. Tradición, fuentes no musulmanas, arqueología y debate van separados; visiones suní, chií e ibadí, con la misma extensión y tono.
+- Mapa: no hay mancha de tahiríes ni de ijsidíes.
+- Por revisar en P25: cifras de ejércitos, rentas y presupuestos (Omar, Harún, Alí ibn Isa), poblaciones de Bagdad y Nishapur, datos del pecio de Belitung y del tesoro de Spillings.
+
+## 134. Enciclopedia · P15-A (2) · Hispania visigoda del siglo VII y Al-Ándalus · 0.108.0 · 25/12/2026
+
+- 11 páginas en `iberia/`, orden 50–60. Medios en `medios/historia-p15a3…a4/`. P15-A cerrada con 24 páginas.
+- Mapa: el califato de Córdoba es `HIST-Q171740` (929…); el emirato, `CORDOBA-EMIRATE` (757…928); los valíes quedan bajo `UMAYYAD-CALIPHATE`.
+- Historiografía: tesis enfrentadas (Simonet, Sánchez-Albornoz, Castro, Guichard, Manzano, García Sanjuán, Fernández-Morera) expuestas con sus críticas; la de Olagüe, refutada con las fuentes.
+- Por revisar en P25: porcentajes de la curva de conversión, tarifas del *Liber*, tabla de cultivos y muestra del Calendario de Córdoba (cotejar con Pellat), Medina Alzahira en las Pendolillas (hipótesis de lidar), polémica sobre las monedas de Recópolis.

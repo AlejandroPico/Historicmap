@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.106.0.
-- **Enciclopedia:** 1.074 páginas, ≈ 4,33 millones de palabras y ≈ 33.900 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.108.0.
+- **Enciclopedia:** 1.098 páginas, ≈ 4,48 millones de palabras y ≈ 34.600 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); sigue P15 |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 en curso |
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P15 · Historia del 600 al 1000 (apartado 5), empezando por P15-A.
+**Siguiente paso:** P15-B · Bizancio medio, búlgaros, jázaros y Rus de Kiev.
 
 ---
 
@@ -286,9 +286,11 @@ Cada fase histórica entrega para su intervalo:
 - [x] P14-G · Justiniano y la plaga de Justiniano (0.106.0, 6 páginas: Imperio de Oriente 395–602, Justiniano y Teodora, sus guerras, el *Corpus iuris* y Santa Sofía, la plaga, el enfriamiento de 536).
 - [x] P14-H · Panoramas del 1 al 600 (0.106.0, 8 páginas: 2 de época —los grandes imperios; la Antigüedad tardía— y 6 de siglo, I–VI, con tablas de 45–52 fechas para P24).
 
-### P15 · 600–1000 ⬜ (~180)
+### P15 · 600–1000 🟡 (~180)
 
-- [ ] P15-A · Mahoma, califato ortodoxo, omeyas, Al-Ándalus, abasíes.
+- [x] P15-A · Mahoma, califato ortodoxo, omeyas, Al-Ándalus, abasíes.
+  - [x] 1.ª parte (0.107.0, 13 páginas, región nueva «Mundo islámico»): síntesis 600–1000, última guerra entre Roma y Persia, Mahoma, el Corán, califas y conquistas, omeyas, abasíes, religión y derecho, ciencia, sociedad y economía, arte, Magreb y Egipto, Irán y Asia central.
+  - [x] 2.ª parte (0.108.0, 11 páginas): reino visigodo del siglo VII, Isidoro y la cultura visigoda, arqueología y sociedad, la conquista de 711, el emirato, el califato, Almanzor y la fitna, Córdoba y Medina Azahara, sociedad y economía, cultura y ciencia, judíos y mozárabes.
 - [ ] P15-B · Bizancio medio, búlgaros, Rus de Kiev.
 - [ ] P15-C · Carolingios y Carlomagno, vikingos, reinos cristianos peninsulares.
 - [ ] P15-D · Sui y Tang, Silla, Nara y Heian, Tíbet, imperios de las estepas.
