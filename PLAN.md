@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.108.0.
-- **Enciclopedia:** 1.098 páginas, ≈ 4,48 millones de palabras y ≈ 34.600 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.109.0.
+- **Enciclopedia:** 1.109 páginas, ≈ 4,55 millones de palabras y ≈ 35.000 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -32,7 +32,7 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P15-B · Bizancio medio, búlgaros, jázaros y Rus de Kiev.
+**Siguiente paso:** P15-C · Carolingios, vikingos, Inglaterra, Otones y reinos cristianos peninsulares.
 
 ---
 
@@ -291,7 +291,7 @@ Cada fase histórica entrega para su intervalo:
 - [x] P15-A · Mahoma, califato ortodoxo, omeyas, Al-Ándalus, abasíes.
   - [x] 1.ª parte (0.107.0, 13 páginas, región nueva «Mundo islámico»): síntesis 600–1000, última guerra entre Roma y Persia, Mahoma, el Corán, califas y conquistas, omeyas, abasíes, religión y derecho, ciencia, sociedad y economía, arte, Magreb y Egipto, Irán y Asia central.
   - [x] 2.ª parte (0.108.0, 11 páginas): reino visigodo del siglo VII, Isidoro y la cultura visigoda, arqueología y sociedad, la conquista de 711, el emirato, el califato, Almanzor y la fitna, Córdoba y Medina Azahara, sociedad y economía, cultura y ciencia, judíos y mozárabes.
-- [ ] P15-B · Bizancio medio, búlgaros, Rus de Kiev.
+- [x] P15-B · Bizancio medio, búlgaros, Rus de Kiev (0.109.0, 11 páginas, región nueva «Bizancio»: síntesis 602–1025, siglo VII, iconoclasia, dinastía macedonia, sociedad y cultura; eslavos de los siglos VII a X, primer imperio búlgaro, jázaros, Cirilo, Metodio y la Gran Moravia, magiares y pechenegos, orígenes de la Rus).
 - [ ] P15-C · Carolingios y Carlomagno, vikingos, reinos cristianos peninsulares.
 - [ ] P15-D · Sui y Tang, Silla, Nara y Heian, Tíbet, imperios de las estepas.
 - [ ] P15-E · Ghana, Swahili, Kanem; maya clásico tardío, Tiahuanaco y Wari.

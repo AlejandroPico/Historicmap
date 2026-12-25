@@ -150,6 +150,8 @@ El emir había sido accesible. El califa se fue apartando. **Miquel Barceló** e
 
 **Elsa Cardoso** ha comparado en 2023 ese vocabulario con el de Bagdad, El Cairo y Constantinopla. Todas aquellas cortes compartían un idioma de puertas, velos, tronos y silencios que permitía medirse entre ellas.
 
+En el verano del **942** llegó por el nordeste un enemigo inesperado: una hueste de [[historia-magiares-pechenegos|magiares]] cruzó los Pirineos, sitió Lérida y saqueó las tierras de Huesca y Barbastro antes de retirarse por falta de víveres. Ibn Hayyán conserva la noticia, con los nombres de sus jefes.
+
 El escenario fue desde el **936** o el **940** la obra de **Medina Azahara**, a unos ocho kilómetros al oeste. Se describe con la [[historia-cordoba-medina-azahara|ciudad de Córdoba]].
 
 La sombra de aquel poder también se conoce. En el **950**, el príncipe **Abd Allah**, piadoso y culto, fue acusado de conspirar contra su padre y su hermano. Lo ejecutaron el día de la fiesta del sacrificio. Ibn Hayyán, en un pasaje durísimo, recogió historias de crueldad con las esclavas y con los verdugos siempre a mano, y las creía.

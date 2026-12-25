@@ -1,5 +1,12 @@
 # Historial de versiones
 
+## 0.109.0 · 25 de diciembre de 2026
+
+- Enciclopedia P15-B · Bizancio y la Europa del este entre los siglos VII y XI: 11 páginas (≈ 66.000 palabras).
+  - Bizancio: síntesis de 602 a 1025, la crisis del siglo VII, la iconoclasia, la dinastía macedonia, y la sociedad y la cultura.
+  - Europa del este: los eslavos de los siglos VII a X, el primer imperio búlgaro, los jázaros, Cirilo, Metodio y la Gran Moravia, magiares y pechenegos, y los orígenes de la Rus de Kiev.
+- Índice de la enciclopedia: nuevo subdesplegable «Bizancio» dentro de Historia, al que pasan las cuatro páginas sobre el Imperio de Oriente y Justiniano.
+
 ## 0.108.0 · 25 de diciembre de 2026
 
 - Enciclopedia P15-A, 2.ª parte · La península entre 601 y 1031: 11 páginas (≈ 67.000 palabras).

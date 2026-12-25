@@ -2125,3 +2125,10 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Mapa: el califato de Córdoba es `HIST-Q171740` (929…); el emirato, `CORDOBA-EMIRATE` (757…928); los valíes quedan bajo `UMAYYAD-CALIPHATE`.
 - Historiografía: tesis enfrentadas (Simonet, Sánchez-Albornoz, Castro, Guichard, Manzano, García Sanjuán, Fernández-Morera) expuestas con sus críticas; la de Olagüe, refutada con las fuentes.
 - Por revisar en P25: porcentajes de la curva de conversión, tarifas del *Liber*, tabla de cultivos y muestra del Calendario de Córdoba (cotejar con Pellat), Medina Alzahira en las Pendolillas (hipótesis de lidar), polémica sobre las monedas de Recópolis.
+
+## 135. Enciclopedia · P15-B · Bizancio y la Europa del este · 0.109.0 · 25/12/2026
+
+- 11 páginas: carpeta nueva `historia/bizancio/` (orden 80–84; `bizancio-602-1025` es la síntesis) y `europa/` 50–55. Medios en `medios/historia-p15b1…b2/`.
+- Movidas de `anatolia/` a `bizancio/`: `imperio-oriente-395-602`, `justiniano-teodora`, `guerras-justiniano` y `corpus-iuris-santa-sofia`. Los identificadores no cambian.
+- Grafía: «Tzimiskés».
+- Por revisar en P25: población e ingresos de Bizancio (Treadgold, Laiou); estudio genético de los Piastas (2026, conocido por prensa); proporción de conquistadores magiares; detalles de la Ley Agraria y del Libro del Eparca.
