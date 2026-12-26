@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 6 de diciembre de 2026.
-- **Versión:** 0.110.0.
-- **Enciclopedia:** 1.123 páginas, ≈ 4,63 millones de palabras y ≈ 35.600 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.111.0.
+- **Enciclopedia:** 1.137 páginas, ≈ 4,72 millones de palabras y ≈ 36.200 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -32,7 +32,7 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P15-D · Sui y Tang, Silla, Nara y Heian, Tíbet e imperios de las estepas; India y sudeste asiático.
+**Siguiente paso:** P15-E · Ghana, costa suajili y Kanem; mayas del Clásico tardío, Wari y Tiwanaku.
 
 ---
 
@@ -293,7 +293,7 @@ Cada fase histórica entrega para su intervalo:
   - [x] 2.ª parte (0.108.0, 11 páginas): reino visigodo del siglo VII, Isidoro y la cultura visigoda, arqueología y sociedad, la conquista de 711, el emirato, el califato, Almanzor y la fitna, Córdoba y Medina Azahara, sociedad y economía, cultura y ciencia, judíos y mozárabes.
 - [x] P15-B · Bizancio medio, búlgaros, Rus de Kiev (0.109.0, 11 páginas, región nueva «Bizancio»: síntesis 602–1025, siglo VII, iconoclasia, dinastía macedonia, sociedad y cultura; eslavos de los siglos VII a X, primer imperio búlgaro, jázaros, Cirilo, Metodio y la Gran Moravia, magiares y pechenegos, orígenes de la Rus).
 - [x] P15-C · Carolingios y Carlomagno, vikingos, reinos cristianos peninsulares (0.110.0, 14 páginas: síntesis de Europa occidental, merovingios y carolingios, Carlomagno y su imperio, Otones, Inglaterra anglosajona, vikingos y Atlántico norte; reinos cristianos 711–1035, Asturias, León, Castilla, Pamplona y Aragón, condados catalanes, sociedad y arte).
-- [ ] P15-D · Sui y Tang, Silla, Nara y Heian, Tíbet, imperios de las estepas.
+- [x] P15-D · Sui y Tang, Silla, Nara y Heian, Tíbet, imperios de las estepas (0.111.0, 14 páginas: Sui y Tang, Wu Zetian, Xuanzong y An Lushan, cultura Tang, Cinco Dinastías y comienzo de los Song; Silla, Balhae y Goryeo; Asuka, Nara y Heian; túrquicos, uigures y kitán; Tíbet; India y su cultura; sudeste asiático; rutas de Asia; Oceanía).
 - [ ] P15-E · Ghana, Swahili, Kanem; maya clásico tardío, Tiahuanaco y Wari.
 - [ ] P15-F · Panoramas de época y de siglo, 600–1000 (los anales anuales pasan a P24).
 

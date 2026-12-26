@@ -1,5 +1,14 @@
 # Historial de versiones
 
+## 0.111.0 · 25 de diciembre de 2026
+
+- Enciclopedia P15-D · Asia y Oceanía entre los siglos VII y X: 14 páginas (≈ 82.000 palabras).
+  - China: los Sui y los Tang, Wu Zetian, Xuanzong y la rebelión de An Lushan, la cultura Tang, y las Cinco Dinastías y el comienzo de los Song.
+  - Corea y Japón: Silla, Balhae y Goryeo; Asuka, Nara y Heian.
+  - Asia interior: túrquicos, uigures y kitán, y el imperio tibetano.
+  - India entre 600 y 1000, su cultura y su religión; el sudeste asiático (Angkor, Srivijaya, Borobudur); las rutas de Asia; y Oceanía.
+- Puestas al día las fichas de los túrquicos, los reinos tamiles y la Polinesia occidental.
+
 ## 0.110.0 · 25 de diciembre de 2026
 
 - Enciclopedia P15-C · Europa occidental y los reinos cristianos de la península (600–1035): 14 páginas (≈ 86.000 palabras).

@@ -2139,3 +2139,10 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Mapa: la Francia occidental es `FRA` desde 850 (no existe WEST-FRANCIA); `NAVARRE-KINGDOM` tiene la ventana política 825…865 y `BARCELONA-COUNTY` empieza en 898; entre medias solo funciona la mancha de referencia 900…1200.
 - «Reconquista», «repoblación» y «desierto del Duero» se explican como conceptos con historia, sin usarlos como descripción.
 - Por revisar en P25: colofones y cláusulas de diplomas, fechas de condes anteriores a Fernán González, moneda NAIARA, robo de la Cámara Santa, venta de San Baudelio; asiento de Bodo; porcentajes genéticos de Islandia (Helgason).
+
+## 137. Enciclopedia · P15-D · Asia y Oceanía del siglo VII al X · 0.111.0 · 25/12/2026
+
+- 14 páginas: `china/` 60–64, `asia-oriental/` 26–30, `india/` 50–51, `procesos/rutas-asia-600-1000` (18) y `oceania/oceania-600-1000` (30, id `historia-oceania-asia-insular-600-1000`). Medios en `medios/historia-p15d1…d2/`.
+- Ventanas del mapa que no coinciden con la cronología: Dali desde 947 (fundación, 937), uigures del Orjón hasta 849 (caída, 840), Harsha 612–655 (reinado, 606–647).
+- Matanza de extranjeros en Cantón (878–879): solo en fuentes árabes; ninguna china la menciona.
+- Por revisar en P25: gráfico de población de Japón (Farris), horquilla de población Tang, cuentas de Chanyuan, epitafios de Balhae, estela de Nomgon. Sin imagen libre de Balhae.

@@ -128,7 +128,7 @@ Los **gangas occidentales** —llamados así para distinguirlos de los gangas or
 
 ### Mecenas del jainismo y de la lengua kannada
 
-Los gangas fueron grandes protectores del **jainismo digambara**. Su ministro **Chavundaraya** hizo tallar en el 983, en la colina de **Shravanabelagola**, la estatua monolítica de **Gommateshwara** (Bahubali), de unos 17,4 m de altura, la mayor escultura exenta de la India antigua, que cada doce años se baña en leche, azafrán y polvo de sándalo durante la ceremonia del *Mahamastakabhisheka*. El rey **Shivamara II** (siglo VIII) es autor de una obra en kannada, y el propio Chavundaraya escribió en prosa kannada el *Chavundaraya Purana*. Sus placas de cobre, en sánscrito y kannada, son una fuente esencial para la historia de la lengua.
+Los gangas fueron grandes protectores del **jainismo digambara**. Su ministro **Chavundaraya** hizo tallar hacia el 981–983, en la colina de **Shravanabelagola**, la estatua monolítica de **Gommateshwara** (Bahubali), de unos 17,4 m de altura, la mayor escultura exenta de la India antigua, que cada doce años se baña en leche, azafrán y polvo de sándalo durante la ceremonia del *Mahamastakabhisheka*. El rey **Shivamara II** (siglo VIII) es autor de una obra en kannada, y el propio Chavundaraya escribió en prosa kannada el *Chavundaraya Purana*. Sus placas de cobre, en sánscrito y kannada, son una fuente esencial para la historia de la lengua.
 
 El mapa los muestra en [[@CULTURE-WESTERN-GANGAS-D2D13253 550|el 550]], en el Kaveri y el Kongu, y en [[@CULTURE-WESTERN-GANGAS-D2D13253 750|el 750]], desplazados al norte y al oeste en la compilación.
 
