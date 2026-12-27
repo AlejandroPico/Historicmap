@@ -15,7 +15,7 @@ ficha:
   Economía: mijo, sorgo, caupí, arroz africano, ñame, aceite de palma, ganado; taro, plátano, ñame, cocotero, pesca; caza y recolección gestionada
   Centros conocidos: Garama, Jenné-jeno, Dia, Daima, Kissi; Pohnpei, Palaos, Tongatapu
   Fuentes: arqueología, lingüística histórica, genética; textos solo para los garamantes y la costa oriental africana
-relacionados: [historia-nok-hierro-africano, historia-polinesia-occidental, cultura-pueblos-bantues-de-africa-central, cultura-bantues-orientales-y-australes-swahilis-y-gran-zimbabue, cultura-agricultores-y-reinos-del-sahel-occidental, cultura-nomadas-del-sahara-y-tuaregs, cultura-khoe-san-y-cazadores-recolectores-del-sur, historia-austronesios-lapita, prehistoria-pacifico-remoto, cultura-pueblos-papues-de-nueva-guinea, cultura-pueblos-aborigenes-de-australia-y-tasmania]
+relacionados: [historia-nok-hierro-africano, historia-polinesia-occidental, cultura-pueblos-bantues-de-africa-central, cultura-bantues-orientales-y-australes-swahilis-y-gran-zimbabue, cultura-agricultores-y-reinos-del-sahel-occidental, cultura-nomadas-del-sahara-y-tuaregs, cultura-khoe-san-y-cazadores-recolectores-del-sur, historia-austronesios-lapita, prehistoria-pacifico-remoto, cultura-pueblos-papues-de-nueva-guinea, cultura-pueblos-aborigenes-de-australia-y-tasmania, historia-africa-600-1000]
 fuentes:
   - titulo: Fortes-Lima, C. A. et al. (2024) · The genetic legacy of the expansion of Bantu-speaking peoples in Africa. Nature 625
     doi: 10.1038/s41586-023-06770-6
@@ -256,6 +256,8 @@ En el norte, el **estrecho de Torres** se poblaba de aldeanos con canoas de bata
 Dos observaciones. La primera es que una **ausencia de Estado** no equivale a ausencia de obras, de comercio ni de especialistas. Jenné-jeno, Budj Bim y Kuk lo enseñan por caminos distintos. La segunda, que las fechas de los grandes viajes se han **acortado** en casi todas partes. Se poblaron más deprisa y más tarde de lo que se creía el sur de África, Madagascar, la Polinesia oriental. Una vez que alguien sabía cómo hacerlo, la expansión duraba pocas generaciones. Lo que llevaba milenios era aprenderlo.
 
 También la investigación está mal repartida. Muchos de estos trabajos los firman laboratorios de Europa, Estados Unidos o Australia con muestras de países que apenas tienen presupuesto para arqueología. La guerra ha cerrado el Fazán y buena parte de Malí, donde Jenné-jeno fue saqueada durante décadas para vender sus terracotas. Los proyectos que forman a especialistas locales y consultan a las comunidades no son un adorno ético. Son los que siguen allí cuando se acaba la subvención.
+
+La continuación, para África, está en [[historia-africa-600-1000|África entre 600 y 1000]].
 
 ## Cronología y mapa
 

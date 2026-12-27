@@ -19,7 +19,7 @@ ficha:
   Gobernantes destacados: ninguno conocido por fuentes locales; los textos mayas nombran a «Búho Lanzadardos» (≈ 374–439), que quizá reinó aquí
   Predecesor: la ciudad de las fases Patlachique y Tzacualli
   Sucesor: comunidades de la fase Coyotlatelco; Cholula, Cacaxtla, Xochicalco y, más tarde, Tula
-relacionados: [historia-monte-alban-teotihuacan-inicios, cultura-teotihuacan-veracruz-y-senorios-mesoamericanos, historia-mayas-clasico-temprano, historia-monte-alban-clasico-occidente-golfo, historia-escritura-calendario-maya, historia-estado-ciudad, prehistoria-mesoamerica-neolitica]
+relacionados: [historia-monte-alban-teotihuacan-inicios, cultura-teotihuacan-veracruz-y-senorios-mesoamericanos, historia-mayas-clasico-temprano, historia-monte-alban-clasico-occidente-golfo, historia-escritura-calendario-maya, historia-estado-ciudad, prehistoria-mesoamerica-neolitica, historia-epiclasico-mesoamerica]
 fuentes:
   - titulo: Cowgill, G. L. (2015) · Ancient Teotihuacan. Early Urbanism in Central Mexico. Cambridge University Press
     doi: 10.1017/cbo9781139046817
@@ -307,6 +307,8 @@ El peligro está fuera de las vallas. Solo una pequeña parte de los veinte kil�
 | Final | Incendio del centro, s. VI | Crisis y recuperación | Abandono gradual desde el s. VIII |
 
 La tabla ayuda a ver lo que distingue a Teotihuacán. Las otras capitales se explican por sus reyes. Esta, por sus casas. [[historia-estado-ciudad|El Estado y la ciudad]] compara el caso con los de Mesopotamia, el Indo y China.
+
+Lo que ocurrió en México cuando ya no hubo una gran capital se cuenta en [[historia-epiclasico-mesoamerica|el Epiclásico]].
 
 ## Cronología y mapa
 

@@ -19,7 +19,7 @@ ficha:
   Moneda: "oro, plata y cobre, desde ≈ 270 hasta comienzos del siglo VII"
   Predecesor: "jefaturas de Bieta Giyorgis; D'mt"
   Sucesor: "reinos cristianos de las tierras altas; dinastía zagüe (siglo XII)"
-relacionados: [historia-axum-origenes, historia-arabia-preislamica, historia-nubia-1-600, historia-meroe-clasica, historia-ruta-seda-siglos-i-vi, historia-cristianismo-siglos-iii-v, historia-monacato-origenes, historia-armenia-caucaso-1-600, historia-sabeos-arabia, cultura-pueblos-del-cuerno-de-africa]
+relacionados: [historia-axum-origenes, historia-arabia-preislamica, historia-nubia-1-600, historia-meroe-clasica, historia-ruta-seda-siglos-i-vi, historia-cristianismo-siglos-iii-v, historia-monacato-origenes, historia-armenia-caucaso-1-600, historia-sabeos-arabia, cultura-pueblos-del-cuerno-de-africa, historia-etiopia-600-1000]
 fuentes:
   - titulo: Phillipson, D. W. (2012) · Foundations of an African Civilisation. Aksum and the Northern Horn, 1000 BC–AD 1300
     doi: 10.1515/9781846158735
@@ -251,6 +251,8 @@ Las causas no se excluyen. Un reino que cobraba en oro en la costa y en grano en
 Según la tradición musulmana, hacia el **615** un grupo de seguidores de Mahoma, perseguidos en La Meca, buscó refugio al otro lado del mar por consejo del Profeta: «allí hay un rey bajo el cual nadie sufre injusticia». El *Nayashi*, llamado **Ashama**, los recibió, escuchó los versículos sobre María y se negó a entregarlos a los enviados mecanos. El relato procede de biografías escritas más de un siglo después. Los historiadores consideran verosímil la emigración. El nombre del rey no aparece en las monedas; se ha propuesto identificarlo con Armah.
 
 En el atlas pueden verse [[@HIST-Q139377 270|el reino en tiempos de Endubis]], [[@HIST-Q139377 340|en los de Ezana]], [[@HIST-Q139377 525|el año de la expedición a Himyar]] y [[@HIST-Q139377 615|el de los refugiados de La Meca]], junto a [[@HIST-Q289577 525|la Arabia himyarí]].
+
+Los siglos siguientes se tratan en [[historia-etiopia-600-1000|Etiopía entre 600 y 1000]].
 
 ## Cronología
 

@@ -2146,3 +2146,12 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Ventanas del mapa que no coinciden con la cronología: Dali desde 947 (fundación, 937), uigures del Orjón hasta 849 (caída, 840), Harsha 612–655 (reinado, 606–647).
 - Matanza de extranjeros en Cantón (878–879): solo en fuentes árabes; ninguna china la menciona.
 - Por revisar en P25: gráfico de población de Japón (Farris), horquilla de población Tang, cuentas de Chanyuan, epitafios de Balhae, estela de Nomgon. Sin imagen libre de Balhae.
+
+## 138. Enciclopedia · P15-E · África y América del siglo VII al X · 0.112.0 · 27/12/2026
+
+- 16 páginas: `africa/` 32 (Etiopía) y 40–45, `egipto/nubia-cristiana-600-1000` (62) y `america/` 50–57. Medios en `medios/historia-p15e1/` (África) y `historia-p15e2/` (América).
+- Sin mancha propia en el mapa: Gao, igbos y yorubas. Ventanas que no coinciden con la cronología: Ghana 500–699 (apogeo, siglos IX–XI), zagüe desde 947 (dinastía, siglo XII), Kanem desde 800, Teotihuacan hasta 799 (incendio, ≈ 550–650), Tiwanaku y Wari hasta 1000 (abandono, ≈ 1050).
+- Fechas mayas en calendario juliano con la correlación 584285, como en `mayas-clasico-temprano`; en el gregoriano son tres o cuatro días más (muerte del rey de Copán: 29 de abril o 3 de mayo de 738).
+- Tiwanaku: fundación ≈ 100 según el modelo de 2023; la página de los siglos I–VI da ≈ 180, del modelo de 2019.
+- Por revisar en P25: reyes de Kanem y sus fechas, fecha de Ali ibn al-Hasan en Kilwa, cronología de las iglesias de Tigray, número de megalitos de Senegambia, citas de geógrafos árabes, estado del Museo de Jartum; población maya (lidar), sequía y final de Tiwanaku, Sacred Ridge, llegada del maíz al este de Norteamérica.
+- Sin imagen libre adecuada: Huarmey, Palaspata, Cotoca, Snaketown, primeros montículos de Cahokia.

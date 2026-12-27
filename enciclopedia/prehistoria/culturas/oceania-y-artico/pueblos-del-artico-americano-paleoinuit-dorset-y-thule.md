@@ -18,7 +18,7 @@ ficha:
   Yacimientos o lugares clave: Iyatayet (cabo Denbigh), Point Hope (Ipiutak), Ekven, isla de San Lorenzo, Point Barrow (Birnirk y Utqiaġvik), Phillip's Garden, Tanfield, Naujan, isla Skraeling, Qilakitsoq, Inuksuk Point (península de Foxe), Nuuk, Nain
   Culturas del mapa que agrupa: Comunidades marítimas del Ártico (con el duplicado sin mancha Arctic marine mammal hunters) · Paleo-Inuit · Dorset (siglo VI) · Tradiciones Dorset · Ártico oriental · Comunidades del litoral de Alaska · referencia anterior a Thule · Greenland
   Descendientes o herederos: los inuit de Groenlandia (kalaallit), Canadá (Nunavut, Nunavik, Nunatsiavut, Inuvialuit), Alaska (iñupiat) y Chukotka, y los yupik de Alaska y de Siberia, en total unas 180.000 personas
-relacionados: [prehistoria-artico, prehistoria-beringia, prehistoria-poblamiento-america, cultura-pueblos-paleosiberianos, cultura-atabascanos-y-cazadores-del-subartico-occidental, cultura-subartico-oriental-laurel-innu-y-beothuk, cultura-daneses-vikingos-y-union-de-kalmar, cultura-sami-y-samoyedos, humanidad-paleogenomica, entidad-GRL, entidad-CAN, entidad-USA, entidad-DNK, geo-Meghalayan]
+relacionados: [prehistoria-artico, prehistoria-beringia, prehistoria-poblamiento-america, cultura-pueblos-paleosiberianos, cultura-atabascanos-y-cazadores-del-subartico-occidental, cultura-subartico-oriental-laurel-innu-y-beothuk, cultura-daneses-vikingos-y-union-de-kalmar, cultura-sami-y-samoyedos, humanidad-paleogenomica, entidad-GRL, entidad-CAN, entidad-USA, entidad-DNK, geo-Meghalayan, historia-norteamerica-600-1000]
 fuentes:
   - titulo: Friesen, T. M. y Mason, O. K. (eds.) (2016) · The Oxford Handbook of the Prehistoric Arctic. Oxford, Oxford University Press
     url: https://en.wikipedia.org/wiki/Paleo-Eskimo

@@ -18,7 +18,7 @@ ficha:
   Yacimientos o lugares clave: Saladero, Hacienda Grande, Sorcé y La Hueca (Vieques), Tibes, Caguana, En Bas Saline, La Isabela, cueva de Preacher's (Eleuthera), Jaragua, Higüey, Baracoa, territorio kalinago de Dominica, San Vicente, Balliceaux
   Culturas del mapa que agrupa: Pueblos de lenguas arawak · referencia regional · Comunidades antillanas · tradición taína · Kalinago (kalinagos)
   Descendientes o herederos: la ascendencia indígena de puertorriqueños, dominicanos y cubanos; los kalinagos de Dominica; los garífunas de Centroamérica; los lokono (arahuacos) de las Guayanas, parientes lingüísticos
-relacionados: [cultura-cazadores-recolectores-arcaicos-de-las-antillas, prehistoria-andes-amazonia-neolitica, prehistoria-poblamiento-america, humanidad-paleogenomica, cultura-mesoamerica-arcaica-y-olmeca, entidad-CASTILE, entidad-HIST-Q80702, entidad-DOM, entidad-HTI, entidad-PRI, entidad-CUB, entidad-JAM, entidad-BHS, entidad-DMA, entidad-VCT, entidad-GRD, entidad-LCA, entidad-TTO, entidad-HND, geo-Meghalayan]
+relacionados: [cultura-cazadores-recolectores-arcaicos-de-las-antillas, prehistoria-andes-amazonia-neolitica, prehistoria-poblamiento-america, humanidad-paleogenomica, cultura-mesoamerica-arcaica-y-olmeca, entidad-CASTILE, entidad-HIST-Q80702, entidad-DOM, entidad-HTI, entidad-PRI, entidad-CUB, entidad-JAM, entidad-BHS, entidad-DMA, entidad-VCT, entidad-GRD, entidad-LCA, entidad-TTO, entidad-HND, geo-Meghalayan, historia-andes-norte-amazonia-caribe-600-1000]
 fuentes:
   - titulo: Rouse, I. (1992) · The Tainos. Rise and Decline of the People Who Greeted Columbus. New Haven, Yale University Press
     url: https://en.wikipedia.org/wiki/Ta%C3%ADno
@@ -87,6 +87,8 @@ En **Sorcé**, en la isla de **Vieques**, y en **Punta Candelero**, en Puerto Ri
 ## De los ostionoides a los taínos
 
 ### Las tradiciones ostionoides
+
+La ocupación de las islas entre 600 y 1000, con lo que han aportado los genomas de 2020, se cuenta en [[historia-andes-norte-amazonia-caribe-600-1000|la costa norte, los Andes del norte, la Amazonia y el Caribe]].
 
 Hacia el **600 d. C.**, en Puerto Rico y en el este de La Española, la cerámica saladoide fue sustituida por otra más simple, de engobe rojo, llamada **ostionoide** por el yacimiento de **Ostiones**, en Puerto Rico. La tradición ostionoide se extendió hacia el oeste, a La Española, a Jamaica, donde se desarrolló la cerámica *redware* y después la **meillacoide**, y al oriente de Cuba, y hacia el norte, a las Bahamas, donde los antepasados de los **lucayos** se establecieron hacia el 700–800 con la cerámica **Palmetto**. Fue la época de la colonización completa de las Antillas Mayores por los agricultores, en contacto, en Cuba y en La Española, con los grupos arcaicos.
 

@@ -18,7 +18,7 @@ ficha:
   Yacimientos o lugares clave: San José Mogote, Monte Albán, Dainzú, Lambityeco, Yagul, Mitla, Zaachila, Lomas de la Coyotera, Monte Negro, Yucuita, Huamelulpan, Cerro de las Minas, Tilantongo, Tututepec, Coixtlahuaca, Guiengola
   Culturas del mapa que agrupa: Zapotec (zapotecas) · Monte Albán y comunidades zapotecas · Monte Albán (duplicado sin mancha) · Mixtecs (mixtecos)
   Descendientes o herederos: los zapotecas, mixtecos, chatinos, cuicatecos y triquis actuales de Oaxaca, Guerrero y Puebla, y sus comunidades emigradas en el resto de México y en Estados Unidos
-relacionados: [prehistoria-mesoamerica-neolitica, cultura-mesoamerica-arcaica-y-olmeca, cultura-teotihuacan-veracruz-y-senorios-mesoamericanos, entidad-HIST-Q844750, entidad-HIST-Q172613, entidad-AZTEC, entidad-HIST-Q80702, entidad-CASTILE, entidad-MEX, geo-Meghalayan]
+relacionados: [prehistoria-mesoamerica-neolitica, cultura-mesoamerica-arcaica-y-olmeca, cultura-teotihuacan-veracruz-y-senorios-mesoamericanos, entidad-HIST-Q844750, entidad-HIST-Q172613, entidad-AZTEC, entidad-HIST-Q80702, entidad-CASTILE, entidad-MEX, geo-Meghalayan, historia-epiclasico-mesoamerica]
 fuentes:
   - titulo: Marcus, J. y Flannery, K. V. (1996) · Zapotec Civilization. How Urban Society Evolved in Mexico's Oaxaca Valley. Londres, Thames & Hudson
     url: https://en.wikipedia.org/wiki/Zapotec_civilization
@@ -113,6 +113,8 @@ En el Clásico, fases **Monte Albán IIIA** (≈ 200–500) y **IIIB-IV** (≈ 5
 Monte Albán mantuvo con [[cultura-teotihuacan-veracruz-y-senorios-mesoamericanos|Teotihuacan]], la gran metrópoli del centro de México, una relación aparentemente pacífica y diplomática. La **Lápida de Bazán** y los relieves de la Plataforma Sur muestran a personajes vestidos a la manera teotihuacana, que llegan como embajadores y son recibidos por señores zapotecos. En Teotihuacan, a su vez, existió durante varios siglos un **barrio oaxaqueño**, Tlailotlacan, en el oeste de la ciudad, donde sus habitantes fabricaban cerámica de estilo zapoteco y se enterraban en tumbas de cámara a la manera de Oaxaca; los análisis de isótopos de estroncio han mostrado que algunos de ellos habían nacido fuera de Teotihuacan.
 
 ### El declive
+
+Lo que ocurrió en Oaxaca después de la capital, y en el resto de México por las mismas fechas, está en [[historia-epiclasico-mesoamerica|el Epiclásico]].
 
 Hacia el **800**, Monte Albán dejó de ser el centro político del valle. Sus edificios principales se abandonaron o se dejaron de mantener, la construcción de monumentos cesó y la población se dispersó hacia centros que ya competían con la capital, como **Lambityeco**, **Jalieza**, **Dainzú**, **Zaachila**, **Mitla** y **Yagul**. Las causas que se proponen son el fin del equilibrio con Teotihuacan, que había colapsado un siglo antes y que quizá justificaba la existencia de una capital fuerte, la competencia de las élites locales y la presión sobre los recursos. En **Lambityeco**, un pequeño centro del brazo de Tlacolula que floreció hacia el 600–800, los frisos de estuco de una residencia noble representan a parejas de antepasados con sus nombres calendáricos, una muestra del poder creciente de los linajes locales.
 

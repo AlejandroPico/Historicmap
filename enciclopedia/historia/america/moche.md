@@ -18,7 +18,7 @@ ficha:
   Gobernantes destacados: anónimos; Señor de Sipán, Viejo Señor de Sipán, Señora de Cao, Señor de Úcupe, sacerdotisas de San José de Moro
   Predecesor: Cupisnique, Salinar, Gallinazo (Virú)
   Sucesor: Lambayeque o Sicán y, después, Chimú
-relacionados: [historia-paracas-nazca-inicios, cultura-culturas-andinas-paracas-nazca-moche-y-senorios, historia-nazca-lima-tiwanaku-recuay, historia-formativo-andino, historia-chavin, historia-estado-ciudad]
+relacionados: [historia-paracas-nazca-inicios, cultura-culturas-andinas-paracas-nazca-moche-y-senorios, historia-nazca-lima-tiwanaku-recuay, historia-formativo-andino, historia-chavin, historia-estado-ciudad, historia-andes-norte-amazonia-caribe-600-1000, historia-wari]
 fuentes:
   - titulo: Koons, M. L. et al. (2024) · Moche chronology of ancient Peru. Bayesian assessment of radiocarbon dates and ceramic styles from north to south. Quaternary International
     doi: 10.1016/j.quaint.2024.05.008
@@ -268,6 +268,8 @@ Los pueblos de la costa norte conservaron hasta la Colonia una lengua, el **much
 La arqueología moche tiene un problema de origen. **Max Uhle** excavó en 1899 con método, y casi todo lo demás hasta 1987 salió de huaqueros o de hacendados aficionados. Unas cien mil vasijas en museos de todo el mundo carecen de contexto. Sipán cambió la opinión pública peruana y creó museos, empleo y orgullo local. No detuvo el saqueo. La expansión de los cultivos de exportación amenaza ahora más yacimientos que las palas.
 
 Quedan por resolver la cronología del norte, el parentesco entre los grandes linajes, que el ADN empieza a tocar, y la vida de los pueblos pequeños. Y una duda de fondo. Un mundo que retrató caras reconocibles no dejó un solo nombre.
+
+De los siglos siguientes tratan [[historia-andes-norte-amazonia-caribe-600-1000|Sicán y la costa norte]] y, en la sierra, [[historia-wari|Wari]].
 
 ## Cronología y mapa
 

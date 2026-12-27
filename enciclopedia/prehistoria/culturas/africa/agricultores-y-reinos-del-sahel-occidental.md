@@ -18,7 +18,7 @@ ficha:
   Yacimientos o lugares clave: Dhar Tichitt, Dhar Walata, Kintampo, Nok, Jenné-jeno, Dia, Méma, Koumbi Saleh, Tegdaoust (Awdaghust), Niani, Kangaba, Tombuctú, Gao, Bambuk, Buré, Niagassola
   Culturas del mapa que agrupa: West African farmers (comunidades agrícolas de África occidental) · West African cereal farmers (sin mancha propia) · Empire of Ghana (antecedentes y reino de Ghana) · Mandén (comunidades de Mandén)
   Descendientes o herederos: soninkés, malinkés, bambaras, diulas y mandinkas de Malí, Senegal, Gambia, Guinea, Guinea-Bisáu, Costa de Marfil y Burkina Faso; los Estados actuales de Malí y Ghana, que tomaron sus nombres de los antiguos imperios
-relacionados: [cultura-nomadas-del-sahara-y-tuaregs, cultura-pueblos-bereberes-del-magreb, cultura-aborigenes-de-canarias, cultura-pueblos-bantues-de-africa-central, cultura-pueblos-del-cuerno-de-africa, prehistoria-sahel-sahara-neolitico, prehistoria-edad-piedra-tardia-africana, prehistoria-metalurgia-temprana, prehistoria-animales-domesticos, humanidad-paleogenomica, entidad-HIST-Q206789, entidad-HIST-Q184536, entidad-HIST-Q202687, entidad-HIST-Q75613, entidad-HIST-Q2272880, entidad-MLI, entidad-MRT, entidad-GIN, entidad-SEN, geo-Meghalayan]
+relacionados: [cultura-nomadas-del-sahara-y-tuaregs, cultura-pueblos-bereberes-del-magreb, cultura-aborigenes-de-canarias, cultura-pueblos-bantues-de-africa-central, cultura-pueblos-del-cuerno-de-africa, prehistoria-sahel-sahara-neolitico, prehistoria-edad-piedra-tardia-africana, prehistoria-metalurgia-temprana, prehistoria-animales-domesticos, humanidad-paleogenomica, entidad-HIST-Q206789, entidad-HIST-Q184536, entidad-HIST-Q202687, entidad-HIST-Q75613, entidad-HIST-Q2272880, entidad-MLI, entidad-MRT, entidad-GIN, entidad-SEN, geo-Meghalayan, historia-africa-600-1000, historia-ghana-wagadu, historia-gao-rutas-sahara]
 fuentes:
   - titulo: McIntosh, S. K. y McIntosh, R. J. (1980) · Prehistoric Investigations in the Region of Jenne, Mali. Oxford, BAR International Series 89
     url: https://en.wikipedia.org/wiki/Djenn%C3%A9-Djenno
@@ -107,6 +107,8 @@ Casi todos los agricultores de la mancha hablaban lenguas de la familia **níger
 El África occidental tiene muy pocos genomas antiguos, porque los suelos ácidos y el calor destruyen el ADN. Los más cercanos son los de cuatro niños enterrados en el abrigo de **Shum Laka**, en Camerún, de hace unos 8.000 y 3.000 años, publicados por **Mark Lipson** y colaboradores (2020): no se parecen a los actuales hablantes de lenguas níger-congo de la región, lo que indica que la población actual se formó por expansiones posteriores, probablemente las de los agricultores. Las poblaciones actuales del Sahel muestran, además, aportes de los pastores fulbe y de los pueblos del Sahara, como corresponde a una región de contacto entre el desierto y la sabana.
 
 ## Ghana o Wagadu, el reino del oro
+
+El reino tiene página propia en la Historia: [[historia-ghana-wagadu|Ghana o Wagadu]]. Las rutas del oro y la ciudad de Gao, en [[historia-gao-rutas-sahara|Gao y las rutas del Sahara]]. Aquí se resume lo necesario para entender la mancha del mapa.
 
 ### Nombre y fuentes
 

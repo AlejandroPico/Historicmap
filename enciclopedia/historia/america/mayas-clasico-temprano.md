@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: Chak Tok Ich'aak I, Yax Nuun Ahiin I, Siyaj Chan K'awiil II y Wak Chan K'awiil (Tikal); K'inich Yax K'uk' Mo' (Copán); K'uk' Bahlam I (Palenque); Te' K'ab Chaak (Caracol); Yuknoom Ch'een I y Testigo Cielo (Kaanu'l)
   Predecesor: ciudades del Preclásico tardío
   Sucesor: reinos del Clásico tardío (desde ≈ 600)
-relacionados: [historia-mayas-preclasico-tardio, historia-escritura-calendario-maya, historia-teotihuacan, entidad-MAYA-TIKAL, entidad-MAYA-COPAN, historia-mayas-preclasicos, historia-monte-alban-clasico-occidente-golfo, historia-olmecas-la-venta]
+relacionados: [historia-mayas-preclasico-tardio, historia-escritura-calendario-maya, historia-teotihuacan, entidad-MAYA-TIKAL, entidad-MAYA-COPAN, historia-mayas-preclasicos, historia-monte-alban-clasico-occidente-golfo, historia-olmecas-la-venta, historia-mayas-clasico-tardio]
 fuentes:
   - titulo: Martin, S. (2020) · Ancient Maya Politics. A Political Anthropology of the Classic Period 150–900 CE. Cambridge University Press
     doi: 10.1017/9781108676694
@@ -278,6 +278,8 @@ La primera es la del **poder a distancia**. ¿Qué ganaba un rey al «supervisar
 La segunda es la de la gente que no figura en las piedras. El conocimiento de los barrios de Tikal, Caracol o Copán crece despacio y con menos fotografías. La tercera, la de las **fechas** entre 150 y 290, un siglo y medio casi mudo entre los murales de San Bartolo y la Estela 29. Allí nacieron los linajes que después dirán haber existido siempre.
 
 Hay una cuarta, que no es de arqueólogos. Varios millones de personas hablan hoy lenguas mayas en Guatemala, México, Belice y Honduras. Estudian estas inscripciones, enseñan a leerlas en talleres propios y discuten quién administra Tikal, quién la explica y en qué lengua. La historia de los reyes no terminó con ellos, y tampoco les pertenece solo a los epigrafistas.
+
+La historia continúa en [[historia-mayas-clasico-tardio|los mayas del Clásico tardío]], con la mudanza de la Serpiente a Calakmul y el desquite de Tikal.
 
 ## Cronología y mapa
 

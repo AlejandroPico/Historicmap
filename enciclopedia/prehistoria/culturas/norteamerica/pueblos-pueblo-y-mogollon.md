@@ -18,7 +18,7 @@ ficha:
   Yacimientos o lugares clave: Mogollon Village, Harris, Mattocks, NAN Ranch, viviendas del cañón del Gila, Grasshopper, Point of Pines, Paquimé, Oraibi, Awatovi, Hawikku, Halona:wa, San Cristóbal, Ohkay Owingeh, Socorro, Senecú
   Culturas del mapa que agrupa: Mogollon · Hopi · Hopie (duplicado de los hopi) · Zuni · Tano · Pewa (tewa) · Riro (piro)
   Descendientes o herederos: Hopi Tribe; Zuni Tribe; tewa de Hano (primera mesa hopi); pueblos tewa de Ohkay Owingeh, Santa Clara, San Ildefonso, Nambé, Pojoaque y Tesuque; Ysleta del Sur Pueblo y Piro-Manso-Tiwa de Las Cruces
-relacionados: [cultura-pueblos-apaches-y-navajos, cultura-chichimecas-y-otomies-de-la-frontera-norte, prehistoria-mesoamerica-neolitica, prehistoria-animales-domesticos, cultura-caddoanos-de-las-praderas, cultura-cazadores-recolectores-arcaicos-de-norteamerica, entidad-USA, geo-Meghalayan]
+relacionados: [cultura-pueblos-apaches-y-navajos, cultura-chichimecas-y-otomies-de-la-frontera-norte, prehistoria-mesoamerica-neolitica, prehistoria-animales-domesticos, cultura-caddoanos-de-las-praderas, cultura-cazadores-recolectores-arcaicos-de-norteamerica, entidad-USA, geo-Meghalayan, historia-norteamerica-600-1000]
 fuentes:
   - titulo: Ortiz, A. (ed.) (1979) · Handbook of North American Indians, vol. 9 - Southwest. Washington, Smithsonian Institution
     url: https://en.wikipedia.org/wiki/Pueblo_peoples
@@ -69,6 +69,8 @@ El suroeste pueblo es un mosaico de ambientes escalonados en altitud. La **meset
 Los agricultores respondieron con una diversidad de técnicas: cultivo en dunas de arena que retienen la humedad, como en las mesas hopi; cultivo en las bocas de los arroyos aprovechando las crecidas; terrazas, presas de derivación y rejillas de piedras para retener el agua y el suelo; canales de riego en el río Grande; y, sobre todo, almacenamiento de cosechas para dos o tres años.
 
 ## Arqueología: la tradición Mogollon
+
+El nacimiento de los pueblos en hilera, Chaco y los hohokam entre 600 y 1000 están en [[historia-norteamerica-600-1000|Norteamérica entre 600 y 1000]].
 
 ### Definición
 

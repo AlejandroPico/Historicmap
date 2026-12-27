@@ -18,7 +18,7 @@ ficha:
   Gobernantes destacados: "Natakamani y Amanitore (siglo I), Teqorideamani (≈ 249–266), Silko (≈ 450), Orfiulo de Alodia (≈ 580)"
   Predecesor: "reino de Meroe en su época clásica"
   Sucesor: "Makuria unida a Nobatia (siglo VII) y Alodia"
-relacionados: [historia-meroe-clasica, historia-axum-reino, historia-africa-egipto-romanos, historia-diocleciano-tetrarquia, historia-monacato-origenes, historia-cristianismo-siglos-iii-v, historia-escritura-jeroglifica, cultura-nubia-y-desierto-oriental-blemios-bejas-y-nobatia, historia-napata-meroe-temprano]
+relacionados: [historia-meroe-clasica, historia-axum-reino, historia-africa-egipto-romanos, historia-diocleciano-tetrarquia, historia-monacato-origenes, historia-cristianismo-siglos-iii-v, historia-escritura-jeroglifica, cultura-nubia-y-desierto-oriental-blemios-bejas-y-nobatia, historia-napata-meroe-temprano, historia-nubia-cristiana-600-1000]
 fuentes:
   - titulo: Edwards, D. N. (2004) · The Nubian Past. An Archaeology of the Sudan. Londres, Routledge
     doi: 10.4324/9780203482766
@@ -224,6 +224,8 @@ Todos los yacimientos de la Baja Nubia están bajo el lago Nasser, menos uno. **
 En esta época fue sucesivamente guarnición romana, santuario meroítico, residencia nobada y sede episcopal. Hay textos en egipcio, meroítico, griego, copto, latín, nubio antiguo y, más tarde, árabe y turco. Se han recuperado miles de fragmentos de tela, con el paso del algodón a la **lana** de oveja en el siglo IV o V, que coincide con el final de Meroe. En una taberna cerca de la puerta, los romanos primero y los nubios después se sentaron a beber; los pies de copa rotos forman un estrato.
 
 En el atlas, el [[@HIST-Q241790 60|reino de Kush en tiempos de Natakamani]], [[@HIST-Q241790 253|en el año de la embajada de Pasán]] y las [[@REFERENCE-POST-MEROE 420|comunidades posmeroíticas]] pueden compararse con [[@HIST-Q568523 450|la Nobatia de Silko]], [[@CULTURE-BLEMMYES-514C0D94 450|los blemios]], [[@HIST-Q829356 570|Makuria]] y [[@HIST-Q449639 580|Alodia]]. El mapa dibuja los tres reinos desde el 347, una fecha convencional que anticipa su formación en un siglo o más.
+
+La historia de estos reinos continúa en [[historia-nubia-cristiana-600-1000|la Nubia cristiana entre 600 y 1000]].
 
 ## Cronología
 

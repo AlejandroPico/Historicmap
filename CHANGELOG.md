@@ -1,5 +1,13 @@
 # Historial de versiones
 
+## 0.112.0 · 27 de diciembre de 2026
+
+- Enciclopedia P15-E · África y América entre los siglos VII y X: 16 páginas (≈ 67.000 palabras) y 72 imágenes.
+  - África: síntesis de 600 a 1000, Ghana o Wagadu, Gao y las rutas del Sahara, Kanem y el lago Chad, Igbo-Ukwu, los orígenes de la costa suajili, Etiopía y la Nubia cristiana.
+  - América: los mayas del Clásico tardío, Palenque, Copán y las cortes, el Clásico terminal y Chichén Itzá, el México posterior a Teotihuacán, Wari, Tiwanaku, la costa norte con los Andes del norte, la Amazonia y el Caribe, y Norteamérica.
+- Enlazadas con estas páginas 9 de los siglos I a VI y 13 fichas de culturas del mapa. Portada de Historia puesta al día.
+- Documentación: corregidos el estado vigente de `AGENTS.md` y la fecha de `PLAN.md`.
+
 ## 0.111.0 · 25 de diciembre de 2026
 
 - Enciclopedia P15-D · Asia y Oceanía entre los siglos VII y X: 14 páginas (≈ 82.000 palabras).

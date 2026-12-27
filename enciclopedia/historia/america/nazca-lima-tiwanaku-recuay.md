@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: anónimos
   Predecesor: Paracas y Topará; Huarás; Pukara y Chiripa; Chorrera
   Sucesor: Wari y Tiwanaku; Sicán; Manteño; señoríos tardíos de Colombia
-relacionados: [historia-paracas-nazca-inicios, historia-moche, cultura-culturas-andinas-paracas-nazca-moche-y-senorios, cultura-cazadores-andinos-y-wankarani, cultura-pueblos-amazonicos-y-tupies, historia-chavin, prehistoria-andes-amazonia-neolitica]
+relacionados: [historia-paracas-nazca-inicios, historia-moche, cultura-culturas-andinas-paracas-nazca-moche-y-senorios, cultura-cazadores-andinos-y-wankarani, cultura-pueblos-amazonicos-y-tupies, historia-chavin, prehistoria-andes-amazonia-neolitica, historia-wari, historia-tiwanaku]
 fuentes:
   - titulo: Sakai, M. et al. (2024) · AI-accelerated Nazca survey nearly doubles the number of known figurative geoglyphs and sheds light on their purpose. PNAS 121
     doi: 10.1073/pnas.2407652121
@@ -295,6 +295,8 @@ Los análisis de ADN antiguo de los Andes, publicados desde 2018, permiten una v
 Lo que falta en la tabla es tan llamativo como lo que hay. No existe un solo caso seguro de Estado con capital, administradores y ejército. Muchos arqueólogos lo resumían como «fragmentación», palabra que presupone algo roto. Las obras que se hicieron exigieron cooperar durante siglos, y se lograron por convite, por fe, por parentesco y por miedo a los muertos. Cuando Wari y Tiwanaku inventen una forma de poder a gran escala, usarán esas mismas piezas.
 
 Queda mucho por saber, y no siempre por falta de excavaciones. Las lenguas son mudas. La identificación de aimara, quechua o puquina con cualquiera de estas culturas depende de argumentos indirectos. En la sierra norte y en Ecuador faltan series de fechas como las que han cambiado Tiwanaku y la costa sur. Y en la selva, por una vez, la novedad consiste en que había más gente de la que se suponía.
+
+Los dos lugares que dejaron de ser uno más entre muchos tienen su propia página: [[historia-wari|Wari]] y [[historia-tiwanaku|Tiwanaku]].
 
 ## Cronología y mapa
 

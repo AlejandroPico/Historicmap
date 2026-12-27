@@ -18,7 +18,7 @@ ficha:
   Yacimientos o lugares clave: Klo-kut, Aishihik, campos de hielo del sur del Yukón, Kwäday Dän Ts'ìnchi, Great Bear Lake, Déline, Bloody Falls, lago Athabasca, Taltheilei Narrows
   Culturas del mapa que agrupa: Comunidades de los bosques subárticos · Subarctic forest hunter-gatherers · Pueblos de lenguas atabascanas · Athabascan · Sahtu
   Descendientes o herederos: naciones dene de los Territorios del Noroeste (Sahtú, Tłı̨chǫ, Dehcho, Akaitcho, Gwich'in), primeras naciones del Yukón y del norte de las provincias, pueblos atabascanos de Alaska (Doyon, Ahtna, Cook Inlet)
-relacionados: [prehistoria-beringia, prehistoria-poblamiento-america, prehistoria-artico, humanidad-paleogenomica, cultura-pueblos-de-la-costa-noroeste-del-pacifico, cultura-pueblos-de-la-meseta-del-columbia, cultura-cazadores-de-bisontes-de-las-llanuras, cultura-cazadores-recolectores-arcaicos-de-norteamerica, entidad-CAN, entidad-USA, geo-Meghalayan]
+relacionados: [prehistoria-beringia, prehistoria-poblamiento-america, prehistoria-artico, humanidad-paleogenomica, cultura-pueblos-de-la-costa-noroeste-del-pacifico, cultura-pueblos-de-la-meseta-del-columbia, cultura-cazadores-de-bisontes-de-las-llanuras, cultura-cazadores-recolectores-arcaicos-de-norteamerica, entidad-CAN, entidad-USA, geo-Meghalayan, historia-norteamerica-600-1000]
 fuentes:
   - titulo: Helm, J. (ed.) (1981) · Handbook of North American Indians, vol. 6. Subarctic. Washington, Smithsonian Institution
     url: https://en.wikipedia.org/wiki/Subarctic_peoples

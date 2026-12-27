@@ -18,7 +18,7 @@ ficha:
   Yacimientos o lugares clave: Cerro Colorado y Wari Kayan (Paracas); Cahuachi, pampa de Nazca y Palpa; Huacas del Sol y de la Luna, Sipán, El Brujo, San José de Moro, Pampa Grande; Chan Chan, Batán Grande, Pachacamac, Kuélap
   Culturas del mapa que agrupa: Paracas · Nazca · Moche · sociedades y centros regionales (con su duplicado Moche) · Andean states and chiefdoms
   Descendientes o herederos: las poblaciones campesinas y urbanas quechuas, aimaras y costeñas del Perú, Bolivia y Ecuador, herederas de los curacazgos coloniales y de las comunidades campesinas
-relacionados: [prehistoria-andes-amazonia-neolitica, prehistoria-metalurgia-temprana, prehistoria-animales-domesticos, cultura-valdivia-norte-chico-y-chinchorro, cultura-cazadores-andinos-y-wankarani, cultura-pueblos-amazonicos-y-tupies, humanidad-paleogenomica, entidad-INCA, entidad-HIST-Q581741, entidad-NEO-INCA, entidad-PER, entidad-BOL, entidad-ECU, entidad-ESP, geo-Meghalayan]
+relacionados: [prehistoria-andes-amazonia-neolitica, prehistoria-metalurgia-temprana, prehistoria-animales-domesticos, cultura-valdivia-norte-chico-y-chinchorro, cultura-cazadores-andinos-y-wankarani, cultura-pueblos-amazonicos-y-tupies, humanidad-paleogenomica, entidad-INCA, entidad-HIST-Q581741, entidad-NEO-INCA, entidad-PER, entidad-BOL, entidad-ECU, entidad-ESP, geo-Meghalayan, historia-moche, historia-wari, historia-tiwanaku, historia-andes-norte-amazonia-caribe-600-1000]
 fuentes:
   - titulo: Moseley, M. E. (2001) · The Incas and Their Ancestors. The Archaeology of Peru. Ed. revisada, Londres, Thames and Hudson
     url: https://en.wikipedia.org/wiki/Andean_civilizations
@@ -165,11 +165,11 @@ Entre el 550 y el 650 d. C., los mochicas sufrieron una grave crisis. Los testig
 
 ## Del Horizonte Medio a los señoríos tardíos
 
-Entre el 600 y el 1000 d. C., dos grandes estados de la sierra, **Wari**, con capital cerca de Ayacucho, y **Tiwanaku**, junto al lago Titicaca, extendieron su influencia por gran parte de los Andes. Su caída abrió el **Periodo Intermedio Tardío**, durante el cual los Andes se dividieron en numerosos estados y señoríos de dimensiones muy diversas. Esta es la realidad que representa la mancha de los **estados y señoríos andinos**.
+Entre el 600 y el 1000 d. C., dos grandes estados de la sierra, **[[historia-wari|Wari]]**, con capital cerca de Ayacucho, y **[[historia-tiwanaku|Tiwanaku]]**, junto al lago Titicaca, extendieron su influencia por gran parte de los Andes. Su caída abrió el **Periodo Intermedio Tardío**, durante el cual los Andes se dividieron en numerosos estados y señoríos de dimensiones muy diversas. Esta es la realidad que representa la mancha de los **estados y señoríos andinos**.
 
 ### Sicán y Chimor
 
-En el valle de Lambayeque, la cultura **Sicán** o **Lambayeque**, estudiada por Shimada en **Batán Grande**, desarrolló entre el 900 y el 1100 d. C. una metalurgia del arsénico-cobre a escala casi industrial. En el valle de Moche surgió el reino de **Chimor**, con capital en **Chan Chan**, la mayor ciudad de adobe de América, con más de 20 km² y diez grandes recintos amurallados o **ciudadelas**, que eran probablemente los palacios de los reyes sucesivos. Chimor llegó a dominar la costa desde Tumbes hasta el valle de Chillón y fue conquistado por los incas hacia el **1470**; sus orfebres fueron trasladados a Cuzco. Su historia política se trata en [[entidad-HIST-Q581741|Imperio chimú]].
+En el valle de Lambayeque, la cultura **Sicán** o **Lambayeque**, estudiada por Shimada en **Batán Grande**, desarrolló entre el 900 y el 1100 d. C. una metalurgia del arsénico-cobre a escala casi industrial (véase [[historia-andes-norte-amazonia-caribe-600-1000|Sicán y la costa norte]]). En el valle de Moche surgió el reino de **Chimor**, con capital en **Chan Chan**, la mayor ciudad de adobe de América, con más de 20 km² y diez grandes recintos amurallados o **ciudadelas**, que eran probablemente los palacios de los reyes sucesivos. Chimor llegó a dominar la costa desde Tumbes hasta el valle de Chillón y fue conquistado por los incas hacia el **1470**; sus orfebres fueron trasladados a Cuzco. Su historia política se trata en [[entidad-HIST-Q581741|Imperio chimú]].
 
 ### Los señoríos de la costa central y sur
 

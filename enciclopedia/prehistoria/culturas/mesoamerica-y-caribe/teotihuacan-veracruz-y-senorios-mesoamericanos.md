@@ -18,7 +18,7 @@ ficha:
   Yacimientos o lugares clave: Teotihuacan, Cuicuilco, Cholula, Matacapan, Cerro de las Mesas, El Tajín, Xochicalco, Cacaxtla, Tula, Cempoala, México-Tenochtitlan, Texcoco, Tlaxcala, Tzintzuntzan
   Culturas del mapa que agrupa: Teotihuacan · comunidades y transformación regional · Teotihuacan (duplicado sin mancha) · Veracruz civilization (civilización clásica de Veracruz) · Ciudades y señoríos mesoamericanos
   Descendientes o herederos: los nahuas, otomíes, totonacos, huastecos, purépechas y demás pueblos indígenas del centro y el oriente de México
-relacionados: [prehistoria-mesoamerica-neolitica, cultura-mesoamerica-arcaica-y-olmeca, cultura-oaxaca-zapotecas-monte-alban-y-mixtecas, entidad-HIST-Q172613, entidad-HIST-Q187897, entidad-TOLTEC-EARLY-REFERENCE, entidad-AZTEC, entidad-TENOCHTITLAN, entidad-MAYA-TIKAL, entidad-MAYA-COPAN, entidad-HIST-Q28567, entidad-CASTILE, entidad-HIST-Q80702, entidad-MEX, geo-Meghalayan]
+relacionados: [prehistoria-mesoamerica-neolitica, cultura-mesoamerica-arcaica-y-olmeca, cultura-oaxaca-zapotecas-monte-alban-y-mixtecas, entidad-HIST-Q172613, entidad-HIST-Q187897, entidad-TOLTEC-EARLY-REFERENCE, entidad-AZTEC, entidad-TENOCHTITLAN, entidad-MAYA-TIKAL, entidad-MAYA-COPAN, entidad-HIST-Q28567, entidad-CASTILE, entidad-HIST-Q80702, entidad-MEX, geo-Meghalayan, historia-teotihuacan, historia-epiclasico-mesoamerica]
 fuentes:
   - titulo: Millon, R. (1973) · Urbanization at Teotihuacán, Mexico. Vol. 1, The Teotihuacán Map. Austin, University of Texas Press
     url: https://en.wikipedia.org/wiki/Teotihuacan
@@ -123,6 +123,8 @@ La costa central del golfo de México, una llanura tropical cruzada por ríos qu
 El **juego de pelota**, practicado en Mesoamérica desde el Formativo, alcanzó en la costa del Golfo una importancia excepcional. Los jugadores golpeaban la pelota de hule con las caderas, protegidas con un **yugo** —un cinturón en forma de herradura—, que en la costa del Golfo se reproducía en piedra con una talla minuciosa para las ceremonias; junto al yugo llevaban **palmas**, piezas altas que se apoyaban sobre él, y **hachas**, cabezas o figuras planas de piedra que quizá marcaban los campos. Estas tres piezas, halladas en contextos funerarios y rituales, son el símbolo de la civilización clásica de Veracruz.
 
 ### El Tajín
+
+La ciudad, sus canchas y sus relieves se describen por extenso en [[historia-epiclasico-mesoamerica|el Epiclásico]], junto con Xochicalco, Cacaxtla, Cholula y Cantona.
 
 **El Tajín**, en el norte de Veracruz, cerca de Papantla, alcanzó su apogeo entre ≈ **800 y 1150**, después de la caída de Teotihuacan y de la ventana del atlas, aunque su ocupación es anterior. Sus edificios combinan el talud con nichos y cornisas voladas; la **Pirámide de los Nichos** tiene 365 nichos, un número que suele relacionarse con los días del año solar. Se han identificado unos **veinte campos de juego de pelota**, más que en ninguna otra ciudad mesoamericana; los relieves del **juego de pelota sur** representan la ceremonia completa, desde los preparativos hasta el **sacrificio por decapitación** de un jugador, ante la presencia de un dios de la muerte y del pulque. En la parte alta de la ciudad, el **Tajín Chico** y el **edificio de las Columnas** albergaban las residencias de los gobernantes, uno de los cuales se identifica en los relieves con el nombre calendárico **13 Conejo**. El Tajín fue declarado Patrimonio de la Humanidad en 1992.
 

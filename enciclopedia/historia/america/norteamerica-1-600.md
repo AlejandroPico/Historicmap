@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: anónimos
   Predecesor: Adena y Hopewell inicial; agricultores tempranos del Sudoeste; paleoinuit
   Sucesor: Woodland tardío y Misisipiense; Pueblo I; Hohokam colonial; Dorset tardío y Thule
-relacionados: [historia-adena-hopewell, cultura-cultura-de-los-monticulos-poverty-point-adena-y-hopewell, cultura-woodland-medio-del-sureste, cultura-pueblos-pueblo-y-mogollon, cultura-yumanos-y-o-odham-del-desierto-de-sonora, cultura-cazadores-de-bisontes-de-las-llanuras, cultura-pueblos-de-la-costa-noroeste-del-pacifico, cultura-pueblos-del-artico-americano-paleoinuit-dorset-y-thule]
+relacionados: [historia-adena-hopewell, cultura-cultura-de-los-monticulos-poverty-point-adena-y-hopewell, cultura-woodland-medio-del-sureste, cultura-pueblos-pueblo-y-mogollon, cultura-yumanos-y-o-odham-del-desierto-de-sonora, cultura-cazadores-de-bisontes-de-las-llanuras, cultura-pueblos-de-la-costa-noroeste-del-pacifico, cultura-pueblos-del-artico-americano-paleoinuit-dorset-y-thule, historia-norteamerica-600-1000]
 fuentes:
   - titulo: Nolan, K. C. et al. (2023) · Refuting the sensational claim of a Hopewell-ending cosmic airburst. Scientific Reports 13
     doi: 10.1038/s41598-023-39866-0
@@ -189,6 +189,8 @@ Los genomas relacionan a estas gentes con los antepasados de los **inuit** y los
 De esta lista se puede extraer una observación. No hay correlación entre agricultura y desigualdad. Los más desiguales eran pescadores de salmón y cazadores de morsas. Los cultivadores del Sudoeste vivían en casas parecidas unas a otras y enterraban a sus muertos con cosas parecidas. Lo que genera rangos es la posibilidad de almacenar y de cerrar el paso a un lugar que no se puede sustituir, un rápido con salmones o una punta por donde pasan las morsas.
 
 Los pueblos descendientes tienen voz creciente en cómo se cuenta y en qué se excava. En Estados Unidos, la ley NAGPRA, reforzada en 2024 con la exigencia de consentimiento para exponer y estudiar restos, ha vaciado vitrinas. En Canadá, los tsimshian y los inuit codirigen proyectos. Hay arqueólogos que lamentan los datos que no podrán obtener. A cambio, se conocen mejor los nombres de los lugares, las rutas y los motivos. En un tiempo sin escritura, no es una mala fuente.
+
+Los cuatro siglos siguientes están en [[historia-norteamerica-600-1000|Norteamérica entre 600 y 1000]].
 
 ## Cronología y mapa
 

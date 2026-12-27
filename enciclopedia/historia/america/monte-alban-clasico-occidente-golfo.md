@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: 12 Jaguar de Monte Albán, conocido por sus propias estelas
   Predecesor: Monte Albán II; Formativo tardío del occidente y del Golfo
   Sucesor: Monte Albán IIIB–IV (fase Xoo); tradiciones epiclásicas del occidente; El Tajín clásico tardío
-relacionados: [historia-monte-alban-teotihuacan-inicios, historia-teotihuacan, cultura-oaxaca-zapotecas-monte-alban-y-mixtecas, cultura-teotihuacan-veracruz-y-senorios-mesoamericanos, historia-mayas-clasico-temprano, historia-olmecas-la-venta, cultura-arahuacos-tainos-y-kalinagos]
+relacionados: [historia-monte-alban-teotihuacan-inicios, historia-teotihuacan, cultura-oaxaca-zapotecas-monte-alban-y-mixtecas, cultura-teotihuacan-veracruz-y-senorios-mesoamericanos, historia-mayas-clasico-temprano, historia-olmecas-la-venta, cultura-arahuacos-tainos-y-kalinagos, historia-epiclasico-mesoamerica]
 fuentes:
   - titulo: Marcus, J. y Flannery, K. V. (1996) · Zapotec Civilization. How Urban Society Evolved in Mexico's Oaxaca Valley. Thames and Hudson
   - titulo: Joyce, A. A. (2009) · Mixtecs, Zapotecs, and Chatinos. Ancient Peoples of Southern Mexico. Wiley-Blackwell
@@ -205,6 +205,8 @@ En las Antillas, los agricultores de cerámica **saladoide**, llegados del Orino
 El cuadro desaconseja hablar de «periferias». Cada región entendió a su modo lo que ofrecía el centro. Los zapotecos lo usaron para adornar una coronación, los veracruzanos le vendieron conchas, cacao y caucho, los de Cholula compitieron con él en el tamaño de los cerros. Los de Teuchitlán, por lo que sabemos, apenas le hicieron caso.
 
 La información es muy desigual. Oaxaca se ha recorrido casi entera a pie desde los años setenta. Del occidente se conoce sobre todo lo que vendieron los saqueadores. En Veracruz, la vegetación, los pastos y el petróleo han borrado montículos sin que nadie los dibujara, y los primeros vuelos con lidar en el sur del estado, dirigidos por **Takeshi Inomata**, han añadido centenares de sitios. En Centroamérica, el corte más sencillo, el de una aldea fechada capa a capa, es todavía un acontecimiento.
+
+El final de Monte Albán y el auge de El Tajín, Cantona y Cholula se cuentan en [[historia-epiclasico-mesoamerica|el Epiclásico]].
 
 ## Cronología y mapa
 

@@ -18,7 +18,7 @@ ficha:
   Yacimientos o lugares clave: Filé, Kalabsha (Talmis), Ballana, Qustul, Qasr Ibrim, Faras (Pachoras), Berenice, Sikait (Mons Smaragdus), uadi Allaqi, Kulubnarti, Aidhab
   Culturas del mapa que agrupa: Blemmyes · Bega · Nobatia
   Descendientes o herederos: pueblos bejas actuales (bisharin, hadendowa, amarar, ababda, beni amer) de Egipto, Sudán y Eritrea; los nubios de lengua nobiin del valle del Nilo; el reino cristiano de Makuria
-relacionados: [cultura-khoe-san-y-cazadores-recolectores-del-sur, cultura-reinos-de-arabia-del-sur, cultura-calcolitico-de-mesopotamia-el-levante-y-el-nilo-ubaid-gasul-y-naqada, prehistoria-sahel-sahara-neolitico, entidad-HIST-Q568523, entidad-HIST-Q829356, entidad-HIST-Q449639, entidad-HIST-Q241790, entidad-HIST-Q139377, entidad-PTOLEMAIC-EGYPT, geo-Meghalayan]
+relacionados: [cultura-khoe-san-y-cazadores-recolectores-del-sur, cultura-reinos-de-arabia-del-sur, cultura-calcolitico-de-mesopotamia-el-levante-y-el-nilo-ubaid-gasul-y-naqada, prehistoria-sahel-sahara-neolitico, entidad-HIST-Q568523, entidad-HIST-Q829356, entidad-HIST-Q449639, entidad-HIST-Q241790, entidad-HIST-Q139377, entidad-PTOLEMAIC-EGYPT, geo-Meghalayan, historia-nubia-cristiana-600-1000]
 fuentes:
   - titulo: Welsby, D. A. (2002) · The Medieval Kingdoms of Nubia. Pagans, Christians and Muslims along the Middle Nile. Londres, British Museum Press
     url: https://en.wikipedia.org/wiki/Nobatia
@@ -127,6 +127,8 @@ Los geógrafos árabes del siglo IX, como **al-Yaqubi**, describen varios reinos
 Hoy viven en el desierto oriental del Sudán, en el sureste de Egipto y en Eritrea más de un millón de bejas, divididos en confederaciones como los **bisharin**, los **hadendowa**, los **amarar**, los **ababda** —estos, en Egipto, en su mayoría arabizados— y los **beni amer**, estos últimos hablantes en parte de tigré. Su lengua, el **beja** o **bedawiyet** (*tu-bedawie*), forma por sí sola la rama septentrional de las lenguas cusitas. Su economía sigue basada en el pastoreo de camellos, cabras y ovejas, con una agricultura de crecida en el delta del Gash y en el Tokar. En el siglo XIX, los hadendowa de **Osman Digna** fueron la fuerza más temible del ejército mahdista contra los británicos: en Tamai (1884) rompieron un cuadro de infantería británica, y el poema «Fuzzy-Wuzzy» de Kipling los convirtió en una figura del imaginario imperial.
 
 ## Nobatia
+
+La unión de Nobatia con Makuria, el pacto con Egipto y las catedrales de Dongola y Faras están en [[historia-nubia-cristiana-600-1000|la Nubia cristiana entre 600 y 1000]].
 
 ### De Meroe a los nobades
 

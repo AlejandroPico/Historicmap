@@ -18,7 +18,7 @@ ficha:
   Yacimientos o lugares clave: Marajó (Teso dos Bichos, Camutins), Santarém, Açutuba, Kuhikugu (Xingú), Cotoca y Landívar (Casarabe), Sangay-Upano, Fazenda Colorada (Acre), Hatahara, Teotonio, Lago Grande
   Culturas del mapa que agrupa: Pueblos y sociedades amazónicas · Amazon hunter-gatherers (duplicado) · Manioc farmers · Tupis · Awá
   Descendientes o herederos: más de trescientos pueblos indígenas actuales de la Amazonia, entre ellos los kuikuro, munduruku, yanomami, asháninka, tikuna y kayapó; los guaraníes del Paraguay, Brasil, Bolivia y Argentina; los awá de las tierras indígenas Caru, Awá y Alto Turiaçu
-relacionados: [prehistoria-andes-amazonia-neolitica, prehistoria-poblamiento-america, prehistoria-pre-clovis, cultura-arahuacos-tainos-y-kalinagos, cultura-sabanas-y-sambaquis-del-brasil, cultura-pueblos-de-las-guayanas, cultura-cazadores-andinos-y-wankarani, humanidad-paleogenomica, entidad-BRA, entidad-PER, entidad-BOL, entidad-ECU, entidad-COL, entidad-PRY, geo-Meghalayan]
+relacionados: [prehistoria-andes-amazonia-neolitica, prehistoria-poblamiento-america, prehistoria-pre-clovis, cultura-arahuacos-tainos-y-kalinagos, cultura-sabanas-y-sambaquis-del-brasil, cultura-pueblos-de-las-guayanas, cultura-cazadores-andinos-y-wankarani, humanidad-paleogenomica, entidad-BRA, entidad-PER, entidad-BOL, entidad-ECU, entidad-COL, entidad-PRY, geo-Meghalayan, historia-andes-norte-amazonia-caribe-600-1000]
 fuentes:
   - titulo: Meggers, B. J. (1971) · Amazonia. Man and Culture in a Counterfeit Paradise. Chicago, Aldine
     url: https://en.wikipedia.org/wiki/Betty_Meggers
@@ -103,6 +103,8 @@ En la isla de **Marajó**, del tamaño de Suiza, en la desembocadura del Amazona
 En la confluencia del Tapajós con el Amazonas, la cultura **Santarém** (≈ 1000–1600), atribuida a los **tapajó** que describieron los cronistas, ocupó un asentamiento de tierra negra de varios kilómetros cuadrados bajo la ciudad moderna. Su cerámica de estilo «barroco», con vasijas de cariátides y vasos de gollete con apliques de animales, y sus estatuillas de piedra verde (*muiraquitãs*), que circulaban por toda la cuenca, son testimonio de un poder regional que los portugueses destruyeron en el siglo XVII.
 
 ### Casarabe, en los Llanos de Moxos
+
+Los trabajos de 2024 y 2025 sobre su maíz y sus patos domésticos se recogen en [[historia-andes-norte-amazonia-caribe-600-1000|la página de Historia de los siglos VII a X]].
 
 En la sabana inundable de los **Llanos de Moxos** (Bolivia), la cultura **Casarabe** (≈ 500–1400) levantó plataformas, montículos cónicos de hasta 22 m, terraplenes, canales y estanques. En 2022, **Heiko Prümers** y colaboradores publicaron en *Nature* un estudio con lidar de los sitios de **Cotoca** y **Landívar** que reveló un sistema jerárquico de asentamientos unidos por calzadas rectilíneas de varios kilómetros, que calificaron de **urbanismo de baja densidad**.
 
