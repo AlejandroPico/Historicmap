@@ -69,7 +69,8 @@ Encargo del propietario (7/11/2026): enciclopedia monumental, técnica, autocomp
 - [x] P15-E (0.112.0): África y América del siglo VII al X, 16 páginas.
 - [x] P15-F (0.113.0): panoramas de los siglos VII a X y de la época, 5 páginas. P15 cerrada (84 páginas).
 - [x] P16-A, 1.ª parte (0.114.0): Cruzadas, papado, Sacro Imperio, Francia e Inglaterra, 16 páginas.
-- [x] P16-A, 2.ª parte (0.115.0): Italia, Bizancio, Europa central, del este y del norte, sociedad y cultura, 19 páginas. Siguiente: P16-B (plan en PLAN.md).
+- [x] P16-A, 2.ª parte (0.115.0): Italia, Bizancio, Europa central, del este y del norte, sociedad y cultura, 19 páginas.
+- [x] P16-B, 1.ª parte (0.116.0): península ibérica, al-Ándalus, León y Castilla, 12 páginas. Siguiente: P16-B, 2.ª parte (plan en PLAN.md).
 - [x] 0.91.0: estrellas en el globo en todas las épocas, superficie glacial del Pleistoceno y tierras emergidas por la bajada del mar.
 - [x] P10-G (29/11/2026): primeros metales, 6 páginas. P10-H en curso: 112 fichas de familias de culturas del mapa.
 - [x] P08 · «Tectónica de placas y cratones» rehecha con cortes interactivos (0.69.0).

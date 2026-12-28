@@ -19,7 +19,7 @@ ficha:
   Conquistas: Gales, 1277–1283; Escocia, intentada desde 1296
   Predecesor: '[[historia-inglaterra-1066-1216|Inglaterra, 1066–1216]]'
   Fuentes principales: Mateo de París, rollos del Parlamento, Canción de Lewes, Brut y Tywysogion, Bruce de Barbour, Froissart, Knighton, Anonimalle Chronicle
-relacionados: [historia-inglaterra-1066-1216, historia-francia-capetos, historia-europa-occidental-1000-1450, historia-avinon-cisma, historia-monarquia-papal, historia-cruzadas-siglo-xiii, historia-inglaterra-anglosajona, historia-sacro-imperio-1250-1450, historia-campesinos-aldea-medieval, historia-literatura-medieval, historia-judios-europa-medieval]
+relacionados: [historia-inglaterra-1066-1216, historia-francia-capetos, historia-europa-occidental-1000-1450, historia-avinon-cisma, historia-monarquia-papal, historia-cruzadas-siglo-xiii, historia-inglaterra-anglosajona, historia-sacro-imperio-1250-1450, historia-campesinos-aldea-medieval, historia-literatura-medieval, historia-judios-europa-medieval, historia-castilla-1284-1454]
 fuentes:
   - titulo: Mateo de París · Chronica maiora (hasta 1259)
   - titulo: Anonimalle Chronicle (≈ 1381–1390)

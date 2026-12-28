@@ -21,7 +21,7 @@ ficha:
   Moneda: dineros de Barcelona, Gerona y otras cecas; mancusos de oro desde 1018
   Predecesor: reino visigodo; al-Ándalus; reino franco
   Sucesor: principado de Barcelona y demás condados independientes
-relacionados: [historia-merovingios-carolingios, historia-carlomagno-imperio, historia-europa-occidental-600-1000, historia-reinos-cristianos-711-1035, historia-conquista-711, historia-emirato-cordoba, historia-almanzor-fitna, historia-califato-cordoba, historia-pamplona-aragon-origenes, historia-reino-visigodo-toledo-siglo-vii, historia-judios-mozarabes-al-andalus, historia-cultura-ciencia-al-andalus, historia-sociedad-arte-reinos-cristianos]
+relacionados: [historia-merovingios-carolingios, historia-carlomagno-imperio, historia-europa-occidental-600-1000, historia-reinos-cristianos-711-1035, historia-conquista-711, historia-emirato-cordoba, historia-almanzor-fitna, historia-califato-cordoba, historia-pamplona-aragon-origenes, historia-reino-visigodo-toledo-siglo-vii, historia-judios-mozarabes-al-andalus, historia-cultura-ciencia-al-andalus, historia-sociedad-arte-reinos-cristianos, historia-peninsula-iberica-1031-1450, historia-cid]
 fuentes:
   - titulo: Abadal, R. d' y otros (1926–) · Catalunya carolíngia. Barcelona, Institut d'Estudis Catalans
   - titulo: Abadal, R. d' (1958) · Els primers comtes catalans. Barcelona, Teide
@@ -150,7 +150,7 @@ Fue el **último** conde nombrado por un rey, sin que él lo supiera. Los france
 :::debate Las cuatro barras
 **La leyenda.** El emperador visita en la tienda a Wifredo, herido en una batalla contra los normandos. No tiene escudo de armas. Moja los dedos en la sangre y traza sobre su escudo dorado cuatro palos rojos.
 
-**Su nacimiento.** La puso por escrito en **1551** el valenciano **Pere Antoni Beuter**, en castellano. No hay heráldica en Europa hasta el siglo **XII**, y Wifredo y el emperador de turno no se vieron en una batalla. **Martí de Riquer** resolvió la cuestión. Los palos se conocen por primera vez en un sello de **Ramón Berenguer IV**, hacia **1150**. Unas barras pintadas en un sepulcro condal de Gerona se han propuesto como más antiguas, y no hay acuerdo sobre su fecha.
+**Su nacimiento.** La puso por escrito en **1551** el valenciano **Pere Antoni Beuter**, en castellano. No hay heráldica en Europa hasta el siglo **XII**, y Wifredo y el emperador de turno no se vieron en una batalla. **Martí de Riquer** resolvió la cuestión. Los palos se conocen por primera vez en un sello de [[historia-peninsula-iberica-1031-1450|**Ramón Berenguer IV**]], hacia **1150**. Unas barras pintadas en un sepulcro condal de Gerona se han propuesto como más antiguas, y no hay acuerdo sobre su fecha.
 
 **Otra leyenda, la vieja.** La *Gesta* de Ripoll, del siglo XII, cuenta que mataron a su padre en Francia, que lo criaron en Flandes, sedujo a la hija del conde, volvió disfrazado, su madre lo reconoció porque tenía **pelo donde no se suele**, y mató al usurpador **Salomón**. Es una novela para una dinastía que necesitaba que su derecho viniera de la sangre y no de un nombramiento.
 :::

@@ -18,7 +18,7 @@ ficha:
   Soporte: pergamino; papel desde el siglo XIII, corriente en el XV
   Pérdidas: quizá nueve de cada diez manuscritos y un tercio de las obras (Kestemont y otros, 2022)
   Fuentes principales: cancioneros, colecciones, vidas y razós de trovadores, inventarios de bibliotecas
-relacionados: [historia-europa-occidental-1000-1450, historia-florencia-republica, historia-italia-comunas-senorias, historia-francia-capetos, historia-mujeres-medievales, historia-universidades-escolastica, historia-escandinavia-1000-1450, historia-normandos-sicilia, historia-carlomagno-imperio, historia-britania-posromana-anglosajones, historia-inglaterra-1216-1450]
+relacionados: [historia-europa-occidental-1000-1450, historia-florencia-republica, historia-italia-comunas-senorias, historia-francia-capetos, historia-mujeres-medievales, historia-universidades-escolastica, historia-escandinavia-1000-1450, historia-normandos-sicilia, historia-carlomagno-imperio, historia-britania-posromana-anglosajones, historia-inglaterra-1216-1450, historia-cid, historia-alfonso-x, historia-cultura-al-andalus-1031-1450]
 fuentes:
   - titulo: Cantar de Roldán (manuscrito de Oxford, siglo XII)
   - titulo: Dante Alighieri · Commedia (≈ 1307–1321)
@@ -116,7 +116,7 @@ En Inglaterra, hacia **1170**, una mujer que escribía muy bien en francés avis
 | Francés | *El caballero de la carreta* | Chrétien, h. 1177–1181 | 7.100 |
 | Alemán | *Parzival* | Wolfram, h. 1200–1210 | 24.800 |
 | Alemán | *Nibelungos* | h. 1200 | unos 9.500 |
-| Castellano | *Cantar de mio Cid* | h. 1200 | 3.730 |
+| Castellano | [[historia-cid|*Cantar de mio Cid*]] | h. 1200 | 3.730 |
 | Francés | *Roman de la Rose* | Lorris, h. 1230; Meun, h. 1270 | 21.700 |
 | Italiano | *Comedia* | Dante, 1307–1321 | 14.233 |
 | Inglés | *Cuentos de Canterbury* | Chaucer, 1387–1400 | unos 17.000, más la prosa |

@@ -15,7 +15,7 @@ ficha:
   Materiales: "piedra y mosaico en Siria; ladrillo, adobe y estuco en Irak e Irán; mármol reutilizado en Ifriqiya"
   Técnicas nuevas: "loza de esmalte blanco, reflejo metálico, estuco en bisel, escritura cúfica monumental"
   Patrimonio Mundial: "Jerusalén, Damasco, Qusayr Amra, Samarra, Kairuán, El Cairo histórico"
-relacionados: [historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-magreb-egipto-fatimies, historia-iran-asia-central-islamicos, historia-religion-cultura-sasanida]
+relacionados: [historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-magreb-egipto-fatimies, historia-iran-asia-central-islamicos, historia-religion-cultura-sasanida, historia-alhambra]
 fuentes:
   - titulo: Grabar, O. (2006) · The Dome of the Rock. Cambridge (Massachusetts), Harvard University Press
     doi: 10.2307/j.ctv1pncpt1

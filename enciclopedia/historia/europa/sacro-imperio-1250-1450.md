@@ -19,7 +19,7 @@ ficha:
   Ligas: Hansa, liga de Suabia (1376), liga renana, Confederación suiza (1291)
   Predecesor: '[[historia-sacro-imperio-1024-1250|El Imperio de salios y Staufen]]'
   Fuentes principales: autobiografía de Carlos IV, Bula de Oro, recesos de la Hansa, Lorenzo de Březová, crónicas de Zúrich y Lucerna
-relacionados: [historia-sacro-imperio-1024-1250, historia-avinon-cisma, historia-monarquia-papal, historia-ordenes-militares, historia-europa-occidental-1000-1450, historia-eslavos-siglos-vii-x, historia-francia-capetos, historia-inglaterra-1216-1450, historia-bohemia-premislidas, historia-hungria-1000-1450, historia-polonia-lituania, historia-escandinavia-1000-1450, historia-ciudades-comercio-medieval]
+relacionados: [historia-sacro-imperio-1024-1250, historia-avinon-cisma, historia-monarquia-papal, historia-ordenes-militares, historia-europa-occidental-1000-1450, historia-eslavos-siglos-vii-x, historia-francia-capetos, historia-inglaterra-1216-1450, historia-bohemia-premislidas, historia-hungria-1000-1450, historia-polonia-lituania, historia-escandinavia-1000-1450, historia-ciudades-comercio-medieval, historia-alfonso-x]
 fuentes:
   - titulo: Carlos IV · Vita ab eo ipso conscripta (≈ 1350)
   - titulo: Bula de Oro (1356)
@@ -61,7 +61,7 @@ Hay un caso excepcional. **Carlos IV** escribió en latín su **autobiografía**
 
 Los poetas lo llamaron *el tiempo terrible, sin emperador*. Una rima lo recuerda como los años del derecho del puño. Cada señor puso un peaje. En el **Rin** llegó a haber más de sesenta. En **1254** setenta ciudades, desde Zúrich hasta Bremen, y varios obispos y condes juraron una liga para defender los caminos, y durante dos años fue lo más parecido a un Estado.
 
-El colegio de los siete electores aparece en **1257**, con la doble elección de **Ricardo de Cornualles** y **Alfonso X de Castilla**. Nadie sabe con certeza por qué aquellos siete y no otros. Alfonso se gastó en el fecho del Imperio el dinero que necesitaba en casa.
+El colegio de los siete electores aparece en **1257**, con la doble elección de **Ricardo de Cornualles** y [[historia-alfonso-x|**Alfonso X de Castilla**]]. Nadie sabe con certeza por qué aquellos siete y no otros. Alfonso se gastó en el fecho del Imperio el dinero que necesitaba en casa.
 
 ### Un conde
 

@@ -9,7 +9,7 @@ orden: 59
 inicio: 800
 fin: 1031
 anclaMapa: 970
-relacionados: [historia-califato-cordoba, historia-emirato-cordoba, historia-almanzor-fitna, historia-cordoba-medina-azahara, historia-sociedad-economia-al-andalus, historia-judios-mozarabes-al-andalus, historia-ciencia-saber-abasi, historia-religion-derecho-islam, historia-abasies, historia-universidades-escolastica]
+relacionados: [historia-califato-cordoba, historia-emirato-cordoba, historia-almanzor-fitna, historia-cordoba-medina-azahara, historia-sociedad-economia-al-andalus, historia-judios-mozarabes-al-andalus, historia-ciencia-saber-abasi, historia-religion-derecho-islam, historia-abasies, historia-universidades-escolastica, historia-cultura-al-andalus-1031-1450]
 fuentes:
   - titulo: Samsó, J. (2011) · Las ciencias de los antiguos en al-Andalus. 2.ª ed. Almería, Fundación Ibn Tufayl
   - titulo: Samsó, J. (2020) · On Both Sides of the Strait of Gibraltar. Studies in the History of Medieval Astronomy in the Iberian Peninsula and the Maghrib. Leiden, Brill
@@ -54,7 +54,7 @@ El visir **Ibn Abbad**, de Rayy, en Irán, pidió que le trajeran un libro del q
 
 Tenía parte de razón. El libro era ***El collar único***, de **Ibn Abd Rabbih**, y en sus veinticinco capítulos casi no aparece al-Ándalus. En el año 930 los andalusíes cultos todavía miraban a Bagdad como un estudiante de provincias mira la capital. Un siglo después **Ibn Hazm** escribía un tratado para demostrar que su tierra no tenía que envidiar a ninguna. Por cada nombre de Oriente ponía uno de Córdoba, de Elvira o de Zaragoza. Esta página trata de lo que pasó entre los dos libros.
 
-La ciencia y las letras del oriente islámico están en [[historia-ciencia-saber-abasi|la ciencia y el saber abasí]], sin las cuales no se entiende nada de lo que sigue. Las grandes figuras del siglo XI y el XII, de Azarquiel a Averroes, quedan para más adelante.
+La ciencia y las letras del oriente islámico están en [[historia-ciencia-saber-abasi|la ciencia y el saber abasí]], sin las cuales no se entiende nada de lo que sigue. Las grandes figuras del siglo XI y el XII, de Azarquiel a Averroes, tienen [[historia-cultura-al-andalus-1031-1450|la suya]].
 
 :::clave
 La cultura andalusí no brotó de la mezcla de tres religiones ni la trajo un músico en su equipaje. Llegó con los peregrinos, que al volver de La Meca se detenían a estudiar en Medina, Fustat, Kairuán y Bagdad, y con los libros que compraban los príncipes. Fue suní, árabe y muy conservadora en el derecho. En el siglo X la riqueza de la corte permitió que hubiera además médicos, matemáticos y astrónomos, y que durante un par de generaciones pudieran equivocarse por su cuenta.

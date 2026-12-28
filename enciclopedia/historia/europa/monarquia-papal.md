@@ -153,7 +153,7 @@ El terror abrió **Carcasona** en dos semanas. Encontraron allí a un señor par
 
 ![Miniatura con gente desnuda que sale de una ciudad](medios/historia-p16a2/carcasona-1209.jpg "Los habitantes de Carcasona salen con lo puesto, o ni eso. *Grandes Chroniques*, ≈ 1415. Londres, British Library, Cotton MS Nero E II. Imagen: dominio público.")
 
-El rey **Pedro II de Aragón**, vencedor de las Navas y católico sin tacha, acudió a defender a sus vasallos y cuñados. El 12 de septiembre de **1213**, en **Muret**, con el doble de gente, peleó en segunda línea con una armadura prestada, después de una noche con una dama que no le dejó tenerse en pie en el evangelio, según su propio hijo. Lo mataron al primer choque. Con él se acabó la posibilidad de un reino a los dos lados de los Pirineos.
+El rey **Pedro II de Aragón**, vencedor de [[historia-castilla-leon-1157-1252|las Navas]] y católico sin tacha, acudió a defender a sus vasallos y cuñados. El 12 de septiembre de **1213**, en **Muret**, con el doble de gente, peleó en segunda línea con una armadura prestada, después de una noche con una dama que no le dejó tenerse en pie en el evangelio, según su propio hijo. Lo mataron al primer choque. Con él se acabó la posibilidad de un reino a los dos lados de los Pirineos.
 
 A Montfort lo mató el **25 de junio de 1218**, sitiando **Tolosa**, una piedra lanzada por una máquina que manejaban *damas, muchachas y mujeres casadas*. Dio donde hacía falta, dice la *Canción*. El hijo no pudo con aquello y cedió sus derechos a la corona. **Luis VIII** bajó en 1226. El tratado de **París**, el **12 de abril de 1229**, casó a la heredera de Tolosa con un hermano del rey. Murieron sin hijos en 1271. El Mediodía era Francia.
 

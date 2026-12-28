@@ -9,7 +9,7 @@ orden: 60
 inicio: 711
 fin: 1031
 anclaMapa: 850
-relacionados: [historia-califato-cordoba, historia-emirato-cordoba, historia-cordoba-medina-azahara, historia-sociedad-economia-al-andalus, historia-cultura-ciencia-al-andalus, historia-religion-derecho-islam, historia-hispania-visigoda-siglo-vi, historia-almanzor-fitna, historia-judios-europa-medieval]
+relacionados: [historia-califato-cordoba, historia-emirato-cordoba, historia-cordoba-medina-azahara, historia-sociedad-economia-al-andalus, historia-cultura-ciencia-al-andalus, historia-religion-derecho-islam, historia-hispania-visigoda-siglo-vi, historia-almanzor-fitna, historia-judios-europa-medieval, historia-taifas, historia-almoravides, historia-almohades]
 fuentes:
   - titulo: Aillet, C. (2010) · Les mozarabes. Christianisme, islamisation et arabisation en péninsule Ibérique (IXe–XIIe siècle). Madrid, Casa de Velázquez
     doi: 10.4000/books.cvz.1497
@@ -181,7 +181,7 @@ La [[historia-cordoba-medina-azahara|ciudad]] ha dado más epitafios latinos de 
 
 Los cementerios cristianos y musulmanes se integraban en los mismos barrios, a veces separados por una tapia, una calle o un arroyo. Poco a poco los cristianos se fueron desplazando hacia los bordes. En la propia Cercadilla, en el siglo XII, hubo todavía un grupo que comía mucho **cerdo**, según los basureros estudiados por **Marcos García García**. Alguno había ido a Santiago, porque dejó una concha.
 
-En **1126** los almorávides deportaron a comunidades enteras al Magreb por haber ayudado a Alfonso I de Aragón. En 1147, los almohades suprimieron el pacto. Es una historia posterior y mucho peor.
+En **1126** los [[historia-almoravides|almorávides]] deportaron a comunidades enteras al Magreb por haber ayudado a Alfonso I de Aragón. En 1147, los [[historia-almohades|almohades]] suprimieron el pacto. Es una historia posterior y mucho peor.
 
 ## Los que se fueron al norte
 
@@ -264,7 +264,7 @@ Los documentos de la Guenizá muestran que el maestro venía del sur de Italia s
 
 A su muerte, su hijo **Hanok** disputó el cargo con **José ibn Abitur**, que según Ibn Daud había explicado el Talmud en árabe a al-Hakam II. Las dos facciones salían en carrozas por la ciudad. Bajo Almanzor, los sederos **Jacob** y **José ibn Yau** encontraron en palacio una bolsa de dinero, la devolvieron, y el primero obtuvo la jefatura de todos los judíos desde Siyilmasa hasta el Duero. Al cabo de un año estaba preso porque no recaudaba lo suficiente.
 
-La fitna los dispersó a todos. Un joven tendero cordobés, **Samuel ibn Nagrella**, se refugió en Málaga en 1013. Terminaría de visir y general de los ejércitos de **Granada**, algo que en teoría la dhimma prohibía. En **1066** una multitud mató a su hijo y a buena parte de la comunidad. Con ese ascenso y esa matanza, que pertenecen a las taifas, suelen empezar o terminar todas las discusiones sobre la convivencia.
+La fitna los dispersó a todos. Un joven tendero cordobés, **Samuel ibn Nagrella**, se refugió en Málaga en 1013. Terminaría de visir y general de los ejércitos de [[historia-taifas|**Granada**]], algo que en teoría la dhimma prohibía. En **1066** una multitud mató a su hijo y a buena parte de la comunidad. Con ese ascenso y esa matanza, que pertenecen a las taifas, suelen empezar o terminar todas las discusiones sobre la convivencia.
 
 | | Cristianos | Judíos |
 |---|---|---|

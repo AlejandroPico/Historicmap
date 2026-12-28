@@ -2188,3 +2188,15 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Cotejo de cronologías 995–1530: ninguna discordancia; el paso del Danubio por los pechenegos se da en 1047 con la alternativa de 1048, que es la de la ficha del mapa.
 - Por revisar en P25: cifras de plata de Kutná Hora, ingresos del Estado bizantino (estimaciones de autores distintos), población judía por países, población urbana hacia 1300, fechas exactas de los manuscritos de algunas miniaturas.
 - Imágenes: antes de escribir el pie hay que mirar la foto; en esta entrega siete títulos de Commons no correspondían a lo que se esperaba (interior por exterior, otra escena del mismo ciclo).
+
+## 142. Enciclopedia · P16-B, 1.ª parte · 0.116.0 · 28/12/2026
+
+- 12 páginas en `historia/iberia/`. La síntesis (`historia-peninsula-iberica-1031-1450`, orden 78) cuelga de `historia-europa-occidental-1000-1450`; las demás, de ella (órdenes 80–88), salvo `historia-alhambra` (de Granada) e `historia-cid` (de León y Castilla 1037–1157). Medios en `medios/historia-p16b1/` (82).
+- Ids: `historia-taifas`, `historia-almoravides`, `historia-almohades`, `historia-granada-nazari`, `historia-alhambra`, `historia-cultura-al-andalus-1031-1450`, `historia-leon-castilla-1037-1157`, `historia-cid`, `historia-castilla-leon-1157-1252`, `historia-alfonso-x`, `historia-castilla-1284-1454`.
+- Extensión: 4.700–5.600 palabras por página, algo por debajo de las ibéricas de P15 (5.700–8.800).
+- Queda para la 2.ª parte: Corona de Aragón, Navarra, Portugal, repoblación y sociedad (concejos, Mesta, Cortes, mudéjares), judíos de Sefarad hasta 1449, Camino de Santiago, literatura y arte peninsulares. La síntesis los resume; al escribirlos, enlazar desde ella y revisar que no se repita.
+- El final de Granada (1450–1492) es de P17. La peste negra tiene página prevista en P16-F: al escribirla, enlazar desde Granada y Castilla.
+- Gráfico de territorio: calculado con una rejilla de 0,1° sobre los `early-modern-*.geojson` de cada año. En 1040–1090 el atlas adjudica a algún reino la meseta despoblada.
+- Mapa: `HIST-Q2580032` (Almería) no se muestra entre 1040 y 1045; `MARINID` tiene un hueco entre 1260 y 1343; en 1115 León figura dentro de `CASTILE-KINGDOM`.
+- Novedades incorporadas: genomas de Ibiza islámica (Rodríguez-Varela 2026), genomas medievales de Valencia (Oteo-Garcia 2025), arqueología de las Navas (Montilla 2025), cuerpos de Alarcos (campaña de 2026), oro púrpura de la Alhambra (Cardell y Guerra 2022), proyecto ALHAMAT (2025), terremotos de agosto y limpieza del patio de los Leones (2026), Balbale sobre Ibn Mardanish (2023), carta templaria de las Navas (Gómez 2021), The Taifa Kingdoms (Brill, 2025).
+- Por revisar en P25: tributos al Cid (transmitidos por la crónica alfonsí), población de las ciudades según Torres Balbás, población de los reinos hacia 1300, fecha de la muerte del Cid, edades de Sancho Alfónsez y de Blanca de Borbón.

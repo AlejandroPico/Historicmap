@@ -19,7 +19,7 @@ ficha:
   Tercera cruzada: 1189–1192; Federico Barbarroja, Felipe Augusto y Ricardo de Inglaterra
   Final: tratado de Jaffa, 2 de septiembre de 1192
   Fuentes principales: Baha al-Din ibn Shaddad, Imad al-Din al-Isfahani, Ibn al-Athir; Ambrosio, Itinerarium peregrinorum, continuadores de Guillermo de Tiro
-relacionados: [historia-cruzadas, historia-estados-latinos-oriente, historia-ordenes-militares, historia-cruzadas-siglo-xiii, historia-magreb-egipto-fatimies, historia-abasies, historia-inglaterra-1066-1216, historia-francia-capetos, historia-sacro-imperio-1024-1250]
+relacionados: [historia-cruzadas, historia-estados-latinos-oriente, historia-ordenes-militares, historia-cruzadas-siglo-xiii, historia-magreb-egipto-fatimies, historia-abasies, historia-inglaterra-1066-1216, historia-francia-capetos, historia-sacro-imperio-1024-1250, historia-almohades]
 fuentes:
   - titulo: Baha al-Din ibn Shaddad · Vida de Saladino (≈ 1198–1216). Trad. D. S. Richards, 2001
   - titulo: Imad al-Din al-Isfahani · Conquista de la ciudad santa (≈ 1192–1199)

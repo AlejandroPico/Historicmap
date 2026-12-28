@@ -174,7 +174,7 @@ A mediados del siglo XI, los califas fatimíes de Egipto enviaron al Magreb a la
 
 ### Las tribus del suroeste
 
-La mancha **Berber Tribes**, desde el 1201, representa a las tribus del suroeste del Magreb y del Sahara occidental: los **chleuhs** del Sus y del Anti-Atlas, hablantes de tachelhit; los **sanhaja** del desierto, herederos de los almorávides; y, en el sur, las poblaciones que se arabizaron con los Banu Maqil y formaron la sociedad mora. En el Anti-Atlas se conservan los **graneros colectivos fortificados** (*agadir*, plural *igudar*), donde cada familia guardaba sus cosechas y bienes bajo la protección de un reglamento escrito; el de **Agadir Id Aïssa**, en Amtoudi, es uno de los más espectaculares. El mapa muestra la mancha en [[@CULTURE-BERBER-TRIBES-34BC7CE9 1400|el 1400]], en [[@CULTURE-BERBER-TRIBES-34BC7CE9 1800|el 1800]] y en [[@CULTURE-BERBER-TRIBES-34BC7CE9 1950|el 1950]].
+La mancha **Berber Tribes**, desde el 1201, representa a las tribus del suroeste del Magreb y del Sahara occidental: los **chleuhs** del Sus y del Anti-Atlas, hablantes de tachelhit; los **sanhaja** del desierto, herederos de los [[historia-almoravides|almorávides]]; y, en el sur, las poblaciones que se arabizaron con los Banu Maqil y formaron la sociedad mora. En el Anti-Atlas se conservan los **graneros colectivos fortificados** (*agadir*, plural *igudar*), donde cada familia guardaba sus cosechas y bienes bajo la protección de un reglamento escrito; el de **Agadir Id Aïssa**, en Amtoudi, es uno de los más espectaculares. El mapa muestra la mancha en [[@CULTURE-BERBER-TRIBES-34BC7CE9 1400|el 1400]], en [[@CULTURE-BERBER-TRIBES-34BC7CE9 1800|el 1800]] y en [[@CULTURE-BERBER-TRIBES-34BC7CE9 1950|el 1950]].
 
 ## Sociedad, creencias y arte
 

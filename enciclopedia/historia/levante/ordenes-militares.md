@@ -18,7 +18,7 @@ ficha:
   Territorios propios: Chipre (Temple, 1191–1192), Rodas (Hospital, 1310–1522), Prusia y Livonia (Teutónica)
   Supresión del Temple: concilio de Vienne, 22 de marzo de 1312
   Fuentes principales: regla del Temple, estatutos del Hospital, cartularios, actas del proceso, crónicas de Pedro de Dusburgo y Juan de Posilge
-relacionados: [historia-cruzadas, historia-estados-latinos-oriente, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-francia-capetos, historia-monarquia-papal, historia-avinon-cisma, historia-sacro-imperio-1250-1450, historia-reinos-cristianos-711-1035, historia-polonia-lituania]
+relacionados: [historia-cruzadas, historia-estados-latinos-oriente, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-francia-capetos, historia-monarquia-papal, historia-avinon-cisma, historia-sacro-imperio-1250-1450, historia-reinos-cristianos-711-1035, historia-polonia-lituania, historia-castilla-leon-1157-1252]
 fuentes:
   - titulo: Regla del Temple (1129 y siglos XII–XIII). Ed. H. de Curzon, 1886
   - titulo: Bernardo de Claraval · De laude novae militiae (≈ 1130)
@@ -39,7 +39,7 @@ La regla decía a qué hora levantarse y qué hacer si se perdía una hebilla. T
 
 Con aquel reglamento de novicios se formó la mejor caballería de su tiempo. Los musulmanes no solían pedir rescate por ellos. Después de Hattin, en julio de **1187**, Saladino pagó cincuenta dinares por cada templario u hospitalario que le entregasen, y mandó que los degollaran a todos ante el ejército, unos doscientos treinta. A los demás presos los trató bien. Quería limpiar la tierra, escribió su secretario, de aquellos dos linajes impuros, porque no servían para esclavos y eran los más valientes de los infieles.
 
-Una comunidad de frailes con lanza era un disparate para la tradición cristiana. Un clérigo no podía derramar sangre. Esta página cuenta cómo se admitió y en qué se convirtió. Las órdenes peninsulares, **Calatrava**, **Santiago**, **Alcántara** o **Avis**, se tratan con los reinos ibéricos.
+Una comunidad de frailes con lanza era un disparate para la tradición cristiana. Un clérigo no podía derramar sangre. Esta página cuenta cómo se admitió y en qué se convirtió. Las órdenes peninsulares, **Calatrava**, **Santiago**, **Alcántara** o **Avis**, se tratan con [[historia-castilla-leon-1157-1252|los reinos ibéricos]].
 
 :::clave
 Hacia 1120 unos caballeros franceses hicieron en Jerusalén votos de monje y se dedicaron a escoltar peregrinos. La idea respondía a una necesidad: Tierra Santa no tenía ejército permanente, y Europa tenía dinero y remordimientos. Templarios y hospitalarios recibieron miles de fincas en Occidente y gastaron su renta en castillos y soldados en Oriente. Perdida Palestina en 1291, cada orden acabó de un modo. El rey de Francia destruyó a los templarios entre 1307 y 1314 con acusaciones que casi nadie cree hoy. Los hospitalarios conquistaron Rodas. Los teutónicos tenían ya un Estado en Prusia, que duró hasta que una guerra con Polonia lo dejó sin fuerzas.

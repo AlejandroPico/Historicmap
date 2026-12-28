@@ -20,7 +20,7 @@ ficha:
   Moneda: dineros de Nájera, desde el siglo XI
   Predecesor: distritos visigodos; tutela omeya y franca
   Sucesor: reinos de Pamplona, Castilla y León, y Aragón, desde 1035
-relacionados: [historia-merovingios-carolingios, historia-reinos-cristianos-711-1035, cultura-vascones, historia-emirato-cordoba, historia-califato-cordoba, historia-almanzor-fitna, historia-reino-leon, historia-origen-castilla, historia-condados-catalanes, historia-sociedad-arte-reinos-cristianos, historia-judios-mozarabes-al-andalus]
+relacionados: [historia-merovingios-carolingios, historia-reinos-cristianos-711-1035, cultura-vascones, historia-emirato-cordoba, historia-califato-cordoba, historia-almanzor-fitna, historia-reino-leon, historia-origen-castilla, historia-condados-catalanes, historia-sociedad-arte-reinos-cristianos, historia-judios-mozarabes-al-andalus, historia-peninsula-iberica-1031-1450, historia-leon-castilla-1037-1157]
 fuentes:
   - titulo: Lacarra, J. M. (1992; ed. original, 1945) · Las Genealogías del Códice de Roda. Medievalia 10
     doi: 10.5565/rev/medievalia.282
@@ -282,7 +282,7 @@ Se le atribuye haber llevado el camino de **Santiago** por el llano, desde Puent
 
 ### La herencia
 
-**García**, el mayor de los legítimos, recibió Pamplona con la Rioja, la Bureba y parte de Álava. **Fernando** tenía ya Castilla. **Gonzalo**, Sobrarbe y Ribagorza. A **Ramiro**, el mayor de todos, hijo de una **Sancha de Aibar** con la que no se casó, le tocaron las villas de **Aragón**.
+**García**, el mayor de los legítimos, recibió Pamplona con la Rioja, la Bureba y parte de Álava. [[historia-leon-castilla-1037-1157|**Fernando**]] tenía ya Castilla. **Gonzalo**, Sobrarbe y Ribagorza. A **Ramiro**, el mayor de todos, hijo de una **Sancha de Aibar** con la que no se casó, le tocaron las villas de **Aragón**.
 
 La leyenda explica el reparto de otro modo. La reina ha prestado un caballo del rey, o se ha negado a hacerlo. Sus propios hijos la acusan de adulterio, y solo Ramiro, el bastardo, se ofrece a combatir por ella. En agradecimiento lo adopta *por debajo de las faldas* y le da Aragón.
 

@@ -19,7 +19,7 @@ ficha:
   Economía: cereal, viña, ganado y sal; moneda propia solo en los condados orientales
   Vecinos: al-Ándalus, Aquitania y el imperio carolingio
   Fuentes principales: crónicas asturianas de los años 880; diplomas de Sahagún, Celanova, Cardeña, León, San Millán, Barcelona y Vic; Ibn Hayyán; arqueología
-relacionados: [historia-europa-occidental-600-1000, historia-conquista-711, historia-reino-asturias, historia-reino-leon, historia-origen-castilla, historia-pamplona-aragon-origenes, historia-condados-catalanes, historia-sociedad-arte-reinos-cristianos, historia-emirato-cordoba, historia-califato-cordoba, historia-almanzor-fitna, historia-arqueologia-sociedad-visigoda, cultura-vascones]
+relacionados: [historia-europa-occidental-600-1000, historia-conquista-711, historia-reino-asturias, historia-reino-leon, historia-origen-castilla, historia-pamplona-aragon-origenes, historia-condados-catalanes, historia-sociedad-arte-reinos-cristianos, historia-emirato-cordoba, historia-califato-cordoba, historia-almanzor-fitna, historia-arqueologia-sociedad-visigoda, cultura-vascones, historia-peninsula-iberica-1031-1450, historia-leon-castilla-1037-1157]
 fuentes:
   - titulo: Wolf, K. B. (1990; 2.ª ed., 1999) · Conquerors and Chroniclers of Early Medieval Spain. Liverpool, Liverpool University Press
     doi: 10.3828/978-0-85323-554-5
@@ -288,7 +288,7 @@ De los tratados firmados en el siglo X, casi todos los propuso el norte. Entre e
 
 Venían del sur sedas, marfiles, cuero, libros, técnicas de regadío, monjes, artesanos y noticias. Iban del norte esclavos, pieles, metales y caballos. El latín de los notarios de León está salpicado de **arabismos** para lo que era nuevo o de lujo. Un *alfayate* cortaba la ropa, un *alvazir* juzgaba, la *almuzalla* cubría el lecho.
 
-Después de **1010** el flujo se dio la vuelta. Las taifas, ricas y sin soldados, pagaron para que las defendieran o las dejaran tranquilas. A esos pagos, las **parias**, se deberá buena parte del siglo XI.
+Después de **1010** el flujo se dio la vuelta. Las taifas, ricas y sin soldados, pagaron para que las defendieran o las dejaran tranquilas. A esos pagos, las [[historia-taifas|**parias**]], se deberá buena parte del siglo XI.
 
 :::debate ¿Convivencia o cruzada?
 **Un choque.** Las crónicas asturianas presentan la guerra como un castigo divino que terminará. **Alexander Bronisch** ha defendido que esa ideología, heredera de la liturgia visigoda para los ejércitos, era ya una **guerra santa** en el siglo IX.

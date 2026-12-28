@@ -1,5 +1,14 @@
 # Historial de versiones
 
+## 0.116.0 · 28 de diciembre de 2026
+
+- Enciclopedia P16-B (1.ª parte) · Península ibérica, 1000–1450: al-Ándalus, León y Castilla: 12 páginas (≈ 60.000 palabras) y 82 imágenes.
+  - Síntesis de la península entre 1031 y 1450, con los cinco reinos, la población, la economía, las lenguas y los estudios genéticos, y un gráfico del territorio bajo gobierno musulmán medido en los mapas del propio atlas.
+  - Al-Ándalus: reinos de taifas, almorávides, almohades, Granada nazarí, la Alhambra, y ciencia, filosofía y letras de 1031 a 1450.
+  - León y Castilla: 1037–1157, el Cid, 1157–1252, Alfonso X y 1284–1454.
+- Enlaces a estas páginas desde 32 anteriores y párrafo propio en la sección «Del año 1000 a 1450» de la portada de Historia.
+- La fase P16-B queda dividida en dos entregas; el contenido de la segunda está en `PLAN.md`.
+
 ## 0.115.0 · 28 de diciembre de 2026
 
 - Enciclopedia P16-A (2.ª parte) · Italia, Bizancio, Europa central, del este y del norte, sociedad y cultura, 1000–1450: 19 páginas (≈ 78.000 palabras) y 102 imágenes. Con ella se cierra P16-A.

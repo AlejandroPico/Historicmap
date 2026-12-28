@@ -19,7 +19,7 @@ ficha:
   Organización: alfoces, con un castillo o un lugar central; concejos de aldea
   Predecesor: reino de Asturias
   Sucesor: Fernando I, conde desde 1029 y rey de León desde 1037–1038
-relacionados: [historia-reino-leon, historia-reino-asturias, historia-reinos-cristianos-711-1035, historia-pamplona-aragon-origenes, historia-almanzor-fitna, historia-emirato-cordoba, historia-sociedad-arte-reinos-cristianos, historia-celtiberos-vetones-vacceos, cultura-vascones, historia-arqueologia-sociedad-visigoda]
+relacionados: [historia-reino-leon, historia-reino-asturias, historia-reinos-cristianos-711-1035, historia-pamplona-aragon-origenes, historia-almanzor-fitna, historia-emirato-cordoba, historia-sociedad-arte-reinos-cristianos, historia-celtiberos-vetones-vacceos, cultura-vascones, historia-arqueologia-sociedad-visigoda, historia-cid, historia-leon-castilla-1037-1157]
 fuentes:
   - titulo: Martínez Díez, G. (2005) · El condado de Castilla (711–1038). La historia frente a la leyenda, 2 vols. Valladolid, Junta de Castilla y León
   - titulo: Pérez de Urbel, J. (1945; 2.ª ed., 1969) · Historia del condado de Castilla. Madrid, CSIC
@@ -353,7 +353,7 @@ países: ESP
 
 ## Los jueces que nunca juzgaron
 
-A finales del siglo **XII** se escribió que los castellanos, hartos de ir a León a los pleitos y de la muerte de sus condes, nombraron en tiempos de Fruela II a dos **jueces** propios, **Nuño Rasura** y **Laín Calvo**. De uno descendería Fernán González. Del otro, el **Cid**. Se añadió que quemaron en Burgos todos los ejemplares del *Fuero Juzgo* para vivir según sus costumbres.
+A finales del siglo **XII** se escribió que los castellanos, hartos de ir a León a los pleitos y de la muerte de sus condes, nombraron en tiempos de Fruela II a dos **jueces** propios, **Nuño Rasura** y **Laín Calvo**. De uno descendería Fernán González. Del otro, el [[historia-cid|**Cid**]]. Se añadió que quemaron en Burgos todos los ejemplares del *Fuero Juzgo* para vivir según sus costumbres.
 
 No hay nada en los documentos. Los castellanos citaban la ley goda menos que los leoneses, y resolvían a menudo por *fazañas*, sentencias que servían de ejemplo. La historia hacía falta en otro momento, cuando Castilla era un reino y necesitaba un origen que no pasara por León. Es también un argumento de juristas. Un reino con jueces antes que con reyes tiene las leyes por encima de los monarcas.
 

@@ -18,7 +18,7 @@ ficha:
   Origen de los nombres: gótico, insulto del siglo XVI; románico, 1818
   Oficios: maestro de obras, cantero, carpintero, herrero, vidriero, imaginero
   Fuentes principales: edificios, cuentas de obra, Suger, Gervasio de Canterbury, cuaderno de Villard de Honnecourt, dendrocronología
-relacionados: [historia-francia-capetos, historia-europa-occidental-1000-1450, historia-universidades-escolastica, historia-florencia-republica, historia-normandos-sicilia, historia-monarquia-papal, historia-ciudades-comercio-medieval, historia-sacro-imperio-1250-1450, historia-inglaterra-1066-1216, historia-carlomagno-imperio, historia-bizancio-1204-1453]
+relacionados: [historia-francia-capetos, historia-europa-occidental-1000-1450, historia-universidades-escolastica, historia-florencia-republica, historia-normandos-sicilia, historia-monarquia-papal, historia-ciudades-comercio-medieval, historia-sacro-imperio-1250-1450, historia-inglaterra-1066-1216, historia-carlomagno-imperio, historia-bizancio-1204-1453, historia-alhambra]
 fuentes:
   - titulo: Suger · De administratione y De consecratione (≈ 1144–1148)
   - titulo: Gervasio de Canterbury · Tractatus de combustione (≈ 1185)
@@ -70,7 +70,7 @@ En la puerta se los asustaba. En **Autun**, hacia **1130**, unas manos enormes s
 
 ### En color
 
-Todo estaba pintado, dentro y fuera. Los muros que se conservan son los de pueblos demasiado pobres para renovarlos. El **Pantocrátor** de **Sant Climent de Taüll**, de **1123**, azul, blanco y rojo, tiene la cabeza partida en dos mitades que no coinciden, y mira a todas partes. Entre 1919 y **1923** arrancaron los frescos de aquel valle con tela y cola y los bajaron en mulo a Barcelona, para que no se los llevara un anticuario a Boston. En **San Isidoro de León**, hacia 1100, hay un calendario, pastores y un perro que bebe leche.
+Todo estaba pintado, dentro y fuera. Los muros que se conservan son los de pueblos demasiado pobres para renovarlos. El **Pantocrátor** de **Sant Climent de Taüll**, de **1123**, azul, blanco y rojo, tiene la cabeza partida en dos mitades que no coinciden, y mira a todas partes. Entre 1919 y **1923** arrancaron los frescos de aquel valle con tela y cola y los bajaron en mulo a Barcelona, para que no se los llevara un anticuario a Boston. En [[historia-leon-castilla-1037-1157|**San Isidoro de León**]], hacia 1100, hay un calendario, pastores y un perro que bebe leche.
 
 ![Fresco de Cristo en majestad con fondo azul](medios/historia-p16a3/taull.jpg "El Pantocrátor de Taüll, 1123. Barcelona, MNAC. Imagen: dominio público.")
 

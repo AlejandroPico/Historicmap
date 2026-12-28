@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Ibrahim ibn al-Aglab, Idris II, Abd al-Rahmán ibn Rustam, Ahmad ibn Tulun, Kafur, al-Mahdi, al-Muizz, al-Aziz"
   Predecesor: "Exarcado bizantino de África, reinos mauros, Egipto bizantino"
   Sucesor: "Ziríes en Ifriqiya, califato fatimí de El Cairo (hasta 1171), almorávides"
-relacionados: [historia-mundo-islamico-600-1000, historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-arte-arquitectura-islamica-temprana, historia-vandalos-africa, historia-africa-egipto-romanos, historia-nubia-1-600, historia-numidia-mauritania, historia-saladino-tercera-cruzada, historia-estados-latinos-oriente]
+relacionados: [historia-mundo-islamico-600-1000, historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-arte-arquitectura-islamica-temprana, historia-vandalos-africa, historia-africa-egipto-romanos, historia-nubia-1-600, historia-numidia-mauritania, historia-saladino-tercera-cruzada, historia-estados-latinos-oriente, historia-almoravides, historia-almohades]
 fuentes:
   - titulo: Fenwick, C. (2020) · Early Islamic North Africa. A New Perspective. Londres, Bloomsbury
   - titulo: Brett, M. (2017) · The Fatimid Empire. Edimburgo, Edinburgh University Press
@@ -115,7 +115,7 @@ Idrís II repartió el gobierno entre sus hijos, y los [[@HIST-Q431575 850|princ
 
 En las llanuras atlánticas, entre Rabat y Safi, vivieron más de tres siglos los **Barghawata**. Sus antepasados habían combatido con Maysara. Un nieto de aquellos hombres habría dado a conocer, hacia finales del siglo VIII o durante el IX, la doctrina que atribuía a su abuelo **Sálih ibn Tarif**, «el justo de los creyentes» citado por el Corán. Lo que se sabe procede de un embajador, **Zammur**, que visitó Córdoba en el **963** y cuyo relato copió al-Bakri.
 
-Tenían un libro sagrado en bereber, de **ochenta** capítulos con títulos como «El gallo», «El camello» o «Las maravillas del mundo». Ayunaban en otro mes, rezaban cinco veces de día y cinco de noche, no comían huevos ni gallos, porque el gallo anuncia la oración. Sus vecinos los tuvieron por herejes; quizá ellos se consideraban musulmanes con un profeta que hablaba su idioma. No se conserva nada escrito por ellos. El mapa muestra [[@HIST-Q7903 963|su territorio]] en el año de la embajada. Los almorávides los combatieron en el siglo XI y los almohades acabaron con ellos en el XII.
+Tenían un libro sagrado en bereber, de **ochenta** capítulos con títulos como «El gallo», «El camello» o «Las maravillas del mundo». Ayunaban en otro mes, rezaban cinco veces de día y cinco de noche, no comían huevos ni gallos, porque el gallo anuncia la oración. Sus vecinos los tuvieron por herejes; quizá ellos se consideraban musulmanes con un profeta que hablaba su idioma. No se conserva nada escrito por ellos. El mapa muestra [[@HIST-Q7903 963|su territorio]] en el año de la embajada. Los [[historia-almoravides|almorávides]] los combatieron en el siglo XI y los [[historia-almohades|almohades]] acabaron con ellos en el XII.
 
 ## Ifriqiya: los aglabíes
 

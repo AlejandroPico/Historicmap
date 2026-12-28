@@ -20,7 +20,7 @@ ficha:
   Primera mención: "al-Fazari, ≈ 770–780"
   Predecesor: "tradición de Tichitt y comunidades del Dhar Néma y la Méma"
   Sucesor: "Ghana islámica del siglo XII; Sosso; Malí"
-relacionados: [historia-africa-600-1000, historia-gao-rutas-sahara, historia-dhar-tichitt, historia-africa-subsahariana-oceania-1-600, historia-magreb-egipto-fatimies, historia-sociedad-economia-islam, historia-califato-cordoba, cultura-agricultores-y-reinos-del-sahel-occidental, cultura-nomadas-del-sahara-y-tuaregs]
+relacionados: [historia-africa-600-1000, historia-gao-rutas-sahara, historia-dhar-tichitt, historia-africa-subsahariana-oceania-1-600, historia-magreb-egipto-fatimies, historia-sociedad-economia-islam, historia-califato-cordoba, cultura-agricultores-y-reinos-del-sahel-occidental, cultura-nomadas-del-sahara-y-tuaregs, historia-almoravides]
 fuentes:
   - titulo: Levtzion, N. y Hopkins, J. F. P. (eds.) (1981) · Corpus of Early Arabic Sources for West African History. Cambridge, Cambridge University Press
   - titulo: Levtzion, N. (1973) · Ancient Ghana and Mali. Londres, Methuen
@@ -131,7 +131,7 @@ Al-Bakri habla de una ciudad grande al pie de una montaña pelada, con una mezqu
 
 Se identifica con **Tegdaoust**, en el sur de Mauritania, que **Denise** y **Serge Robert** y **Jean Devisse** excavaron entre 1960 y 1976. Es la excavación más extensa hecha en una ciudad caravanera de la zona. Hay restos de un campamento con hornos de cobre en los siglos VII–VIII. Hacia el IX se trazan calles y se levantan casas de adobe y piedra con patio, algunas con decoración tallada. En los siglos X y XI llegan lámparas vidriadas de Ifriqiya, vidrio, perlas y pesas para oro. En un escondrijo aparecieron joyas de filigrana y tiras de oro en bruto. Hacia el final del siglo XI, la ciudad se apaga.
 
-Los habitantes eran de dos orígenes que no se mezclaban del todo. Los comerciantes, **zanatas** y árabes de Ifriqiya y del Zab. Los dueños del desierto, **sanhaya** velados. Al-Bakri recuerda a uno de sus reyes, **Tin Barutan**, que hacia los años **960** recibía tributo de veinte reyes negros y podía poner en pie cien mil camellos. Hacia el **990**, Ghana impuso allí a un gobernador soninké. En 1054–1055, los almorávides castigaron a la ciudad por haberlo aceptado, y con eso empieza otra época.
+Los habitantes eran de dos orígenes que no se mezclaban del todo. Los comerciantes, **zanatas** y árabes de Ifriqiya y del Zab. Los dueños del desierto, **sanhaya** velados. Al-Bakri recuerda a uno de sus reyes, **Tin Barutan**, que hacia los años **960** recibía tributo de veinte reyes negros y podía poner en pie cien mil camellos. Hacia el **990**, Ghana impuso allí a un gobernador soninké. En 1054–1055, los [[historia-almoravides|almorávides]] castigaron a la ciudad por haberlo aceptado, y con eso empieza otra época.
 
 :::nota Los hombres del velo
 Los **sanhaya** eran nómadas camelleros del Sahara occidental: **lamtuna**, **massufa**, **gudala**. Los hombres se tapaban la boca con un velo que no se quitaban ni para comer, y decían de los demás que eran «bocas de moscas». Cobraban por proteger, guiaban las caravanas y extraían la sal. Su islam, según al-Bakri, era muy superficial antes del siglo XI. Pertenecen a la historia de [[cultura-nomadas-del-sahara-y-tuaregs|los nómadas del Sahara]].

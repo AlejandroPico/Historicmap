@@ -19,7 +19,7 @@ ficha:
   Escritoras: Hildegarda, Eloísa, María de Francia, Matilde de Magdeburgo, Hadewijch, Margarita Porete, Juliana de Norwich, Cristina de Pizán
   Copistas: al menos el 1,1 % de los colofones latinos (Ommundsen y otros, 2025)
   Fuentes principales: testamentos, tribunales, vidas de santas, cartas, cuentas, osteología
-relacionados: [historia-europa-occidental-1000-1450, historia-campesinos-aldea-medieval, historia-ciudades-comercio-medieval, historia-literatura-medieval, historia-universidades-escolastica, historia-monarquia-papal, historia-francia-capetos, historia-inglaterra-1066-1216, historia-florencia-republica, historia-bizancio-1025-1204, historia-judios-europa-medieval, historia-escandinavia-1000-1450]
+relacionados: [historia-europa-occidental-1000-1450, historia-campesinos-aldea-medieval, historia-ciudades-comercio-medieval, historia-literatura-medieval, historia-universidades-escolastica, historia-monarquia-papal, historia-francia-capetos, historia-inglaterra-1066-1216, historia-florencia-republica, historia-bizancio-1025-1204, historia-judios-europa-medieval, historia-escandinavia-1000-1450, historia-leon-castilla-1037-1157, historia-castilla-leon-1157-1252]
 fuentes:
   - titulo: Hildegarda de Bingen · Scivias (1141–1151) y cartas
   - titulo: Margarita Porete · Le miroir des simples âmes (≈ 1295)

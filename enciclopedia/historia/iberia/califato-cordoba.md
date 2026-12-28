@@ -19,8 +19,8 @@ ficha:
   Otras figuras: Galib, Yáfar al-Mushafi, Hasday ibn Shaprut, Subh, Almanzor
   Moneda: dinar de oro y dírham de plata, acuñados en las cecas de al-Ándalus y Medina Azahara
   Predecesor: '[[historia-emirato-cordoba|Emirato omeya de Córdoba]]'
-  Sucesor: reinos de taifas
-relacionados: [historia-emirato-cordoba, historia-almanzor-fitna, historia-cordoba-medina-azahara, historia-sociedad-economia-al-andalus, historia-cultura-ciencia-al-andalus, historia-judios-mozarabes-al-andalus, historia-magreb-egipto-fatimies, historia-mundo-islamico-600-1000, historia-omeyas-damasco, historia-abasies]
+  Sucesor: '[[historia-taifas|Reinos de taifas]]'
+relacionados: [historia-emirato-cordoba, historia-almanzor-fitna, historia-cordoba-medina-azahara, historia-sociedad-economia-al-andalus, historia-cultura-ciencia-al-andalus, historia-judios-mozarabes-al-andalus, historia-magreb-egipto-fatimies, historia-mundo-islamico-600-1000, historia-omeyas-damasco, historia-abasies, historia-taifas]
 fuentes:
   - titulo: Lévi-Provençal, É. (1950; trad. esp. de E. García Gómez) · España musulmana hasta la caída del califato de Córdoba (711–1031). Historia de España Menéndez Pidal IV. Madrid, Espasa-Calpe
   - titulo: Manzano Moreno, E. (2006) · Conquistadores, emires y califas. Los omeyas y la formación de al-Andalus. Barcelona, Crítica
@@ -436,6 +436,6 @@ países: ESP, PRT
 
 ## Balance
 
-En ciento veinte años, entre el 912 y el 1031, al-Ándalus hizo un recorrido completo, de la fragmentación a la unidad y otra vez a la fragmentación. El país del final se parecía poco al del principio. Era más musulmán, hablaba más árabe, tenía más ciudades, usaba más moneda y se gobernaba con una administración que cada rey de taifas copió en pequeño, con su hachib, sus visires y su ceca.
+En ciento veinte años, entre el 912 y el 1031, al-Ándalus hizo un recorrido completo, de la fragmentación a la unidad y otra vez a la fragmentación. El país del final se parecía poco al del principio. Era más musulmán, hablaba más árabe, tenía más ciudades, usaba más moneda y se gobernaba con una administración que cada [[historia-taifas|rey de taifas]] copió en pequeño, con su hachib, sus visires y su ceca.
 
 El título sobrevivió a quien lo llevaba. Durante décadas las taifas siguieron acuñando a nombre de **Hisham II**, un califa que nadie había visto desde 1013. Mandar sin invocarlo les parecía un atrevimiento. Eso había conseguido el muchacho de veintiún años que en el 912 nadie quiso discutir.

@@ -18,7 +18,7 @@ ficha:
   Persecuciones mayores: 1096, 1146–1147, 1189–1190, 1236, 1287–1288, 1298, 1320–1321, 1336–1338, 1348–1350
   Expulsiones: Inglaterra (1290), Francia (1182, 1306, 1394), Nápoles, Viena (1421), muchas ciudades alemanas en el siglo XV
   Fuentes principales: responsa, comentarios, crónicas hebreas de 1096, libros de memoria, cartas reales, lápidas
-relacionados: [historia-europa-occidental-1000-1450, historia-judios-mozarabes-al-andalus, historia-cruzadas, historia-primera-cruzada, historia-monarquia-papal, historia-francia-capetos, historia-inglaterra-1066-1216, historia-inglaterra-1216-1450, historia-sacro-imperio-1250-1450, historia-polonia-lituania, historia-ciudades-comercio-medieval, historia-universidades-escolastica]
+relacionados: [historia-europa-occidental-1000-1450, historia-judios-mozarabes-al-andalus, historia-cruzadas, historia-primera-cruzada, historia-monarquia-papal, historia-francia-capetos, historia-inglaterra-1066-1216, historia-inglaterra-1216-1450, historia-sacro-imperio-1250-1450, historia-polonia-lituania, historia-ciudades-comercio-medieval, historia-universidades-escolastica, historia-cultura-al-andalus-1031-1450, historia-castilla-1284-1454]
 fuentes:
   - titulo: Salomón bar Simsón y Eliezer bar Natán · Crónicas hebreas de 1096 (siglo XII)
   - titulo: Benjamín de Tudela · Libro de viajes (≈ 1173)
@@ -140,7 +140,7 @@ Los libros que tenían, descubrieron los frailes, eran más. En **1236** un conv
 
 Fue después el mayor rabino de Alemania. En **1286** quiso marcharse con otros muchos a Palestina, y el rey Rodolfo lo encarceló, porque se le iban los contribuyentes. La comunidad reunió el rescate. Él no dejó que lo pagaran, para que no se acostumbrasen a coger rabinos. Murió en la fortaleza en **1293**. Catorce años más tarde un hombre de Fráncfort, **Alexander Wimpfen**, compró el cuerpo. Pidió a cambio que lo enterrasen a su lado. Están juntos en Worms.
 
-No todo era discutir. **Ibn Tibbón** y su familia tradujeron en Provenza a **Maimónides** y a Averroes del árabe al hebreo, y de ahí pasaban al latín. En el Rin unos ***jasidim*** hacían penitencia sentados en la nieve y preguntaban en el *Libro de los piadosos* si hay que devolver el dinero cuando un cristiano se equivoca en la cuenta. Hay que devolverlo. Una de las primeras frases en **yidis** está en un libro de oraciones de Worms de **1272–1273**, metida dentro de unas letras grandes. *Que tenga un buen día quien lleve este libro a la sinagoga.*
+No todo era discutir. **Ibn Tibbón** y su familia tradujeron en Provenza a [[historia-cultura-al-andalus-1031-1450|**Maimónides**]] y a Averroes del árabe al hebreo, y de ahí pasaban al latín. En el Rin unos ***jasidim*** hacían penitencia sentados en la nieve y preguntaban en el *Libro de los piadosos* si hay que devolver el dinero cuando un cristiano se equivoca en la cuenta. Hay que devolverlo. Una de las primeras frases en **yidis** está en un libro de oraciones de Worms de **1272–1273**, metida dentro de unas letras grandes. *Que tenga un buen día quien lleve este libro a la sinagoga.*
 
 ![Página de un libro de oraciones con una puerta dibujada](medios/historia-p16a3/majzor-worms.jpg "El libro de oraciones de Worms, 1272. Jerusalén, Biblioteca Nacional. Imagen: dominio público.")
 

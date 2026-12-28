@@ -139,7 +139,7 @@ La mancha del mapa muestra los **antecedentes de Ghana** entre el 300 y el 499, 
 :::debate ¿Conquistaron los almorávides Ghana en 1076?
 **La conquista.** La historiografía colonial y buena parte de la africana, a partir de una frase del geógrafo **al-Zuhri** (mediados del siglo XII) y de crónicas magrebíes muy posteriores, sostenía que los almorávides de **Abu Bakr ibn Umar** tomaron la capital de Ghana en 1076, impusieron el islam por la fuerza y precipitaron el fin del reino.
 
-**La conquista que nunca existió.** En 1982, **David Conrad** y **Humphrey Fisher** analizaron todas las fuentes árabes y demostraron que ninguna contemporánea habla de una conquista militar; al-Zuhri dice solo que los habitantes de Ghana se convirtieron en tiempos de los almorávides. Según su lectura, Ghana se islamizó de forma pacífica, como Takrur unas décadas antes, y siguió siendo un reino independiente y aliado.
+**La conquista que nunca existió.** En 1982, **David Conrad** y **Humphrey Fisher** analizaron todas las fuentes árabes y demostraron que ninguna contemporánea habla de una conquista militar; al-Zuhri dice solo que los habitantes de Ghana se convirtieron en tiempos de los [[historia-almoravides|almorávides]]. Según su lectura, Ghana se islamizó de forma pacífica, como Takrur unas décadas antes, y siguió siendo un reino independiente y aliado.
 
 **Estado actual.** La mayoría de los especialistas acepta hoy que no hubo una conquista almorávide en sentido estricto, aunque sí un periodo de presión, de conflictos en el borde del desierto y de conversión de la élite. La arqueología de Koumbi Saleh no muestra una destrucción violenta en el siglo XI, y la ciudad siguió ocupada hasta el XIV.
 :::

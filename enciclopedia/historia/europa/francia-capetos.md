@@ -140,7 +140,7 @@ Sustituyó a los prebostes, que compraban el cargo, por **bailes** asalariados, 
 
 ### El rey
 
-Su nieto **Luis IX** heredó a los doce años. Su madre, **Blanca de Castilla**, nieta de Leonor, extranjera y viuda, hizo frente a la liga de los barones, que cantaban coplas sobre ella y el legado del papa. Educó al hijo. Preferiría verte muerto a mis pies, le dijo, que en pecado mortal. A su nuera la dejaba verlo solo por la noche. En el palacio de Pontoise la pareja se encontraba en una escalera de caracol, con criados de guardia.
+Su nieto **Luis IX** heredó a los doce años. Su madre, [[historia-castilla-leon-1157-1252|**Blanca de Castilla**]], nieta de Leonor, extranjera y viuda, hizo frente a la liga de los barones, que cantaban coplas sobre ella y el legado del papa. Educó al hijo. Preferiría verte muerto a mis pies, le dijo, que en pecado mortal. A su nuera la dejaba verlo solo por la noche. En el palacio de Pontoise la pareja se encontraba en una escalera de caracol, con criados de guardia.
 
 Era alto, delgado, con cara de ángel y ojos de paloma, según un franciscano italiano. Le gustaba reír, y se lo prohibía los viernes. Lavaba los pies a los pobres, daba de comer con su mano a un monje leproso y se levantaba a maitines. Un caballero lo llamó *rey de los curas*. **Joinville** le confesó que prefería haber cometido treinta pecados mortales a ser leproso, y al rey le duró el disgusto un día.
 

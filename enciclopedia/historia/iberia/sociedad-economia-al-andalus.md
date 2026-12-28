@@ -9,7 +9,7 @@ orden: 58
 inicio: 711
 fin: 1031
 anclaMapa: 950
-relacionados: [historia-califato-cordoba, historia-emirato-cordoba, historia-cordoba-medina-azahara, historia-judios-mozarabes-al-andalus, historia-cultura-ciencia-al-andalus, historia-sociedad-economia-islam, historia-mundo-islamico-600-1000, historia-economia-hispania-romana, historia-hispania-visigoda-siglo-vi, humanidad-paleogenomica]
+relacionados: [historia-califato-cordoba, historia-emirato-cordoba, historia-cordoba-medina-azahara, historia-judios-mozarabes-al-andalus, historia-cultura-ciencia-al-andalus, historia-sociedad-economia-islam, historia-mundo-islamico-600-1000, historia-economia-hispania-romana, historia-hispania-visigoda-siglo-vi, humanidad-paleogenomica, historia-taifas, historia-granada-nazari]
 fuentes:
   - titulo: Guichard, P. (1976; reed. 1995) · Al-Andalus. Estructura antropológica de una sociedad islámica en Occidente. Granada, Universidad de Granada
   - titulo: Manzano Moreno, E. (2006) · Conquistadores, emires y califas. Los omeyas y la formación de al-Andalus. Barcelona, Crítica

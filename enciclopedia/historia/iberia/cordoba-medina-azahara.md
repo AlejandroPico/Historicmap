@@ -18,7 +18,7 @@ ficha:
   Promotores: Abderramán I, Abderramán II, Abderramán III, al-Hakam II, Almanzor
   Excavadores: Ricardo Velázquez Bosco, Félix Hernández, Antonio Vallejo; en la ciudad, Rafael Castejón, Manuel Ocaña, Juan Francisco Murillo, Alberto León
   Patrimonio Mundial: Mezquita, 1984 (ampliada al centro histórico en 1994); Medina Azahara, 2018
-relacionados: [historia-califato-cordoba, historia-emirato-cordoba, historia-almanzor-fitna, historia-arte-arquitectura-islamica-temprana, historia-ciudades-hispania-romana, historia-omeyas-damasco, historia-sociedad-economia-al-andalus, historia-judios-mozarabes-al-andalus]
+relacionados: [historia-califato-cordoba, historia-emirato-cordoba, historia-almanzor-fitna, historia-arte-arquitectura-islamica-temprana, historia-ciudades-hispania-romana, historia-omeyas-damasco, historia-sociedad-economia-al-andalus, historia-judios-mozarabes-al-andalus, historia-alhambra]
 fuentes:
   - titulo: Vallejo Triano, A. (2010) · La ciudad califal de Madinat al-Zahra. Arqueología de su arquitectura. Córdoba, Almuzara
   - titulo: Vallejo Triano, A. (2007) · Madinat al-Zahra. Notas sobre la planificación y transformación del palacio. Artigrama 22, 73–101
@@ -169,7 +169,7 @@ La sala no podía crecer hacia el sur, porque estaba el río. **Almanzor** añad
 
 ### La catedral
 
-El **29 de junio de 1236**, el día que Fernando III tomó la ciudad, el obispo de Osma consagró el edificio como **iglesia de Santa María**. Durante casi tres siglos apenas se tocó. Se hicieron capillas junto a los muros. Alfonso X y sus sucesores mandaron repararlo con albañiles **mudéjares**, y en **1371** se terminó la **Capilla Real** con yeserías a la moda de Granada. En **1489** se despejó una primera nave gótica.
+El **29 de junio de 1236**, el día que [[historia-castilla-leon-1157-1252|Fernando III]] tomó la ciudad, el obispo de Osma consagró el edificio como **iglesia de Santa María**. Durante casi tres siglos apenas se tocó. Se hicieron capillas junto a los muros. Alfonso X y sus sucesores mandaron repararlo con albañiles **mudéjares**, y en **1371** se terminó la **Capilla Real** con yeserías a la moda de Granada. En **1489** se despejó una primera nave gótica.
 
 En **1523** el obispo **Alonso Manrique** decidió levantar en el centro un crucero nuevo. El concejo amenazó con la pena de muerte a los albañiles que derribaran la obra vieja. Decía que era única en el mundo. El pleito llegó a **Carlos V**, que dio la razón al cabildo. La obra, de **Hernán Ruiz** padre, hijo y nieto, acabó en **1607**. Tres años después de aprobarla, el emperador pasó por Córdoba, y se cuenta que dijo haber dejado construir lo que se podía hacer en cualquier sitio y destruir lo que no había en ninguno. La frase no aparece hasta mucho más tarde.
 

@@ -19,7 +19,7 @@ ficha:
   Hijos: Abd Allah (ejecutado en el 990), Abd al-Málik al-Muzáffar, Abderramán Sanchuelo
   Obras: Medina Alzahira; última ampliación de la mezquita de Córdoba
   Sucesor: Abd al-Málik al-Muzáffar (1002–1008)
-relacionados: [historia-califato-cordoba, historia-cordoba-medina-azahara, historia-sociedad-economia-al-andalus, historia-cultura-ciencia-al-andalus, historia-magreb-egipto-fatimies, historia-emirato-cordoba]
+relacionados: [historia-califato-cordoba, historia-cordoba-medina-azahara, historia-sociedad-economia-al-andalus, historia-cultura-ciencia-al-andalus, historia-magreb-egipto-fatimies, historia-emirato-cordoba, historia-taifas]
 fuentes:
   - titulo: Echevarría Arsuaga, A. (2011) · Almanzor. Un califa en la sombra. Madrid, Sílex
   - titulo: Ballestín Navarro, X. (2004) · Al-Mansur y la dawla amiriya. Una dinámica de poder y legitimidad en el Occidente musulmán medieval. Barcelona, Universitat de Barcelona
@@ -287,7 +287,7 @@ Los notables, dirigidos por el jeque **Abu l-Hazm ibn Yáhwar**, no buscaron a n
 
 ## Nacen las taifas
 
-*Taifa* significa facción o partido. Los **muluk al-tawáif**, reyes de los partidos, no esperaron a 1031. Cada gobernador, general o juez que en 1010 dejó de recibir órdenes con sentido se quedó con lo que tenía. Hacia el **1013** ya acuñaban o gobernaban solos una docena.
+[[historia-taifas|*Taifa*]] significa facción o partido. Los **muluk al-tawáif**, reyes de los partidos, no esperaron a 1031. Cada gobernador, general o juez que en 1010 dejó de recibir órdenes con sentido se quedó con lo que tenía. Hacia el **1013** ya acuñaban o gobernaban solos una docena.
 
 | Grupo | Dónde | Quiénes |
 |---|---|---|
