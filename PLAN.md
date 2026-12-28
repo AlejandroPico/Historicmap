@@ -2,9 +2,9 @@
 
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
-- **Actualizado:** 27 de diciembre de 2026.
-- **Versión:** 0.112.0.
-- **Enciclopedia:** 1.153 páginas, ≈ 4,77 millones de palabras y ≈ 36.000 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Actualizado:** 28 de diciembre de 2026.
+- **Versión:** 0.113.0.
+- **Enciclopedia:** 1.158 páginas, ≈ 4,8 millones de palabras y ≈ 36.700 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 en curso |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas) |
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P15-F · Panoramas de época y de siglo, 600–1000. Con ella se cierra P15.
+**Siguiente paso:** P16-A · Cruzadas, Sacro Imperio, papado, Francia e Inglaterra.
 
 ---
 
@@ -286,7 +286,7 @@ Cada fase histórica entrega para su intervalo:
 - [x] P14-G · Justiniano y la plaga de Justiniano (0.106.0, 6 páginas: Imperio de Oriente 395–602, Justiniano y Teodora, sus guerras, el *Corpus iuris* y Santa Sofía, la plaga, el enfriamiento de 536).
 - [x] P14-H · Panoramas del 1 al 600 (0.106.0, 8 páginas: 2 de época —los grandes imperios; la Antigüedad tardía— y 6 de siglo, I–VI, con tablas de 45–52 fechas para P24).
 
-### P15 · 600–1000 🟡 (~180)
+### P15 · 600–1000 ✅ (0.107.0–0.113.0 · 84 páginas, ≈ 472.000 palabras)
 
 - [x] P15-A · Mahoma, califato ortodoxo, omeyas, Al-Ándalus, abasíes.
   - [x] 1.ª parte (0.107.0, 13 páginas, región nueva «Mundo islámico»): síntesis 600–1000, última guerra entre Roma y Persia, Mahoma, el Corán, califas y conquistas, omeyas, abasíes, religión y derecho, ciencia, sociedad y economía, arte, Magreb y Egipto, Irán y Asia central.
@@ -295,7 +295,7 @@ Cada fase histórica entrega para su intervalo:
 - [x] P15-C · Carolingios y Carlomagno, vikingos, reinos cristianos peninsulares (0.110.0, 14 páginas: síntesis de Europa occidental, merovingios y carolingios, Carlomagno y su imperio, Otones, Inglaterra anglosajona, vikingos y Atlántico norte; reinos cristianos 711–1035, Asturias, León, Castilla, Pamplona y Aragón, condados catalanes, sociedad y arte).
 - [x] P15-D · Sui y Tang, Silla, Nara y Heian, Tíbet, imperios de las estepas (0.111.0, 14 páginas: Sui y Tang, Wu Zetian, Xuanzong y An Lushan, cultura Tang, Cinco Dinastías y comienzo de los Song; Silla, Balhae y Goryeo; Asuka, Nara y Heian; túrquicos, uigures y kitán; Tíbet; India y su cultura; sudeste asiático; rutas de Asia; Oceanía).
 - [x] P15-E · Ghana, Swahili, Kanem; maya clásico tardío, Tiahuanaco y Wari (0.112.0, 16 páginas: síntesis de África, Ghana, Gao y las rutas del Sahara, Kanem, Igbo-Ukwu, costa suajili, Etiopía, Nubia cristiana; mayas del Clásico tardío, Palenque, Copán y las cortes, Clásico terminal y Chichén Itzá, Epiclásico, Wari, Tiwanaku, costa norte, Andes del norte, Amazonia y Caribe, Norteamérica).
-- [ ] P15-F · Panoramas de época y de siglo, 600–1000 (los anales anuales pasan a P24).
+- [x] P15-F · Panoramas del 600 al 1000 (0.113.0, 5 páginas: 1 de época —los califatos y los Tang— y 4 de siglo, VII–X, con tablas de más de 60 fechas para P24).
 
 ### P16 · 1000–1450 ⬜ (~250); posible división en P16a y P16b
 

@@ -112,7 +112,7 @@ El reino tiene página propia en la Historia: [[historia-ghana-wagadu|Ghana o Wa
 
 ### Nombre y fuentes
 
-El reino que los geógrafos árabes llamaron **Ghana** se llamaba a sí mismo **Wagadu**, «el país de los Wago», y era un reino de los **soninkés**, el pueblo mandé del Sahel. Según **al-Bakri**, *ghana* era el título del rey, y el país se llamaba **Awkar**, nombre que conserva la región del Aoukar. La primera mención es la del astrónomo **al-Fazari**, de finales del siglo VIII, que habla de «Ghana, el país del oro»; en el 889–890, **al-Yaqubi** lo describe como un reino poderoso con minas de oro; y en el siglo X, **Ibn Hawqal** afirma que su rey era el más rico de la Tierra por el oro que poseía. La descripción más completa es la de **Abu Ubayd al-Bakri**, un geógrafo andalusí nacido en Huelva, que escribió en **Córdoba**, en 1068, sin haber viajado nunca a África, su *Libro de los caminos y los reinos*, a partir de los informes de comerciantes y de la obra perdida del geógrafo cordobés **Muhammad ibn Yusuf al-Warraq**, del siglo X.
+El reino que los geógrafos árabes llamaron **Ghana** se llamaba a sí mismo **Wagadu**, «el país de los Wago», y era un reino de los **soninkés**, el pueblo mandé del Sahel. Según **al-Bakri**, *ghana* era el título del rey, y el país se llamaba **Awkar**, nombre que conserva la región del Aoukar. La primera mención es la del astrónomo **al-Fazari**, de hacia el 770–780, que habla de «Ghana, el país del oro»; en el 872, **al-Yaqubi** lo describe como un reino poderoso con minas de oro; y en el siglo X, **Ibn Hawqal** afirma que su rey era el más rico de la Tierra por el oro que poseía. La descripción más completa es la de **Abu Ubayd al-Bakri**, un geógrafo andalusí nacido en Huelva, que escribió en **Córdoba**, en 1068, sin haber viajado nunca a África, su *Libro de los caminos y los reinos*, a partir de los informes de comerciantes y de la obra perdida del geógrafo cordobés **Muhammad ibn Yusuf al-Warraq**, del siglo X.
 
 ### La ciudad doble y el rey
 
@@ -214,7 +214,7 @@ países: MLI, MRT, SEN, GIN, GHA, NGA
 -900 / -300 | Terracotas de Nok
 -800 / -500 | Primera metalurgia del hierro en África occidental
 -250 | Fundación de Jenné-jeno
-790 | Al-Fazari menciona «Ghana, el país del oro»
+770 / 780 | Al-Fazari menciona «Ghana, el país del oro»
 800 | Muralla de Jenné-jeno
 1054 / 1055 | Los almorávides toman Sijilmasa y Awdaghust
 1068 | Al-Bakri describe Ghana en Córdoba

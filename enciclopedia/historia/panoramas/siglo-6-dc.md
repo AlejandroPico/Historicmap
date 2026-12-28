@@ -131,7 +131,7 @@ En Tonga y Samoa aparecen las primeras plataformas atribuidas a jefes. En la cos
 Las erupciones del 536 y el 540 están fechadas en el hielo y en los árboles, y los veranos que siguieron fueron los más fríos en muchos siglos. **Ulf Büntgen** y sus colegas propusieron en 2016 una **Pequeña Edad de Hielo de la Antigüedad tardía** (536–660) y la pusieron en relación con la peste, los ávaros, los túrquicos y hasta la expansión árabe. Los historiadores de cada región responden con el calendario en la mano. Los Wei se partieron en el 534, la guerra de Italia empezó en el 535 y Tikal cayó en el 562. En Suecia o en Mongolia el frío tuvo efectos visibles; en Siria, las aldeas siguieron construyendo iglesias. La coincidencia de fechas plantea una pregunta en cada lugar, y la respuesta no es la misma en todos ([[historia-enfriamiento-536|el velo del 536]]).
 :::
 
-El siglo anterior se describe en [[historia-panorama-siglo-5-dc|el mundo en el siglo V]], y la visión de conjunto, en [[historia-panorama-antiguedad-tardia|la Antigüedad tardía (301–600)]]. El relato seguirá en el panorama del siglo VII.
+El siglo anterior se describe en [[historia-panorama-siglo-5-dc|el mundo en el siglo V]], y la visión de conjunto, en [[historia-panorama-antiguedad-tardia|la Antigüedad tardía (301–600)]]. El relato sigue en [[historia-panorama-siglo-7-dc|el mundo en el siglo VII]].
 
 ## Fechas del siglo
 

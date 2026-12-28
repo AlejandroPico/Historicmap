@@ -186,3 +186,12 @@ test('the classical and Hellenistic years show their panoramas', async ({ page }
   await expect(page.locator('#encyclopedia-article #enc-ctx-historia-panorama-siglo-1-ac')).toHaveCount(1);
   await expect(page.locator('#encyclopedia-article #enc-ctx-historia-panorama-mundo-helenistico-romano')).toHaveCount(1);
 });
+
+test('the years of the caliphates and the Tang show their panoramas', async ({ page }) => {
+  test.setTimeout(180000);
+  await page.goto('/#year=800');
+  await expect(page.locator('#map')).toHaveAttribute('data-loaded-year', '800', { timeout: 90000 });
+  await page.locator('#encyclopedia-button').click();
+  await expect(page.locator('#encyclopedia-article #enc-ctx-historia-panorama-siglo-8-dc')).toHaveCount(1);
+  await expect(page.locator('#encyclopedia-article #enc-ctx-historia-panorama-601-1000')).toHaveCount(1);
+});

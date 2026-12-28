@@ -144,7 +144,7 @@ Kent fue, según la tradición, el primer reino anglosajón, fundado por Hengest
 
 ### Etelberto y la misión de Agustín
 
-El rey **Etelberto** (≈ 589–616), el más poderoso de los reyes anglosajones de su época, se casó con la princesa franca **Berta**, hija del rey Cariberto de París, que llegó a Kent con un obispo y practicaba el cristianismo en la iglesia de San Martín de Canterbury. En el 597 desembarcó en la isla de Thanet el monje **Agustín**, enviado por el papa **Gregorio Magno** con cuarenta compañeros; Etelberto se bautizó poco después, y Agustín fundó en **Canterbury** la sede arzobispal que sigue siendo la primada de la Iglesia de Inglaterra. Etelberto promulgó hacia el 600 un código de 90 leyes, las **Leyes de Etelberto**, el texto más antiguo en inglés y la primera ley germánica escrita en lengua vernácula, que fija las compensaciones por cada tipo de herida o de ofensa según el rango de la víctima.
+El rey **Etelberto** (≈ 589–616), el más poderoso de los reyes anglosajones de su época, se casó con la princesa franca **Berta**, hija del rey Cariberto de París, que llegó a Kent con un obispo y practicaba el cristianismo en la iglesia de San Martín de Canterbury. En el 597 desembarcó en la isla de Thanet el monje **Agustín**, enviado por el papa **Gregorio Magno** con cuarenta compañeros; Etelberto se bautizó poco después, y Agustín fundó en **Canterbury** la sede arzobispal que sigue siendo la primada de la Iglesia de Inglaterra. Etelberto promulgó hacia el 602 un código de 90 leyes, las **Leyes de Etelberto**, el texto más antiguo en inglés y la primera ley germánica escrita en lengua vernácula, que fija las compensaciones por cada tipo de herida o de ofensa según el rango de la víctima.
 
 En los siglos VII y VIII, Kent perdió su preeminencia frente a Northumbria, Mercia y Wessex. **Offa** de Mercia lo sometió en el 785; tras la derrota mercia de **Ellendun** en el 825, pasó a Wessex. Kent sufrió algunos de los primeros ataques vikingos: en el 851, un ejército danés invernó por primera vez en Thanet. El mapa muestra Kent en [[@CULTURE-KENT-D96D14F5 820|el 820]] y en [[@CULTURE-KENT-D96D14F5 870|el 870]]; la ficha de entidad del [[entidad-HIST-Q328818|reino de Kent]] recoge sus reyes.
 
@@ -203,7 +203,7 @@ países: NLD, DEU, DNK, GBR
 449 | Llegada de Hengest y Horsa según Beda
 500 | Batalla del monte Badon (fecha aproximada)
 597 | Agustín llega a Kent
-600 | Leyes de Etelberto
+602 | Leyes de Etelberto | Fecha aproximada
 580 / 605 | Tumba principesca de Prittlewell
 604 | Bautismo de Sæberht de Essex; Mellitus, obispo de Londres
 654 | Cedd en Bradwell-on-Sea

@@ -63,7 +63,7 @@ En septiembre de **1975**, unos campesinos de San Miguel del Milagro, en Tlaxcal
 Los rostros, las narices, el azul y la manera de dibujar una mano son **mayas**. La tierra de los mayas más próxima está a setecientos kilómetros. Los nombres de los personajes van escritos en otro sistema, el del altiplano.
 
 :::clave
-Hacia el **600**, los edificios principales de Teotihuacán ardieron, y con ellos un orden que había durado cuatro siglos. Ninguna ciudad ocupó su lugar en trescientos años. Lo intentaron a la vez media docena: **Cacaxtla**, **Xochicalco**, **Cholula**, **Cantona**, **El Tajín**, **Tula Chico**. Casi todas se construyeron sobre cerros, con murallas o fosos. Fueron años de guerra, de mucha gente en movimiento y de una mezcla de estilos como no se había visto. De ella saldría el México que conocieron los aztecas.
+Hacia el **550–575**, según la cronología más seguida, los edificios principales de Teotihuacán ardieron, y con ellos un orden que había durado cuatro siglos. Ninguna ciudad ocupó su lugar en trescientos años. Lo intentaron a la vez media docena: **Cacaxtla**, **Xochicalco**, **Cholula**, **Cantona**, **El Tajín**, **Tula Chico**. Casi todas se construyeron sobre cerros, con murallas o fosos. Fueron años de guerra, de mucha gente en movimiento y de una mezcla de estilos como no se había visto. De ella saldría el México que conocieron los aztecas.
 :::
 
 ## La ciudad que quedó
@@ -216,7 +216,7 @@ Las que duraron más no fueron las mejor fortificadas. Fueron las que ofrecían 
 ## Cronología
 
 :::linea-tiempo El Epiclásico
-600 | Incendio de Teotihuacán | Fecha aproximada, entre 550 y 650
+550 / 575 | Incendio de Teotihuacán | Cronología más seguida; se han propuesto fechas anteriores y posteriores
 650 | Fundación de Xochicalco; auge de Cacaxtla | Fecha aproximada
 650–800 | Primer metal en el occidente
 680 | Mural de la Batalla | Fecha aproximada

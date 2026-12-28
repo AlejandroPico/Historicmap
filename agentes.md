@@ -2155,3 +2155,13 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Tiwanaku: fundación ≈ 100 según el modelo de 2023; la página de los siglos I–VI da ≈ 180, del modelo de 2019.
 - Por revisar en P25: reyes de Kanem y sus fechas, fecha de Ali ibn al-Hasan en Kilwa, cronología de las iglesias de Tigray, número de megalitos de Senegambia, citas de geógrafos árabes, estado del Museo de Jartum; población maya (lidar), sequía y final de Tiwanaku, Sacred Ridge, llegada del maíz al este de Norteamérica.
 - Sin imagen libre adecuada: Huarmey, Palaspata, Cotoca, Snaketown, primeros montículos de Cahokia.
+
+## 139. Enciclopedia · P15-F y cierre de P15 · 0.113.0 · 28/12/2026
+
+- 5 páginas en `panoramas/`: `alta-edad-media` (orden 11, id `historia-panorama-601-1000`) y `siglo-7-dc` a `siglo-10-dc` (46–49). Medios en `medios/historia-p15f1/`. Desde esta fase las páginas de siglo llevan también una imagen.
+- P15 cerrada con 84 páginas (0.107.0–0.113.0).
+- `tests/browser/hominin-tree.spec.ts`: caso nuevo que comprueba los panoramas del año 800.
+- Mapa: `CULTURE-SWAHILI` empieza en 900 y `REFERENCE-PRE-TONGA-PACIFIC` acaba en 699; para el Pacífico de los siglos VIII y IX solo hay `CULTURE-PAPUANS-2380B6B5` (800–899) y `CULTURE-AUSTRALIA`. `ITALY-MEDIEVAL` tiene huecos entre 775 y 886.
+- Método de coherencia: comparar todas las cronologías (`:::linea-tiempo` y tablas de fechas) por palabras en común y año distinto. Dio cuatro discordancias reales, en CHANGELOG. Las páginas de P16 conviene cotejarlas igual.
+- El panorama del siglo X acaba en «El relato seguirá en el panorama del siglo XI»; enlazarlo en P16-H y añadir la época siguiente al final de `alta-edad-media`.
+- Por revisar en P25: proporción de la población mundial bajo los omeyas y los Tang (≈ 740), población de Constantinopla hacia el 750, fecha de la conversión de la mayoría en al-Ándalus, inscripción del anillo de Birka.

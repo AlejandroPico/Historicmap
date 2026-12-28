@@ -304,4 +304,4 @@ Hay diferencias que la hipótesis no explica. En China los fundadores de reinos 
 
 ## Panoramas de siglo
 
-Los hechos de cada siglo, región por región y con sus fechas, se cuentan en [[historia-panorama-siglo-4-dc|el mundo en el siglo IV]], [[historia-panorama-siglo-5-dc|el mundo en el siglo V]] y [[historia-panorama-siglo-6-dc|el mundo en el siglo VI]]. La época anterior está en [[historia-panorama-imperios-1-300|el mundo de los grandes imperios (1–300)]].
+Los hechos de cada siglo, región por región y con sus fechas, se cuentan en [[historia-panorama-siglo-4-dc|el mundo en el siglo IV]], [[historia-panorama-siglo-5-dc|el mundo en el siglo V]] y [[historia-panorama-siglo-6-dc|el mundo en el siglo VI]]. La época anterior está en [[historia-panorama-imperios-1-300|el mundo de los grandes imperios (1–300)]]. La siguiente es [[historia-panorama-601-1000|la época de los califatos y los Tang (601–1000)]], que empieza con [[historia-panorama-siglo-7-dc|el mundo en el siglo VII]].

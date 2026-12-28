@@ -1,5 +1,16 @@
 # Historial de versiones
 
+## 0.113.0 · 28 de diciembre de 2026
+
+- Enciclopedia P15-F · Panoramas del 600 al 1000: 5 páginas (≈ 28.500 palabras) y 5 imágenes: la época de los califatos y los Tang (601–1000) y los siglos VII, VIII, IX y X, por regiones y con más de 60 fechas cada uno. Salen solos en «El mundo en *año*».
+- Repaso de coherencia. Fechas corregidas:
+  - Incendio de Teotihuacán en la página del Epiclásico: 550–575, como en la de la ciudad (decía 600).
+  - Erupción del monte Churchill en la ficha de los atabascanos: 852–853 (decía 847).
+  - Primeras menciones de Ghana en la ficha del Sahel: al-Fazari, 770–780, y al-Yaqubi, 872 (decía 790 y 889–890).
+  - Leyes de Etelberto en la ficha de los anglosajones: ≈ 602 (decía 600).
+- Enlazados los panoramas anteriores y la portada de Historia con los nuevos.
+- Cierre de la fase P15 · Historia del 600 al 1000: 84 páginas (≈ 472.000 palabras).
+
 ## 0.112.0 · 27 de diciembre de 2026
 
 - Enciclopedia P15-E · África y América entre los siglos VII y X: 16 páginas (≈ 67.000 palabras) y 72 imágenes.

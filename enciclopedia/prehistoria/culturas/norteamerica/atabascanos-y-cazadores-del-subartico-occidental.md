@@ -167,7 +167,7 @@ países: CAN, USA
 -4000 / -1000 | Tradición Arcaica del Norte
 -500 / 1750 | Tradición Taltheilei
 700 / 850 | El arco sustituye al propulsor en el Yukón
-847 | Erupción del monte Churchill (ceniza del río White)
+852 / 853 | Erupción del monte Churchill (ceniza del río White)
 1300 / 1500 | Llegada de los atabascanos meridionales al suroeste
 1715 | Thanadelthur negocia la paz entre dene y cree
 1770 / 1772 | Viaje de Hearne y Matonabbee

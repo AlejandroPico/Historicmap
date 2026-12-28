@@ -343,9 +343,11 @@ En Asia, la China de [[historia-sui-tang|los Sui y los Tang]], con [[historia-wu
 
 En América, [[historia-mayas-clasico-tardio|los mayas del Clásico tardío]], con [[historia-palenque-copan-corte-maya|Palenque, Copán y las cortes]] y [[historia-mayas-clasico-terminal-chichen|el Clásico terminal y Chichén Itzá]]; [[historia-epiclasico-mesoamerica|el México posterior a Teotihuacán]]; [[historia-wari|Wari]] y [[historia-tiwanaku|Tiwanaku]]; [[historia-andes-norte-amazonia-caribe-600-1000|la costa norte, los Andes del norte, la Amazonia y el Caribe]]; y [[historia-norteamerica-600-1000|Norteamérica]].
 
+El panorama de esta fase es [[historia-panorama-601-1000|la época de los califatos y los Tang (601–1000)]], con los siglos [[historia-panorama-siglo-7-dc|VII]], [[historia-panorama-siglo-8-dc|VIII]], [[historia-panorama-siglo-9-dc|IX]] y [[historia-panorama-siglo-10-dc|X]].
+
 ### Lo que vendrá
 
-El plan de la Historia avanza por fases cronológicas. Están completas las del **3500 a. C. al 600 d. C.**, con sus panoramas por siglo, y las regiones del mundo entre el **600 y el 1000**. Faltan los panoramas de esos cuatro siglos. Las fases siguientes recorrerán la plenitud y el final de la Edad Media, la expansión europea y la historia moderna y contemporánea, hasta el presente. Cada una añadirá sus **panoramas por siglo** y, al final, los **anales anuales**, que cubrirán como mínimo desde el 3000 a. C. hasta hoy.
+El plan de la Historia avanza por fases cronológicas. Están completas las del **3500 a. C. al 1000 d. C.**, con sus panoramas por siglo. Las fases siguientes recorrerán la plenitud y el final de la Edad Media, la expansión europea y la historia moderna y contemporánea, hasta el presente. Cada una añadirá sus **panoramas por siglo** y, al final, los **anales anuales**, que cubrirán como mínimo desde el 3000 a. C. hasta hoy.
 
 ## Principios de redacción
 
