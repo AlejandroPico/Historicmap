@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 28 de diciembre de 2026.
-- **Versión:** 0.114.0.
-- **Enciclopedia:** 1.174 páginas, ≈ 4,9 millones de palabras y ≈ 37.100 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.115.0.
+- **Enciclopedia:** 1.193 páginas, ≈ 4,9 millones de palabras y ≈ 37.600 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 empezada (16 páginas) |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 empezada (35 páginas) |
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P16-A, 2.ª parte · Italia, Bizancio 1025–1453, Europa central, del este y del norte, sociedad y cultura.
+**Siguiente paso:** P16-B · Península ibérica, 1000–1450: reinos de taifas, Castilla, Aragón, Navarra, Portugal, Granada nazarí.
 
 ---
 
@@ -300,7 +300,7 @@ Cada fase histórica entrega para su intervalo:
 ### P16 · 1000–1450 🟡 (~250)
 
 - [x] P16-A, 1.ª parte · Cruzadas, Sacro Imperio, papado, Francia e Inglaterra (0.114.0, 16 páginas: síntesis de Europa occidental 1000–1450; las Cruzadas, la primera, los Estados latinos de Oriente, las órdenes militares, Saladino y la tercera, la cuarta y el Imperio latino, las del siglo XIII; reforma gregoriana e investiduras, monarquía papal y herejías, Aviñón y el Cisma; Sacro Imperio 1024–1250 y 1250–1450; Francia de los Capetos; Inglaterra 1066–1216 y 1216–1450).
-- [ ] P16-A, 2.ª parte · Italia (normandos y reino de Sicilia, comunas, Venecia, Génova, Florencia); Bizancio 1025–1453; Europa central, del este y del norte (Hungría, Polonia y Lituania, Rus, Escandinavia, Serbia y Bulgaria); sociedad y cultura (campesinos, ciudades y comercio, universidades y escolástica, románico y gótico, literatura, mujeres, judíos).
+- [x] P16-A, 2.ª parte · Italia, Bizancio, Europa central, del este y del norte, sociedad y cultura (0.115.0, 19 páginas: normandos y reino de Sicilia, comunas y señorías, Florencia, Venecia y Génova; Bizancio 1025–1204 y 1204–1453; Balcanes, Hungría, Polonia y Lituania, Bohemia, la Rus, Escandinavia; campesinos, ciudades y comercio, universidades y escolástica, románico y gótico, literatura, mujeres, judíos).
 - [ ] P16-B · Península ibérica: reinos de taifas, Castilla, Aragón, Navarra, Portugal, Granada nazarí.
 - [ ] P16-C · Imperio mongol (Gengis Kan, Kublai), Yuan, Ilkanato, Horda de Oro, Timur.
 - [ ] P16-D · Song, Jin, Japón de Kamakura y Muromachi, Jemeres (Angkor), Delhi.

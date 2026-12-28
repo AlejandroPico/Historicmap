@@ -20,7 +20,7 @@ ficha:
   Predecesor: '[[historia-inglaterra-anglosajona|Reino anglosajón]]'
   Sucesor: '[[historia-inglaterra-1216-1450|Inglaterra, 1216–1450]]'
   Fuentes principales: Tapiz de Bayeux, Domesday Book, Crónica anglosajona, Guillermo de Poitiers, Orderico Vital, rollos de la Hacienda, Rogelio de Howden
-relacionados: [historia-inglaterra-anglosajona, historia-vikingos, historia-inglaterra-1216-1450, historia-francia-capetos, historia-europa-occidental-1000-1450, historia-saladino-tercera-cruzada, historia-monarquia-papal, historia-reforma-gregoriana-investiduras]
+relacionados: [historia-inglaterra-anglosajona, historia-vikingos, historia-inglaterra-1216-1450, historia-francia-capetos, historia-europa-occidental-1000-1450, historia-saladino-tercera-cruzada, historia-monarquia-papal, historia-reforma-gregoriana-investiduras, historia-judios-europa-medieval, historia-normandos-sicilia]
 fuentes:
   - titulo: Tapiz de Bayeux (≈ 1070–1080)
   - titulo: Domesday Book (1086)
@@ -182,7 +182,7 @@ A **Leonor** la encerró quince años. Los hijos se le sublevaban por turno, azu
 **Ricardo** (1189–1199) estuvo en Inglaterra seis meses en diez años. Habría vendido Londres, decía, si hubiera encontrado comprador. En el siglo XIII ya era un héroe, y **[[historia-saladino-tercera-cruzada|la cruzada]]** está contada en su sitio. Su rescate se pagó con una cuarta parte de todas las rentas y el oro de las iglesias. Que se pudiera reunir y que el país siguiera funcionando sin él muestra lo que se había construido.
 
 :::debate York, 16 de marzo de 1190
-Los judíos habían llegado con el Conquistador, desde Ruan. Eran unos pocos miles, propiedad del rey, y prestaban dinero. El día de la coronación de Ricardo hubo una matanza en Londres, y mientras se reunía la cruzada, en Norwich, Stamford y Lincoln.
+Los [[historia-judios-europa-medieval|judíos]] habían llegado con el Conquistador, desde Ruan. Eran unos pocos miles, propiedad del rey, y prestaban dinero. El día de la coronación de Ricardo hubo una matanza en Londres, y mientras se reunía la cruzada, en Norwich, Stamford y Lincoln.
 
 En **York** unas ciento cincuenta personas se refugiaron en la torre del castillo, dirigidas por el rabino **Yom Tov de Joigny**. La rodearon caballeros endeudados y un ermitaño que decía misa en la puerta. La noche del 16 de marzo casi todos se mataron unos a otros, los padres a sus familias, como en Maguncia en 1096. A los que salieron por la mañana con promesa de bautismo los degollaron. Los atacantes fueron a la catedral y quemaron los **recibos** de sus deudas.
 

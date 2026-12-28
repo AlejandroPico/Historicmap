@@ -18,7 +18,7 @@ ficha:
   Economía: ovejas, vacas, pesca, focas; lana y marfil de morsa para la exportación
   Fuentes principales: Dicuil, Ari el Sabio, Landnámabók, sagas de Vinlandia, Adán de Bremen, arqueología, ADN
   Consecuencias: República islandesa hasta 1262–1264; colonia groenlandesa hasta el siglo XV; ningún asentamiento duradero en América
-relacionados: [historia-vikingos, historia-inglaterra-anglosajona, historia-europa-occidental-600-1000, historia-irlanda-pictos-escotos, prehistoria-artico, cultura-pueblos-del-artico-americano-paleoinuit-dorset-y-thule, cultura-subartico-oriental-laurel-innu-y-beothuk, cultura-daneses-vikingos-y-union-de-kalmar, humanidad-paleogenomica, historia-norteamerica-1-600]
+relacionados: [historia-vikingos, historia-inglaterra-anglosajona, historia-europa-occidental-600-1000, historia-irlanda-pictos-escotos, prehistoria-artico, cultura-pueblos-del-artico-americano-paleoinuit-dorset-y-thule, cultura-subartico-oriental-laurel-innu-y-beothuk, cultura-daneses-vikingos-y-union-de-kalmar, humanidad-paleogenomica, historia-norteamerica-1-600, historia-escandinavia-1000-1450]
 fuentes:
   - titulo: Ari Þorgilsson · Libro de los islandeses (≈ 1122–1133); Landnámabók; Saga de los groenlandeses; Saga de Erik el Rojo
   - titulo: Kuitems, M. et al. (2022) · Evidence for European presence in the Americas in AD 1021. Nature 601, 388–391

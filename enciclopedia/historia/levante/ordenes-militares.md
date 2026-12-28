@@ -18,7 +18,7 @@ ficha:
   Territorios propios: Chipre (Temple, 1191–1192), Rodas (Hospital, 1310–1522), Prusia y Livonia (Teutónica)
   Supresión del Temple: concilio de Vienne, 22 de marzo de 1312
   Fuentes principales: regla del Temple, estatutos del Hospital, cartularios, actas del proceso, crónicas de Pedro de Dusburgo y Juan de Posilge
-relacionados: [historia-cruzadas, historia-estados-latinos-oriente, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-francia-capetos, historia-monarquia-papal, historia-avinon-cisma, historia-sacro-imperio-1250-1450, historia-reinos-cristianos-711-1035]
+relacionados: [historia-cruzadas, historia-estados-latinos-oriente, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-francia-capetos, historia-monarquia-papal, historia-avinon-cisma, historia-sacro-imperio-1250-1450, historia-reinos-cristianos-711-1035, historia-polonia-lituania]
 fuentes:
   - titulo: Regla del Temple (1129 y siglos XII–XIII). Ed. H. de Curzon, 1886
   - titulo: Bernardo de Claraval · De laude novae militiae (≈ 1130)
@@ -189,7 +189,7 @@ En **1309**, con el proceso del Temple en marcha, el gran maestre abandonó Vene
 
 ![Vista aérea de un gran castillo de ladrillo junto a un río](medios/historia-p16a1/marienburgo.jpg "Marienburgo (Malbork), junto al Nogat. Se reconstruyó después de 1945. Foto: Kapitel, CC BY-SA 4.0.")
 
-El enemigo era **Lituania**, el último Estado pagano de Europa. Dos veces al año, en febrero y en agosto, salía una *Reise*. Unos centenares de jinetes entraban por la selva, quemaban aldeas unos días y volvían antes del barro. Venía a participar la nobleza de media Europa. A los mejores se los sentaba a una mesa de honor. El futuro **Enrique IV de Inglaterra** fue dos veces, en 1390 y 1392, con sus músicos y su confesor, y sus cuentas detallan lo que gastó en apuestas. El Caballero de Chaucer también había estado.
+El enemigo era [[historia-polonia-lituania|**Lituania**]], el último Estado pagano de Europa. Dos veces al año, en febrero y en agosto, salía una *Reise*. Unos centenares de jinetes entraban por la selva, quemaban aldeas unos días y volvían antes del barro. Venía a participar la nobleza de media Europa. A los mejores se los sentaba a una mesa de honor. El futuro **Enrique IV de Inglaterra** fue dos veces, en 1390 y 1392, con sus músicos y su confesor, y sus cuentas detallan lo que gastó en apuestas. El Caballero de Chaucer también había estado.
 
 ### Grunwald
 

@@ -18,7 +18,7 @@ ficha:
   Caída de Acre: 18 de mayo de 1291
   Reino de Chipre: 1192–1489
   Fuentes principales: Oliverio de Paderborn, Felipe de Novara, Joinville, el Templario de Tiro; Ibn Wasil, Ibn Abd al-Zahir, Abu al-Fida
-relacionados: [historia-cruzadas, historia-saladino-tercera-cruzada, historia-cuarta-cruzada, historia-ordenes-militares, historia-estados-latinos-oriente, historia-francia-capetos, historia-sacro-imperio-1024-1250, historia-monarquia-papal]
+relacionados: [historia-cruzadas, historia-saladino-tercera-cruzada, historia-cuarta-cruzada, historia-ordenes-militares, historia-estados-latinos-oriente, historia-francia-capetos, historia-sacro-imperio-1024-1250, historia-monarquia-papal, historia-venecia-genova, historia-normandos-sicilia]
 fuentes:
   - titulo: Juan de Joinville · Vie de saint Louis (1309)
   - titulo: El Templario de Tiro · Gestes des Chiprois, parte III (≈ 1315–1320)

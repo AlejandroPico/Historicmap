@@ -1,5 +1,14 @@
 # Historial de versiones
 
+## 0.115.0 · 28 de diciembre de 2026
+
+- Enciclopedia P16-A (2.ª parte) · Italia, Bizancio, Europa central, del este y del norte, sociedad y cultura, 1000–1450: 19 páginas (≈ 78.000 palabras) y 102 imágenes. Con ella se cierra P16-A.
+  - Italia: normandos y reino de Sicilia, comunas y señorías, república de Florencia, repúblicas del mar (Amalfi, Pisa, Génova y Venecia).
+  - Bizancio: 1025–1204 (Comnenos y Ángeles) y 1204–1453 (Nicea, Epiro, Trebisonda y Paleólogos).
+  - Este y norte: Balcanes, Hungría, Polonia y Lituania, Bohemia, la Rus hasta 1462 y Escandinavia.
+  - Sociedad y cultura: campesinos, ciudades y comercio, universidades y escolástica, románico y gótico, literatura, mujeres y judíos.
+- Enlaces a estas páginas desde 33 anteriores y ampliación de la sección «Del año 1000 a 1450» en la portada de Historia.
+
 ## 0.114.0 · 28 de diciembre de 2026
 
 - Enciclopedia P16-A (1.ª parte) · Europa occidental y las Cruzadas, 1000–1450: 16 páginas (≈ 75.000 palabras) y 76 imágenes.

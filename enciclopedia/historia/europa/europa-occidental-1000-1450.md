@@ -18,7 +18,7 @@ ficha:
   Poderes principales: Sacro Imperio, Francia, Inglaterra, papado, reinos ibéricos, Sicilia, ciudades del norte de Italia
   Predecesor: '[[historia-europa-occidental-600-1000|Europa occidental, 600–1000]]'
   Fuentes principales: cartularios, polípticos, rollos señoriales, libros de cuentas, registros notariales, contabilidades urbanas, excavación de aldeas
-relacionados: [historia-europa-occidental-600-1000, historia-otones-europa-siglo-x, historia-reforma-gregoriana-investiduras, historia-monarquia-papal, historia-avinon-cisma, historia-sacro-imperio-1024-1250, historia-sacro-imperio-1250-1450, historia-francia-capetos, historia-inglaterra-1066-1216, historia-inglaterra-1216-1450, historia-cruzadas, historia-ordenes-militares, historia-cuarta-cruzada]
+relacionados: [historia-europa-occidental-600-1000, historia-otones-europa-siglo-x, historia-reforma-gregoriana-investiduras, historia-monarquia-papal, historia-avinon-cisma, historia-sacro-imperio-1024-1250, historia-sacro-imperio-1250-1450, historia-francia-capetos, historia-inglaterra-1066-1216, historia-inglaterra-1216-1450, historia-cruzadas, historia-ordenes-militares, historia-cuarta-cruzada, historia-normandos-sicilia, historia-italia-comunas-senorias, historia-florencia-republica, historia-venecia-genova, historia-hungria-1000-1450, historia-polonia-lituania, historia-escandinavia-1000-1450, historia-campesinos-aldea-medieval, historia-ciudades-comercio-medieval, historia-mujeres-medievales, historia-judios-europa-medieval, historia-universidades-escolastica, historia-romanico-gotico, historia-literatura-medieval]
 fuentes:
   - titulo: Luscombe, D. y Riley-Smith, J. (eds.) (2004) · The New Cambridge Medieval History. Volume IV, c. 1024–c. 1198, Part 1. Cambridge, Cambridge University Press
     doi: 10.1017/chol9780521414104
@@ -76,7 +76,7 @@ El crecimiento anual no llegó al tres por mil. Sostenido durante trescientos a�
 
 ### Más tierra y más hierro
 
-Nueve de cada diez personas trabajaban la tierra. No hubo un invento decisivo. Se generalizaron varios que ya existían.
+Nueve de cada diez personas trabajaban la tierra, y su vida se cuenta en [[historia-campesinos-aldea-medieval|los campesinos y la aldea]]. No hubo un invento decisivo. Se generalizaron varios que ya existían.
 
 - **El arado pesado**, con ruedas, cuchilla y vertedera, que da la vuelta a los suelos húmedos del norte. Necesitaba varios bueyes, y obligaba a los vecinos a juntarlos.
 - **La rotación de tres hojas.** Un tercio con cereal de invierno, otro con avena, cebada o legumbres en primavera, y otro descansando. Se aprovechaba más superficie, se repartía el riesgo y había avena para los caballos.
@@ -117,7 +117,7 @@ Hacia **1025** dos obispos del norte de Francia, **Adalberón de Laon** y **Gera
 
 *Miles* era en el año 1000 un criado armado. Dos siglos más tarde se ponían ese título los reyes. Entre tanto se habían juntado varias cosas. La técnica, porque cargar con la **lanza** fija bajo el brazo exigía desde niño un entrenamiento, y un equipo que valía lo que una granja. La Iglesia, que le había bendecido la espada y dado una guerra santa. Y la literatura.
 
-Los **torneos** empezaron hacia 1100, y eran batallas en serio por el campo, para hacer prisioneros y cobrar rescate. **Guillermo el Mariscal**, segundón sin un penique, capturó a quinientos caballeros y terminó de regente de Inglaterra. En las cortes de Aquitania y Champaña los trovadores y **Chrétien de Troyes** pusieron por escrito cómo debía comportarse alguien así con una dama. En la realidad se arrasaba al campesino del enemigo, porque era su renta, y se perdonaba la vida al caballero, porque pagaba.
+Los **torneos** empezaron hacia 1100, y eran batallas en serio por el campo, para hacer prisioneros y cobrar rescate. **Guillermo el Mariscal**, segundón sin un penique, capturó a quinientos caballeros y terminó de regente de Inglaterra. En las cortes de Aquitania y Champaña [[historia-literatura-medieval|los trovadores]] y **Chrétien de Troyes** pusieron por escrito cómo debía comportarse alguien así con una dama. En la realidad se arrasaba al campesino del enemigo, porque era su renta, y se perdonaba la vida al caballero, porque pagaba.
 
 Hacia 1250 se había cerrado la puerta. Para ser noble hacía falta un abuelo que lo fuera. En los campos de Courtrai, Crécy y Morgarten, infantes, arqueros y pastores mataron después a miles de aquellos hombres. Siguieron armándose igual, cada vez con más hierro.
 
@@ -136,7 +136,7 @@ En **1300** vivía en sitios de más de cinco mil habitantes una de cada diez pe
 | **Gante** | ≈ 60.000 | Paños |
 | **Brujas**, **Colonia** | 40.000 | Mercado internacional; vino y metal |
 
-Una ciudad era un trozo de tierra con otra ley. La consiguieron por las buenas, comprándola, o por las malas. En **Le Mans** (1070), en **Cambrai** (1077) o en **Laon**, donde en 1112 mataron al obispo escondido en un tonel, los vecinos se juraron ayuda mutua. *Comuna*, escribió **Guiberto de Nogent**, palabra nueva y detestable. El que vivía dentro un año y un día quedaba libre. En Italia no hubo quien las parase, y se gobernaron como repúblicas ([[historia-sacro-imperio-1024-1250|la Liga Lombarda]]).
+Una ciudad era un trozo de tierra con otra ley. La consiguieron por las buenas, comprándola, o por las malas. En **Le Mans** (1070), en **Cambrai** (1077) o en **Laon**, donde en 1112 mataron al obispo escondido en un tonel, los vecinos se juraron ayuda mutua. *Comuna*, escribió **Guiberto de Nogent**, palabra nueva y detestable. El que vivía dentro un año y un día quedaba libre. En Italia no hubo quien las parase, y se gobernaron como repúblicas ([[historia-italia-comunas-senorias|las comunas italianas]], [[historia-sacro-imperio-1024-1250|la Liga Lombarda]]).
 
 No eran democracias. Mandaban veinte o treinta familias. Los **gremios** protegían al enfermo y a la viuda, vigilaban la calidad y el precio y, a medida que faltó trabajo, cerraron el paso a los que no eran hijos de maestro. Por las noches se echaba el toque de queda y se cerraban las puertas. Morían más de los que nacían. Una ciudad solo crecía tragándose campesinos.
 
@@ -168,7 +168,7 @@ Buena parte venía de China o del islam. Lo propio fue la afición a poner una r
 
 Por influencia de la Iglesia el **matrimonio** se definió como consentimiento de los dos novios, uno solo y para siempre ([[historia-monarquia-papal|el derecho canónico]]). Los campesinos del noroeste se casaban pasados los veinte años, cuando tenían con qué poner casa, y una parte no se casaba nunca. En Toscana, según el catastro florentino de **1427**, la novia tenía dieciocho y el novio, treinta. Es la mejor radiografía de una sociedad medieval, con doscientas sesenta mil personas. **David Herlihy** y **Christiane Klapisch-Zuber** la metieron en un ordenador en los años setenta.
 
-La mujer casada pasaba de la autoridad del padre a la del marido, que administraba su dote. La **viuda** mandaba. En los señoríos ingleses una de cada seis o siete tenencias estaba en manos de una mujer. Hacían la **cerveza**, hilaban, vendían, segaban por dos tercios del jornal, ejercían de prestamistas. En París, **Esteban Boileau** registra hacia 1268 cinco gremios solo de mujeres, los de la seda y las bolsas. En Leiden y Colonia había maestras. Se las fue apartando de los oficios desde el siglo XV.
+La [[historia-mujeres-medievales|mujer]] casada pasaba de la autoridad del padre a la del marido, que administraba su dote. La **viuda** mandaba. En los señoríos ingleses una de cada seis o siete tenencias estaba en manos de una mujer. Hacían la **cerveza**, hilaban, vendían, segaban por dos tercios del jornal, ejercían de prestamistas. En París, **Esteban Boileau** registra hacia 1268 cinco gremios solo de mujeres, los de la seda y las bolsas. En Leiden y Colonia había maestras. Se las fue apartando de los oficios desde el siglo XV.
 
 A los niños se los quería. La idea de **Philippe Ariès** (1960) de que no existía el sentimiento de la infancia no ha resistido la lectura de los libros de milagros, llenos de padres que corren leguas con un hijo ahogado en brazos.
 
@@ -176,7 +176,7 @@ Se comía pan, a razón de casi un kilo al día, con potaje, cebolla y cerveza o
 
 ## Los que estorbaban
 
-La [[historia-monarquia-papal|persecución de los herejes]] fue una parte de algo más amplio. A los **judíos** se les habían ido cerrando los oficios y quedaba el préstamo. Los reyes los gravaban y los expulsaban por turnos, Inglaterra en 1290, Francia en 1306. Desde 1144 corría la acusación de que mataban niños cristianos. A los **leprosos** se les leía en vida el oficio de difuntos y se los encerraba en unas casas que hacia 1250 se contaban por miles. En **1321** se dijo en Francia que envenenaban los pozos, pagados por los judíos y el rey de Granada, y se quemó a muchos. La **sodomía**, tolerada en el siglo XI, se castigaba con la muerte en casi todos los códigos de hacia 1300. En el siglo XV empezó la persecución de las **brujas** en los valles de Saboya y del Valais.
+La [[historia-monarquia-papal|persecución de los herejes]] fue una parte de algo más amplio. A los [[historia-judios-europa-medieval|**judíos**]] se les habían ido cerrando los oficios y quedaba el préstamo. Los reyes los gravaban y los expulsaban por turnos, Inglaterra en 1290, Francia en 1306. Desde 1144 corría la acusación de que mataban niños cristianos. A los **leprosos** se les leía en vida el oficio de difuntos y se los encerraba en unas casas que hacia 1250 se contaban por miles. En **1321** se dijo en Francia que envenenaban los pozos, pagados por los judíos y el rey de Granada, y se quemó a muchos. La **sodomía**, tolerada en el siglo XI, se castigaba con la muerte en casi todos los códigos de hacia 1300. En el siglo XV empezó la persecución de las **brujas** en los valles de Saboya y del Valais.
 
 ## Después de 1300
 
@@ -190,7 +190,7 @@ La **peste** de 1347–1351 mató después a entre un tercio y la mitad de todos
 
 Nada fue igual para los que quedaron. Sobraba la tierra mala y se abandonó. Se han contado en Alemania unas cuarenta mil aldeas **desiertas**, y en Inglaterra, dos o tres mil. Los pastos ocuparon el trigo. Bajó el precio del pan y subieron los jornales, con leyes en contra en casi todos los reinos. Un peón comió carne varias veces por semana.
 
-Hubo levantamientos por todas partes, y no de gente desesperada. En mayo de **1358** los campesinos del norte de París mataron a varias decenas de familias nobles en dos semanas, la **Jacquerie**, y los nobles, a muchos miles de ellos. En **1378** los cardadores de lana de Florencia, los **Ciompi**, tomaron el palacio y consiguieron gremios propios, que duraron menos de cuatro años. En [[historia-inglaterra-1216-1450|Inglaterra]] fue en **1381**. **Samuel Cohn** ha reunido más de mil revueltas entre 1200 y 1425. Después de la peste había más, ganaban más a menudo, y pedían libertades y no solo pan.
+Hubo levantamientos por todas partes, y no de gente desesperada. En mayo de **1358** los campesinos del norte de París mataron a varias decenas de familias nobles en dos semanas, la **Jacquerie**, y los nobles, a muchos miles de ellos. En **1378** los cardadores de lana de Florencia, los [[historia-florencia-republica|**Ciompi**]], tomaron el palacio y consiguieron gremios propios, que duraron menos de cuatro años. En [[historia-inglaterra-1216-1450|Inglaterra]] fue en **1381**. **Samuel Cohn** ha reunido más de mil revueltas entre 1200 y 1425. Después de la peste había más, ganaban más a menudo, y pedían libertades y no solo pan.
 
 ![Miniatura con caballeros que arrojan a gente a un río desde una ciudad](medios/historia-p16a2/jacquerie-meaux.jpg "Meaux, 9 de junio de 1358: los caballeros acaban con los sublevados. Froissart miniado por Loyset Liédet, ≈ 1470. París, BnF. Imagen: dominio público.")
 
@@ -265,6 +265,10 @@ El atlas permite recorrer los cuatro siglos con la barra de tiempo. Conviene par
 ## Para seguir
 
 La Iglesia tiene tres páginas: [[historia-reforma-gregoriana-investiduras|la reforma y las investiduras]], [[historia-monarquia-papal|la monarquía papal, los herejes y los frailes]] y [[historia-avinon-cisma|Aviñón, el Cisma y los concilios]]. El Imperio, dos: [[historia-sacro-imperio-1024-1250|salios y Staufen]] y [[historia-sacro-imperio-1250-1450|después de 1250]]. Está [[historia-francia-capetos|Francia]], e Inglaterra [[historia-inglaterra-1066-1216|hasta la Carta Magna]] y [[historia-inglaterra-1216-1450|después]]. [[historia-cruzadas|Las Cruzadas]] abren otra serie.
+
+Italia tiene cuatro: [[historia-normandos-sicilia|los normandos y el reino de Sicilia]], [[historia-italia-comunas-senorias|las comunas y los señores]], [[historia-florencia-republica|Florencia]] y [[historia-venecia-genova|las repúblicas del mar]]. Hacia el este están [[historia-hungria-1000-1450|Hungría]], [[historia-polonia-lituania|Polonia y Lituania]], [[historia-bohemia-premislidas|Bohemia]], [[historia-rus-1054-1462|la Rus]], [[historia-balcanes-1018-1459|los Balcanes]] y Bizancio, [[historia-bizancio-1025-1204|hasta 1204]] y [[historia-bizancio-1204-1453|después]]. Al norte, [[historia-escandinavia-1000-1450|Escandinavia]].
+
+Lo que aquí se dice deprisa de la sociedad y la cultura se cuenta despacio en [[historia-campesinos-aldea-medieval|los campesinos]], [[historia-ciudades-comercio-medieval|las ciudades y el comercio]], [[historia-mujeres-medievales|las mujeres]], [[historia-judios-europa-medieval|los judíos]], [[historia-universidades-escolastica|las universidades y la escolástica]], [[historia-romanico-gotico|el románico y el gótico]] y [[historia-literatura-medieval|la literatura]].
 
 ## Importancia
 

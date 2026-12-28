@@ -18,7 +18,7 @@ ficha:
   Críticos: Marsilio de Padua, Guillermo de Ockham, Juan Wyclif, Jan Hus
   Santas y políticas: Brígida de Suecia, Catalina de Siena
   Fuentes principales: registros y cuentas de la Cámara Apostólica, cartas de Petrarca y de Catalina, Dietrich von Nieheim, Ulrico de Richental
-relacionados: [historia-monarquia-papal, historia-reforma-gregoriana-investiduras, historia-ordenes-militares, historia-sacro-imperio-1250-1450, historia-francia-capetos, historia-inglaterra-1216-1450, historia-europa-occidental-1000-1450, historia-cruzadas]
+relacionados: [historia-monarquia-papal, historia-reforma-gregoriana-investiduras, historia-ordenes-militares, historia-sacro-imperio-1250-1450, historia-francia-capetos, historia-inglaterra-1216-1450, historia-europa-occidental-1000-1450, historia-cruzadas, historia-florencia-republica, historia-italia-comunas-senorias, historia-bizancio-1204-1453, historia-universidades-escolastica]
 fuentes:
   - titulo: Dietrich von Nieheim · De schismate (1410)
   - titulo: Ulrico de Richental · Chronik des Konstanzer Konzils (≈ 1420)

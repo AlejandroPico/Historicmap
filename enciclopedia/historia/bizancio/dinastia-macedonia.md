@@ -20,7 +20,7 @@ ficha:
   Leyes: Basílicas, novelas de León VI, legislación sobre los poderosos (928–996)
   Predecesor: dinastía amoriana (820–867)
   Sucesor: Constantino VIII y sus hijas (hasta 1056)
-relacionados: [historia-bizancio-602-1025, historia-iconoclasia, historia-sociedad-cultura-bizancio-medio, historia-abasies, historia-magreb-egipto-fatimies, historia-califato-cordoba, historia-emirato-cordoba, historia-mundo-islamico-600-1000]
+relacionados: [historia-bizancio-602-1025, historia-iconoclasia, historia-sociedad-cultura-bizancio-medio, historia-abasies, historia-magreb-egipto-fatimies, historia-califato-cordoba, historia-emirato-cordoba, historia-mundo-islamico-600-1000, historia-bizancio-1025-1204, historia-balcanes-1018-1459, historia-venecia-genova]
 fuentes:
   - titulo: Holmes, C. (2005) · Basil II and the Governance of Empire (976–1025). Oxford, Oxford University Press
     doi: 10.1093/acprof:oso/9780199279685.001.0001
@@ -183,7 +183,7 @@ En Oriente combatió en Mesopotamia y en el **975** recorrió Siria. **Baalbek**
 
 ### La provincia que se hizo sola
 
-**Venecia** había nacido como un distrito del exarcado de Rávena. Un duque, *dux*, elegido por los isleños desde el siglo VIII, recibía de Constantinopla títulos como *hypatos* o protoespatario. El tratado del 812 confirmó que pertenecía a Oriente. En la práctica obedecía cada vez menos. Vendía madera, hierro y esclavos eslavos a los musulmanes, y en el **971** Tzimiskés exigió que dejara de proporcionar material de guerra.
+[[historia-venecia-genova|**Venecia**]] había nacido como un distrito del exarcado de Rávena. Un duque, *dux*, elegido por los isleños desde el siglo VIII, recibía de Constantinopla títulos como *hypatos* o protoespatario. El tratado del 812 confirmó que pertenecía a Oriente. En la práctica obedecía cada vez menos. Vendía madera, hierro y esclavos eslavos a los musulmanes, y en el **971** Tzimiskés exigió que dejara de proporcionar material de guerra.
 
 En marzo del **992** Basilio II concedió al dux **Pedro II Orseolo** un documento que redujo el derecho de paso por los Dardanelos, de más de treinta monedas por barco a diecisiete, dos a la entrada y quince a la salida. No podían llevar bajo su bandera mercancía de judíos, amalfitanos o longobardos. A cambio, ayudarían a transportar tropas a Italia. En el año **1000** el dux limpió de piratas la costa de **Dalmacia**. Su hijo **Juan** se casó en Constantinopla con **María Argira**, pariente del emperador, y los dos murieron de peste en **1006** o 1007. Las crónicas tardías confundieron a María con otra princesa y le atribuyeron el escándalo de haber comido con un **tenedor**.
 

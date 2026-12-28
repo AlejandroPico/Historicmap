@@ -2176,3 +2176,15 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Cotejo de cronologías 995–1530: ninguna discordancia entre páginas.
 - Por revisar en P25: cifras de participantes en la primera cruzada y de muertos en Jerusalén, población franca del reino, superficie de hogares cátaros, ingresos de Aviñón, población de ciudades hacia 1300, fechas de las monedas de luto de Mardin.
 - Sin imagen libre adecuada o no encontrada: Montségur, Peñíscola, altar cruzado del Santo Sepulcro, Svælget 2.
+
+## 141. Enciclopedia · P16-A, 2.ª parte · 0.115.0 · 28/12/2026
+
+- 19 páginas. Bizancio en `bizancio/` (orden 85–86) y las demás en `europa/` (orden 79–99), con padre `historia-europa-occidental-1000-1450`; Florencia y las repúblicas del mar cuelgan de `historia-italia-comunas-senorias`. Medios en `medios/historia-p16a3/` (102).
+- Ids: `historia-normandos-sicilia`, `historia-italia-comunas-senorias`, `historia-florencia-republica`, `historia-venecia-genova`, `historia-bizancio-1025-1204`, `historia-bizancio-1204-1453`, `historia-balcanes-1018-1459`, `historia-hungria-1000-1450`, `historia-polonia-lituania`, `historia-bohemia-premislidas`, `historia-rus-1054-1462`, `historia-escandinavia-1000-1450`, `historia-campesinos-aldea-medieval`, `historia-ciudades-comercio-medieval`, `historia-universidades-escolastica`, `historia-romanico-gotico`, `historia-literatura-medieval`, `historia-mujeres-medievales`, `historia-judios-europa-medieval`.
+- Extensión: 3.700–4.600 palabras por página, por debajo de lo ideal del plan (5.000–6.500). Las más cortas son Bohemia, Escandinavia, la Rus, Hungría y los Balcanes; son las primeras que conviene ampliar.
+- Reparto con otras fases: la caída de Constantinopla en 1453 y los otomanos (P17-A), la Horda de Oro y los mongoles (P16-C), la peste negra (P16-F) y todo lo ibérico, incluidos los judíos y la literatura de los reinos hispánicos (P16-B), solo se mencionan.
+- Investigación reciente incorporada: genealogía genética de los Piast (Zenczak 2026), identificación de Béla de Macsó (Hajdu 2026), hombre del pozo de Sverresborg (Ellegaard 2024), judíos de Erfurt y de Norwich (Waldman y Brace 2022), hierro de Notre-Dame (L’Héritier 2023), copistas (Ommundsen 2025), polen y peste (Izdebski 2022), supervivencia de los manuscritos (Kestemont 2022).
+- Mapa: `POLAND-MEDIEVAL` no se muestra entre 1201 y 1304; `HIST-Q2361927` (Mazovia) tiene un hueco entre 1188 y 1201.
+- Cotejo de cronologías 995–1530: ninguna discordancia; el paso del Danubio por los pechenegos se da en 1047 con la alternativa de 1048, que es la de la ficha del mapa.
+- Por revisar en P25: cifras de plata de Kutná Hora, ingresos del Estado bizantino (estimaciones de autores distintos), población judía por países, población urbana hacia 1300, fechas exactas de los manuscritos de algunas miniaturas.
+- Imágenes: antes de escribir el pie hay que mirar la foto; en esta entrega siete títulos de Commons no correspondían a lo que se esperaba (interior por exterior, otra escena del mismo ciclo).

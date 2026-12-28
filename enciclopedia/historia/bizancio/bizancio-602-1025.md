@@ -20,7 +20,7 @@ ficha:
   Hitos: pérdida de Siria y Egipto (636–642), sitio del 717–718, fin de la iconoclasia (843), Creta (961), Antioquía (969), anexión de Bulgaria (1018)
   Predecesor: Imperio romano de Oriente (395–602)
   Sucesor: el mismo Imperio, hasta 1204 y 1453
-relacionados: [historia-imperio-oriente-395-602, historia-bulgaros-primer-imperio, historia-rus-kiev-origenes, historia-jazaros, historia-bizancio-siglo-vii, historia-iconoclasia, historia-dinastia-macedonia, historia-sociedad-cultura-bizancio-medio, historia-ultima-guerra-roma-persia, historia-califas-conquistas-arabes, historia-omeyas-damasco, historia-abasies, historia-eslavos-avaros-lombardos, historia-justiniano-teodora, historia-primera-cruzada, historia-cuarta-cruzada]
+relacionados: [historia-imperio-oriente-395-602, historia-bulgaros-primer-imperio, historia-rus-kiev-origenes, historia-jazaros, historia-bizancio-siglo-vii, historia-iconoclasia, historia-dinastia-macedonia, historia-sociedad-cultura-bizancio-medio, historia-ultima-guerra-roma-persia, historia-califas-conquistas-arabes, historia-omeyas-damasco, historia-abasies, historia-eslavos-avaros-lombardos, historia-justiniano-teodora, historia-primera-cruzada, historia-cuarta-cruzada, historia-bizancio-1025-1204]
 fuentes:
   - titulo: Shepard, J. (ed.) (2009) · The Cambridge History of the Byzantine Empire c. 500–1492. Cambridge, Cambridge University Press
     doi: 10.1017/chol9780521832311

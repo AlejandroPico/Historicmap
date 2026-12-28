@@ -19,7 +19,7 @@ ficha:
   Hitos: tratado de 681, victoria de 811, bautismo (≈ 864), Preslav (893), Aqueloo (917), Klyuch (1014)
   Predecesor: onoguros y búlgaros de la estepa; provincias bizantinas de Escitia y Mesia; esclavinias
   Sucesor: provincias bizantinas de Bulgaria y Paristrio; segundo imperio búlgaro (1185)
-relacionados: [historia-bizancio-602-1025, historia-eslavos-avaros-lombardos, historia-eslavos-siglos-vii-x, historia-jazaros, historia-cirilo-metodio-gran-moravia, historia-magiares-pechenegos, historia-rus-kiev-origenes, historia-hunos-atila, historia-imperio-oriente-395-602, historia-abasies, cultura-bulgaros-sabires-pechenegos-y-baskires]
+relacionados: [historia-bizancio-602-1025, historia-eslavos-avaros-lombardos, historia-eslavos-siglos-vii-x, historia-jazaros, historia-cirilo-metodio-gran-moravia, historia-magiares-pechenegos, historia-rus-kiev-origenes, historia-hunos-atila, historia-imperio-oriente-395-602, historia-abasies, cultura-bulgaros-sabires-pechenegos-y-baskires, historia-balcanes-1018-1459]
 fuentes:
   - titulo: Teófanes · Cronografía; Nicéforo · Breviario; inscripciones protobúlgaras (ed. V. Beshevliev); Nicolás I · Respuestas a las consultas de los búlgaros; Nicolás el Místico · Cartas; Cosmas el Presbítero · Discurso contra los bogomilos; León el Diácono · Historia; Juan Escilitzes · Sinopsis; Ibn Fadlán · Risala
   - titulo: Curta, F. (2006) · Southeastern Europe in the Middle Ages, 500–1250. Cambridge, Cambridge University Press

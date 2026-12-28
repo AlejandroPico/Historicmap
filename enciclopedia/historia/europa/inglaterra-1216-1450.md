@@ -19,7 +19,7 @@ ficha:
   Conquistas: Gales, 1277–1283; Escocia, intentada desde 1296
   Predecesor: '[[historia-inglaterra-1066-1216|Inglaterra, 1066–1216]]'
   Fuentes principales: Mateo de París, rollos del Parlamento, Canción de Lewes, Brut y Tywysogion, Bruce de Barbour, Froissart, Knighton, Anonimalle Chronicle
-relacionados: [historia-inglaterra-1066-1216, historia-francia-capetos, historia-europa-occidental-1000-1450, historia-avinon-cisma, historia-monarquia-papal, historia-cruzadas-siglo-xiii, historia-inglaterra-anglosajona, historia-sacro-imperio-1250-1450]
+relacionados: [historia-inglaterra-1066-1216, historia-francia-capetos, historia-europa-occidental-1000-1450, historia-avinon-cisma, historia-monarquia-papal, historia-cruzadas-siglo-xiii, historia-inglaterra-anglosajona, historia-sacro-imperio-1250-1450, historia-campesinos-aldea-medieval, historia-literatura-medieval, historia-judios-europa-medieval]
 fuentes:
   - titulo: Mateo de París · Chronica maiora (hasta 1259)
   - titulo: Anonimalle Chronicle (≈ 1381–1390)
@@ -157,7 +157,7 @@ No se volvió a intentar un impuesto por cabeza en más de un siglo. La servidum
 
 ## Libros, herejes y otro usurpador
 
-La lengua de la corte cambió casi sin ruido. En **1362** se mandó que en los tribunales se hablase inglés, porque nadie entendía el francés. **Geoffrey Chaucer** (≈ 1343–1400), hijo de un vinatero, inspector de aduanas de la lana, puso a treinta peregrinos a contar historias camino de Canterbury. **William Langland** soñó en verso aliterado con un labrador, **Pedro**, más cristiano que los obispos. En Norwich una mujer que vivía emparedada, **Juliana**, escribió el primer libro inglés de autora conocida.
+La lengua de la corte cambió casi sin ruido. En **1362** se mandó que en los tribunales se hablase inglés, porque nadie entendía el francés. [[historia-literatura-medieval|**Geoffrey Chaucer**]] (≈ 1343–1400), hijo de un vinatero, inspector de aduanas de la lana, puso a treinta peregrinos a contar historias camino de Canterbury. **William Langland** soñó en verso aliterado con un labrador, **Pedro**, más cristiano que los obispos. En Norwich una mujer que vivía emparedada, [[historia-mujeres-medievales|**Juliana**]], escribió el primer libro inglés de autora conocida.
 
 ![Página manuscrita con un pequeño jinete en el margen](medios/historia-p16a2/chaucer-ellesmere.jpg "Chaucer, a caballo, señala el comienzo de su cuento. Manuscrito Ellesmere, ≈ 1400–1410. San Marino (California), Huntington Library. Imagen: dominio público.")
 

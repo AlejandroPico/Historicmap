@@ -17,7 +17,7 @@ ficha:
   Textos clave: Ley Agraria, Libro del Eparca, Biblioteca de Focio, Suda, Libro de las ceremonias
   Monasterios: Estudio (Constantinopla), Olimpo de Bitinia, Athos, Hosios Loukas
   Arte: iglesia de cruz inscrita, marfil, esmalte, seda, miniatura
-relacionados: [historia-bizancio-602-1025, historia-iconoclasia, historia-dinastia-macedonia, historia-bizancio-siglo-vii, historia-ciencia-saber-abasi, historia-cultura-ciencia-al-andalus, historia-monacato-origenes, historia-corpus-iuris-santa-sofia, historia-sociedad-economia-islam]
+relacionados: [historia-bizancio-602-1025, historia-iconoclasia, historia-dinastia-macedonia, historia-bizancio-siglo-vii, historia-ciencia-saber-abasi, historia-cultura-ciencia-al-andalus, historia-monacato-origenes, historia-corpus-iuris-santa-sofia, historia-sociedad-economia-islam, historia-bizancio-1025-1204]
 fuentes:
   - titulo: Laiou, A. E. y Morrisson, C. (2007) · The Byzantine Economy. Cambridge, Cambridge University Press
     doi: 10.1017/cbo9780511816727

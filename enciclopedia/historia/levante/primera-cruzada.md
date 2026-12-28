@@ -19,7 +19,7 @@ ficha:
   Recorrido: entre 3.500 y 5.000 km según la ruta
   Resultado: conquista de Nicea, Edesa, Antioquía y Jerusalén; cuatro Estados latinos en Siria
   Fuentes principales: Gesta Francorum, Raimundo de Aguilers, Fulquerio de Chartres, Alberto de Aquisgrán; cartas de Esteban de Blois; Ana Comnena; Ibn al-Qalanisi, Ibn al-Athir
-relacionados: [historia-cruzadas, historia-estados-latinos-oriente, historia-reforma-gregoriana-investiduras, historia-saladino-tercera-cruzada, historia-ordenes-militares, historia-bizancio-602-1025, historia-magreb-egipto-fatimies, historia-francia-capetos, historia-sacro-imperio-1024-1250]
+relacionados: [historia-cruzadas, historia-estados-latinos-oriente, historia-reforma-gregoriana-investiduras, historia-saladino-tercera-cruzada, historia-ordenes-militares, historia-bizancio-602-1025, historia-magreb-egipto-fatimies, historia-francia-capetos, historia-sacro-imperio-1024-1250, historia-bizancio-1025-1204, historia-judios-europa-medieval]
 fuentes:
   - titulo: Gesta Francorum et aliorum Hierosolimitanorum (≈ 1100). Ed. y trad. R. Hill, 1962
   - titulo: Raimundo de Aguilers · Historia Francorum qui ceperunt Iherusalem (≈ 1101)
@@ -64,7 +64,7 @@ Del lado griego está **Ana Comnena**, que tenía trece años cuando pasaron por
 
 ### Un papa francés de gira
 
-**Urbano II**, Odón de Châtillon, había sido prior de Cluny. Llevaba siete años de papa y casi todos los había pasado fuera de Roma, porque la ocupaba el antipapa de Enrique IV ([[historia-reforma-gregoriana-investiduras|la querella de las investiduras]]). En marzo de **1095** los embajadores de Alejo Comneno le pidieron en Piacenza ayuda contra los turcos. En agosto estaba en Francia, consultando con el obispo **Ademar de Le Puy** y con el conde **Raimundo de Tolosa**. El concilio se abrió en Clermont el 18 de noviembre. Asistieron unos trescientos eclesiásticos, y se trató del divorcio del rey Felipe, que fue excomulgado, de la paz de Dios y de los obispados en venta.
+**Urbano II**, Odón de Châtillon, había sido prior de Cluny. Llevaba siete años de papa y casi todos los había pasado fuera de Roma, porque la ocupaba el antipapa de Enrique IV ([[historia-reforma-gregoriana-investiduras|la querella de las investiduras]]). En marzo de **1095** los embajadores de [[historia-bizancio-1025-1204|Alejo Comneno]] le pidieron en Piacenza ayuda contra los turcos. En agosto estaba en Francia, consultando con el obispo **Ademar de Le Puy** y con el conde **Raimundo de Tolosa**. El concilio se abrió en Clermont el 18 de noviembre. Asistieron unos trescientos eclesiásticos, y se trató del divorcio del rey Felipe, que fue excomulgado, de la paz de Dios y de los obispados en venta.
 
 El martes 27 el papa habló en un campo, fuera de la ciudad, porque la gente no cabía en la catedral.
 

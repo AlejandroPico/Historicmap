@@ -19,7 +19,7 @@ ficha:
   Hitos: cuenca de los Cárpatos (≈ 895), Brenta (899), Presburgo (907), Riade (933), Lérida (942), Lechfeld (955), coronación (1000/1001)
   Predecesor: Gran Moravia, restos ávaros, Panonia franca, Bulgaria del Tisza
   Sucesor: reino de Hungría
-relacionados: [historia-eslavos-avaros-lombardos, historia-eslavos-siglos-vii-x, historia-jazaros, historia-bulgaros-primer-imperio, historia-cirilo-metodio-gran-moravia, historia-rus-kiev-origenes, historia-hunos-atila, historia-califato-cordoba, cultura-bulgaros-sabires-pechenegos-y-baskires, cultura-finougricos-de-la-taiga-y-ugrios-del-obi, humanidad-paleogenomica]
+relacionados: [historia-eslavos-avaros-lombardos, historia-eslavos-siglos-vii-x, historia-jazaros, historia-bulgaros-primer-imperio, historia-cirilo-metodio-gran-moravia, historia-rus-kiev-origenes, historia-hunos-atila, historia-califato-cordoba, cultura-bulgaros-sabires-pechenegos-y-baskires, cultura-finougricos-de-la-taiga-y-ugrios-del-obi, humanidad-paleogenomica, historia-hungria-1000-1450]
 fuentes:
   - titulo: Ibn Rusta · Libro de los atavíos preciosos; Constantino VII · De administrando imperio 1–8 y 37–40; Regino de Prüm · Crónica; Liutprando de Cremona · Antapódosis; Widukindo · Gestas de los sajones; Ibn Hayyan · Muqtabis V; Ekkehard IV · Casus sancti Galli; Bruno de Querfurt · Carta al rey Enrique
   - titulo: Róna-Tas, A. (1999) · Hungarians and Europe in the Early Middle Ages. An Introduction to Early Hungarian History. Budapest, Central European University Press
@@ -200,7 +200,7 @@ Hacia el **948** Bulcsú se había bautizado en Constantinopla, con el emperador
 
 **Géza** (≈ 972–997), bisnieto de Árpád, estudió el mapa. Al oeste, Otón; al sur, Tzimiskés acababa de suprimir Bulgaria. En la Pascua del **973** sus enviados estaban en la asamblea de Quedlinburg. Un monje, **Bruno**, fue a bautizarlo. Repartió por el país fortalezas, guardias extranjeros y castigos. **Thietmar** dice que tenía las manos manchadas de sangre. Y que, cuando el obispo le reprochó que siguiera sacrificando a los dioses antiguos, contestó que era lo bastante rico para servir a unos y a otro. Su mujer, **Sarolt**, montaba a caballo como un soldado, bebía demasiado y mató a un hombre en un ataque de ira. Era la que mandaba, según un santo que la conoció.
 
-En el **996** se fundó la abadía de **Pannonhalma** y el heredero, **Vajk**, bautizado Esteban, se casó con **Gisela de Baviera**, hermana del futuro emperador Enrique II.
+En el **996** se fundó la abadía de **Pannonhalma** y el heredero, **Vajk**, bautizado [[historia-hungria-1000-1450|Esteban]], se casó con **Gisela de Baviera**, hermana del futuro emperador Enrique II.
 
 ### Esteban
 

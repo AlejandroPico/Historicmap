@@ -19,7 +19,7 @@ ficha:
   Fuentes principales: Anales de San Bertín, Ibn Rusta, Ibn Fadlán, Constantino VII, León el Diácono, tratados de 911, 944 y 971, Relato de los años pasados (≈ 1113–1118)
   Predecesor: eslavos orientales, fineses y bálticos; tributarios de los jázaros
   Sucesor: Rus de Yaroslav; principados de Kiev, Chernígov, Pólotsk y Nóvgorod
-relacionados: [historia-bizancio-602-1025, historia-eslavos-avaros-lombardos, historia-eslavos-siglos-vii-x, historia-jazaros, historia-bulgaros-primer-imperio, historia-cirilo-metodio-gran-moravia, historia-magiares-pechenegos, historia-sociedad-economia-islam, historia-ciencia-saber-abasi, cultura-eslavos-orientales-y-rus, cultura-daneses-vikingos-y-union-de-kalmar, cultura-germanos-nordicos-gautas-suiones-y-gutas, humanidad-paleogenomica]
+relacionados: [historia-bizancio-602-1025, historia-eslavos-avaros-lombardos, historia-eslavos-siglos-vii-x, historia-jazaros, historia-bulgaros-primer-imperio, historia-cirilo-metodio-gran-moravia, historia-magiares-pechenegos, historia-sociedad-economia-islam, historia-ciencia-saber-abasi, cultura-eslavos-orientales-y-rus, cultura-daneses-vikingos-y-union-de-kalmar, cultura-germanos-nordicos-gautas-suiones-y-gutas, humanidad-paleogenomica, historia-rus-1054-1462]
 fuentes:
   - titulo: Relato de los años pasados (Crónica de Néstor), códices Laurentino e Hipatiano; Primera crónica de Nóvgorod; Anales de San Bertín, año 839; Focio · Homilías III y IV; Ibn Fadlán · Risala; Constantino VII · De administrando imperio 9 y De ceremoniis II, 15; León el Diácono · Historia; Ilarión · Sermón sobre la Ley y la Gracia; Yahya de Antioquía · Historia
   - titulo: Franklin, S. y Shepard, J. (1996; ed. digital 2014) · The Emergence of Rus 750–1200. Londres, Routledge
@@ -261,7 +261,7 @@ Construyó en la colina la **Iglesia de los Diezmos**, consagrada en el 996, con
 
 ![Monedas de Vladímir](medios/historia-p15b2/zlatnik-vladimir.jpg "Monedas de oro de Vladímir, con el príncipe en el trono y el busto de Cristo, en una lámina antigua. Petrov Eduard, CC0")
 
-Repartió doce hijos por las ciudades. Murió el 15 de julio del **1015** en Berestovo, mientras preparaba una guerra contra uno de ellos, **Yaroslav**, que se negaba a enviar el tributo de Nóvgorod. Los que mataron después a **Borís** y **Gleb**, y quién dio la orden, abren otro capítulo.
+Repartió doce hijos por las ciudades. Murió el 15 de julio del **1015** en Berestovo, mientras preparaba una guerra contra uno de ellos, **Yaroslav**, que se negaba a enviar el tributo de Nóvgorod. Los que mataron después a **Borís** y **Gleb**, y quién dio la orden, abren [[historia-rus-1054-1462|otro capítulo]].
 
 ## Las ciudades y las letras
 

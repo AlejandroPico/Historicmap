@@ -19,7 +19,7 @@ ficha:
   Ejército: unos 675 caballeros de servicio feudal en el reino, sin contar las órdenes militares
   Moneda: besante de oro, imitación del dinar fatimí; dineros de vellón
   Fuentes principales: Fulquerio de Chartres, Guillermo de Tiro, Usama ibn Múnqid, Ibn al-Qalanisi, Ibn Yubair, Juan de Ibelín
-relacionados: [historia-cruzadas, historia-primera-cruzada, historia-ordenes-militares, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-bizancio-602-1025, historia-abasies, historia-magreb-egipto-fatimies, historia-sociedad-economia-islam]
+relacionados: [historia-cruzadas, historia-primera-cruzada, historia-ordenes-militares, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-bizancio-602-1025, historia-abasies, historia-magreb-egipto-fatimies, historia-sociedad-economia-islam, historia-venecia-genova, historia-bizancio-1025-1204]
 fuentes:
   - titulo: Guillermo de Tiro · Chronicon (≈ 1170–1184)
   - titulo: Usama ibn Múnqid · Kitab al-Itibar, Libro de las enseñanzas con ejemplos (≈ 1183)

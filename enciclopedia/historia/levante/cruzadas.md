@@ -17,7 +17,7 @@ ficha:
   Fin en Tierra Santa: caída de Acre, 18 de mayo de 1291; el isleño fuerte de Ruad, en 1302
   Estados creados: Edesa, Antioquía, Jerusalén, Trípoli, Chipre, Imperio latino, Acaya, Estado teutónico
   Fuentes principales: Fulquerio de Chartres, Guillermo de Tiro, Villehardouin, Joinville; Ibn al-Qalanisi, Usama ibn Múnqid, Imad al-Din, Ibn al-Athir; Ana Comnena; crónicas hebreas de 1096; Mateo de Edesa
-relacionados: [historia-primera-cruzada, historia-estados-latinos-oriente, historia-ordenes-militares, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-cuarta-cruzada, historia-europa-occidental-1000-1450, historia-reforma-gregoriana-investiduras, historia-monarquia-papal, historia-bizancio-602-1025, historia-mundo-islamico-600-1000, historia-magreb-egipto-fatimies, historia-otones-europa-siglo-x, historia-reinos-cristianos-711-1035]
+relacionados: [historia-primera-cruzada, historia-estados-latinos-oriente, historia-ordenes-militares, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-cuarta-cruzada, historia-europa-occidental-1000-1450, historia-reforma-gregoriana-investiduras, historia-monarquia-papal, historia-bizancio-602-1025, historia-mundo-islamico-600-1000, historia-magreb-egipto-fatimies, historia-otones-europa-siglo-x, historia-reinos-cristianos-711-1035, historia-judios-europa-medieval, historia-venecia-genova, historia-bizancio-1025-1204]
 fuentes:
   - titulo: Tyerman, C. (2019) · The World of the Crusades. An Illustrated History. New Haven, Yale University Press
     doi: 10.12987/9780300245455
@@ -46,7 +46,7 @@ En el contrato no aparece la palabra *cruzada*. Nadie la conocía. Achard dice q
 Esta página trata del conjunto: qué se juraba, quién iba, cuánto valía, hacia dónde se apuntó y qué pensaron los demás. Los acontecimientos tienen las suyas: [[historia-primera-cruzada|la primera cruzada]], [[historia-estados-latinos-oriente|los Estados latinos de Oriente]], [[historia-ordenes-militares|las órdenes militares]], [[historia-saladino-tercera-cruzada|Saladino y la tercera cruzada]], [[historia-cuarta-cruzada|la cuarta y el Imperio latino]] y [[historia-cruzadas-siglo-xiii|las del siglo XIII]].
 
 :::clave
-La cruzada fue una guerra que contaba como penitencia. El papa la convocaba, los participantes hacían un voto, cosían una cruz a la ropa y recibían a cambio el perdón de los castigos por sus pecados y la protección de la Iglesia sobre su familia y sus bienes. Empezó en 1095 con Jerusalén como meta, y el papado la aplicó enseguida a otros lugares y a otros enemigos. En Oriente creó unos Estados que duraron casi doscientos años. En Europa dejó un impuesto, unas órdenes de monjes soldados, una costumbre de matar judíos cuando se predicaba la guerra santa y un modelo que cada siglo ha vuelto a usar a su manera.
+La cruzada fue una guerra que contaba como penitencia. El papa la convocaba, los participantes hacían un voto, cosían una cruz a la ropa y recibían a cambio el perdón de los castigos por sus pecados y la protección de la Iglesia sobre su familia y sus bienes. Empezó en 1095 con Jerusalén como meta, y el papado la aplicó enseguida a otros lugares y a otros enemigos. En Oriente creó unos Estados que duraron casi doscientos años. En Europa dejó un impuesto, unas órdenes de monjes soldados, una costumbre de [[historia-judios-europa-medieval|matar judíos]] cuando se predicaba la guerra santa y un modelo que cada siglo ha vuelto a usar a su manera.
 :::
 
 ## Qué hacía a un cruzado

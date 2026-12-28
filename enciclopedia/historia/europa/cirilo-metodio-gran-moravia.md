@@ -18,7 +18,7 @@ ficha:
   Príncipes de Moravia: Mojmír I (≈ 830–846), Rastislav (846–870), Svatopluk (871–894), Mojmír II (894–≈ 906)
   Fuentes principales: Vida de Constantino, Vida de Metodio, cartas de Juan VIII, Conversio, Anales de Fulda
   Festividad: 14 de febrero (católica); 11 de mayo (ortodoxa, 24 de mayo en el calendario civil)
-relacionados: [historia-eslavos-siglos-vii-x, historia-bulgaros-primer-imperio, historia-jazaros, historia-magiares-pechenegos, historia-eslavos-avaros-lombardos, historia-rus-kiev-origenes, historia-corpus-iuris-santa-sofia, cultura-eslavos-occidentales-y-alpinos]
+relacionados: [historia-eslavos-siglos-vii-x, historia-bulgaros-primer-imperio, historia-jazaros, historia-magiares-pechenegos, historia-eslavos-avaros-lombardos, historia-rus-kiev-origenes, historia-corpus-iuris-santa-sofia, cultura-eslavos-occidentales-y-alpinos, historia-bohemia-premislidas]
 fuentes:
   - titulo: Vida de Constantino; Vida de Metodio; Italica legenda; Juan VIII · Cartas; Conversio Bagoariorum et Carantanorum; Anales de Fulda; Teofilacto de Ohrid · Vida de Clemente; Jrabr · Sobre las letras
   - titulo: Ivanova, M. (2024) · Inventing Slavonic. Cultures of Writing Between Rome and Constantinople. Oxford, Oxford University Press

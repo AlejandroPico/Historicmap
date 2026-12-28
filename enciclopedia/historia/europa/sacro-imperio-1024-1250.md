@@ -20,7 +20,7 @@ ficha:
   Predecesor: '[[historia-otones-europa-siglo-x|Reino de los otones]]'
   Sucesor: '[[historia-sacro-imperio-1250-1450|El Imperio después de 1250]]'
   Fuentes principales: Wipo, Otón de Frisinga, Rahewin, Acerbo Morena, Salimbene, Mateo de París
-relacionados: [historia-otones-europa-siglo-x, historia-reforma-gregoriana-investiduras, historia-sacro-imperio-1250-1450, historia-monarquia-papal, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-cruzadas, historia-ordenes-militares, historia-europa-occidental-1000-1450, historia-francia-capetos, historia-eslavos-siglos-vii-x]
+relacionados: [historia-otones-europa-siglo-x, historia-reforma-gregoriana-investiduras, historia-sacro-imperio-1250-1450, historia-monarquia-papal, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-cruzadas, historia-ordenes-militares, historia-europa-occidental-1000-1450, historia-francia-capetos, historia-eslavos-siglos-vii-x, historia-normandos-sicilia, historia-italia-comunas-senorias, historia-bohemia-premislidas]
 fuentes:
   - titulo: Wipo · Gesta Chuonradi II imperatoris (≈ 1046)
   - titulo: Otón de Frisinga y Rahewin · Gesta Friderici I imperatoris (1157–1160)

@@ -19,7 +19,7 @@ ficha:
   Ligas: Hansa, liga de Suabia (1376), liga renana, Confederación suiza (1291)
   Predecesor: '[[historia-sacro-imperio-1024-1250|El Imperio de salios y Staufen]]'
   Fuentes principales: autobiografía de Carlos IV, Bula de Oro, recesos de la Hansa, Lorenzo de Březová, crónicas de Zúrich y Lucerna
-relacionados: [historia-sacro-imperio-1024-1250, historia-avinon-cisma, historia-monarquia-papal, historia-ordenes-militares, historia-europa-occidental-1000-1450, historia-eslavos-siglos-vii-x, historia-francia-capetos, historia-inglaterra-1216-1450]
+relacionados: [historia-sacro-imperio-1024-1250, historia-avinon-cisma, historia-monarquia-papal, historia-ordenes-militares, historia-europa-occidental-1000-1450, historia-eslavos-siglos-vii-x, historia-francia-capetos, historia-inglaterra-1216-1450, historia-bohemia-premislidas, historia-hungria-1000-1450, historia-polonia-lituania, historia-escandinavia-1000-1450, historia-ciudades-comercio-medieval]
 fuentes:
   - titulo: Carlos IV · Vita ab eo ipso conscripta (≈ 1350)
   - titulo: Bula de Oro (1356)

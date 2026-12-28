@@ -20,7 +20,7 @@ ficha:
   Predecesor: '[[historia-otones-europa-siglo-x|Francia Occidental carolingia]]'
   Sucesor: casa de Valois, 1328
   Fuentes principales: Raúl Glaber, Suger, Rigord, Guillermo el Bretón, Joinville, Grandes Chroniques, registros de Felipe Augusto, estado de los fuegos de 1328
-relacionados: [historia-otones-europa-siglo-x, historia-europa-occidental-1000-1450, historia-inglaterra-1066-1216, historia-inglaterra-1216-1450, historia-cruzadas-siglo-xiii, historia-saladino-tercera-cruzada, historia-monarquia-papal, historia-avinon-cisma, historia-ordenes-militares, historia-sacro-imperio-1024-1250, historia-cruzadas]
+relacionados: [historia-otones-europa-siglo-x, historia-europa-occidental-1000-1450, historia-inglaterra-1066-1216, historia-inglaterra-1216-1450, historia-cruzadas-siglo-xiii, historia-saladino-tercera-cruzada, historia-monarquia-papal, historia-avinon-cisma, historia-ordenes-militares, historia-sacro-imperio-1024-1250, historia-cruzadas, historia-romanico-gotico, historia-ciudades-comercio-medieval, historia-judios-europa-medieval, historia-universidades-escolastica, historia-literatura-medieval]
 fuentes:
   - titulo: Suger · Vita Ludovici Grossi regis (≈ 1138–1145)
   - titulo: Guillermo el Bretón · Gesta Philippi Augusti (≈ 1214–1220)
@@ -94,7 +94,7 @@ El resto del país se había partido en **castellanías**. Entre 980 y 1060, en 
 
 **Luis VI**, que a los cuarenta y seis años ya no podía montar por el peso, se pasó la vida asaltando torres a caballo por cuenta de abades y vecinos. **Tomás de Marle**, señor de Coucy, colgaba a la gente de los testículos. Cuando en **1124** el emperador Enrique V amenazó Reims, el rey tomó en Saint-Denis un estandarte rojo, la **oriflama**, y acudieron todos, también los condes que no lo obedecían. El emperador se volvió. Se vio por primera vez que Francia era algo más que una familia.
 
-Suger, abad de Saint-Denis desde 1122, hijo de campesinos y pequeño de cuerpo, tenía la cabeza de un ministro. Gobernó el reino durante la segunda cruzada y dejó dinero en caja. Entre **1137** y **1144** reconstruyó la iglesia. Quería que la luz de las piedras preciosas y de los vidrios llevase el alma de lo material a lo inmaterial. En la cabecera combinó cosas que ya existían, el arco apuntado, la bóveda de ojivas y las columnas finas, y dejó casi sin muros un doble deambulatorio. Los obispos invitados a la consagración volvieron a sus diócesis con ganas de tener lo mismo. El **gótico** se llamó durante siglos *obra francesa*.
+Suger, abad de Saint-Denis desde 1122, hijo de campesinos y pequeño de cuerpo, tenía la cabeza de un ministro. Gobernó el reino durante la segunda cruzada y dejó dinero en caja. Entre **1137** y **1144** reconstruyó la iglesia. Quería que la luz de las piedras preciosas y de los vidrios llevase el alma de lo material a lo inmaterial. En la cabecera combinó cosas que ya existían, el arco apuntado, la bóveda de ojivas y las columnas finas, y dejó casi sin muros un doble deambulatorio. Los obispos invitados a la consagración volvieron a sus diócesis con ganas de tener lo mismo. El [[historia-romanico-gotico|**gótico**]] se llamó durante siglos *obra francesa*.
 
 ![Deambulatorio con columnas finas y vidrieras](medios/historia-p16a2/saint-denis.jpg "El deambulatorio de Suger en Saint-Denis, consagrado el 11 de junio de 1144. Foto: Beckstet, CC BY-SA 3.0.")
 
@@ -202,7 +202,7 @@ año; millones de habitantes
 1500; 15
 :::
 
-El campo estaba lleno. En la **Beauce** no quedaba un bosque por talar. Las **ferias de Champaña**, en Troyes, Provins, Lagny y Bar, seis al año, habían sido durante un siglo la bolsa de Europa, donde los paños de Flandes se pagaban con letras de Siena. Desde 1300 los italianos iban por mar a Brujas. En **1315** llovió desde mayo hasta el otoño. Volvió a llover en 1316. No había grano ni para sembrar, y en Tournai se enterró en pocos meses a uno de cada diez vecinos. **William Chester Jordan** (1996) tiene aquella **gran hambruna** por la primera señal de que se había llegado al límite.
+El campo estaba lleno. En la **Beauce** no quedaba un bosque por talar. Las [[historia-ciudades-comercio-medieval|**ferias de Champaña**]], en Troyes, Provins, Lagny y Bar, seis al año, habían sido durante un siglo la bolsa de Europa, donde los paños de Flandes se pagaban con letras de Siena. Desde 1300 los italianos iban por mar a Brujas. En **1315** llovió desde mayo hasta el otoño. Volvió a llover en 1316. No había grano ni para sembrar, y en Tournai se enterró en pocos meses a uno de cada diez vecinos. **William Chester Jordan** (1996) tiene aquella **gran hambruna** por la primera señal de que se había llegado al límite.
 
 Se habían levantado en ciento cincuenta años ochenta catedrales y quinientas iglesias grandes, más piedra que en Egipto, según una cuenta de **Jean Gimpel** que se repite sin comprobarla. La lengua de París se leía en Nápoles, en Chipre y en Londres. Un maestro florentino, **Brunetto Latini**, escribió en ella su enciclopedia porque era, dijo, la más deleitable.
 

@@ -19,7 +19,7 @@ ficha:
   Fuentes principales: Widukindo, Liutprando, Hroswitha, Thietmar, Flodoardo, Richer, Gerberto
   Predecesor: '[[historia-carlomagno-imperio|Imperio carolingio]]'
   Sucesor: dinastía salia en el Imperio (1024); Capetos en Francia
-relacionados: [historia-carlomagno-imperio, historia-europa-occidental-600-1000, historia-eslavos-siglos-vii-x, historia-magiares-pechenegos, historia-dinastia-macedonia, historia-califato-cordoba, historia-cultura-ciencia-al-andalus, historia-vikingos, historia-inglaterra-anglosajona, historia-judios-mozarabes-al-andalus, historia-magreb-egipto-fatimies, historia-europa-occidental-1000-1450, historia-sacro-imperio-1024-1250, historia-francia-capetos, historia-reforma-gregoriana-investiduras]
+relacionados: [historia-carlomagno-imperio, historia-europa-occidental-600-1000, historia-eslavos-siglos-vii-x, historia-magiares-pechenegos, historia-dinastia-macedonia, historia-califato-cordoba, historia-cultura-ciencia-al-andalus, historia-vikingos, historia-inglaterra-anglosajona, historia-judios-mozarabes-al-andalus, historia-magreb-egipto-fatimies, historia-europa-occidental-1000-1450, historia-sacro-imperio-1024-1250, historia-francia-capetos, historia-reforma-gregoriana-investiduras, historia-polonia-lituania, historia-hungria-1000-1450, historia-bohemia-premislidas]
 fuentes:
   - titulo: Widukindo de Corvey · Hechos de los sajones; Liutprando de Cremona · Antapódosis e Historia de Otón; Thietmar de Merseburgo · Crónica
   - titulo: Reuter, T. (ed.) (2000) · The New Cambridge Medieval History III, c. 900–c. 1024. Cambridge, Cambridge University Press

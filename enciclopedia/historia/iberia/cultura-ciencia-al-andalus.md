@@ -9,7 +9,7 @@ orden: 59
 inicio: 800
 fin: 1031
 anclaMapa: 970
-relacionados: [historia-califato-cordoba, historia-emirato-cordoba, historia-almanzor-fitna, historia-cordoba-medina-azahara, historia-sociedad-economia-al-andalus, historia-judios-mozarabes-al-andalus, historia-ciencia-saber-abasi, historia-religion-derecho-islam, historia-abasies]
+relacionados: [historia-califato-cordoba, historia-emirato-cordoba, historia-almanzor-fitna, historia-cordoba-medina-azahara, historia-sociedad-economia-al-andalus, historia-judios-mozarabes-al-andalus, historia-ciencia-saber-abasi, historia-religion-derecho-islam, historia-abasies, historia-universidades-escolastica]
 fuentes:
   - titulo: Samsó, J. (2011) · Las ciencias de los antiguos en al-Andalus. 2.ª ed. Almería, Fundación Ibn Tufayl
   - titulo: Samsó, J. (2020) · On Both Sides of the Strait of Gibraltar. Studies in the History of Medieval Astronomy in the Iberian Peninsula and the Maghrib. Leiden, Brill
@@ -168,7 +168,7 @@ Su ***Tasrif***, «la disposición», es una enciclopedia médica en **treinta l
 
 Acompaña unos **doscientos dibujos** de instrumentos, muchos quizá inventados o adaptados por él. Explica la **ligadura** de las arterias, un fórceps para fetos muertos, suturas con tripa y hasta con hormigas. Aconseja dejar que el pus de un absceso salga poco a poco, y negarse a operar un cáncer extendido, porque nunca ha visto que nadie curara ninguno. Describe a una familia de una aldea en la que los varones se desangraban por cualquier herida y las mujeres no. Es la primera noticia clara de la **hemofilia**.
 
-**Gerardo de Cremona** tradujo la cirugía en Toledo en el siglo XII. **Guy de Chauliac**, en el XIV, la cita docenas de veces.
+[[historia-universidades-escolastica|**Gerardo de Cremona**]] tradujo la cirugía en Toledo en el siglo XII. **Guy de Chauliac**, en el XIV, la cita docenas de veces.
 
 :::debate ¿Fue el padre de la cirugía?
 Los títulos de paternidad no describen nada. Abulcasis depende mucho de **Pablo de Egina**, un bizantino del siglo VII, y no lo oculta. Lo nuevo fueron el orden, los dibujos y la mirada clínica, con casos que le salieron mal. En al-Ándalus apenas dejó discípulos cirujanos. En la Italia y la Francia del siglo XIII, donde se buscaba un manual ilustrado, encontró su público.

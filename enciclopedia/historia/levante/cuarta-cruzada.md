@@ -19,7 +19,7 @@ ficha:
   Estados griegos: Nicea (1204–1261), Epiro (1205–1479), Trebisonda (1204–1461)
   Estados francos de Grecia: Tesalónica (1204–1224), Acaya (1205–1432), Atenas (1205–1458), Naxos (1207–1566)
   Fuentes principales: Godofredo de Villehardouin, Roberto de Clari, Nicetas Coniates, Gunther de Pairis, cartas de Inocencio III
-relacionados: [historia-cruzadas, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-monarquia-papal, historia-bizancio-602-1025, historia-dinastia-macedonia, historia-sociedad-cultura-bizancio-medio, historia-europa-occidental-1000-1450]
+relacionados: [historia-cruzadas, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-monarquia-papal, historia-bizancio-602-1025, historia-dinastia-macedonia, historia-sociedad-cultura-bizancio-medio, historia-europa-occidental-1000-1450, historia-bizancio-1025-1204, historia-bizancio-1204-1453, historia-venecia-genova, historia-balcanes-1018-1459]
 fuentes:
   - titulo: Godofredo de Villehardouin · La conquête de Constantinople (≈ 1207–1213)
   - titulo: Roberto de Clari · La conquête de Constantinople (≈ 1216)
