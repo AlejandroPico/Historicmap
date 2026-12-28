@@ -18,7 +18,7 @@ ficha:
   Poderes principales: reino franco e imperio carolingio, reino lombardo, reinos anglosajones, reinos otoniano y capeto
   Centros: París, Metz, Aquisgrán, Pavía, Roma, Dorestad, Winchester, York, Magdeburgo
   Predecesor: '[[historia-migraciones-reinos-sucesores|Migraciones y reinos sucesores]]'
-relacionados: [historia-migraciones-reinos-sucesores, historia-merovingios-carolingios, historia-carlomagno-imperio, historia-otones-europa-siglo-x, historia-inglaterra-anglosajona, historia-vikingos, historia-francos-clodoveo, historia-eslavos-siglos-vii-x, historia-magiares-pechenegos, historia-bizancio-602-1025, historia-mundo-islamico-600-1000, historia-emirato-cordoba, historia-sociedad-economia-islam]
+relacionados: [historia-migraciones-reinos-sucesores, historia-merovingios-carolingios, historia-carlomagno-imperio, historia-otones-europa-siglo-x, historia-inglaterra-anglosajona, historia-vikingos, historia-francos-clodoveo, historia-eslavos-siglos-vii-x, historia-magiares-pechenegos, historia-bizancio-602-1025, historia-mundo-islamico-600-1000, historia-emirato-cordoba, historia-sociedad-economia-islam, historia-europa-occidental-1000-1450]
 fuentes:
   - titulo: Wickham, C. (2005) · Framing the Early Middle Ages. Europe and the Mediterranean, 400–800. Oxford, Oxford University Press
     doi: 10.1093/acprof:oso/9780199264490.001.0001

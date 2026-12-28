@@ -224,7 +224,7 @@ países: DNK, NOR, SWE, ISL, GRL, FIN
 
 ## Historia posterior
 
-La era vikinga terminó, según la convención, en el 1066, cuando el rey **Harald Hardrada** de Noruega murió en la batalla de **Stamford Bridge** al intentar conquistar Inglaterra, pocos días antes de que Guillermo de Normandía, descendiente de Rollón, ganara la batalla de Hastings. Los reinos escandinavos entraron entonces en la Europa cristiana de los arzobispados —Lund en 1104, Nidaros en 1153, Uppsala en 1164—, las cruzadas bálticas y las monarquías feudales. Tras la Unión de Kalmar, Suecia se convirtió en el siglo XVII en una gran potencia del Báltico, y Dinamarca-Noruega mantuvo el control de los estrechos y del Atlántico norte. La lengua de los vikingos sobrevive casi intacta en el islandés moderno, que permite leer las sagas medievales sin apenas dificultad.
+La era vikinga terminó, según la convención, en el 1066, cuando el rey **Harald Hardrada** de Noruega murió en la batalla de **Stamford Bridge** al intentar conquistar Inglaterra, pocos días antes de que Guillermo de Normandía, descendiente de Rollón, ganara la [[historia-inglaterra-1066-1216|batalla de Hastings]]. Los reinos escandinavos entraron entonces en la Europa cristiana de los arzobispados —Lund en 1104, Nidaros en 1153, Uppsala en 1164—, las cruzadas bálticas y las monarquías feudales. Tras la Unión de Kalmar, Suecia se convirtió en el siglo XVII en una gran potencia del Báltico, y Dinamarca-Noruega mantuvo el control de los estrechos y del Atlántico norte. La lengua de los vikingos sobrevive casi intacta en el islandés moderno, que permite leer las sagas medievales sin apenas dificultad.
 
 ## Importancia
 

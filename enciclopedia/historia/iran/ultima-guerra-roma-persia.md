@@ -122,7 +122,7 @@ Heraclio tardó una década en estar preparado. Rebajó a la mitad los sueldos. 
 El **5 de abril del 622**, lunes después de Pascua, había cruzado a Asia. Hacía más de dos siglos que un emperador reinante no mandaba el ejército en campaña lejos de la capital, si se deja aparte la derrota del 613. Entrenó a los reclutas en Bitinia y venció a Shahrbaraz en un encuentro invernal. La propaganda añadió un tono nuevo. Los soldados luchaban por la Cruz y por las iglesias quemadas; Jorge de Pisidia promete la gloria a los caídos.
 
 :::debate ¿La primera cruzada?
-Guillermo de Tiro empezó en el siglo XII su historia de las cruzadas con Heraclio. Teófanes le atribuye discursos en los que los muertos en combate son mártires. **Stoyanov** y otros piensan que el lenguaje de guerra santa existió y tuvo fines movilizadores, pero que la Iglesia de Oriente nunca aceptó la idea del soldado mártir. Tres siglos y medio después, un patriarca se la negó en redondo al emperador Nicéforo Focas.
+Guillermo de Tiro empezó en el siglo XII su historia de [[historia-cruzadas|las cruzadas]] con Heraclio. Teófanes le atribuye discursos en los que los muertos en combate son mártires. **Stoyanov** y otros piensan que el lenguaje de guerra santa existió y tuvo fines movilizadores, pero que la Iglesia de Oriente nunca aceptó la idea del soldado mártir. Tres siglos y medio después, un patriarca se la negó en redondo al emperador Nicéforo Focas.
 :::
 
 ### Al otro lado de las montañas

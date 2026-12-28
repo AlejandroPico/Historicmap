@@ -2165,3 +2165,14 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Método de coherencia: comparar todas las cronologías (`:::linea-tiempo` y tablas de fechas) por palabras en común y año distinto. Dio cuatro discordancias reales, en CHANGELOG. Las páginas de P16 conviene cotejarlas igual.
 - El panorama del siglo X acaba en «El relato seguirá en el panorama del siglo XI»; enlazarlo en P16-H y añadir la época siguiente al final de `alta-edad-media`.
 - Por revisar en P25: proporción de la población mundial bajo los omeyas y los Tang (≈ 740), población de Constantinopla hacia el 750, fecha de la conversión de la mayoría en al-Ándalus, inscripción del anillo de Birka.
+
+## 140. Enciclopedia · P16-A, 1.ª parte · 0.114.0 · 28/12/2026
+
+- 16 páginas. Las 7 de cruzadas están en `levante/` (orden 70–76, padre `historia-levante` → `historia-cruzadas`) y las 9 de Europa en `europa/` (orden 70–78, padre `historia-europa-occidental-600-1000` → `historia-europa-occidental-1000-1450`). Medios en `medios/historia-p16a1/` (cruzadas) y `medios/historia-p16a2/` (Europa).
+- Ids: `historia-cruzadas`, `historia-primera-cruzada`, `historia-estados-latinos-oriente`, `historia-ordenes-militares`, `historia-saladino-tercera-cruzada`, `historia-cuarta-cruzada`, `historia-cruzadas-siglo-xiii`, `historia-europa-occidental-1000-1450`, `historia-reforma-gregoriana-investiduras`, `historia-monarquia-papal`, `historia-avinon-cisma`, `historia-sacro-imperio-1024-1250`, `historia-sacro-imperio-1250-1450`, `historia-francia-capetos`, `historia-inglaterra-1066-1216`, `historia-inglaterra-1216-1450`.
+- Reparto con otras fases: la peste negra y la guerra de los Cien Años solo se mencionan (P16-F); las órdenes ibéricas y las cruzadas en Hispania, también (P16-B); los mamelucos, lo justo para Acre.
+- Mapa: `BURGUNDY-DUCHY` no se muestra entre 1018 y 1384; `HIST-Q71747` (Bretaña) tiene un hueco entre 1188 y 1205; Edesa acaba en 1151.
+- Buscar imágenes: la API de búsqueda de Commons limita mucho las peticiones. Es mucho más rápido pedir de una vez las imágenes de un artículo de Wikipedia (`generator=images` con `imageinfo`), que da título, licencia, autor y tamaño.
+- Cotejo de cronologías 995–1530: ninguna discordancia entre páginas.
+- Por revisar en P25: cifras de participantes en la primera cruzada y de muertos en Jerusalén, población franca del reino, superficie de hogares cátaros, ingresos de Aviñón, población de ciudades hacia 1300, fechas de las monedas de luto de Mardin.
+- Sin imagen libre adecuada o no encontrada: Montségur, Peñíscola, altar cruzado del Santo Sepulcro, Svælget 2.

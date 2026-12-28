@@ -19,7 +19,7 @@ ficha:
   Moneda: tremís de oro en el siglo VII; sceattas; penique de plata desde ≈ 760
   Predecesor: '[[historia-britania-posromana-anglosajones|Britania posromana y primeros reinos]]'
   Sucesor: reinado de Eduardo el Confesor y conquista normanda (1066)
-relacionados: [historia-britania-posromana-anglosajones, historia-irlanda-pictos-escotos, historia-vikingos, historia-vikingos-atlantico-norte, historia-europa-occidental-600-1000, historia-carlomagno-imperio, historia-otones-europa-siglo-x, historia-burgundios-alamanes-otros, cultura-sajones-frisones-y-anglosajones, cultura-gaelicos-y-pictos, cultura-britones-de-britania-y-armorica, cultura-daneses-vikingos-y-union-de-kalmar]
+relacionados: [historia-britania-posromana-anglosajones, historia-irlanda-pictos-escotos, historia-vikingos, historia-vikingos-atlantico-norte, historia-europa-occidental-600-1000, historia-carlomagno-imperio, historia-otones-europa-siglo-x, historia-burgundios-alamanes-otros, cultura-sajones-frisones-y-anglosajones, cultura-gaelicos-y-pictos, cultura-britones-de-britania-y-armorica, cultura-daneses-vikingos-y-union-de-kalmar, historia-inglaterra-1066-1216]
 fuentes:
   - titulo: Beda · Historia eclesiástica del pueblo de los anglos (731); Crónica anglosajona; Asser · Vida del rey Alfredo (893); Anales de Ulster
   - titulo: DeGregorio, S. (ed.) (2010) · The Cambridge Companion to Bede. Cambridge, Cambridge University Press
@@ -241,7 +241,7 @@ Hay también casi cien **adivinanzas** en un libro de Exeter, algunas obscenas c
 
 ### La gente
 
-Vivían en la Inglaterra del año 1000 quizá entre un millón y medio y dos millones de personas. El *Domesday Book* de 1086 cuenta todavía un diez por ciento de **esclavos**. En un diálogo para aprender latín, el abad **Elfrico** hace hablar a un labrador: salgo al alba, unzo los bueyes, y por duro que sea el invierno no me quedo en casa por miedo a mi señor; es mucho trabajo, porque no soy libre.
+Vivían en la Inglaterra del año 1000 quizá entre un millón y medio y dos millones de personas. El [[historia-inglaterra-1066-1216|*Domesday Book*]] de 1086 cuenta todavía un diez por ciento de **esclavos**. En un diálogo para aprender latín, el abad **Elfrico** hace hablar a un labrador: salgo al alba, unzo los bueyes, y por duro que sea el invierno no me quedo en casa por miedo a mi señor; es mucho trabajo, porque no soy libre.
 
 Desde el siglo VIII se vuelve a comer pescado de mar, y hacia el año 1000, mucho. Se difunden el arado pesado, los campos abiertos y los pueblos con iglesia y casa del señor. Las mujeres heredaban y testaban. **Wynflaed**, hacia el 950, deja en su testamento tierras, libros, un caballo manso, una copa y a varias personas por su nombre, unas para ser vendidas y otras para ser libres.
 
@@ -374,6 +374,6 @@ En el atlas pueden compararse la [[@HIST-Q107299 680|Northumbria de Ecgfrith]], 
 
 ## Importancia
 
-La historia de Inglaterra suele empezar en 1066, como si lo anterior fuera un borrador. Los normandos encontraron un país con condados que han durado hasta 1974, un impuesto que se cobraba, un registro de quién debía cuánto y un idioma en el que se redactaban leyes. Lo único que tuvieron que hacer fue ponerse a la cabeza.
+La historia de Inglaterra suele empezar en [[historia-inglaterra-1066-1216|1066]], como si lo anterior fuera un borrador. Los normandos encontraron un país con condados que han durado hasta 1974, un impuesto que se cobraba, un registro de quién debía cuánto y un idioma en el que se redactaban leyes. Lo único que tuvieron que hacer fue ponerse a la cabeza.
 
 En la otra orilla del mar de Irlanda y al norte del Forth las cosas siguieron un camino diferente. Allí hubo reyes que podían ganar todas las batallas sin poder dejar a sus hijos una administración. De un lado quedaron los peniques, y del otro, los libros. En el de Kells, en una de las páginas más solemnes, los ratones se han llevado una hostia, y los gatos los miran sin decidirse.

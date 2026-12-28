@@ -187,7 +187,7 @@ La segunda cúpula se rompió dos veces. En el **989** cayó el lado oeste, que 
 
 ### Catedral, mezquita, museo, mezquita
 
-Durante novecientos dieciséis años fue la iglesia de los emperadores. Allí se coronaban, allí se dejó en 1054 la excomunión que se suele tomar como fecha del cisma entre Roma y Constantinopla. Los mosaicos con figuras que se ven hoy, la Virgen del ábside, los emperadores arrodillados, la *Deesis*, son de entre el **867** y el siglo XIII. Los cruzados la saquearon en **1204** y fue catedral latina hasta el 1261.
+Durante novecientos dieciséis años fue la iglesia de los emperadores. Allí se coronaban, allí se dejó en 1054 la excomunión que se suele tomar como fecha del cisma entre Roma y Constantinopla. Los mosaicos con figuras que se ven hoy, la Virgen del ábside, los emperadores arrodillados, la *Deesis*, son de entre el **867** y el siglo XIII. Los cruzados [[historia-cuarta-cruzada|la saquearon en **1204**]] y fue catedral latina hasta el 1261.
 
 El **29 de mayo de 1453**, día de la conquista otomana, **Mehmed II** entró, ordenó respetar el edificio y la convirtió en mezquita. Se le agregaron nicho de oración, púlpito, cuatro minaretes en tiempos distintos, escuela, biblioteca y tumbas de sultanes. Las figuras se fueron tapando poco a poco. Los viajeros del siglo XVII todavía veían algunas. En **1847–1849** los hermanos **Fossati**, suizos, la restauraron para el sultán **Abdülmecid**, destaparon los mosaicos, los dibujaron y los volvieron a cubrir. Los ocho grandes medallones con caligrafía, obra de **Kazasker Mustafa İzzet**, son de entonces.
 

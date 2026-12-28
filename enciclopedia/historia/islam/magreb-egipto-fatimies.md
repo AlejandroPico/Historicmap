@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Ibrahim ibn al-Aglab, Idris II, Abd al-Rahmán ibn Rustam, Ahmad ibn Tulun, Kafur, al-Mahdi, al-Muizz, al-Aziz"
   Predecesor: "Exarcado bizantino de África, reinos mauros, Egipto bizantino"
   Sucesor: "Ziríes en Ifriqiya, califato fatimí de El Cairo (hasta 1171), almorávides"
-relacionados: [historia-mundo-islamico-600-1000, historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-arte-arquitectura-islamica-temprana, historia-vandalos-africa, historia-africa-egipto-romanos, historia-nubia-1-600, historia-numidia-mauritania]
+relacionados: [historia-mundo-islamico-600-1000, historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-arte-arquitectura-islamica-temprana, historia-vandalos-africa, historia-africa-egipto-romanos, historia-nubia-1-600, historia-numidia-mauritania, historia-saladino-tercera-cruzada, historia-estados-latinos-oriente]
 fuentes:
   - titulo: Fenwick, C. (2020) · Early Islamic North Africa. A New Perspective. Londres, Bloomsbury
   - titulo: Brett, M. (2017) · The Fatimid Empire. Edimburgo, Edinburgh University Press
@@ -235,7 +235,7 @@ El Cairo era una ciudad cerrada para el califa, sus guardias y sus servicios; el
 Cristianos y judíos ocuparon cargos altos. Al-Aziz tuvo una esposa o concubina cristiana melquita, cuyos hermanos fueron patriarcas, y un visir cristiano, **Isa ibn Nasturus**. El país exportaba **lino** y se convirtió en la bisagra entre el Mediterráneo y el mar Rojo. Los mercaderes de Amalfi tenían ya un barrio, que fue atacado en el 996 por un rumor sobre el incendio de la flota. La gran sombra del reinado siguiente, el de **al-Hákim**, con sus prohibiciones cambiantes y la persecución de cristianos y judíos entre 1004 y 1012, pertenece ya al siglo XI, igual que el origen de los drusos.
 
 :::debate ¿Una dinastía chií en un país suní?
-**Fuerza ajena.** Una interpretación destaca la distancia: soldados bereberes, luego turcos y negros enfrentados entre sí, y una doctrina reservada que nunca echó raíces en Egipto. Cuando Saladino la suprimió, en 1171, nadie salió a la calle.
+**Fuerza ajena.** Una interpretación destaca la distancia: soldados bereberes, luego turcos y negros enfrentados entre sí, y una doctrina reservada que nunca echó raíces en Egipto. Cuando [[historia-saladino-tercera-cruzada|Saladino]] la suprimió, en 1171, nadie salió a la calle.
 
 **Un programa universal.** **Michael Brett** insiste en que no se proponían convertir a Egipto, sino ser reconocidos como imanes por todos los musulmanes. Sus misioneros trabajaban en el Yemen, el Sind y Asia central, y en La Meca se rezaba por ellos desde el 970 aproximadamente.
 

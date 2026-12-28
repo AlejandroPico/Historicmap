@@ -345,9 +345,15 @@ En América, [[historia-mayas-clasico-tardio|los mayas del Clásico tardío]], c
 
 El panorama de esta fase es [[historia-panorama-601-1000|la época de los califatos y los Tang (601–1000)]], con los siglos [[historia-panorama-siglo-7-dc|VII]], [[historia-panorama-siglo-8-dc|VIII]], [[historia-panorama-siglo-9-dc|IX]] y [[historia-panorama-siglo-10-dc|X]].
 
+### Del año 1000 a 1450
+
+[[historia-europa-occidental-1000-1450|La Europa occidental entre 1000 y 1450]] presenta el conjunto: el campo, las ciudades, el dinero, los señores y la crisis del siglo XIV. La Iglesia ocupa tres páginas, [[historia-reforma-gregoriana-investiduras|la reforma gregoriana y las investiduras]], [[historia-monarquia-papal|la monarquía papal, los herejes y los frailes]] y [[historia-avinon-cisma|Aviñón, el Gran Cisma y los concilios]]. El Imperio, dos, [[historia-sacro-imperio-1024-1250|salios y Staufen]] y [[historia-sacro-imperio-1250-1450|el Imperio después de 1250]], con Bohemia, los husitas, la Hansa y los suizos. Siguen [[historia-francia-capetos|la Francia de los Capetos]], [[historia-inglaterra-1066-1216|Inglaterra de Hastings a la Carta Magna]] y [[historia-inglaterra-1216-1450|Inglaterra, Gales, Escocia e Irlanda hasta 1450]].
+
+[[historia-cruzadas|Las Cruzadas]] forman una serie: [[historia-primera-cruzada|la primera]], [[historia-estados-latinos-oriente|los Estados latinos de Oriente]], [[historia-ordenes-militares|las órdenes militares]], [[historia-saladino-tercera-cruzada|Saladino y la tercera cruzada]], [[historia-cuarta-cruzada|la cuarta y el Imperio latino]] y [[historia-cruzadas-siglo-xiii|las del siglo XIII]].
+
 ### Lo que vendrá
 
-El plan de la Historia avanza por fases cronológicas. Están completas las del **3500 a. C. al 1000 d. C.**, con sus panoramas por siglo. Las fases siguientes recorrerán la plenitud y el final de la Edad Media, la expansión europea y la historia moderna y contemporánea, hasta el presente. Cada una añadirá sus **panoramas por siglo** y, al final, los **anales anuales**, que cubrirán como mínimo desde el 3000 a. C. hasta hoy.
+El plan de la Historia avanza por fases cronológicas. Están completas las del **3500 a. C. al 1000 d. C.**, con sus panoramas por siglo. Está empezada la que va de 1000 a 1450. Las siguientes recorrerán la expansión europea y la historia moderna y contemporánea, hasta el presente. Cada una añadirá sus **panoramas por siglo** y, al final, los **anales anuales**, que cubrirán como mínimo desde el 3000 a. C. hasta hoy.
 
 ## Principios de redacción
 

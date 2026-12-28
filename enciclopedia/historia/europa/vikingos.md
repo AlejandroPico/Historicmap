@@ -19,7 +19,7 @@ ficha:
   Escritura: runas del futhark joven, de 16 signos
   Predecesor: '[[cultura-germanos-nordicos-gautas-suiones-y-gutas|Escandinavia de Vendel y Gudme]]'
   Sucesor: reinos medievales de Dinamarca, Noruega y Suecia; Islandia; Normandía
-relacionados: [historia-europa-occidental-600-1000, historia-vikingos-atlantico-norte, historia-rus-kiev-origenes, historia-inglaterra-anglosajona, historia-carlomagno-imperio, historia-otones-europa-siglo-x, historia-emirato-cordoba, historia-burgundios-alamanes-otros, historia-iran-asia-central-islamicos, historia-sociedad-economia-islam, historia-bronce-nordico, cultura-daneses-vikingos-y-union-de-kalmar, cultura-germanos-nordicos-gautas-suiones-y-gutas, cultura-sami-y-samoyedos, humanidad-paleogenomica]
+relacionados: [historia-europa-occidental-600-1000, historia-vikingos-atlantico-norte, historia-rus-kiev-origenes, historia-inglaterra-anglosajona, historia-carlomagno-imperio, historia-otones-europa-siglo-x, historia-emirato-cordoba, historia-burgundios-alamanes-otros, historia-iran-asia-central-islamicos, historia-sociedad-economia-islam, historia-bronce-nordico, cultura-daneses-vikingos-y-union-de-kalmar, cultura-germanos-nordicos-gautas-suiones-y-gutas, cultura-sami-y-samoyedos, humanidad-paleogenomica, historia-inglaterra-1066-1216]
 fuentes:
   - titulo: Brink, S. y Price, N. (eds.) (2008) · The Viking World. Londres, Routledge
     doi: 10.4324/9780203412770

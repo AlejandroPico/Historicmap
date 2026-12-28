@@ -229,7 +229,7 @@ Dos documentos permiten asomarse a ella.
 
 Los neumas de León indican si la melodía sube o baja, y no cuánto. Solo unas veinte piezas, copiadas después con otra notación, se pueden cantar. **Emma Hornby** y **Rebecca Maloy** analizan por ordenador los miles restantes. No recuperan las notas y sí la forma: qué palabras se alargaban, dónde se repetía un giro, cómo se subrayaba una idea.
 
-**Gregorio VII** impuso el rito romano en los reinos peninsulares, y Castilla lo aceptó en el concilio de Burgos de **1080**. La tradición cuenta que se echaron los dos misales al fuego y que el hispánico saltó de las llamas. Se mantuvo en seis parroquias de Toledo. El cardenal **Cisneros** imprimió en 1500 sus libros y fundó una capilla en la catedral donde se celebra todavía.
+[[historia-reforma-gregoriana-investiduras|**Gregorio VII**]] impuso el rito romano en los reinos peninsulares, y Castilla lo aceptó en el concilio de Burgos de **1080**. La tradición cuenta que se echaron los dos misales al fuego y que el hispánico saltó de las llamas. Se mantuvo en seis parroquias de Toledo. El cardenal **Cisneros** imprimió en 1500 sus libros y fundó una capilla en la catedral donde se celebra todavía.
 
 ## Escribir
 

@@ -18,7 +18,7 @@ ficha:
   Población de la capital: "Bagdad, varios cientos de miles de habitantes en el siglo IX (estimaciones de 300.000 a más de 500.000)"
   Predecesor: "omeyas de Damasco"
   Sucesor: "continúan bajo tutela buyí y selyúcida hasta 1258"
-relacionados: [historia-mundo-islamico-600-1000, historia-omeyas-damasco, historia-ciencia-saber-abasi, historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-arte-arquitectura-islamica-temprana, historia-iran-asia-central-islamicos, historia-magreb-egipto-fatimies, historia-coran, historia-sasanidas, historia-religion-cultura-sasanida]
+relacionados: [historia-mundo-islamico-600-1000, historia-omeyas-damasco, historia-ciencia-saber-abasi, historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-arte-arquitectura-islamica-temprana, historia-iran-asia-central-islamicos, historia-magreb-egipto-fatimies, historia-coran, historia-sasanidas, historia-religion-cultura-sasanida, historia-cruzadas-siglo-xiii]
 fuentes:
   - titulo: El-Hibri, T. (2021) · The Abbasid Caliphate. A History. Cambridge, Cambridge University Press
     doi: 10.1017/9781316869567

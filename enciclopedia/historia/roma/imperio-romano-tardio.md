@@ -289,7 +289,7 @@ La geografía explica mucho. Quien cruzaba el Danubio podía saquear los Balcane
 
 Constantino eligió en el **324** una vieja colonia griega, **Bizancio**, y la inauguró el **11 de mayo del 330**. Estaba entre el Danubio y el Éufrates, defendida por el mar en tres de sus lados. Su fundación se cuenta en [[historia-constantino|la página del emperador]].
 
-La ciudad creció con prisa. **Valente** terminó en el 373 su gran acueducto. **Teodosio I** la convirtió en residencia estable y celebró allí el concilio del 381. En el **413**, bajo Teodosio II, se levantó tierra adentro una muralla doble, con foso, noventa y seis torres y casi seis kilómetros de longitud. Un terremoto la dañó en el **447**, con Atila en camino, y los equipos del circo la repararon en sesenta días. Nadie la tomó por asalto hasta el 1204, y aun entonces los cruzados entraron por el lado del mar.
+La ciudad creció con prisa. **Valente** terminó en el 373 su gran acueducto. **Teodosio I** la convirtió en residencia estable y celebró allí el concilio del 381. En el **413**, bajo Teodosio II, se levantó tierra adentro una muralla doble, con foso, noventa y seis torres y casi seis kilómetros de longitud. Un terremoto la dañó en el **447**, con Atila en camino, y los equipos del circo la repararon en sesenta días. Nadie la tomó por asalto hasta [[historia-cuarta-cruzada|el 1204]], y aun entonces los cruzados entraron por el lado del mar.
 
 ![Muralla de Teodosio II en Estambul](medios/historia-p14b1/muralla-teodosiana.jpg "La muralla terrestre de Teodosio II, en Estambul, con un tramo restaurado y las huertas que ocupan el antiguo foso. Foto: Middle East Minorities, CC BY 4.0")
 

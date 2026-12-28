@@ -346,7 +346,7 @@ El veneno solo consta en un texto escrito en el reino de Asturias dentro de una 
 
 **Ervigio** (680–687) comenzó débil y lo sabía. Perdonó a los castigados por la ley militar, moderó sus penas y pidió a los nobles que llevasen al combate a la **décima parte** de sus esclavos. La frase con que lo justifica ha hecho fortuna. Los señores preferían trabajar sus campos con multitud de siervos y no presentaban ni a la vigésima parte.
 
-Publicó una **revisión del *Liber***, en vigor desde el 21 de octubre del 681. En el **683** el decimotercer concilio aprobó una garantía sin igual en su época. A ningún palatino ni obispo se le podría quitar el cargo, encarcelar, torturar ni confiscar sin un juicio público ante sus iguales. Se devolvieron bienes y honores a los cómplices de Paulo y se perdonaron los impuestos atrasados hasta el primer año del reinado. Se ha comparado con la Carta Magna. El privilegio era para unos cientos de personas y el recaudador tenía que cobrar los siguientes.
+Publicó una **revisión del *Liber***, en vigor desde el 21 de octubre del 681. En el **683** el decimotercer concilio aprobó una garantía sin igual en su época. A ningún palatino ni obispo se le podría quitar el cargo, encarcelar, torturar ni confiscar sin un juicio público ante sus iguales. Se devolvieron bienes y honores a los cómplices de Paulo y se perdonaron los impuestos atrasados hasta el primer año del reinado. Se ha comparado con la [[historia-inglaterra-1066-1216|Carta Magna]]. El privilegio era para unos cientos de personas y el recaudador tenía que cobrar los siguientes.
 
 ### Purga y juramento
 

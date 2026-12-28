@@ -19,7 +19,7 @@ ficha:
   Fuentes principales: Widukindo, Liutprando, Hroswitha, Thietmar, Flodoardo, Richer, Gerberto
   Predecesor: '[[historia-carlomagno-imperio|Imperio carolingio]]'
   Sucesor: dinastía salia en el Imperio (1024); Capetos en Francia
-relacionados: [historia-carlomagno-imperio, historia-europa-occidental-600-1000, historia-eslavos-siglos-vii-x, historia-magiares-pechenegos, historia-dinastia-macedonia, historia-califato-cordoba, historia-cultura-ciencia-al-andalus, historia-vikingos, historia-inglaterra-anglosajona, historia-judios-mozarabes-al-andalus, historia-magreb-egipto-fatimies]
+relacionados: [historia-carlomagno-imperio, historia-europa-occidental-600-1000, historia-eslavos-siglos-vii-x, historia-magiares-pechenegos, historia-dinastia-macedonia, historia-califato-cordoba, historia-cultura-ciencia-al-andalus, historia-vikingos, historia-inglaterra-anglosajona, historia-judios-mozarabes-al-andalus, historia-magreb-egipto-fatimies, historia-europa-occidental-1000-1450, historia-sacro-imperio-1024-1250, historia-francia-capetos, historia-reforma-gregoriana-investiduras]
 fuentes:
   - titulo: Widukindo de Corvey · Hechos de los sajones; Liutprando de Cremona · Antapódosis e Historia de Otón; Thietmar de Merseburgo · Crónica
   - titulo: Reuter, T. (ed.) (2000) · The New Cambridge Medieval History III, c. 900–c. 1024. Cambridge, Cambridge University Press
@@ -326,6 +326,6 @@ En el atlas se distinguen la [[@EAST-FRANCIA 920|Francia oriental de Enrique I]]
 
 ## Importancia
 
-El siglo X dejó repartidos los papeles de los mil años siguientes. Un emperador que necesitaba ir a Roma a buscar la corona y al que los romanos no querían. Un rey en París con muy poca tierra, la suerte de tener siempre un hijo y todo el tiempo por delante. Dos reinos nuevos en el este, bautizados y armados, que no dependían de ninguno.
+El siglo X dejó repartidos los papeles de los mil años siguientes. [[historia-sacro-imperio-1024-1250|Un emperador]] que necesitaba ir a Roma a buscar la corona y al que los romanos no querían. [[historia-francia-capetos|Un rey en París]] con muy poca tierra, la suerte de tener siempre un hijo y todo el tiempo por delante. Dos reinos nuevos en el este, bautizados y armados, que no dependían de ninguno.
 
 Lo que Baronio llamó oscuridad es en parte una costumbre de los archivos. Se escribió menos en el palacio y más en el campo, en contratos de venta, donaciones y pleitos por un prado. Mientras un papa vestido de muerto respondía por boca de un diácono, alguien estaba plantando viñas en una ladera que no había tenido nunca dueño conocido.

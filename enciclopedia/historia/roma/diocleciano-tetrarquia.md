@@ -89,7 +89,7 @@ El **1 de marzo del 293** el colegio se amplió con dos **césares**, ayudantes 
 
 No eran cuatro Imperios. Las leyes salían a nombre de todos y Diocleciano mandaba sin discusión. Un panegirista lo comparó con el director de un coro.
 
-Sus retratos dicen lo mismo. En los grupos de **pórfido** de Venecia, hechos en Oriente y robados de Constantinopla por los cruzados en 1204, los cuatro se abrazan de dos en dos, idénticos, con la mano en la espada. Solo la barba separa a los mayores. En **1965** apareció en Estambul el pie que falta a uno de ellos. Nada recuerda a los rostros cansados de Decio o de Filipo. Lo que se retrata es una institución.
+Sus retratos dicen lo mismo. En los grupos de **pórfido** de Venecia, hechos en Oriente y robados de Constantinopla por los [[historia-cuarta-cruzada|cruzados en 1204]], los cuatro se abrazan de dos en dos, idénticos, con la mano en la espada. Solo la barba separa a los mayores. En **1965** apareció en Estambul el pie que falta a uno de ellos. Nada recuerda a los rostros cansados de Decio o de Filipo. Lo que se retrata es una institución.
 
 ![Los tetrarcas de San Marcos](medios/historia-p14b1/tetrarcas-venecia.jpg "Los cuatro tetrarcas, pórfido egipcio, hacia el 300, en una esquina de la basílica de San Marcos de Venecia. Foto: Archaeodontosaurus, CC BY-SA 4.0")
 

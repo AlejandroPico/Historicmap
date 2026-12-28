@@ -175,7 +175,7 @@ Comparados, los imperios del I milenio a. C. muestran un aprendizaje. Asiria inv
 
 ### La idea de la sucesión de imperios
 
-Los imperios del I milenio a. C. dejaron una idea que la historiografía occidental conservó durante dos mil años: la de una **sucesión de imperios universales**. Heródoto y Ctesias describieron la historia de Asia como la sucesión de Asiria, Media y Persia; el libro de **Daniel**, en el siglo II a. C., interpretó el sueño de Nabucodonosor y la visión de las cuatro bestias como cuatro reinos —Babilonia, Media, Persia y Grecia— a los que seguiría el reino de Dios. Los autores romanos añadieron Roma como quinto imperio, y los cristianos medievales hicieron del Sacro Imperio el heredero de esa sucesión, la *translatio imperii*.
+Los imperios del I milenio a. C. dejaron una idea que la historiografía occidental conservó durante dos mil años: la de una **sucesión de imperios universales**. Heródoto y Ctesias describieron la historia de Asia como la sucesión de Asiria, Media y Persia; el libro de **Daniel**, en el siglo II a. C., interpretó el sueño de Nabucodonosor y la visión de las cuatro bestias como cuatro reinos —Babilonia, Media, Persia y Grecia— a los que seguiría el reino de Dios. Los autores romanos añadieron Roma como quinto imperio, y los cristianos medievales hicieron del [[historia-sacro-imperio-1024-1250|Sacro Imperio]] el heredero de esa sucesión, la *translatio imperii*.
 
 ### Las técnicas
 

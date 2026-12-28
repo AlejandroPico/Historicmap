@@ -1,5 +1,13 @@
 # Historial de versiones
 
+## 0.114.0 · 28 de diciembre de 2026
+
+- Enciclopedia P16-A (1.ª parte) · Europa occidental y las Cruzadas, 1000–1450: 16 páginas (≈ 75.000 palabras) y 76 imágenes.
+  - Cruzadas: visión de conjunto, primera cruzada, Estados latinos de Oriente, órdenes militares, Saladino y la tercera cruzada, cuarta cruzada e Imperio latino, cruzadas del siglo XIII y fin de Acre.
+  - Europa: síntesis 1000–1450, reforma gregoriana e investiduras, monarquía papal (con herejes, Inquisición y frailes), Aviñón, Cisma y concilios, Sacro Imperio 1024–1250 y 1250–1450, Francia de los Capetos, Inglaterra 1066–1216 e islas Británicas 1216–1450.
+- Enlaces a estas páginas desde 24 anteriores y sección «Del año 1000 a 1450» en la portada de Historia.
+- La fase P16-A queda dividida en dos entregas; el contenido de la segunda está en `PLAN.md`.
+
 ## 0.113.0 · 28 de diciembre de 2026
 
 - Enciclopedia P15-F · Panoramas del 600 al 1000: 5 páginas (≈ 28.500 palabras) y 5 imágenes: la época de los califatos y los Tang (601–1000) y los siglos VII, VIII, IX y X, por regiones y con más de 60 fechas cada uno. Salen solos en «El mundo en *año*».

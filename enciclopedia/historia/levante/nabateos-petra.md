@@ -245,7 +245,7 @@ El reino que no contó su propia historia dejó, por esa vía, uno de los sistem
 
 ## Burckhardt y la vuelta de Petra
 
-Los cruzados tuvieron allí dos castillos en el siglo XII. Después, Europa olvidó dónde estaba. No la habían perdido, por supuesto, los **bdul** y los liathne, que vivían en ella y en los alrededores.
+Los [[historia-estados-latinos-oriente|cruzados]] tuvieron allí dos castillos en el siglo XII. Después, Europa olvidó dónde estaba. No la habían perdido, por supuesto, los **bdul** y los liathne, que vivían en ella y en los alrededores.
 
 En 1812, el suizo **Johann Ludwig Burckhardt**, de veintisiete años, viajaba de Siria a El Cairo vestido de musulmán, con el nombre de **Ibrahim ibn Abdallah**, para preparar una exploración del Níger. Oyó hablar de unas ruinas maravillosas en el valle de Musa. Para poder verlas dijo que había prometido sacrificar una cabra en la tumba de Aarón, en el monte que las domina. El **22 de agosto**, su guía lo llevó por el Siq. No pudo detenerse ni dibujar sin despertar sospechas; escribió en secreto que muy probablemente se trataba de la antigua Petra, y dejó la confirmación para los eruditos. Murió en El Cairo en 1817, y su relato apareció en 1822.
 
