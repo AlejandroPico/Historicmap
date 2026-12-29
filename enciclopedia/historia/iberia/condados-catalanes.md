@@ -21,7 +21,7 @@ ficha:
   Moneda: dineros de Barcelona, Gerona y otras cecas; mancusos de oro desde 1018
   Predecesor: reino visigodo; al-Ándalus; reino franco
   Sucesor: principado de Barcelona y demás condados independientes
-relacionados: [historia-merovingios-carolingios, historia-carlomagno-imperio, historia-europa-occidental-600-1000, historia-reinos-cristianos-711-1035, historia-conquista-711, historia-emirato-cordoba, historia-almanzor-fitna, historia-califato-cordoba, historia-pamplona-aragon-origenes, historia-reino-visigodo-toledo-siglo-vii, historia-judios-mozarabes-al-andalus, historia-cultura-ciencia-al-andalus, historia-sociedad-arte-reinos-cristianos, historia-peninsula-iberica-1031-1450, historia-cid]
+relacionados: [historia-merovingios-carolingios, historia-carlomagno-imperio, historia-europa-occidental-600-1000, historia-reinos-cristianos-711-1035, historia-conquista-711, historia-emirato-cordoba, historia-almanzor-fitna, historia-califato-cordoba, historia-pamplona-aragon-origenes, historia-reino-visigodo-toledo-siglo-vii, historia-judios-mozarabes-al-andalus, historia-cultura-ciencia-al-andalus, historia-sociedad-arte-reinos-cristianos, historia-peninsula-iberica-1031-1450, historia-cid, historia-aragon-barcelona-1035-1213, historia-arte-reinos-hispanicos]
 fuentes:
   - titulo: Abadal, R. d' y otros (1926–) · Catalunya carolíngia. Barcelona, Institut d'Estudis Catalans
   - titulo: Abadal, R. d' (1958) · Els primers comtes catalans. Barcelona, Teide

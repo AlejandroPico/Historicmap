@@ -18,7 +18,7 @@ ficha:
   Mortalidad: casi la mitad antes de los veinte años
   Servidumbre: desaparece en Francia e Italia entre los siglos XIII y XIV, en Inglaterra en el XV y en Cataluña en 1486; se endurece al este del Elba desde 1450
   Fuentes principales: cuentas y tribunales señoriales, registro de Fournier, tratados de Walter de Henley, calendarios, arqueología de despoblados
-relacionados: [historia-europa-occidental-1000-1450, historia-ciudades-comercio-medieval, historia-mujeres-medievales, historia-inglaterra-1216-1450, historia-francia-capetos, historia-polonia-lituania, historia-carlomagno-imperio, historia-sociedad-cultura-bizancio-medio]
+relacionados: [historia-europa-occidental-1000-1450, historia-ciudades-comercio-medieval, historia-mujeres-medievales, historia-inglaterra-1216-1450, historia-francia-capetos, historia-polonia-lituania, historia-carlomagno-imperio, historia-sociedad-cultura-bizancio-medio, historia-repoblacion-concejos-cortes, historia-corona-aragon-1410-1458]
 fuentes:
   - titulo: Walter de Henley · Husbandry (≈ 1280)
   - titulo: Registro de inquisición de Jacques Fournier, obispo de Pamiers (1318–1325)
@@ -114,7 +114,7 @@ La tierra tenía varios dueños a la vez. El campesino la trabajaba y la dejaba 
 
 Ser **siervo** era deber lo que otro decidiera. Un juez inglés, **Bracton**, lo definió hacia 1250. Se es siervo si al acostarse uno no sabe lo que tendrá que hacer al levantarse. Se podía vender la tierra con ellos dentro. En la práctica la costumbre limitaba casi todo, y para cambiarla había que discutirla con doce viejos que juraban lo que se había hecho siempre. También había siervos ricos, con seis bueyes, y libres que les pedían prestado.
 
-En **Cataluña** la línea estaba más clara. Los ***remences*** no podían irse sin pagar rescate. Tenían además unos **malos usos**, con nombre. El señor heredaba una parte si el campesino moría sin testar, o sin hijos, o si su casa se quemaba, o si su mujer se iba con otro. Las Cortes de **1202** reconocieron por escrito al señor el derecho a maltratarlos, *ius maletractandi*.
+En **Cataluña** la línea estaba más clara. Los [[historia-corona-aragon-1410-1458|***remences***]] no podían irse sin pagar rescate. Tenían además unos **malos usos**, con nombre. El señor heredaba una parte si el campesino moría sin testar, o sin hijos, o si su casa se quemaba, o si su mujer se iba con otro. Las Cortes de **1202** reconocieron por escrito al señor el derecho a maltratarlos, *ius maletractandi*.
 
 :::debate La primera noche
 Todo el mundo sabe que el señor tenía derecho a acostarse con la novia. **Alain Boureau** (1995) persiguió cada mención. No hay ninguna demanda, ni ordenanza, ni pecado de confesionario que lo recoja en la Edad Media. Aparece en un poema satírico de **1247**, en un señor normando que en **1419** se jacta de poder cobrarlo, y en abundancia desde el siglo XVI, cuando se discutía contra los señores.

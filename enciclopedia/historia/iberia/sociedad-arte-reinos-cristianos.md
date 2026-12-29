@@ -17,7 +17,7 @@ ficha:
   Liturgia: rito hispánico, hasta ≈ 1080
   Sociedad: campesinos propietarios, dependientes y siervos; monasterios; condes
   Conservación: bibliotecas de Madrid, El Escorial, Nueva York, Gerona, La Seu d'Urgell y Londres; Cámara Santa de Oviedo; Museo del Prado
-relacionados: [historia-reinos-cristianos-711-1035, historia-reino-asturias, historia-reino-leon, historia-origen-castilla, historia-pamplona-aragon-origenes, historia-condados-catalanes, historia-judios-mozarabes-al-andalus, historia-cordoba-medina-azahara, historia-isidoro-cultura-visigoda, historia-arqueologia-sociedad-visigoda, historia-monacato-origenes]
+relacionados: [historia-reinos-cristianos-711-1035, historia-reino-asturias, historia-reino-leon, historia-origen-castilla, historia-pamplona-aragon-origenes, historia-condados-catalanes, historia-judios-mozarabes-al-andalus, historia-cordoba-medina-azahara, historia-isidoro-cultura-visigoda, historia-arqueologia-sociedad-visigoda, historia-monacato-origenes, historia-arte-reinos-hispanicos, historia-repoblacion-concejos-cortes]
 fuentes:
   - titulo: Williams, J. (1994–2003) · The Illustrated Beatus. A Corpus of the Illustrations of the Commentary on the Apocalypse, 5 vols. Londres, Harvey Miller
   - titulo: Williams, J. (2017) · Visions of the End in Medieval Spain. Catalogue of Illustrated Beatus Commentaries on the Apocalypse and Study of the Geneva Beatus. Ámsterdam, Amsterdam University Press
@@ -395,6 +395,6 @@ Las **iglesias** le deben todo a **Gómez-Moreno**, y las aldeas, a la arqueolog
 
 ## Importancia
 
-El arte del siglo X no tuvo continuación. El **románico** llegó de fuera y borró en cincuenta años los arcos, las letras, la música y la forma de rezar. Los monjes de Cluny consideraban bárbaro todo aquello, y los reyes, que querían ser europeos, estuvieron de acuerdo.
+El arte del siglo X no tuvo continuación. El [[historia-arte-reinos-hispanicos|**románico**]] llegó de fuera y borró en cincuenta años los arcos, las letras, la música y la forma de rezar. Los monjes de Cluny consideraban bárbaro todo aquello, y los reyes, que querían ser europeos, estuvieron de acuerdo.
 
 Por eso impresiona tanto. No es un antecedente de nada. Unos cuantos valles aislados, con libros viejos, con Córdoba en el horizonte y con un miedo muy antiguo al juicio de Dios, encontraron un lenguaje propio y lo llevaron lo más lejos que se podía. Cuando **Emeterio** terminó, el **27 de julio del 970**, a la hora octava, dio gracias, dejó la pluma y anotó el dolor de espalda.

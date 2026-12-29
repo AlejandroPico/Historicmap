@@ -22,7 +22,7 @@ ficha:
   Predecesor: reino visigodo de Toledo; poderes locales
   Sucesor: reino de León
   Patrimonio Mundial: Monumentos de Oviedo y del Reino de Asturias (1985, ampliado en 1998)
-relacionados: [historia-vikingos, historia-carlomagno-imperio, historia-reinos-cristianos-711-1035, historia-reino-leon, historia-conquista-711, historia-emirato-cordoba, historia-sociedad-arte-reinos-cristianos, historia-origen-castilla, historia-reino-visigodo-toledo-siglo-vii, historia-isidoro-cultura-visigoda, historia-pueblos-norte-prerromanos, historia-guerras-cantabras, historia-judios-mozarabes-al-andalus]
+relacionados: [historia-vikingos, historia-carlomagno-imperio, historia-reinos-cristianos-711-1035, historia-reino-leon, historia-conquista-711, historia-emirato-cordoba, historia-sociedad-arte-reinos-cristianos, historia-origen-castilla, historia-reino-visigodo-toledo-siglo-vii, historia-isidoro-cultura-visigoda, historia-pueblos-norte-prerromanos, historia-guerras-cantabras, historia-judios-mozarabes-al-andalus, historia-camino-santiago]
 fuentes:
   - titulo: Gil Fernández, J., Moralejo, J. L. y Ruiz de la Peña, J. I. (1985) · Crónicas asturianas. Oviedo, Universidad de Oviedo
   - titulo: Wolf, K. B. (1990; 2.ª ed., 1999) · Conquerors and Chroniclers of Early Medieval Spain. Liverpool, Liverpool University Press
@@ -211,7 +211,7 @@ En esos años **Beato de Liébana** discutió con el metropolitano de Toledo sob
 
 ### Lo que cuenta la tradición
 
-Un ermitaño llamado **Pelayo**, que vivía en un bosque de la diócesis de **Iria Flavia**, vio unas luces por la noche y oyó cantos de ángeles. Avisó al obispo **Teodomiro**. Después de tres días de ayuno, el obispo entró en la espesura y encontró un pequeño edificio con una tumba de mármol. Se le reveló que era la de **Santiago**, hijo de Zebedeo, decapitado en Jerusalén por Herodes Agripa y llevado por sus discípulos en una barca hasta Galicia. Alfonso II fue a verlo, y mandó construir una iglesia de piedra y barro.
+Un ermitaño llamado **Pelayo**, que vivía en un bosque de la diócesis de **Iria Flavia**, vio unas luces por la noche y oyó cantos de ángeles. Avisó al obispo **Teodomiro**. Después de tres días de ayuno, el obispo entró en la espesura y encontró un pequeño edificio con una tumba de mármol. Se le reveló que era la de [[historia-camino-santiago|**Santiago**]], hijo de Zebedeo, decapitado en Jerusalén por Herodes Agripa y llevado por sus discípulos en una barca hasta Galicia. Alfonso II fue a verlo, y mandó construir una iglesia de piedra y barro.
 
 Este relato, en su forma completa, está en la ***Concordia de Antealtares***, de **1077**, y en la *Historia compostelana*, del siglo XII. Los católicos veneran allí al apóstol. El papa **León XIII** declaró en **1884** auténticos los restos que habían aparecido cinco años antes.
 

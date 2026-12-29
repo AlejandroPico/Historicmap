@@ -18,7 +18,7 @@ ficha:
   Soporte: pergamino; papel desde el siglo XIII, corriente en el XV
   Pérdidas: quizá nueve de cada diez manuscritos y un tercio de las obras (Kestemont y otros, 2022)
   Fuentes principales: cancioneros, colecciones, vidas y razós de trovadores, inventarios de bibliotecas
-relacionados: [historia-europa-occidental-1000-1450, historia-florencia-republica, historia-italia-comunas-senorias, historia-francia-capetos, historia-mujeres-medievales, historia-universidades-escolastica, historia-escandinavia-1000-1450, historia-normandos-sicilia, historia-carlomagno-imperio, historia-britania-posromana-anglosajones, historia-inglaterra-1216-1450, historia-cid, historia-alfonso-x, historia-cultura-al-andalus-1031-1450]
+relacionados: [historia-europa-occidental-1000-1450, historia-florencia-republica, historia-italia-comunas-senorias, historia-francia-capetos, historia-mujeres-medievales, historia-universidades-escolastica, historia-escandinavia-1000-1450, historia-normandos-sicilia, historia-carlomagno-imperio, historia-britania-posromana-anglosajones, historia-inglaterra-1216-1450, historia-cid, historia-alfonso-x, historia-cultura-al-andalus-1031-1450, historia-literatura-reinos-hispanicos]
 fuentes:
   - titulo: Cantar de Roldán (manuscrito de Oxford, siglo XII)
   - titulo: Dante Alighieri · Commedia (≈ 1307–1321)
@@ -44,7 +44,7 @@ Hasta entonces quien quería escribir en serio escribía en latín. De repente s
 Entre 1100 y 1300 las lenguas de Europa occidental se convirtieron en lenguas literarias. Primero vinieron los cantares de gesta, sobre la guerra y la lealtad. En el sur de Francia los trovadores inventaron una manera de hablar del amor que se copió en todas partes. En las cortes del norte se leyeron novelas de caballeros en verso, con el mundo de Arturo. Las ciudades añadieron cuentos, burlas y teatro. En Italia Dante, Petrarca y Boccaccio, y en Inglaterra Chaucer, hicieron con todo ello una literatura nueva. Se ha perdido la mayor parte.
 :::
 
-La literatura islandesa está en [[historia-escandinavia-1000-1450|la página de Escandinavia]], la bizantina, en [[historia-sociedad-cultura-bizancio-medio|la suya]], y la de la península ibérica tendrá sitio en la parte siguiente.
+La literatura islandesa está en [[historia-escandinavia-1000-1450|la página de Escandinavia]], la bizantina, en [[historia-sociedad-cultura-bizancio-medio|la suya]], y la de la península ibérica, en [[historia-literatura-reinos-hispanicos|la de los reinos hispánicos]].
 
 ## Con qué se cuenta
 

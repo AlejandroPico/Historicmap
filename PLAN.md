@@ -2,9 +2,9 @@
 
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
-- **Actualizado:** 28 de diciembre de 2026.
-- **Versión:** 0.116.0.
-- **Enciclopedia:** 1.205 páginas, ≈ 5,0 millones de palabras y ≈ 37.900 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Actualizado:** 29 de diciembre de 2026.
+- **Versión:** 0.117.0.
+- **Enciclopedia:** 1.218 páginas, ≈ 5,1 millones de palabras y ≈ 38.400 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 empezada (47 páginas) |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 empezada (60 páginas) |
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P16-B, 2.ª parte · Corona de Aragón, Navarra, Portugal; repoblación y sociedad, mudéjares, judíos de Sefarad, Camino de Santiago, literatura y arte peninsulares, 1035–1450.
+**Siguiente paso:** P16-C · Imperio mongol (Gengis Kan, Kublai), Yuan, Ilkanato, Horda de Oro, Timur.
 
 ---
 
@@ -302,7 +302,7 @@ Cada fase histórica entrega para su intervalo:
 - [x] P16-A, 1.ª parte · Cruzadas, Sacro Imperio, papado, Francia e Inglaterra (0.114.0, 16 páginas: síntesis de Europa occidental 1000–1450; las Cruzadas, la primera, los Estados latinos de Oriente, las órdenes militares, Saladino y la tercera, la cuarta y el Imperio latino, las del siglo XIII; reforma gregoriana e investiduras, monarquía papal y herejías, Aviñón y el Cisma; Sacro Imperio 1024–1250 y 1250–1450; Francia de los Capetos; Inglaterra 1066–1216 y 1216–1450).
 - [x] P16-A, 2.ª parte · Italia, Bizancio, Europa central, del este y del norte, sociedad y cultura (0.115.0, 19 páginas: normandos y reino de Sicilia, comunas y señorías, Florencia, Venecia y Génova; Bizancio 1025–1204 y 1204–1453; Balcanes, Hungría, Polonia y Lituania, Bohemia, la Rus, Escandinavia; campesinos, ciudades y comercio, universidades y escolástica, románico y gótico, literatura, mujeres, judíos).
 - [x] P16-B, 1.ª parte · Península ibérica: al-Ándalus, León y Castilla (0.116.0, 12 páginas: síntesis 1031–1450; taifas, almorávides, almohades, Granada nazarí, la Alhambra, ciencia y letras de al-Ándalus; León y Castilla 1037–1157, el Cid, Castilla y León 1157–1252, Alfonso X, Castilla 1284–1454).
-- [ ] P16-B, 2.ª parte · Corona de Aragón 1035–1276 y 1276–1458 (Jaime I, Mallorca, Valencia, Sicilia, Pedro el Ceremonioso, Caspe, Alfonso el Magnánimo); Navarra 1035–1441; Portugal 1096–1438; repoblación, concejos, Mesta y Cortes; mudéjares; judíos de Sefarad hasta 1449; Camino de Santiago; literatura y arte de los reinos peninsulares.
+- [x] P16-B, 2.ª parte · Península ibérica: Corona de Aragón, Navarra, Portugal, sociedad y cultura (0.117.0, 13 páginas: Aragón y Barcelona 1035–1213, Jaime I, Corona de Aragón 1276–1410 y 1410–1458; Navarra 1035–1450; Portugal 1096–1325 y 1325–1450; repoblación, concejos, Mesta y Cortes; mudéjares; Sefarad; Camino de Santiago; literatura; arte).
 - [ ] P16-C · Imperio mongol (Gengis Kan, Kublai), Yuan, Ilkanato, Horda de Oro, Timur.
 - [ ] P16-D · Song, Jin, Japón de Kamakura y Muromachi, Jemeres (Angkor), Delhi.
 - [ ] P16-E · Mali (Mansa Musa), Gran Zimbabue, Etiopía salomónica.

@@ -9,7 +9,7 @@ orden: 60
 inicio: 711
 fin: 1031
 anclaMapa: 850
-relacionados: [historia-califato-cordoba, historia-emirato-cordoba, historia-cordoba-medina-azahara, historia-sociedad-economia-al-andalus, historia-cultura-ciencia-al-andalus, historia-religion-derecho-islam, historia-hispania-visigoda-siglo-vi, historia-almanzor-fitna, historia-judios-europa-medieval, historia-taifas, historia-almoravides, historia-almohades]
+relacionados: [historia-califato-cordoba, historia-emirato-cordoba, historia-cordoba-medina-azahara, historia-sociedad-economia-al-andalus, historia-cultura-ciencia-al-andalus, historia-religion-derecho-islam, historia-hispania-visigoda-siglo-vi, historia-almanzor-fitna, historia-judios-europa-medieval, historia-taifas, historia-almoravides, historia-almohades, historia-sefarad-1031-1450]
 fuentes:
   - titulo: Aillet, C. (2010) · Les mozarabes. Christianisme, islamisation et arabisation en péninsule Ibérique (IXe–XIIe siècle). Madrid, Casa de Velázquez
     doi: 10.4000/books.cvz.1497

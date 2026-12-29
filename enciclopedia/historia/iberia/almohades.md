@@ -24,7 +24,7 @@ ficha:
   Predecesor: '[[historia-almoravides|Imperio almorávide]]'
   Sucesor: '[[historia-granada-nazari|Granada nazarí]], meriníes, zayyaníes y hafsíes; Castilla, Aragón y Portugal'
   Fuentes principales: al-Baydhaq, Ibn Sahib al-Sala, al-Marrakushi, Ibn Idhari, cartas oficiales, monedas
-relacionados: [historia-peninsula-iberica-1031-1450, historia-almoravides, historia-granada-nazari, historia-cultura-al-andalus-1031-1450, historia-castilla-leon-1157-1252, historia-cruzadas, historia-saladino-tercera-cruzada, historia-judios-europa-medieval, historia-normandos-sicilia, cultura-pueblos-bereberes-del-magreb]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-almoravides, historia-granada-nazari, historia-cultura-al-andalus-1031-1450, historia-castilla-leon-1157-1252, historia-cruzadas, historia-saladino-tercera-cruzada, historia-judios-europa-medieval, historia-normandos-sicilia, cultura-pueblos-bereberes-del-magreb, historia-portugal-1096-1325, historia-jaime-i, historia-sefarad-1031-1450]
 fuentes:
   - titulo: al-Baydhaq (siglo XII; ed. y trad. de E. Lévi-Provençal, 1928) · Documents inédits d'histoire almohade. París, Geuthner
   - titulo: Ibn Sahib al-Sala (h. 1198; trad. de A. Huici Miranda, 1969) · Al-Mann bil-imama. Valencia, Anubar
@@ -158,7 +158,7 @@ De vuelta en Marrakech los esperaba una epidemia. Morían cada día más de cien
 
 ### Portugueses, leoneses y un aventurero
 
-Hacia **1165–1169** un proscrito portugués, **Geraldo sem Pavor**, asaltaba plazas de noche, cuando llovía, con escaleras de madera que subía él el primero. Al centinela le ponía el cuchillo en el cuello y le hacía dar el grito de costumbre. Tomó Trujillo, Évora, Cáceres y Badajoz. En la última acudió el rey de Portugal, y el de León, **Fernando II**, fue a ayudar a los almohades. Prefería a un vecino musulmán. Al huir, Alfonso Enríquez se rompió la pierna contra el cerrojo de la puerta.
+Hacia **1165–1169** un proscrito portugués, **Geraldo sem Pavor**, asaltaba plazas de noche, cuando llovía, con escaleras de madera que subía él el primero. Al centinela le ponía el cuchillo en el cuello y le hacía dar el grito de costumbre. Tomó Trujillo, Évora, Cáceres y Badajoz. En la última acudió el rey de Portugal, y el de León, **Fernando II**, fue a ayudar a los almohades. Prefería a un vecino musulmán. Al huir, [[historia-portugal-1096-1325|Alfonso Enríquez]] se rompió la pierna contra el cerrojo de la puerta.
 
 En **1184** el califa cruzó el Tajo y sitió **Santarém**. Una noche ordenó cambiar el campamento de sitio, se entendió que era la retirada y al amanecer estaba casi solo. Lo hirieron en su tienda, y murió por el camino.
 

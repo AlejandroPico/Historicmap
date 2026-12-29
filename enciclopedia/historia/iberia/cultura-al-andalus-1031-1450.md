@@ -20,7 +20,7 @@ ficha:
   Mecenas: reyes de taifas, califas almohades, sultanes nazaríes
   Antecedente: '[[historia-cultura-ciencia-al-andalus|La cultura de la época omeya]]'
   Herederos: Magreb, Egipto y Siria; escuelas latinas y hebreas
-relacionados: [historia-peninsula-iberica-1031-1450, historia-cultura-ciencia-al-andalus, historia-taifas, historia-almoravides, historia-almohades, historia-granada-nazari, historia-alhambra, historia-ciencia-saber-abasi, historia-universidades-escolastica, historia-judios-europa-medieval, historia-alfonso-x, historia-literatura-medieval]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-cultura-ciencia-al-andalus, historia-taifas, historia-almoravides, historia-almohades, historia-granada-nazari, historia-alhambra, historia-ciencia-saber-abasi, historia-universidades-escolastica, historia-judios-europa-medieval, historia-alfonso-x, historia-literatura-medieval, historia-sefarad-1031-1450, historia-literatura-reinos-hispanicos, historia-mudejares]
 fuentes:
   - titulo: Saíd al-Andalusí (1068) · Tabaqat al-umam (Libro de las categorías de las naciones)
   - titulo: Averroes (1179) · Fasl al-maqal (Tratado decisivo)
@@ -201,7 +201,7 @@ En **1200** se marchó. En La Meca empezó ***Las iluminaciones***, que ocupan t
 Se conservan 149 en su cancionero. Cuenta la aventura con una vecina casada, una paliza, el ayuno de ramadán, un cordero que no puede comprar para la fiesta. Pide a un personaje, casi siempre un tejido o harina. Cuando sea viejo se hará imán, promete, y que lo entierren en una viña, envuelto en hojas de parra.
 
 :::nota Moaxaja y zéjel
-La **moaxaja** se inventó en al-Ándalus hacia el año 900. Es un poema en árabe culto dividido en estrofas, con una rima que vuelve siempre, y termina en unos versos en boca de una muchacha, en árabe popular o en romance, la **jarcha**. El **zéjel** es de una pieza, en lengua vulgar de arriba abajo. Los dos se cantaban. En el siglo XII pasaron a Egipto, en el XIII los defendía un juez de El Cairo como la mayor aportación de Occidente a la poesía. La estrofa del zéjel, tres versos con la misma rima y uno que vuelve al estribillo, está también en las ***Cantigas*** de Alfonso X, en Iacopone da Todi y en los villancicos. Sobre si salió de al-Ándalus o circulaba ya por todas partes llevan discutiendo desde 1912. Lo de los trovadores se trata en [[historia-literatura-medieval|la literatura medieval]].
+La **moaxaja** se inventó en al-Ándalus hacia el año 900. Es un poema en árabe culto dividido en estrofas, con una rima que vuelve siempre, y termina en unos versos en boca de una muchacha, en árabe popular o en romance, la [[historia-literatura-reinos-hispanicos|**jarcha**]]. El **zéjel** es de una pieza, en lengua vulgar de arriba abajo. Los dos se cantaban. En el siglo XII pasaron a Egipto, en el XIII los defendía un juez de El Cairo como la mayor aportación de Occidente a la poesía. La estrofa del zéjel, tres versos con la misma rima y uno que vuelve al estribillo, está también en las ***Cantigas*** de Alfonso X, en Iacopone da Todi y en los villancicos. Sobre si salió de al-Ándalus o circulaba ya por todas partes llevan discutiendo desde 1912. Lo de los trovadores se trata en [[historia-literatura-medieval|la literatura medieval]].
 :::
 
 ### Ellas

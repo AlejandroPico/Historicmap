@@ -1,5 +1,14 @@
 # Historial de versiones
 
+## 0.117.0 · 29 de diciembre de 2026
+
+- Enciclopedia P16-B (2.ª parte) · Península ibérica, 1035–1450: Corona de Aragón, Navarra, Portugal, sociedad y cultura: 13 páginas (≈ 63.000 palabras) y 56 imágenes. Con ella se cierra P16-B.
+  - Corona de Aragón: Aragón y Barcelona hasta 1213, Jaime I, la expansión mediterránea (1276–1410) y de Caspe a Alfonso el Magnánimo (1410–1458).
+  - Navarra entre 1035 y 1450, y Portugal en dos páginas, hasta don Dinís y hasta los primeros viajes por la costa africana.
+  - Sociedad y cultura: repoblación, concejos, Mesta y Cortes; mudéjares; Sefarad; el Camino de Santiago; las letras y el arte de los reinos.
+- Enlaces a estas páginas desde 34 anteriores y párrafo ampliado en la portada de Historia.
+- Corregida la cabecera de la tabla «Ver los datos» de cinco gráficos de la entrega anterior, que mostraba un texto provisional.
+
 ## 0.116.0 · 28 de diciembre de 2026
 
 - Enciclopedia P16-B (1.ª parte) · Península ibérica, 1000–1450: al-Ándalus, León y Castilla: 12 páginas (≈ 60.000 palabras) y 82 imágenes.

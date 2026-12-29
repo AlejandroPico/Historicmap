@@ -19,7 +19,7 @@ ficha:
   Lenguas: gallego-portugués, asturleonés, castellano, vasco, navarroaragonés, catalán, romance andalusí (hasta h. 1200), árabe andalusí; latín, árabe y hebreo de cultura
   Fechas: 1085 Toledo, 1118 Zaragoza, 1147 Lisboa, 1212 Las Navas, 1236 Córdoba, 1238 Valencia, 1248 Sevilla, 1348 la peste, 1391 las matanzas
   Antecedente: '[[historia-almanzor-fitna|Fin del califato]] y [[historia-reinos-cristianos-711-1035|reinos cristianos]]'
-relacionados: [historia-taifas, historia-almoravides, historia-almohades, historia-granada-nazari, historia-cultura-al-andalus-1031-1450, historia-leon-castilla-1037-1157, historia-cid, historia-castilla-leon-1157-1252, historia-alfonso-x, historia-castilla-1284-1454, historia-reinos-cristianos-711-1035, historia-condados-catalanes, historia-pamplona-aragon-origenes, historia-europa-occidental-1000-1450, historia-cruzadas, historia-judios-europa-medieval]
+relacionados: [historia-taifas, historia-almoravides, historia-almohades, historia-granada-nazari, historia-cultura-al-andalus-1031-1450, historia-leon-castilla-1037-1157, historia-cid, historia-castilla-leon-1157-1252, historia-alfonso-x, historia-castilla-1284-1454, historia-reinos-cristianos-711-1035, historia-condados-catalanes, historia-pamplona-aragon-origenes, historia-europa-occidental-1000-1450, historia-cruzadas, historia-judios-europa-medieval, historia-aragon-barcelona-1035-1213, historia-jaime-i, historia-corona-aragon-1276-1410, historia-corona-aragon-1410-1458, historia-navarra-1035-1450, historia-portugal-1096-1325, historia-portugal-1325-1450, historia-repoblacion-concejos-cortes, historia-mudejares, historia-sefarad-1031-1450, historia-camino-santiago, historia-literatura-reinos-hispanicos, historia-arte-reinos-hispanicos]
 fuentes:
   - titulo: Kennedy, H. (1996) · Muslim Spain and Portugal. A Political History of al-Andalus. Londres, Longman
     doi: 10.4324/9781315836287
@@ -54,7 +54,7 @@ El **11 de agosto de 1137**, en **Barbastro**, un rey entregó por escrito a un 
 
 En una hoja de pergamino se habían unido una sierra que hablaba una cosa parecida al castellano y un puerto que hablaba catalán. Nadie había pensado en España. Se trataba de que no se quedara con aquello el vecino, que era el emperador de León. La unión duró más de quinientos años con cada parte por su lado, con sus leyes, su lengua y su moneda.
 
-Casi todo en el mapa de la península se formó así, con una boda, un testamento, una ciudad que se rinde por hambre. Esta página cuenta el conjunto. Las demás de esta parte lo cuentan por trozos: [[historia-taifas|taifas]], [[historia-almoravides|almorávides]], [[historia-almohades|almohades]] y [[historia-granada-nazari|Granada]] en el sur; [[historia-leon-castilla-1037-1157|León y Castilla]] en el centro. A Aragón, Navarra y Portugal se los sigue aquí más de cerca.
+Casi todo en el mapa de la península se formó así, con una boda, un testamento, una ciudad que se rinde por hambre. Esta página cuenta el conjunto. Las demás de esta parte lo cuentan por trozos: [[historia-taifas|taifas]], [[historia-almoravides|almorávides]], [[historia-almohades|almohades]] y [[historia-granada-nazari|Granada]] en el sur; [[historia-leon-castilla-1037-1157|León y Castilla]] en el centro; [[historia-aragon-barcelona-1035-1213|Aragón y Barcelona]] y la [[historia-corona-aragon-1276-1410|Corona de Aragón]] al este; [[historia-navarra-1035-1450|Navarra]] y [[historia-portugal-1096-1325|Portugal]] a los lados. La sociedad y la cultura tienen las suyas, sobre [[historia-repoblacion-concejos-cortes|repobladores y concejos]], [[historia-mudejares|mudéjares]], [[historia-sefarad-1031-1450|judíos]], el [[historia-camino-santiago|Camino de Santiago]], [[historia-literatura-reinos-hispanicos|las letras]] y [[historia-arte-reinos-hispanicos|el arte]].
 
 :::clave
 En 1031 al-Ándalus ocupaba más de la mitad de la península, con casi todas las ciudades y casi todo el dinero, y acababa de romperse. Dos imperios venidos de Marruecos retrasaron la conquista cristiana, que avanzó en tres saltos, 1085–1118 (Toledo y Zaragoza), 1147–1149 (Lisboa, Tortosa y Lérida) y 1229–1248 (Mallorca, Córdoba, Valencia, Sevilla). Desde 1250 hubo cinco reinos: Portugal, Castilla, Aragón, Navarra y Granada, y sus fronteras casi no se movieron. Los musulmanes del sur emigraron o fueron expulsados; en Valencia y Aragón se quedaron como minoría sometida. Tras la peste de 1348 y las matanzas de 1391, el país de tres religiones estaba en camino de tener una.
@@ -73,7 +73,7 @@ Desde los años ochenta del siglo XX, la arqueología ha cambiado el tema. Se ex
 Con los mapas de este atlas se puede calcular qué parte de la península estaba bajo gobierno musulmán en cada momento. Son aproximaciones, porque en el siglo XI media meseta no era de nadie y aquí se ha adjudicado a alguien.
 
 :::grafico barras | Territorio peninsular bajo gobierno musulmán, medido en los mapas del atlas | % | año
-cab1; cab2
+año; %
 1040; 62
 1080; 56
 1090; 50
@@ -123,17 +123,17 @@ Unidos de 1037 a 1157 y desde 1230. Era el grande, en tierra y en gente, y por e
 
 ### Aragón y Barcelona
 
-[[historia-pamplona-aragon-origenes|Aragón]] era en 1035 unos cuantos valles alrededor de **Jaca**. **Sancho Ramírez** se hizo vasallo del papa en 1068 y en 1076 se añadió Pamplona. Bajó al llano. **Huesca** cayó en 1096 tras la batalla de **Alcoraz**, y con **Alfonso I el Batallador**, en 1118, **Zaragoza**, Tudela y Calatayud. En treinta años el reino había multiplicado por cuatro su superficie. Murió después de la derrota de **Fraga**, en **1134**, con el testamento que ya se ha dicho. **Navarra** aprovechó para irse.
+[[historia-pamplona-aragon-origenes|Aragón]] era en 1035 unos cuantos valles alrededor de **Jaca**. **Sancho Ramírez** se hizo vasallo del papa en 1068 y en 1076 se añadió Pamplona. Bajó al llano. **Huesca** cayó en 1096 tras la batalla de **Alcoraz**, y con **Alfonso I el Batallador**, en 1118, **Zaragoza**, Tudela y Calatayud. En treinta años el reino había multiplicado por cuatro su superficie. Murió después de la derrota de **Fraga**, en **1134**, con el testamento que ya se ha dicho. [[historia-navarra-1035-1450|**Navarra**]] aprovechó para irse.
 
 [[historia-condados-catalanes|Los condados catalanes]] giraban ya alrededor de **Barcelona**. Con **Ramón Berenguer I** (1035–1076), las parias y los *Usatges*; con el III, el casamiento con la heredera de **Provenza**. Desde 1137 los gobierna un mismo soberano, que es rey en un lado y conde en el otro. Sus sucesores miraron primero hacia Occitania, y en **Muret**, en **1213**, murió allí **Pedro II**, a los catorce meses de haber ganado en las Navas.
 
-El hijo, **Jaime I** (1213–1276), al que tenían de rehén los vencedores, con cinco años, miró hacia el mar. **Mallorca** a los veintiuno. **Valencia** a los treinta. Renunció en **Corbeil**, en 1258, a casi todo lo del otro lado de los Pirineos. Dictó un libro sobre sí mismo en el que sale durmiendo mal antes de un asalto y protegiendo a una golondrina que había anidado en su tienda. De Valencia hizo un reino aparte, para que los nobles aragoneses no lo colonizaran como suyo.
+El hijo, [[historia-jaime-i|**Jaime I**]] (1213–1276), al que tenían de rehén los vencedores, con cinco años, miró hacia el mar. **Mallorca** a los veintiuno. **Valencia** a los treinta. Renunció en **Corbeil**, en 1258, a casi todo lo del otro lado de los Pirineos. Dictó un libro sobre sí mismo en el que sale durmiendo mal antes de un asalto y protegiendo a una golondrina que había anidado en su tienda. De Valencia hizo un reino aparte, para que los nobles aragoneses no lo colonizaran como suyo.
 
 ![Retablo gótico con caballeros en combate](medios/historia-p16b1/batalla-puig.jpg "San Jorge ayuda a Jaime I en la batalla del Puig, 1237. Retablo del Centenar de la Ploma, atribuido a Marzal de Sas, 1410–1420. Londres, Victoria and Albert Museum. Imagen: dominio público.")
 
-**Pedro III** se quedó con **Sicilia** en **1282**, llamado por los sicilianos y contra el papa. En adelante es una potencia del Mediterráneo, con **Menorca** (1287), **Cerdeña** (1324), compañías de almogávares que saquearon Grecia, cónsules en Túnez y en Alejandría. En casa los reyes tenían que pactar. Las **Cortes** de cada reino hacían leyes con ellos, un **Justicia** defendía en Aragón a los nobles del propio rey, y desde 1359 una **Diputación** recaudaba los impuestos en Cataluña. **Pedro IV** (1336–1387) se pasó cincuenta años luchando con Castilla, con Génova, con su cuñado de Mallorca y con sus propios súbditos.
+[[historia-corona-aragon-1276-1410|**Pedro III**]] se quedó con **Sicilia** en **1282**, llamado por los sicilianos y contra el papa. En adelante es una potencia del Mediterráneo, con **Menorca** (1287), **Cerdeña** (1324), compañías de almogávares que saquearon Grecia, cónsules en Túnez y en Alejandría. En casa los reyes tenían que pactar. Las **Cortes** de cada reino hacían leyes con ellos, un **Justicia** defendía en Aragón a los nobles del propio rey, y desde 1359 una **Diputación** recaudaba los impuestos en Cataluña. **Pedro IV** (1336–1387) se pasó cincuenta años luchando con Castilla, con Génova, con su cuñado de Mallorca y con sus propios súbditos.
 
-Al morir sin hijos **Martín I**, en 1410, nueve compromisarios reunidos en **Caspe** eligieron en **1412** a un Trastámara castellano. El segundo de la dinastía, **Alfonso V**, tomó **Nápoles** en 1442 y no volvió.
+Al morir sin hijos **Martín I**, en 1410, nueve compromisarios reunidos en [[historia-corona-aragon-1410-1458|**Caspe**]] eligieron en **1412** a un Trastámara castellano. El segundo de la dinastía, **Alfonso V**, tomó **Nápoles** en 1442 y no volvió.
 
 ### Navarra
 
@@ -143,11 +143,11 @@ Pamplona, que con Sancho el Mayor había dominado a los demás, quedó cogida en
 
 ### Portugal
 
-Fue el condado que dio Alfonso VI a su hija Teresa y a Enrique de Borgoña hacia **1096**, entre el Miño y el Mondego. El hijo de ambos, **Alfonso Enríquez**, venció a su madre en **São Mamede**, en **1128**, y empezó a llamarse rey después de una batalla con los moros, **Ourique**, en **1139**. León lo aceptó de mala manera en 1143, y el papa en **1179**, a cambio de oro. En **1147** había tomado **Santarém** de noche y **Lisboa** con ayuda de unos cruzados ingleses, flamencos y alemanes que iban a Palestina.
+Fue [[historia-portugal-1096-1325|el condado]] que dio Alfonso VI a su hija Teresa y a Enrique de Borgoña hacia **1096**, entre el Miño y el Mondego. El hijo de ambos, **Alfonso Enríquez**, venció a su madre en **São Mamede**, en **1128**, y empezó a llamarse rey después de una batalla con los moros, **Ourique**, en **1139**. León lo aceptó de mala manera en 1143, y el papa en **1179**, a cambio de oro. En **1147** había tomado **Santarém** de noche y **Lisboa** con ayuda de unos cruzados ingleses, flamencos y alemanes que iban a Palestina.
 
 El Algarve se terminó en **1249**. Portugal fue así el primer reino que terminó su parte de la conquista, y en **1297**, en **Alcañices**, fijó con Castilla una de las fronteras más antiguas de Europa que siguen en uso. **Don Dinís** (1279–1325), que plantó pinares, fundó la universidad y escribió ciento treinta y siete poemas, hizo que los documentos se redactaran en portugués.
 
-En **1383** murió el último de los Borgoña, y la heredera estaba casada con Juan I de Castilla. Lisboa se levantó. El **14 de agosto de 1385**, en **Aljubarrota**, el maestre de **Avís**, elegido rey por unas Cortes, ganó la independencia en una tarde. Treinta años después, con los hidalgos sin trabajo, sus hijos asaltaron **Ceuta** (1415). Uno de ellos, **Enrique**, empezó a mandar barcos hacia el sur. En **1434** uno pasó el cabo **Bojador**. En el resto de la península casi nadie se enteró.
+En **1383** murió el último de los Borgoña, y la heredera estaba casada con Juan I de Castilla. Lisboa se levantó. El **14 de agosto de 1385**, en [[historia-portugal-1325-1450|**Aljubarrota**]], el maestre de **Avís**, elegido rey por unas Cortes, ganó la independencia en una tarde. Treinta años después, con los hidalgos sin trabajo, sus hijos asaltaron **Ceuta** (1415). Uno de ellos, **Enrique**, empezó a mandar barcos hacia el sur. En **1434** uno pasó el cabo **Bojador**. En el resto de la península casi nadie se enteró.
 
 ![Miniatura de una batalla con banderas y caballos caídos](medios/historia-p16b1/aljubarrota.jpg "Aljubarrota, 14 de agosto de 1385, en una crónica flamenca de un siglo después. Imagen: CC0.")
 
@@ -167,17 +167,17 @@ Desde 1250 no hubo más que **Granada**. Antes, entre 1090 y 1228, al-Ándalus h
 
 ### Los que llegaban
 
-Entre 1050 y 1300 cientos de miles de personas bajaron andando hacia el sur. Se llama **repoblación**, y en muchos sitios fue una sustitución. Iban a un sitio en el que les daban casa, un lote de tierra y un fuero. Los nombres de los pueblos los delatan. En Salamanca hay Gallegos, Narros y Castellanos; en Segovia, Navares y Bernuy.
+Entre 1050 y 1300 cientos de miles de personas bajaron andando hacia el sur. Se llama [[historia-repoblacion-concejos-cortes|**repoblación**]], y en muchos sitios fue una sustitución. Iban a un sitio en el que les daban casa, un lote de tierra y un fuero. Los nombres de los pueblos los delatan. En Salamanca hay Gallegos, Narros y Castellanos; en Segovia, Navares y Bernuy.
 
 Los del **Duero** pusieron concejos grandes con aldeas. Los del **Tajo** y **La Mancha**, castillos de órdenes militares y ovejas. En el **Ebro**, los campesinos moros se quedaron debajo de los señores nuevos, y se decía *quien no tiene moro no tiene oro*. En **Andalucía** faltó gente para todo. **Cataluña** la Nueva se llenó con cartas de población tan favorables que en la Vieja, en venganza, prohibieron irse a los campesinos si no pagaban un rescate, la **remensa**.
 
 ### Los que se quedaban
 
-**Mudéjar** viene de *mudayyan*, el que se ha quedado, domesticado, tributario. Los juristas del Magreb se lo reprochaban. Un musulmán no debe vivir donde no manda el islam; si puede marcharse, que se marche. La mayoría de los ricos lo hizo.
+[[historia-mudejares|**Mudéjar**]] viene de *mudayyan*, el que se ha quedado, domesticado, tributario. Los juristas del Magreb se lo reprochaban. Un musulmán no debe vivir donde no manda el islam; si puede marcharse, que se marche. La mayoría de los ricos lo hizo.
 
 A finales del siglo XIII los mudéjares eran quizá dos tercios de la población en el reino de **Valencia**, un tercio en el valle del Ebro aragonés y muy pocos en Castilla y Portugal. Conservaban su ley, sus jueces, sus mezquitas y la lengua, en Valencia hasta el final. Pagaban más. Podían ser vendidos si se fugaban. Trabajaban el campo de regadío, y los señores los defendieron de los reyes, de la Iglesia y de los vecinos, porque vivían de ellos.
 
-Los **judíos**, que serían unos cien mil o ciento cincuenta mil en los distintos reinos, conocieron allí en el XIII la situación menos mala de Europa. *Son nuestros*, repetían los reyes, con los dos significados. Desde 1280 fue empeorando, y se hundió en **1391**. La mitad, poco más o menos, estaban bautizados hacia 1420.
+Los [[historia-sefarad-1031-1450|**judíos**]], que serían unos cien mil o ciento cincuenta mil en los distintos reinos, conocieron allí en el XIII la situación menos mala de Europa. *Son nuestros*, repetían los reyes, con los dos significados. Desde 1280 fue empeorando, y se hundió en **1391**. La mitad, poco más o menos, estaban bautizados hacia 1420.
 
 :::debate Convivencia
 La palabra la puso en circulación **Américo Castro** en **1948**, en el exilio. España nació de la vida en común de tres castas, y los valores del español, decía, no se entienden sin moros ni judíos. **Claudio Sánchez-Albornoz** le contestó desde Buenos Aires con otras mil quinientas páginas. El español existía desde Séneca, y lo que lo forjó fue pelear. Eran dos exiliados que hablaban de la guerra civil.
@@ -219,9 +219,9 @@ El agua es otra historia. En la huerta de Valencia los conquistadores confirmaro
 
 ### Piedra, ladrillo y yeso
 
-El oro de las parias y los peregrinos trajeron el **románico**, y hasta 1200 se construyó de Compostela a Ripoll como en Francia, con más escultura. Los cistercienses introdujeron la bóveda de crucería, y las catedrales de **Burgos**, **Toledo** y **León** se levantaron en el siglo XIII con planos y maestros franceses. En Cataluña, Mallorca y Valencia se prefirió otra cosa, naves anchas y pocas ventanas; la de **Gerona**, que se discutió en 1416 con doce maestros, es la bóveda gótica más ancha que existe, veintitrés metros.
+El oro de las parias y los [[historia-camino-santiago|peregrinos]] trajeron el **románico**, y hasta 1200 se construyó de Compostela a Ripoll como en Francia, con más escultura. Los cistercienses introdujeron la bóveda de crucería, y las catedrales de **Burgos**, **Toledo** y **León** se levantaron en el siglo XIII con planos y maestros franceses. En Cataluña, Mallorca y Valencia se prefirió otra cosa, naves anchas y pocas ventanas; la de **Gerona**, que se discutió en 1416 con doce maestros, es la bóveda gótica más ancha que existe, veintitrés metros.
 
-Al mismo tiempo, y a menudo para los mismos clientes, trabajaban albañiles moros en ladrillo, yeso y madera. Hacia **1859** se lo llamó **mudéjar**. Las torres de **Teruel** son alminares con campanas, y la sinagoga de Samuel ha-Leví en Toledo, un salón de la Alhambra en hebreo. Se ha discutido si es un estilo o simplemente la manera más barata y bonita de construir que había aquí. Un obispo de **Zaragoza** que quería tapar un ábside en 1378 no tenía esa duda. Llamó a unos moros de Sevilla. De los edificios trata [[historia-romanico-gotico|el románico y el gótico]].
+Al mismo tiempo, y a menudo para los mismos clientes, trabajaban albañiles moros en ladrillo, yeso y madera. Hacia **1859** se lo llamó **mudéjar**. Las torres de **Teruel** son alminares con campanas, y la sinagoga de Samuel ha-Leví en Toledo, un salón de la Alhambra en hebreo. Se ha discutido si es un estilo o simplemente la manera más barata y bonita de construir que había aquí. Un obispo de **Zaragoza** que quería tapar un ábside en 1378 no tenía esa duda. Llamó a unos moros de Sevilla. De los edificios trata [[historia-arte-reinos-hispanicos|la página sobre el arte de los reinos]].
 
 ### El hundimiento
 
@@ -242,7 +242,7 @@ La peste de **1348** entró por casi todos los puertos en dos meses. En la **pla
 
 En 1031 se hablaba romance desde Lisboa hasta Valencia, en versiones cada vez más raras hacia el sur, y encima el árabe, que iba ganando. A finales del XII el **romance andalusí** se había extinguido. Las lenguas del norte bajaron con la gente, cada una por su carril. El **gallego** se hizo portugués en el camino. El **castellano**, que había empezado en una esquina, se ensanchó a costa del leonés y del aragonés. El **catalán** llegó a Alicante y a las Baleares. El **árabe** se siguió hablando en Granada y en las sierras de Valencia. El **vasco** se quedó donde estaba y perdió por el borde.
 
-En el siglo XIII cada una empezó a escribirse en serio, y se especializaron. Un trovador castellano componía en gallego. Un rey de Aragón, sus versos en provenzal y sus memorias en catalán. [[historia-alfonso-x|Alfonso X]] puso la ciencia en castellano. **Ramon Llull**, mallorquín, escribió doscientos sesenta libros en catalán, latín y árabe para convencer a los sabios moros, que lo echaron a pedradas de Bugía en 1307.
+En el siglo XIII cada una empezó a escribirse en serio, y se especializaron. Un trovador castellano componía en gallego. Un rey de Aragón, sus versos en provenzal y sus memorias en catalán. [[historia-alfonso-x|Alfonso X]] puso la ciencia en castellano. [[historia-literatura-reinos-hispanicos|**Ramon Llull**]], mallorquín, escribió doscientos sesenta libros en catalán, latín y árabe para convencer a los sabios moros, que lo echaron a pedradas de Bugía en 1307.
 
 Por **Toledo**, Tudela, Tarazona y Barcelona había pasado antes al latín la ciencia árabe. Eso se cuenta en [[historia-universidades-escolastica|las universidades]], y quiénes la habían escrito, en [[historia-cultura-al-andalus-1031-1450|la cultura andalusí]].
 

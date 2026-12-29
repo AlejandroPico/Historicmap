@@ -23,7 +23,7 @@ ficha:
   Predecesor: '[[historia-taifas|Reinos de taifas]]'
   Sucesor: '[[historia-almohades|Imperio almohade]]'
   Fuentes principales: al-Bakri, Abd Allah de Granada, Ibn Idhari, Ibn Abi Zar, al-Hulal al-mawshiyya, monedas
-relacionados: [historia-peninsula-iberica-1031-1450, historia-taifas, historia-almohades, historia-ghana-wagadu, historia-magreb-egipto-fatimies, historia-leon-castilla-1037-1157, historia-cid, historia-cultura-al-andalus-1031-1450, historia-judios-mozarabes-al-andalus, cultura-nomadas-del-sahara-y-tuaregs, cultura-pueblos-bereberes-del-magreb]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-taifas, historia-almohades, historia-ghana-wagadu, historia-magreb-egipto-fatimies, historia-leon-castilla-1037-1157, historia-cid, historia-cultura-al-andalus-1031-1450, historia-judios-mozarabes-al-andalus, cultura-nomadas-del-sahara-y-tuaregs, cultura-pueblos-bereberes-del-magreb, historia-aragon-barcelona-1035-1213, historia-portugal-1096-1325]
 fuentes:
   - titulo: al-Bakri (1068) · Kitab al-masalik wa-l-mamalik (Libro de los caminos y los reinos)
   - titulo: Ibn Idhari (h. 1312; trad. de A. Huici Miranda, 1963) · al-Bayan al-Mugrib. Nuevos fragmentos almorávides y almohades. Valencia, Anubar
@@ -215,7 +215,7 @@ A los demás los castigaron. **Ibn Rushd el Abuelo** fue a Marrakech a explicar 
 
 ### Zaragoza y el cambio de signo
 
-La ofensiva se agotó hacia 1117. Un rey que dormía con la coraza puesta, según los árabes, **Alfonso I el Batallador**, tomó [[@HIST-Q33061 1105|Zaragoza]] el **18 de diciembre de 1118**, con máquinas de los que habían estado en Jerusalén y caballeros del Bearne. En **Cutanda** aplastó al ejército de socorro. El valle del Ebro, el sitio más rico de la frontera, estaba perdido.
+La ofensiva se agotó hacia 1117. Un rey que dormía con la coraza puesta, según los árabes, [[historia-aragon-barcelona-1035-1213|**Alfonso I el Batallador**]], tomó [[@HIST-Q33061 1105|Zaragoza]] el **18 de diciembre de 1118**, con máquinas de los que habían estado en Jerusalén y caballeros del Bearne. En **Cutanda** aplastó al ejército de socorro. El valle del Ebro, el sitio más rico de la frontera, estaba perdido.
 
 ### Impuestos
 
@@ -243,7 +243,7 @@ Vinieron quince años en los que se perdían batallas en dos continentes. **Tash
 
 En al-Ándalus empezó un místico. **Ibn Qasi**, un hombre de Silves de familia cristiana conversa, que había vendido sus bienes, tenía en el Algarve un grupo de discípulos, los *muridún*. En agosto de **1144** setenta de ellos tomaron **Mértola** de noche. En unos meses se habían levantado Évora, Córdoba, Málaga, Murcia, Valencia. En casi todas partes el que se hizo con el poder fue el cadí.
 
-El rey **Alfonso VII** tenía a su propio candidato, un hijo del último rey de Zaragoza, **Zafadola**, al que acogieron en Córdoba y echaron a los doce días. Lo mataron en 1146 los mismos soldados castellanos que lo protegían, no se sabe si por error. En **1147** los castellanos, con navarros, catalanes y las flotas de Génova y Pisa, entraron en [[@HIST-Q75613 1140|Almería]]; los portugueses, con cruzados del norte, en **Lisboa**. En 1148 y 1149 el conde de Barcelona ganó Tortosa, Lérida y Fraga. Un caudillo, **Ibn Mardanish**, se quedó Murcia y Valencia para veinticinco años.
+El rey **Alfonso VII** tenía a su propio candidato, un hijo del último rey de Zaragoza, **Zafadola**, al que acogieron en Córdoba y echaron a los doce días. Lo mataron en 1146 los mismos soldados castellanos que lo protegían, no se sabe si por error. En **1147** los castellanos, con navarros, catalanes y las flotas de Génova y Pisa, entraron en [[@HIST-Q75613 1140|Almería]]; los portugueses, con cruzados del norte, en [[historia-portugal-1096-1325|**Lisboa**]]. En 1148 y 1149 el conde de Barcelona ganó Tortosa, Lérida y Fraga. Un caudillo, **Ibn Mardanish**, se quedó Murcia y Valencia para veinticinco años.
 
 El último jefe almorávide de la península, **Yahya ibn Ganiya**, entregó Córdoba y murió en Granada en 1148. Los de su familia resistieron en **Mallorca** hasta 1203 con el velo puesto, y uno de ellos llevó la guerra a Túnez y al Sahara durante medio siglo. En el atlas se ve esa mancha solitaria en [[@HIST-Q75613 1170|1170]].
 

@@ -19,7 +19,7 @@ ficha:
   Economía: cereal, viña, ganado y sal; moneda propia solo en los condados orientales
   Vecinos: al-Ándalus, Aquitania y el imperio carolingio
   Fuentes principales: crónicas asturianas de los años 880; diplomas de Sahagún, Celanova, Cardeña, León, San Millán, Barcelona y Vic; Ibn Hayyán; arqueología
-relacionados: [historia-europa-occidental-600-1000, historia-conquista-711, historia-reino-asturias, historia-reino-leon, historia-origen-castilla, historia-pamplona-aragon-origenes, historia-condados-catalanes, historia-sociedad-arte-reinos-cristianos, historia-emirato-cordoba, historia-califato-cordoba, historia-almanzor-fitna, historia-arqueologia-sociedad-visigoda, cultura-vascones, historia-peninsula-iberica-1031-1450, historia-leon-castilla-1037-1157]
+relacionados: [historia-europa-occidental-600-1000, historia-conquista-711, historia-reino-asturias, historia-reino-leon, historia-origen-castilla, historia-pamplona-aragon-origenes, historia-condados-catalanes, historia-sociedad-arte-reinos-cristianos, historia-emirato-cordoba, historia-califato-cordoba, historia-almanzor-fitna, historia-arqueologia-sociedad-visigoda, cultura-vascones, historia-peninsula-iberica-1031-1450, historia-leon-castilla-1037-1157, historia-aragon-barcelona-1035-1213, historia-navarra-1035-1450, historia-repoblacion-concejos-cortes]
 fuentes:
   - titulo: Wolf, K. B. (1990; 2.ª ed., 1999) · Conquerors and Chroniclers of Early Medieval Spain. Liverpool, Liverpool University Press
     doi: 10.3828/978-0-85323-554-5

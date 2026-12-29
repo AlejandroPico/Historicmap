@@ -21,7 +21,7 @@ ficha:
   Moneda: extranjera; cuentas en sueldos
   Predecesor: reino de Asturias
   Sucesor: '[[historia-leon-castilla-1037-1157|Fernando I]], conde de Castilla y rey de León desde 1037–1038'
-relacionados: [historia-vikingos, historia-reino-asturias, historia-reinos-cristianos-711-1035, historia-origen-castilla, historia-pamplona-aragon-origenes, historia-califato-cordoba, historia-almanzor-fitna, historia-judios-mozarabes-al-andalus, historia-sociedad-arte-reinos-cristianos, historia-reino-suevo, historia-leon-castilla-1037-1157]
+relacionados: [historia-vikingos, historia-reino-asturias, historia-reinos-cristianos-711-1035, historia-origen-castilla, historia-pamplona-aragon-origenes, historia-califato-cordoba, historia-almanzor-fitna, historia-judios-mozarabes-al-andalus, historia-sociedad-arte-reinos-cristianos, historia-reino-suevo, historia-leon-castilla-1037-1157, historia-portugal-1096-1325, historia-camino-santiago]
 fuentes:
   - titulo: Pérez de Urbel, J. (1952) · Sampiro, su crónica y la monarquía leonesa en el siglo X. Madrid, CSIC
   - titulo: Collins, R. (2012) · Caliphs and Kings. Spain, 796–1031. Chichester, Wiley-Blackwell

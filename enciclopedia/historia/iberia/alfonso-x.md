@@ -22,7 +22,7 @@ ficha:
   Poesía: más de 400 Cantigas de Santa María y 44 cantigas profanas, en gallego-portugués
   Conquistas: Jerez, Niebla (1262), Cádiz
   Fuentes principales: Crónica de Alfonso X (siglo XIV), diplomatario, Cantigas, prólogos de sus libros
-relacionados: [historia-peninsula-iberica-1031-1450, historia-castilla-leon-1157-1252, historia-castilla-1284-1454, historia-granada-nazari, historia-cultura-al-andalus-1031-1450, historia-sacro-imperio-1250-1450, historia-literatura-medieval, historia-universidades-escolastica, historia-judios-europa-medieval, historia-almohades]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-castilla-leon-1157-1252, historia-castilla-1284-1454, historia-granada-nazari, historia-cultura-al-andalus-1031-1450, historia-sacro-imperio-1250-1450, historia-literatura-medieval, historia-universidades-escolastica, historia-judios-europa-medieval, historia-almohades, historia-jaime-i, historia-mudejares, historia-portugal-1096-1325, historia-repoblacion-concejos-cortes, historia-literatura-reinos-hispanicos]
 fuentes:
   - titulo: Alfonso X · Cantigas de Santa María (ed. de W. Mettmann, 1986–1989). Madrid, Castalia
   - titulo: Alfonso X · Las Siete Partidas (ed. de la Real Academia de la Historia, 1807)
@@ -66,11 +66,11 @@ En **2021** se cumplieron ochocientos años de su nacimiento, y se ha publicado 
 
 Nació en **Toledo** el día de san Clemente de 1221. La madre, **Beatriz de Suabia**, era hija y nieta de emperadores y murió cuando él tenía trece años. Se crio con un ayo en los campos de Burgos y en Galicia. A los veintiuno entró en **Murcia** y conoció allí a un sabio, **al-Ricotí**, que enseñaba a moros, cristianos y judíos a cada uno en su lengua. El castellano le ofreció lo que quisiera si se bautizaba. *Si solo sirvo a un dios y no sé cumplir con él*, dijo, *¿qué haría con tres?* Se fue a Granada.
 
-En **1249** se casó con **Violante**, hija de Jaime I de Aragón, que tendría trece. Ya tenía por entonces una hija de **Mayor Guillén de Guzmán**, **Beatriz**, a la que quiso más que a los demás.
+En **1249** se casó con **Violante**, hija de [[historia-jaime-i|Jaime I]] de Aragón, que tendría trece. Ya tenía por entonces una hija de **Mayor Guillén de Guzmán**, **Beatriz**, a la que quiso más que a los demás.
 
 ## Quince años de confianza
 
-Subió al trono el **1 de junio de 1252**, con treinta años y un reino recién doblado. Reclamó la **Gascuña** a Inglaterra; la cambió por casar a su hermana con el príncipe **Eduardo**, al que armó caballero en Burgos. Reclamó el **Algarve**, Navarra, un derecho sobre media Europa. En **1260** sus barcos asaltaron **Salé**, en la costa atlántica de Marruecos, y se quedaron en ella dos semanas; se llevaron unos tres mil cautivos. Repobló **Cádiz**. En **1262**, tras nueve meses, tomó **Niebla**. La leyenda dice que los sitiados disparaban con truenos.
+Subió al trono el **1 de junio de 1252**, con treinta años y un reino recién doblado. Reclamó la **Gascuña** a Inglaterra; la cambió por casar a su hermana con el príncipe **Eduardo**, al que armó caballero en Burgos. Reclamó el [[historia-portugal-1096-1325|**Algarve**]], Navarra, un derecho sobre media Europa. En **1260** sus barcos asaltaron **Salé**, en la costa atlántica de Marruecos, y se quedaron en ella dos semanas; se llevaron unos tres mil cautivos. Repobló **Cádiz**. En **1262**, tras nueve meses, tomó **Niebla**. La leyenda dice que los sitiados disparaban con truenos.
 
 ### El imperio
 
@@ -88,7 +88,7 @@ Muerto Ricardo en 1272, los electores no lo llamaron. Eligieron a un conde de se
 
 ## 1264
 
-Al tomar Niebla había empezado a pedir castillos y puertos a los que hasta entonces eran vasallos protegidos. En mayo de **1264**, animados por Granada, se levantaron los **mudéjares** de **Murcia** y del bajo **Guadalquivir**. En **Jerez** mataron a la guarnición del alcázar, y al alcaide, Garci Gómez Carrillo, que no soltaba la puerta, lo arrancaron con garfios. Él y Violante estuvieron cerca de que los capturaran en Sevilla. *Nos quisieron matar*, escribió al obispo de Cuenca.
+Al tomar Niebla había empezado a pedir castillos y puertos a los que hasta entonces eran vasallos protegidos. En mayo de **1264**, animados por Granada, se levantaron los [[historia-mudejares|**mudéjares**]] de **Murcia** y del bajo **Guadalquivir**. En **Jerez** mataron a la guarnición del alcázar, y al alcaide, Garci Gómez Carrillo, que no soltaba la puerta, lo arrancaron con garfios. Él y Violante estuvieron cerca de que los capturaran en Sevilla. *Nos quisieron matar*, escribió al obispo de Cuenca.
 
 Recuperó Jerez en octubre, tras cinco meses. En Murcia hizo falta el suegro. **Jaime I** entró en febrero de **1266**, con condiciones bastante humanas, y le entregó la ciudad, que no era suya, contra la opinión de sus propios nobles. Dejó allí a diez mil catalanes.
 

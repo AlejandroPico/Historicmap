@@ -20,7 +20,7 @@ ficha:
   Predecesor: '[[historia-otones-europa-siglo-x|Francia Occidental carolingia]]'
   Sucesor: casa de Valois, 1328
   Fuentes principales: Raúl Glaber, Suger, Rigord, Guillermo el Bretón, Joinville, Grandes Chroniques, registros de Felipe Augusto, estado de los fuegos de 1328
-relacionados: [historia-otones-europa-siglo-x, historia-europa-occidental-1000-1450, historia-inglaterra-1066-1216, historia-inglaterra-1216-1450, historia-cruzadas-siglo-xiii, historia-saladino-tercera-cruzada, historia-monarquia-papal, historia-avinon-cisma, historia-ordenes-militares, historia-sacro-imperio-1024-1250, historia-cruzadas, historia-romanico-gotico, historia-ciudades-comercio-medieval, historia-judios-europa-medieval, historia-universidades-escolastica, historia-literatura-medieval]
+relacionados: [historia-otones-europa-siglo-x, historia-europa-occidental-1000-1450, historia-inglaterra-1066-1216, historia-inglaterra-1216-1450, historia-cruzadas-siglo-xiii, historia-saladino-tercera-cruzada, historia-monarquia-papal, historia-avinon-cisma, historia-ordenes-militares, historia-sacro-imperio-1024-1250, historia-cruzadas, historia-romanico-gotico, historia-ciudades-comercio-medieval, historia-judios-europa-medieval, historia-universidades-escolastica, historia-literatura-medieval, historia-navarra-1035-1450, historia-aragon-barcelona-1035-1213]
 fuentes:
   - titulo: Suger · Vita Ludovici Grossi regis (≈ 1138–1145)
   - titulo: Guillermo el Bretón · Gesta Philippi Augusti (≈ 1214–1220)
@@ -100,7 +100,7 @@ Suger, abad de Saint-Denis desde 1122, hijo de campesinos y pequeño de cuerpo, 
 
 ## La duquesa
 
-En **1137** el duque de **Aquitania** murió en Compostela, y su hija **Leonor**, de trece o quince años, se casó con el heredero de Francia, el futuro **Luis VII**. Llevaba consigo desde el Loira hasta los Pirineos, un territorio varias veces mayor que el del marido. Él había sido educado para cura. Creí que me casaba con un rey, dijo ella, según cuentan, y me he casado con un monje. Tuvieron dos hijas en quince años. Después de la segunda cruzada y sus rumores, un concilio descubrió que eran primos en cuarto grado. Los separaron el **21 de marzo de 1152**.
+En **1137** el duque de **Aquitania** murió en [[historia-camino-santiago|Compostela]], y su hija **Leonor**, de trece o quince años, se casó con el heredero de Francia, el futuro **Luis VII**. Llevaba consigo desde el Loira hasta los Pirineos, un territorio varias veces mayor que el del marido. Él había sido educado para cura. Creí que me casaba con un rey, dijo ella, según cuentan, y me he casado con un monje. Tuvieron dos hijas en quince años. Después de la segunda cruzada y sus rumores, un concilio descubrió que eran primos en cuarto grado. Los separaron el **21 de marzo de 1152**.
 
 Ocho semanas más tarde se casó con **Enrique de Anjou**, unos diez años más joven, duque de Normandía. En 1154 fue rey de **Inglaterra**. Tuvieron ocho hijos. La mitad occidental de Francia, desde Dieppe hasta Bayona, pertenecía al rey de Inglaterra, que hablaba francés, pasaba más tiempo allí que en su isla y era en teoría vasallo del de París. Para el asunto visto desde el otro lado, [[historia-inglaterra-1066-1216|Inglaterra, 1066–1216]].
 
@@ -148,7 +148,7 @@ Muchas veces, en verano, después de misa se sentaba en el bosque de **Vincennes
 
 La cruzada de 1248 lo cambió ([[historia-cruzadas-siglo-xiii|las cruzadas del siglo XIII]]). Volvió convencido de que la derrota era culpa suya y se puso a purificar el país. La **Gran Ordenanza** de **1254** prohibió a los oficiales aceptar regalos, comprar tierras donde mandaban y casar allí a sus hijos. También los dados y las tabernas para los vecinos. Suprimió en su dominio el **duelo** judicial. Los que perdían un juicio podían apelar a París, donde un grupo de jueces fijos empezó a llamarse **Parlamento**. Su moneda de plata, el *gros tournois*, con la cruz en un lado, corrió por toda Europa.
 
-Con los vecinos cedió para poder dormir. En **1258**, en **Corbeil**, renunció a los viejos derechos sobre Cataluña, y Jaime I de Aragón, a los suyos sobre el Languedoc. En **1259** devolvió tierras a Enrique III de Inglaterra a cambio del homenaje. No se las doy porque esté obligado, dijo a sus consejeros, sino para poner amor entre mis hijos y los suyos. En 1264 los ingleses le pidieron que arbitrase entre el rey y los barones.
+Con los vecinos cedió para poder dormir. En **1258**, en **Corbeil**, renunció a los viejos derechos sobre Cataluña, y [[historia-jaime-i|Jaime I]] de Aragón, a los suyos sobre el Languedoc. En **1259** devolvió tierras a Enrique III de Inglaterra a cambio del homenaje. No se las doy porque esté obligado, dijo a sus consejeros, sino para poner amor entre mis hijos y los suyos. En 1264 los ingleses le pidieron que arbitrase entre el rey y los barones.
 
 ### El otro lado
 
@@ -172,7 +172,7 @@ De **Felipe IV**, dijo un obispo al que tenía preso, no es un hombre ni una bes
 
 ![Miniatura de un rey sentado entre hombres y mujeres](medios/historia-p16a2/felipe-iv-familia.jpg "Felipe IV entre los suyos, por el Maestro del Méliacin, de finales del siglo XIII. París, BnF. Imagen: dominio público.")
 
-Heredó por su mujer **Champaña** y **Navarra**. Necesitaba dinero para la guerra de Aquitania contra Eduardo I, y más aún para la de **Flandes**, donde la gente de los telares odiaba a los patricios y a los franceses. Lo que era un ingreso extraordinario se volvió costumbre. Cobró un tributo por cada fuego, por cada venta y a los clérigos. Rebajó tanto la plata de la moneda que en diez años valía un tercio, y luego la volvió a subir de golpe, lo que triplicó los alquileres. En diciembre de **1306** la gente de París lo cercó en la torre del Temple. Expulsó a los judíos, exprimió a los banqueros lombardos y acabó con los [[historia-ordenes-militares|templarios]].
+Heredó por su mujer **Champaña** y [[historia-navarra-1035-1450|**Navarra**]]. Necesitaba dinero para la guerra de Aquitania contra Eduardo I, y más aún para la de **Flandes**, donde la gente de los telares odiaba a los patricios y a los franceses. Lo que era un ingreso extraordinario se volvió costumbre. Cobró un tributo por cada fuego, por cada venta y a los clérigos. Rebajó tanto la plata de la moneda que en diez años valía un tercio, y luego la volvió a subir de golpe, lo que triplicó los alquileres. En diciembre de **1306** la gente de París lo cercó en la torre del Temple. Expulsó a los judíos, exprimió a los banqueros lombardos y acabó con los [[historia-ordenes-militares|templarios]].
 
 El 18 de mayo de **1302** los vecinos de **Brujas** degollaron de madrugada a los franceses en sus camas. Los distinguían haciéndoles decir *schild en vriend*, escudo y amigo. El **11 de julio**, en **Courtrai**, unos ocho mil tejedores y bataneros a pie, con picas y unas mazas con punta llamadas *buenos días*, esperaron detrás de unos arroyos. La caballería cargó, se atascó y murió, con el conde de Artois y Pierre Flote. Recogieron quinientas **espuelas de oro** y las colgaron de una bóveda. Felipe se vengó en Mons-en-Pévèle, en 1304, y se quedó con Lille.
 

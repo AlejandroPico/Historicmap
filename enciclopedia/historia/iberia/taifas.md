@@ -22,7 +22,7 @@ ficha:
   Predecesor: '[[historia-almanzor-fitna|Califato de Córdoba]]'
   Sucesor: '[[historia-almoravides|Imperio almorávide]]'
   Fuentes principales: Ibn Hayyán, Ibn Bassam, memorias de Abd Allah de Granada, Ibn Hazm, Saíd de Toledo, monedas
-relacionados: [historia-peninsula-iberica-1031-1450, historia-almanzor-fitna, historia-almoravides, historia-cultura-al-andalus-1031-1450, historia-leon-castilla-1037-1157, historia-cid, historia-judios-mozarabes-al-andalus, historia-sociedad-economia-al-andalus, historia-condados-catalanes, historia-pamplona-aragon-origenes, historia-granada-nazari]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-almanzor-fitna, historia-almoravides, historia-cultura-al-andalus-1031-1450, historia-leon-castilla-1037-1157, historia-cid, historia-judios-mozarabes-al-andalus, historia-sociedad-economia-al-andalus, historia-condados-catalanes, historia-pamplona-aragon-origenes, historia-granada-nazari, historia-aragon-barcelona-1035-1213]
 fuentes:
   - titulo: Abd Allah ibn Buluggin (h. 1095; trad. de E. Lévi-Provençal y E. García Gómez, 1980) · El siglo XI en 1.ª persona. Las «Memorias» de Abd Allah, último rey zirí de Granada. Madrid, Alianza
   - titulo: Ibn Bassam (siglo XII) · Al-Dajira fi mahasin ahl al-yazira
@@ -193,7 +193,7 @@ En **Almería** los telares, unos ochocientos solo de brocado según una fuente 
 Nunca había habido tantas con vida propia. Un reino necesitaba alcazaba, mezquita mayor, ceca, zoco, baños, talleres de lujo y alguien que lo pusiera en verso. Granada y Almería eran nuevas o casi. **Valencia**, **Murcia**, **Badajoz**, **Málaga** y **Albarracín** rehicieron sus murallas. **Mértola**, con el barrio excavado por **Cláudio Torres** al pie del castillo, y **Saltés**, una ciudad entera de metalurgia en una isla frente a Huelva, que excavó **André Bazzana**, permiten andar por sus calles.
 
 :::grafico barras | Habitantes que calculó Leopoldo Torres Balbás para algunas ciudades (siglos XI–XII) | miles | ciudades
-cab1; cab2
+ciudades; miles
 Sevilla; 83
 Toledo; 37
 Almería; 27

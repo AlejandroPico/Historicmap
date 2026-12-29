@@ -18,7 +18,7 @@ ficha:
   Persecuciones mayores: 1096, 1146–1147, 1189–1190, 1236, 1287–1288, 1298, 1320–1321, 1336–1338, 1348–1350
   Expulsiones: Inglaterra (1290), Francia (1182, 1306, 1394), Nápoles, Viena (1421), muchas ciudades alemanas en el siglo XV
   Fuentes principales: responsa, comentarios, crónicas hebreas de 1096, libros de memoria, cartas reales, lápidas
-relacionados: [historia-europa-occidental-1000-1450, historia-judios-mozarabes-al-andalus, historia-cruzadas, historia-primera-cruzada, historia-monarquia-papal, historia-francia-capetos, historia-inglaterra-1066-1216, historia-inglaterra-1216-1450, historia-sacro-imperio-1250-1450, historia-polonia-lituania, historia-ciudades-comercio-medieval, historia-universidades-escolastica, historia-cultura-al-andalus-1031-1450, historia-castilla-1284-1454]
+relacionados: [historia-europa-occidental-1000-1450, historia-judios-mozarabes-al-andalus, historia-cruzadas, historia-primera-cruzada, historia-monarquia-papal, historia-francia-capetos, historia-inglaterra-1066-1216, historia-inglaterra-1216-1450, historia-sacro-imperio-1250-1450, historia-polonia-lituania, historia-ciudades-comercio-medieval, historia-universidades-escolastica, historia-cultura-al-andalus-1031-1450, historia-castilla-1284-1454, historia-sefarad-1031-1450]
 fuentes:
   - titulo: Salomón bar Simsón y Eliezer bar Natán · Crónicas hebreas de 1096 (siglo XII)
   - titulo: Benjamín de Tudela · Libro de viajes (≈ 1173)
@@ -49,7 +49,7 @@ Venían de **Maguncia**, donde les habían echado la culpa de un incendio. Aquel
 Las dos cosas están en la historia que sigue. Los llamaban y los echaban. Entre una fecha y otra pasaron en muchos sitios doscientos años en que compraron pan en la misma tienda.
 
 :::clave
-Desde el siglo X se formaron en Renania y en el norte de Francia comunidades judías pequeñas, prósperas y muy cultas, con gobierno propio y protegidas por reyes y obispos. Fueron la base del judaísmo asquenazí. A partir de 1096, y sobre todo desde 1150, la violencia, las acusaciones falsas y las leyes de la Iglesia las fueron cercando. Los reyes las gravaron y, cuando no quedaba qué sacar, las expulsaron. Las matanzas de 1348–1350 destruyeron cientos. Muchos se fueron a Italia y a Polonia. Hacia 1450 apenas quedaban judíos en Europa occidental fuera de Italia, de algunas regiones alemanas y de la península ibérica.
+Desde el siglo X se formaron en Renania y en el norte de Francia comunidades judías pequeñas, prósperas y muy cultas, con gobierno propio y protegidas por reyes y obispos. Fueron la base del judaísmo asquenazí. A partir de 1096, y sobre todo desde 1150, la violencia, las acusaciones falsas y las leyes de la Iglesia las fueron cercando. Los reyes las gravaron y, cuando no quedaba qué sacar, las expulsaron. Las matanzas de 1348–1350 destruyeron cientos. Muchos se fueron a Italia y a Polonia. Hacia 1450 apenas quedaban judíos en Europa occidental fuera de Italia, de algunas regiones alemanas y de la [[historia-sefarad-1031-1450|península ibérica]].
 :::
 
 Los de los reinos ibéricos tendrán su lugar en la parte siguiente. Los de la época islámica están en [[historia-judios-mozarabes-al-andalus|judíos y mozárabes en al-Ándalus]].

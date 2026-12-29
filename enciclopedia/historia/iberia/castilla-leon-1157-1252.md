@@ -22,7 +22,7 @@ ficha:
   Predecesor: '[[historia-leon-castilla-1037-1157|León y Castilla, 1037–1157]]'
   Sucesor: '[[historia-alfonso-x|Alfonso X]]'
   Fuentes principales: Jiménez de Rada, Crónica latina de los reyes de Castilla, Lucas de Tuy, carta de Alfonso VIII al papa, fueros
-relacionados: [historia-peninsula-iberica-1031-1450, historia-leon-castilla-1037-1157, historia-almohades, historia-alfonso-x, historia-granada-nazari, historia-ordenes-militares, historia-cruzadas, historia-inglaterra-1066-1216, historia-universidades-escolastica, historia-mujeres-medievales, historia-romanico-gotico]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-leon-castilla-1037-1157, historia-almohades, historia-alfonso-x, historia-granada-nazari, historia-ordenes-militares, historia-cruzadas, historia-inglaterra-1066-1216, historia-universidades-escolastica, historia-mujeres-medievales, historia-romanico-gotico, historia-jaime-i, historia-navarra-1035-1450, historia-portugal-1096-1325, historia-repoblacion-concejos-cortes, historia-arte-reinos-hispanicos]
 fuentes:
   - titulo: Rodrigo Jiménez de Rada (1243) · De rebus Hispaniae (trad. de J. Fernández Valverde, 1989, Historia de los hechos de España. Madrid, Alianza)
   - titulo: Crónica latina de los reyes de Castilla (h. 1236; trad. de L. Charlo Brea, 1984). Cádiz, Universidad de Cádiz
@@ -90,7 +90,7 @@ El **21 de septiembre de 1177**, tras nueve meses en los que murió el conde Nu�
 
 ![Ciudad colgada sobre una hoz](medios/historia-p16b1/cuenca.jpg "Cuenca sobre la hoz del Huécar. Foto: Tomás Fano, CC BY-SA 2.0.")
 
-Fundó **Plasencia** *para que plazca a Dios y a los hombres*, y en la costa del norte dio fueros a los puertos, Castro Urdiales, **Santander**, Laredo, San Vicente. En **1200** quitó a Navarra **Vitoria**, Álava y Guipúzcoa. Castilla empezó a exportar hierro y lana por allí, y a tener barcos.
+Fundó **Plasencia** *para que plazca a Dios y a los hombres*, y en la costa del norte dio fueros a los puertos, Castro Urdiales, **Santander**, Laredo, San Vicente. En **1200** quitó a [[historia-navarra-1035-1450|Navarra]] **Vitoria**, Álava y Guipúzcoa. Castilla empezó a exportar hierro y lana por allí, y a tener barcos.
 
 En las afueras de Burgos, él y Leonor fundaron hacia **1187** un monasterio para monjas de familia real, **las Huelgas**. La abadesa nombraba curas y jueces, tenía sesenta pueblos y no obedecía a ningún obispo. Fue así hasta 1873. En los sepulcros, abiertos en los años cuarenta, estaban sus vestidos, los mejores tejidos medievales que se conservan en Europa, casi todos hechos por musulmanes.
 
@@ -98,7 +98,7 @@ En las afueras de Burgos, él y Leonor fundaron hacia **1187** un monasterio par
 
 ### León, 1188
 
-**Alfonso IX** heredó León con diecisiete años, sin dinero y con su madrastra en contra. En la primavera de **1188** reunió la curia en el claustro de San Isidoro. Vinieron el arzobispo, los obispos, los magnates y *los ciudadanos elegidos de cada una de las ciudades*. Juró que no haría la guerra ni la paz ni tratado alguno sin su consejo. Que a nadie se le castigaría por una denuncia secreta. Que no se entraría por la fuerza en casa de otro, y que el dueño que matase al que entrara no sería perseguido.
+**Alfonso IX** heredó León con diecisiete años, sin dinero y con su madrastra en contra. En la primavera de [[historia-repoblacion-concejos-cortes|**1188**]] reunió la curia en el claustro de San Isidoro. Vinieron el arzobispo, los obispos, los magnates y *los ciudadanos elegidos de cada una de las ciudades*. Juró que no haría la guerra ni la paz ni tratado alguno sin su consejo. Que a nadie se le castigaría por una denuncia secreta. Que no se entraría por la fuerza en casa de otro, y que el dueño que matase al que entrara no sería perseguido.
 
 :::debate ¿El primer parlamento?
 La **UNESCO** incluyó en **2013** los ***Decreta*** de León en su registro de la Memoria del Mundo como el testimonio más antiguo del sistema parlamentario europeo. En Inglaterra los comunes no se sentaron hasta 1265.
@@ -114,7 +114,7 @@ En aquella misma reunión de **Carrión**, en julio, el leonés, que era un crí
 
 En **1211** los almohades tomaron **Salvatierra**, donde los calatravos se habían quedado solos en territorio enemigo. Murió ese otoño el heredero de Castilla, Fernando, de unas fiebres. **Rodrigo Jiménez de Rada** se fue a Roma, a Francia y a Alemania a predicar. Inocencio III concedió indulgencia plena, mandó ayunar a Roma entera y dijo que quien ayudara a los moros, y pensaba en León, quedaría excomulgado.
 
-Entre febrero y junio de **1212** se juntaron en **Toledo**. Llegó **Pedro II** de Aragón con tres mil caballeros, según Rada; llegaron unos cuantos miles de franceses del sur y del norte con los obispos de Burdeos, Nantes y Narbona. Mataron a varios judíos en la ciudad, y los vecinos se armaron contra ellos. El rey los pagaba a todos, veinte sueldos al día el caballero, con dinero sacado al clero.
+Entre febrero y junio de **1212** se juntaron en **Toledo**. Llegó [[historia-aragon-barcelona-1035-1213|**Pedro II**]] de Aragón con tres mil caballeros, según Rada; llegaron unos cuantos miles de franceses del sur y del norte con los obispos de Burdeos, Nantes y Narbona. Mataron a varios judíos en la ciudad, y los vecinos se armaron contra ellos. El rey los pagaba a todos, veinte sueldos al día el caballero, con dinero sacado al clero.
 
 Salieron el 20 de junio. En **Malagón** los cruzados degollaron a la guarnición. En **Calatrava** el rey aceptó que los sitiados se fueran con vida. Hacía mucho calor, faltaba comida y no se podía matar. Casi todos los extranjeros se volvieron a casa, y quisieron saquear Toledo de paso. Quedaron unos ciento treinta caballeros con el arzobispo de Narbona. En **Alarcos** apareció **Sancho VII de Navarra**, enemigo de todos, con doscientos caballeros.
 
@@ -182,7 +182,7 @@ La mezquita se consagró sin tocarla casi. Durante casi tres siglos nadie se atr
 
 ### Murcia y Jaén
 
-En **1243**, enfermo, envió a su hijo **Alfonso**, de veintiún años. Los embajadores del rey de **Murcia** lo encontraron en Toledo y le ofrecieron la ciudad a cambio de protección. En marzo de **1244**, en **Almizra**, discutieron muy agriamente él y su futuro suegro, **Jaime I de Aragón**, por el límite. El castellano quería Játiva. Jaime le dijo que el que entrara en Játiva tendría que pasar por encima de él. La reina lloró, y se firmó.
+En **1243**, enfermo, envió a su hijo **Alfonso**, de veintiún años. Los embajadores del rey de **Murcia** lo encontraron en Toledo y le ofrecieron la ciudad a cambio de protección. En marzo de **1244**, en **Almizra**, discutieron muy agriamente él y su futuro suegro, [[historia-jaime-i|**Jaime I de Aragón**]], por el límite. El castellano quería Játiva. Jaime le dijo que el que entrara en Játiva tendría que pasar por encima de él. La reina lloró, y se firmó.
 
 **Jaén**, que había resistido dos sitios anteriores, se entregó por hambre a principios de **1246**. Su dueño, el rey de Granada, se hizo vasallo. Lo cuenta [[historia-granada-nazari|Granada nazarí]].
 

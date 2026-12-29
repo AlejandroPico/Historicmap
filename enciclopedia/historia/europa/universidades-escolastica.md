@@ -18,7 +18,7 @@ ficha:
   Estudiantes: París, 4.000–7.000; Oxford, unos 1.500–2.000 hacia 1300
   Método: lección y disputa; la quaestio
   Fuentes principales: estatutos, Chartularium de París, sermones, sumas, cartas de estudiantes
-relacionados: [historia-monarquia-papal, historia-europa-occidental-1000-1450, historia-cultura-ciencia-al-andalus, historia-italia-comunas-senorias, historia-literatura-medieval, historia-romanico-gotico, historia-aristoteles, historia-avinon-cisma, historia-judios-europa-medieval, historia-ciudades-comercio-medieval, historia-cultura-al-andalus-1031-1450, historia-alfonso-x]
+relacionados: [historia-monarquia-papal, historia-europa-occidental-1000-1450, historia-cultura-ciencia-al-andalus, historia-italia-comunas-senorias, historia-literatura-medieval, historia-romanico-gotico, historia-aristoteles, historia-avinon-cisma, historia-judios-europa-medieval, historia-ciudades-comercio-medieval, historia-cultura-al-andalus-1031-1450, historia-alfonso-x, historia-literatura-reinos-hispanicos]
 fuentes:
   - titulo: Pedro Abelardo · Historia calamitatum (≈ 1132)
   - titulo: Tomás de Aquino · Summa theologiae (1265–1273)
@@ -95,7 +95,7 @@ En **París** fue al revés. Los que se agremiaron fueron los maestros de la ori
 
 **Oxford** creció con los ingleses a los que Enrique II no dejaba ir a Francia. **Cambridge** la fundaron en **1209** los que huían de Oxford, después de que ahorcaran a dos por una mujer muerta. El día de santa Escolástica de **1355** dos estudiantes le tiraron a un tabernero de Oxford el jarro a la cabeza, y en tres días de batalla murieron unos noventa. Los concejales tuvieron que pedir perdón cada año, de rodillas, hasta **1825**.
 
-Otras las fundaron los reyes. **Salamanca** en 1218, Nápoles en 1224, **Praga** en 1348, **Cracovia** en 1364, **Viena** en 1365, **Heidelberg** en 1386. Querían administradores que no tuviesen que irse a estudiar con el enemigo.
+Otras las fundaron los reyes. [[historia-literatura-reinos-hispanicos|**Salamanca**]] en 1218, Nápoles en 1224, **Praga** en 1348, **Cracovia** en 1364, **Viena** en 1365, **Heidelberg** en 1386. Querían administradores que no tuviesen que irse a estudiar con el enemigo.
 
 :::grafico barras | Universidades en funcionamiento en Europa (Verger, en Ridder-Symoens, 1991) | universidades | año
 año; universidades

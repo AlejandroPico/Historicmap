@@ -21,7 +21,7 @@ ficha:
   Obra literaria principal: Cantar de mio Cid (h. 1200), 3.730 versos
   Tumba: catedral de Burgos, desde 1921
   Fuentes principales: Historia Roderici, Ibn Alqama, Ibn Bassam, Carmen Campidoctoris, diplomas de 1074 y 1098
-relacionados: [historia-leon-castilla-1037-1157, historia-taifas, historia-almoravides, historia-origen-castilla, historia-literatura-medieval, historia-condados-catalanes, historia-pamplona-aragon-origenes, historia-peninsula-iberica-1031-1450]
+relacionados: [historia-leon-castilla-1037-1157, historia-taifas, historia-almoravides, historia-origen-castilla, historia-literatura-medieval, historia-condados-catalanes, historia-pamplona-aragon-origenes, historia-peninsula-iberica-1031-1450, historia-aragon-barcelona-1035-1213, historia-literatura-reinos-hispanicos]
 fuentes:
   - titulo: Historia Roderici (siglo XII; trad. de E. Falque, 1983). Boletín de la Institución Fernán González 201
   - titulo: Ibn Alqama (h. 1110) · al-Bayan al-wadih fi l-mulimm al-fadih (Manifiesto elocuente sobre el infausto suceso), perdido; en Ibn Idhari y la Estoria de España
@@ -109,7 +109,7 @@ Desde entonces no tuvo señor.
 Tenía una hueste que alimentar, y el país más rico de la península estaba lleno de reyezuelos que se odiaban. En año y medio les estaba cobrando a todos. No conquistaba. Se ponía delante, talaba si hacía falta y ofrecía protección contra otros como él.
 
 :::grafico barras | Tributos anuales al Cid hacia 1090, según la crónica alfonsí | miles de dinares | quién paga
-cab1; cab2
+quién paga; miles de dinares
 Valencia; 52
 Lérida, Tortosa y Denia; 50
 Albarracín; 10
@@ -125,7 +125,7 @@ Suman unos ciento cuarenta y seis mil. Es una cantidad propia de un rey, y sin n
 
 ### Tévar
 
-El conde de Barcelona, **Berenguer Ramón II**, cobraba en algunas de esas ciudades desde mucho antes. En el verano de **1090** fue a buscarlo con un ejército. Se cruzaron insultos por carta. El conde le escribió que sus dioses eran los montes, los cuervos, las cornejas, los gavilanes y las águilas, porque se fiaba más de sus agüeros que de Dios. Rodrigo le contestó que estaba en el sitio más llano de la comarca, que viniera sin tardar y que le pagaría el sueldo de costumbre.
+El conde de Barcelona, [[historia-aragon-barcelona-1035-1213|**Berenguer Ramón II**]], cobraba en algunas de esas ciudades desde mucho antes. En el verano de **1090** fue a buscarlo con un ejército. Se cruzaron insultos por carta. El conde le escribió que sus dioses eran los montes, los cuervos, las cornejas, los gavilanes y las águilas, porque se fiaba más de sus agüeros que de Dios. Rodrigo le contestó que estaba en el sitio más llano de la comarca, que viniera sin tardar y que le pagaría el sueldo de costumbre.
 
 Estaba en el fondo de un valle, en el pinar de **Tévar**, cerca de Monroyo. Los catalanes ocuparon de noche la montaña de encima. Al amanecer bajaron en desorden. Él cayó del caballo, malherido, y los suyos siguieron. Hicieron cinco mil prisioneros, con el conde, al que trajeron a la tienda pidiendo perdón y al que no dejó sentarse. Luego mandó que le dieran de comer fuera. Fijó rescates enormes, y cuando algunos vinieron con los hijos en prenda, porque no llegaban, los perdonó. En el *Cantar* esa comida es una de las escenas más graciosas.
 

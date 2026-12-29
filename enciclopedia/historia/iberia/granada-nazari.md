@@ -22,7 +22,7 @@ ficha:
   Exportaciones: seda, azúcar, pasas, higos, almendras, loza dorada
   Predecesor: '[[historia-almohades|Almohades y terceras taifas]]'
   Fuentes principales: Ibn al-Jatib, Ibn Jaldún, crónicas castellanas, archivos de Barcelona y Génova, epigrafía de la Alhambra
-relacionados: [historia-peninsula-iberica-1031-1450, historia-almohades, historia-alhambra, historia-cultura-al-andalus-1031-1450, historia-castilla-leon-1157-1252, historia-alfonso-x, historia-castilla-1284-1454, historia-europa-occidental-1000-1450, historia-venecia-genova, historia-taifas]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-almohades, historia-alhambra, historia-cultura-al-andalus-1031-1450, historia-castilla-leon-1157-1252, historia-alfonso-x, historia-castilla-1284-1454, historia-europa-occidental-1000-1450, historia-venecia-genova, historia-taifas, historia-mudejares, historia-corona-aragon-1276-1410, historia-portugal-1325-1450]
 fuentes:
   - titulo: Ibn al-Jatib (1363–1369; trad. de E. Molina López y J. M. Casciaro, 1998) · Historia de los reyes de la Alhambra (Al-Lamha al-badriyya). Granada, Universidad de Granada
   - titulo: Ibn Jaldún (h. 1400) · Kitab al-ibar e historia de su vida
@@ -72,7 +72,7 @@ Vigilaba él mismo las obras y las cuentas. Remendaba su calzado. Decían que en
 
 ### 1264
 
-Vasallo obediente durante dieciocho años, cambió de caballo cuando Alfonso X tomó **Niebla** y **Cádiz** y le pidió los puertos del Estrecho. En la primavera de **1264** se sublevaron a la vez los mudéjares de **Murcia**, **Jerez**, Arcos y Medina Sidonia, y los granadinos salieron a ayudarlos. El plan incluía secuestrar al rey en Sevilla. Está contado desde el otro lado en [[historia-alfonso-x|Alfonso X]].
+Vasallo obediente durante dieciocho años, cambió de caballo cuando Alfonso X tomó **Niebla** y **Cádiz** y le pidió los puertos del Estrecho. En la primavera de **1264** se sublevaron a la vez los [[historia-mudejares|mudéjares]] de **Murcia**, **Jerez**, Arcos y Medina Sidonia, y los granadinos salieron a ayudarlos. El plan incluía secuestrar al rey en Sevilla. Está contado desde el otro lado en [[historia-alfonso-x|Alfonso X]].
 
 ![Jinetes moros y un señor que habla con otro delante de una bandera roja](medios/historia-p16b1/cantiga-185.jpg "El rey de Granada con sus tropas. *Cantigas de Santa María*, 185, hacia 1280. Imagen: dominio público.")
 
@@ -103,7 +103,7 @@ Los meriníes le dejaron un cuerpo de tropas. Eran los ***guzat***, los **volunt
 
 ### 1309
 
-**Muhammad III** casi no veía, de leer de noche, decían, y mandó tomar **Ceuta** en 1306. El rey de Granada poseía por primera vez los dos lados. Eso unió contra él a los tres vecinos. **Fernando IV** sitió Algeciras y tomó **Gibraltar**; **Jaime II** de Aragón desembarcó ante **Almería** con máquinas y obispos. A Muhammad lo derrocaron el día de la fiesta. Almería aguantó desde agosto hasta enero, y al rey de Aragón hubo que prestarle barcos para volver.
+**Muhammad III** casi no veía, de leer de noche, decían, y mandó tomar **Ceuta** en 1306. El rey de Granada poseía por primera vez los dos lados. Eso unió contra él a los tres vecinos. **Fernando IV** sitió Algeciras y tomó **Gibraltar**; [[historia-corona-aragon-1276-1410|**Jaime II**]] de Aragón desembarcó ante **Almería** con máquinas y obispos. A Muhammad lo derrocaron el día de la fiesta. Almería aguantó desde agosto hasta enero, y al rey de Aragón hubo que prestarle barcos para volver.
 
 En Gibraltar, cuenta la crónica castellana, un viejo se encaró con Fernando IV. Tu bisabuelo me echó de Sevilla y me fui a Jerez. Tu abuelo me echó de Jerez y me fui a Tarifa. Tu padre me echó de Tarifa y me vine aquí, creyendo que ya no me movería nadie. Pasó el mar.
 
@@ -115,7 +115,7 @@ En **1324**, en **Huéscar**, los granadinos usaron una máquina que lanzaba con
 
 ### El Salado
 
-En **1333** los meriníes recuperaron Gibraltar, y **Abu l-Hasan**, el sultán más poderoso de su dinastía, destruyó en 1340 la flota castellana y puso sitio a **Tarifa**, con **Yusuf I** a su lado. El **30 de octubre de 1340**, junto a un riachuelo, el **Salado**, Alfonso XI de Castilla y Alfonso IV de Portugal los derrotaron. Entraron en el campamento y mataron en la tienda a las mujeres del sultán, entre ellas una hija del rey de Túnez. Tanto oro robaron que bajó su precio en París, según la crónica.
+En **1333** los meriníes recuperaron Gibraltar, y **Abu l-Hasan**, el sultán más poderoso de su dinastía, destruyó en 1340 la flota castellana y puso sitio a **Tarifa**, con **Yusuf I** a su lado. El **30 de octubre de 1340**, junto a un riachuelo, el **Salado**, Alfonso XI de Castilla y [[historia-portugal-1325-1450|Alfonso IV de Portugal]] los derrotaron. Entraron en el campamento y mataron en la tienda a las mujeres del sultán, entre ellas una hija del rey de Túnez. Tanto oro robaron que bajó su precio en París, según la crónica.
 
 El sitio de **Algeciras** duró veinte meses. Los sitiados tiraban *pellas de fierro* con truenos y fuego, y arrancaban miembros enteros. Había en el campo cristiano condes ingleses, un rey de Navarra que enfermó allí y murió en Jerez, genoveses pagados al mes. En marzo de **1344** se rindió. No volvió a cruzar el Estrecho ningún ejército africano. El que iba a tomar también Gibraltar, Alfonso XI, murió de peste en el cerco el **26 de marzo de 1350**. Los granadinos, cuenta el cronista castellano, se vistieron de luto y no atacaron al cortejo.
 
@@ -245,7 +245,7 @@ Los castellanos intervenían. En **1431** hubo una batalla grande, la **Higuerue
 ![Pintura mural con miles de jinetes en combate](medios/historia-p16b1/higueruela.jpg "La batalla de la Higueruela en la Sala de Batallas de El Escorial, pintada hacia 1585. Imagen: dominio público.")
 
 :::grafico barras | Años de reinado de los sultanes hasta 1417, sumadas las dos etapas de Muhammad V | años | sultán
-cab1; cab2
+sultán; años
 Muhammad I; 41
 Muhammad II; 29
 Muhammad III; 7

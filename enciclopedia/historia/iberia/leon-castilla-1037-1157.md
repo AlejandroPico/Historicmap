@@ -20,7 +20,7 @@ ficha:
   Predecesor: '[[historia-reino-leon|Reino de León]] y [[historia-origen-castilla|condado de Castilla]]'
   Sucesor: '[[historia-castilla-leon-1157-1252|Castilla y León separados, 1157–1230]]'
   Fuentes principales: Historia Silense (o Legionense), Pelayo de Oviedo, Historia Compostelana, Crónicas anónimas de Sahagún, Chronica Adefonsi imperatoris
-relacionados: [historia-peninsula-iberica-1031-1450, historia-reino-leon, historia-origen-castilla, historia-taifas, historia-almoravides, historia-cid, historia-castilla-leon-1157-1252, historia-reforma-gregoriana-investiduras, historia-pamplona-aragon-origenes, historia-mujeres-medievales, historia-romanico-gotico, historia-judios-mozarabes-al-andalus]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-reino-leon, historia-origen-castilla, historia-taifas, historia-almoravides, historia-cid, historia-castilla-leon-1157-1252, historia-reforma-gregoriana-investiduras, historia-pamplona-aragon-origenes, historia-mujeres-medievales, historia-romanico-gotico, historia-judios-mozarabes-al-andalus, historia-aragon-barcelona-1035-1213, historia-portugal-1096-1325, historia-camino-santiago, historia-repoblacion-concejos-cortes, historia-mudejares, historia-arte-reinos-hispanicos]
 fuentes:
   - titulo: Historia Silense o Legionense (h. 1115–1130)
   - titulo: Historia Compostelana (h. 1107–1149; trad. de E. Falque, 1994). Madrid, Akal
@@ -57,7 +57,7 @@ Fernando I unió Castilla y León en 1037 y sometió a tributo a las taifas. Su 
 
 ## Con qué se cuenta
 
-Los propios reinos escribieron poco y con intención. La **Historia Silense**, de un clérigo leonés de hacia 1118, quiso contar a Alfonso VI y se paró en su padre. El obispo **Pelayo de Oviedo** terminaba su crónica en 1109 y falsificaba documentos en sus ratos libres. Con Urraca la cosa cambia. La ***Historia Compostelana***, por encargo del obispo **Diego Gelmírez**, y las crónicas anónimas de **Sahagún**, de un monje al que se le habían llevado hasta las sábanas, están tan cerca de los hechos que dan el nombre del que tiró la primera piedra. Son los dos feroces con ella.
+Los propios reinos escribieron poco y con intención. La **Historia Silense**, de un clérigo leonés de hacia 1118, quiso contar a Alfonso VI y se paró en su padre. El obispo **Pelayo de Oviedo** terminaba su crónica en 1109 y falsificaba documentos en sus ratos libres. Con Urraca la cosa cambia. La ***Historia Compostelana***, por encargo del obispo [[historia-camino-santiago|**Diego Gelmírez**]], y las crónicas anónimas de **Sahagún**, de un monje al que se le habían llevado hasta las sábanas, están tan cerca de los hechos que dan el nombre del que tiró la primera piedra. Son los dos feroces con ella.
 
 De Alfonso VI hay unos doscientos cincuenta diplomas; de Alfonso VII, cerca de mil. **Bernard Reilly** les ha seguido los pasos fecha por fecha en tres libros. En **Toledo** los cristianos continuaron escribiendo sus contratos en árabe durante doscientos años, y se conservan más de mil.
 
@@ -118,7 +118,7 @@ Duró menos de dos años. Aprovechando una ausencia del rey, Bernardo, ya arzobi
 ![Interior con arcos de herradura y ábside](medios/historia-p16b1/cristo-luz.jpg "La mezquita del Cristo de la Luz, de 999, convertida en iglesia en el siglo XII con un ábside de ladrillo. Foto: Fernando, CC BY-SA 4.0.")
 
 :::debate Qué fue de los de Toledo
-**Los mudéjares** se fueron en masa, sobre todo los ricos, y no hizo falta echarlos. Quedaron unos cientos de artesanos y campesinos. **Los mozárabes**, que en 1085 ya no eran muchos en la ciudad, se multiplicaron con los que huían de los almohades y formaron una minoría con barrio, jueces propios y seis parroquias en las que se seguía diciendo la misa vieja. **Los judíos** se quedaron, y crecieron. Llegaron castellanos y **francos**, cada uno con su fuero.
+**Los [[historia-mudejares|mudéjares]]** se fueron en masa, sobre todo los ricos, y no hizo falta echarlos. Quedaron unos cientos de artesanos y campesinos. **Los mozárabes**, que en 1085 ya no eran muchos en la ciudad, se multiplicaron con los que huían de los almohades y formaron una minoría con barrio, jueces propios y seis parroquias en las que se seguía diciendo la misa vieja. **Los [[historia-sefarad-1031-1450|judíos]]** se quedaron, y crecieron. Llegaron castellanos y **francos**, cada uno con su fuero.
 
 **Ángel González Palencia** publicó entre 1926 y 1930 los 1.175 documentos en árabe de los cristianos toledanos. En ellos hay un Domingo ben Abd al-Rahmán, un arcipreste que firma en árabe y una abadesa que compra viñas en dinares. Esa ciudad es la que se ha llamado de las tres culturas. **Francisco Javier Hernández** y **Diego Olstein** han seguido el dinero, y el retrato es menos amable. En cien años la tierra pasó de muchas manos mozárabes a pocas, la de la catedral la primera.
 :::
@@ -137,7 +137,7 @@ En la otra dirección se arreglaba el **camino de Santiago**. Alfonso suprimió 
 
 ### Cinco mujeres y un hijo
 
-Tuvo cinco o seis esposas y varias amigas. De Constanza, una hija, **Urraca**. De la noble **Jimena Muñoz**, otras dos; **Teresa**, casada con Enrique de Borgoña, recibió hacia **1096** el condado de **Portugal**. De **Zaida**, viuda de un hijo de al-Mutámid que huyó de Córdoba en 1091 y se bautizó Isabel, el único varón, **Sancho**. **Simon Barton** ha observado que las crónicas árabes la citan de pasada, como una vergüenza, y las cristianas la convirtieron en enamorada de oídas.
+Tuvo cinco o seis esposas y varias amigas. De Constanza, una hija, **Urraca**. De la noble **Jimena Muñoz**, otras dos; **Teresa**, casada con Enrique de Borgoña, recibió hacia **1096** el condado de [[historia-portugal-1096-1325|**Portugal**]]. De **Zaida**, viuda de un hijo de al-Mutámid que huyó de Córdoba en 1091 y se bautizó Isabel, el único varón, **Sancho**. **Simon Barton** ha observado que las crónicas árabes la citan de pasada, como una vergüenza, y las cristianas la convirtieron en enamorada de oídas.
 
 Sancho Alfónsez tendría unos catorce años cuando lo pusieron al frente de un ejército para socorrer **Uclés**. El **29 de mayo de 1108** los almorávides rodearon a la vanguardia. Al caballo del niño lo alcanzaron. Su ayo, el conde **García Ordóñez**, lo cubrió con el escudo hasta que le cortaron un pie. Murieron siete condes. El rey, a sus casi setenta años, gritaba, según una crónica tardía, en una lengua que ya no era latín, por *la luz de los mios ojos*.
 
@@ -147,7 +147,7 @@ Murió en Toledo el **1 de julio de 1109**. Lo enterraron en Sahagún, entre sus
 
 ### Una reina
 
-Tenía unos veintiocho años, un hijo de cuatro y una hija, y desde hacía dos era viuda de Raimundo. En la Europa latina ninguna mujer había heredado una corona para ejercerla. Su padre, antes de morir, había reunido a los condes en Toledo y la había nombrado, y le habían elegido marido. **Alfonso I de Aragón**, el Batallador, un soldado de treinta y tantos años sin relación conocida con mujeres.
+Tenía unos veintiocho años, un hijo de cuatro y una hija, y desde hacía dos era viuda de Raimundo. En la Europa latina ninguna mujer había heredado una corona para ejercerla. Su padre, antes de morir, había reunido a los condes en Toledo y la había nombrado, y le habían elegido marido. [[historia-aragon-barcelona-1035-1213|**Alfonso I de Aragón**]], el Batallador, un soldado de treinta y tantos años sin relación conocida con mujeres.
 
 ![Miniatura de una reina sentada con cetro y pergamino](medios/historia-p16b1/urraca-tumbo.jpg "La reina Urraca en el Tumbo A de la catedral de Santiago, siglo XII. Imagen: dominio público.")
 

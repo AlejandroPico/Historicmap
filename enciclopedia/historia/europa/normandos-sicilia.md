@@ -18,7 +18,7 @@ ficha:
   Hitos: Melfi 1059; toma de Palermo, 1072; coronación de Roger II, 25 de diciembre de 1130; Vísperas, 30 de marzo de 1282; Caltabellotta, 1302
   Población: quizá 250.000 musulmanes en la isla hacia 1072, según estimaciones muy inseguras
   Fuentes principales: Amado de Montecassino, Godofredo Malaterra, Guillermo de Apulia, Alejandro de Telese, Falcón de Benevento, Hugo Falcando, Ibn Yubair, al-Idrisi
-relacionados: [historia-europa-occidental-1000-1450, historia-sacro-imperio-1024-1250, historia-monarquia-papal, historia-reforma-gregoriana-investiduras, historia-primera-cruzada, historia-magreb-egipto-fatimies, historia-bizancio-1025-1204, historia-italia-comunas-senorias, historia-cruzadas-siglo-xiii, historia-universidades-escolastica, historia-francia-capetos, historia-almohades]
+relacionados: [historia-europa-occidental-1000-1450, historia-sacro-imperio-1024-1250, historia-monarquia-papal, historia-reforma-gregoriana-investiduras, historia-primera-cruzada, historia-magreb-egipto-fatimies, historia-bizancio-1025-1204, historia-italia-comunas-senorias, historia-cruzadas-siglo-xiii, historia-universidades-escolastica, historia-francia-capetos, historia-almohades, historia-corona-aragon-1276-1410, historia-corona-aragon-1410-1458]
 fuentes:
   - titulo: Godofredo Malaterra · De rebus gestis Rogerii Calabriae et Siciliae comitis (≈ 1098)
   - titulo: Ibn Yubair · Rihla (viaje a Sicilia, 1184–1185)
@@ -157,7 +157,7 @@ El **30 de marzo de 1282**, a la hora de vísperas, delante de la iglesia del **
 
 A los que dudaban les hacían decir ***ciciri***, garbanzos. El que no lo pronunciaba bien moría. Entraron en los conventos a buscar a los frailes y en las casas a buscar a las mujeres embarazadas de ellos. Al amanecer había dos mil muertos en la ciudad. En abril mataron a los de Mesina y quemaron la flota. Se organizaron en **comunas** y pidieron la protección del papa, que los excomulgó.
 
-El 30 de agosto desembarcó en Trapani **Pedro III de Aragón**. Se había casado con **Constanza**, hija de Manfredo. Estaba en la costa de Argelia, casualmente, con una flota.
+El 30 de agosto desembarcó en Trapani [[historia-corona-aragon-1276-1410|**Pedro III de Aragón**]]. Se había casado con **Constanza**, hija de Manfredo. Estaba en la costa de Argelia, casualmente, con una flota.
 
 :::debate ¿Conspiración o motín?
 **Juan de Prócida.** Una crónica siciliana cuenta que este médico de Salerno, desterrado en Barcelona, se había disfrazado de franciscano y viajado durante tres años entre Constantinopla, Roma y Aragón, con el oro de **Miguel VIII Paleólogo**, para levantar la isla. **Steven Runciman** le dio crédito en su libro de 1958, el más leído. El propio Miguel escribió que si dijera que Dios había dado la libertad a los sicilianos y que él había sido su instrumento, diría la verdad.
@@ -175,7 +175,7 @@ Cuando **Jaime II** de Aragón quiso devolver la isla para hacer las paces, los 
 
 ## Dos Sicilias
 
-**Nápoles** se quedó con el título y con la corte. **Roberto** (1309–1343), al que decían el Sabio por sus más de doscientos sermones, contrató a **Giotto**, examinó tres días a **Petrarca** para darle el laurel en 1341 y encabezó a los güelfos de Italia. **Boccaccio** aprendió allí el oficio de banquero y lo aborreció. La nieta, **Juana I** (1343–1382), se casó cuatro veces. Al primero, **Andrés de Hungría**, lo estrangularon en **1345** en un balcón de Aversa. El hermano, rey de Hungría, bajó dos veces a vengarlo. Un primo la hizo matar en 1382. Dos ramas de la familia se disputaron el trono durante sesenta años, y el 2 de junio de **1442** entró en la ciudad, por un acueducto, el ejército de **Alfonso V de Aragón**.
+**Nápoles** se quedó con el título y con la corte. **Roberto** (1309–1343), al que decían el Sabio por sus más de doscientos sermones, contrató a **Giotto**, examinó tres días a **Petrarca** para darle el laurel en 1341 y encabezó a los güelfos de Italia. **Boccaccio** aprendió allí el oficio de banquero y lo aborreció. La nieta, **Juana I** (1343–1382), se casó cuatro veces. Al primero, **Andrés de Hungría**, lo estrangularon en **1345** en un balcón de Aversa. El hermano, rey de Hungría, bajó dos veces a vengarlo. Un primo la hizo matar en 1382. Dos ramas de la familia se disputaron el trono durante sesenta años, y el 2 de junio de **1442** entró en la ciudad, por un acueducto, el ejército de [[historia-corona-aragon-1410-1458|**Alfonso V de Aragón**]].
 
 La **isla** tuvo un parlamento, buenas leyes y mala suerte. **Clifford Backman** (1995) explica cómo se deshizo por dentro con Federico III: quince años de guerra, un campo exportador de grano sin ciudades que lo defendieran, barones que se lo repartían. La peste entró en Europa por **Mesina**, en octubre de 1347. Desde 1377 gobernaron cuatro *vicarios*, uno por cada familia grande. En **1392** desembarcó otra vez una flota aragonesa. Desde 1412 fue un virreinato.
 

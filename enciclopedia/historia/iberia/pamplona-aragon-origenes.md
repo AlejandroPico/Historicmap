@@ -20,7 +20,7 @@ ficha:
   Moneda: dineros de Nájera, desde el siglo XI
   Predecesor: distritos visigodos; tutela omeya y franca
   Sucesor: reinos de Pamplona, Castilla y León, y Aragón, desde 1035
-relacionados: [historia-merovingios-carolingios, historia-reinos-cristianos-711-1035, cultura-vascones, historia-emirato-cordoba, historia-califato-cordoba, historia-almanzor-fitna, historia-reino-leon, historia-origen-castilla, historia-condados-catalanes, historia-sociedad-arte-reinos-cristianos, historia-judios-mozarabes-al-andalus, historia-peninsula-iberica-1031-1450, historia-leon-castilla-1037-1157]
+relacionados: [historia-merovingios-carolingios, historia-reinos-cristianos-711-1035, cultura-vascones, historia-emirato-cordoba, historia-califato-cordoba, historia-almanzor-fitna, historia-reino-leon, historia-origen-castilla, historia-condados-catalanes, historia-sociedad-arte-reinos-cristianos, historia-judios-mozarabes-al-andalus, historia-peninsula-iberica-1031-1450, historia-leon-castilla-1037-1157, historia-navarra-1035-1450, historia-aragon-barcelona-1035-1213, historia-camino-santiago]
 fuentes:
   - titulo: Lacarra, J. M. (1992; ed. original, 1945) · Las Genealogías del Códice de Roda. Medievalia 10
     doi: 10.5565/rev/medievalia.282
@@ -278,7 +278,7 @@ Con cincuenta y pico años de edad, según unas cuentas, o cuarenta y tantos, se
 
 Introdujo la regla **benedictina** según las costumbres de **Cluny**, adonde envió a **Paterno** y a otros. Mantuvo correspondencia con el abad **Odilón** y con el obispo **Oliba**, que le contestó en **1023** a una consulta delicada. ¿Podía casar a su hermana con el rey de León, que era primo suyo? El abad dijo que no, que la ruina de España se debía a tres vicios, los matrimonios incestuosos, la borrachera y los agüeros. El rey la casó igual.
 
-Se le atribuye haber llevado el camino de **Santiago** por el llano, desde Puente la Reina a **Nájera**, porque antes los peregrinos daban un rodeo por Álava *por miedo de los moros*. Lo afirma la *Historia silense*. Fortificó la frontera con castillos de una clase nueva, torres y murallas de sillería, en **Loarre**, **Ruesta**, **Sos** o **Uncastillo**. Los encomendó a barones que los tenían de su mano y no en propiedad. **Juan José Larrea** ve en esa red, y no en el tamaño del mapa, lo nuevo del reinado. Los campesinos de los valles, que habían sido hombres del rey y de nadie más, pasaron a pagar a quien guardaba la torre.
+Se le atribuye haber llevado el [[historia-camino-santiago|camino de **Santiago**]] por el llano, desde Puente la Reina a **Nájera**, porque antes los peregrinos daban un rodeo por Álava *por miedo de los moros*. Lo afirma la *Historia silense*. Fortificó la frontera con castillos de una clase nueva, torres y murallas de sillería, en **Loarre**, **Ruesta**, **Sos** o **Uncastillo**. Los encomendó a barones que los tenían de su mano y no en propiedad. **Juan José Larrea** ve en esa red, y no en el tamaño del mapa, lo nuevo del reinado. Los campesinos de los valles, que habían sido hombres del rey y de nadie más, pasaron a pagar a quien guardaba la torre.
 
 ### La herencia
 
