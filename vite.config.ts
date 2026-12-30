@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process';
 import { defineConfig, type Plugin } from 'vitest/config';
 import { writeEncyclopedia } from './scripts/build-encyclopedia.mjs';
 
@@ -17,4 +18,13 @@ function encyclopedia(): Plugin {
   };
 }
 
-export default defineConfig({ base: './', plugins: [encyclopedia()], test:{include:['tests/*.test.ts'],maxWorkers:1,testTimeout:30000}, build: { target: 'esnext', chunkSizeWarningLimit: 1200 } });
+/** Fecha (AAAA-MM-DD) del commit que se compila: la que muestra «Acerca de». Sin git, el día de la compilación. */
+function updatedAt(): string {
+  try {
+    const day = execFileSync('git', ['log', '-1', '--format=%cs'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+    if (/^\d{4}-\d{2}-\d{2}$/.test(day)) return day;
+  } catch { /* copia sin repositorio */ }
+  return new Date().toISOString().slice(0, 10);
+}
+
+export default defineConfig({ base: './', define: { __UPDATED_AT__: JSON.stringify(updatedAt()) }, plugins: [encyclopedia()], test:{include:['tests/*.test.ts'],maxWorkers:1,testTimeout:30000}, build: { target: 'esnext', chunkSizeWarningLimit: 1200 } });

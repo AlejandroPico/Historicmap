@@ -3,7 +3,7 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 30 de diciembre de 2026.
-- **Versión:** 0.121.0.
+- **Versión:** 0.121.1.
 - **Enciclopedia:** 1.278 páginas, ≈ 5,3 millones de palabras y ≈ 39.900 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
@@ -308,8 +308,9 @@ Cada fase histórica entrega para su intervalo:
 - [x] P16-D, 2.ª parte · Sudeste asiático, India y Sri Lanka (0.120.0, 17 páginas: Angkor y su ciudad, Bagan, los tai, Đại Việt y Champa, Java, los estrechos; reinos del norte de la India, gaznavíes y guríes, sultanato de Delhi en dos páginas y su cultura; sur de la India, Vijayanagara y bahmaníes, religión y ciencia; Sri Lanka; síntesis de Asia 1000–1450).
 - [x] P16-E · África al sur del Sahara (0.121.0, 15 páginas: síntesis 1000–1450; el Sahel entre Ghana y Malí, el imperio de Malí, Mansa Musa, la vida en Malí, Ife y Benín, Kanem-Borno y los hausa; Mapungubwe, Gran Zimbabue, costa suajili, África central y Grandes Lagos; zagwe y Lalibela, Etiopía salomónica, sultanatos del Cuerno, Nubia).
 - [ ] P16-F · Peste Negra, Guerra de los Cien Años.
-- [ ] P16-G · Mexicas (Tenochtitlan), incas tempranos, Cahokia.
-- [ ] P16-H · Panoramas de época y de siglo, 1000–1450 (los anales anuales pasan a P24).
+- [ ] P16-G · América 1000–1450: mexicas (Tenochtitlan), incas tempranos, Cahokia; con lo que hay alrededor (toltecas y Mayapán, mixtecas y tarascos, chimúes y señoríos andinos, muiscas, Amazonia y Caribe, pueblos del suroeste y Thule).
+- [ ] P16-H · Oriente Próximo islámico, Magreb y Oceanía, 1000–1450 (añadida el 30/12/2026 para no dejar huecos): selyúcidas y Corasmia, ayubíes, mamelucos, Rum y los primeros otomanos, Arabia y Yemen; Magreb de ziríes, hammadíes, almohades, meriníes, ziyánidas y háfsidas, con Ibn Jaldún; ciencia y sociedad del islam en estos siglos; Georgia y Armenia; Tíbet y Nepal; Oceanía (Nueva Zelanda, Rapa Nui, Hawái, Tonga, Micronesia).
+- [ ] P16-I · Panoramas de época y de siglo, 1000–1450 (los anales anuales pasan a P24).
 
 ### P17 · 1450–1650 ⬜ (~260); posible división
 

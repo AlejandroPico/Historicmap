@@ -49,6 +49,8 @@ import { appearances,appearanceLabels,appearanceIcons,palettes,resolveAppearance
 import {AFFILIATION_KINDS,AFFILIATIONS,affiliationLegend,affiliationGroups,affiliationSummary,affiliationsAvailable,type AffiliationKind} from './historical-affiliations';
 
 const VERSION = packageInfo.version;
+/** Fecha del último commit, puesta por vite.config.ts al compilar. */
+declare const __UPDATED_AT__: string;
 const icons = { ArrowRight, BookOpen, ChevronDown, Database, Funnel, Globe2, Info, Layers, Map:MapIcon, MapPin, Maximize, Minimize, Mountain, Orbit, Pause, Play, Search, SkipBack, SkipForward, Sun, Sunset, Moon, Contrast, X, Waves};
 const $ = <T extends HTMLElement = HTMLElement>(selector: string) => document.querySelector<T>(selector)!;
 const icon = (name: string) => `<i data-lucide="${name}" aria-hidden="true"></i>`;
@@ -926,7 +928,7 @@ $('#search-panel').addEventListener('keydown',event=>{
 document.addEventListener('pointerdown',event=>{const target=event.target as Node;if(!(target as Element).closest('.time-dock,#modal,[data-jump-year]')&&!$('#search-panel').hidden&&!$('#search-panel').contains(target)&&!$('#search-button').contains(target))closeSearch();});
 $('#sources-button').onclick=()=>{const open=$('#sources-panel').hidden;closePlanet();closeLayers();closeFilters();closeSearch();$('#sources-panel').hidden=!open;$('#sources-button').setAttribute('aria-expanded',String(open));if(open)$('#close-sources').focus();};
 $('#close-sources').onclick=()=>closeSources(true);
-$('#about-button').onclick=()=>openModal(tx('main.acercaDeHistoricmap2'),aboutContent(VERSION,import.meta.env.BASE_URL),'about-dialog');
+$('#about-button').onclick=()=>openModal(tx('main.acercaDeHistoricmap2'),aboutContent(VERSION,import.meta.env.BASE_URL,__UPDATED_AT__),'about-dialog');
 document.addEventListener('keydown',event=>{if(event.key==='Escape'){if(modal.open||document.querySelector<HTMLDialogElement>('#encyclopedia')?.open)return;if(!$('#planet-panel').hidden){closePlanet(true);return;}if(!$('#search-panel').hidden){closeSearch(true);return;}if(!$('#filters-panel').hidden){closeFilters(true);return;}closeSelection();if(!$('#layers-panel').hidden)closeLayers(true);if(!$('#sources-panel').hidden)closeSources(true);stopPlay();}if(event.code==='Space'&&!modal.open&&event.target===document.body){event.preventDefault();$('#play').click();}});
 function restore(){const params=new URLSearchParams(location.hash.slice(1));const y=Number(params.get('year')??PRESENT);if(params.get('view')==='mercator')projection='mercator';else projection='globe';projectionControl();if(ready)map.setProjection({type:projection});updateYear(Number.isFinite(y)?y:PRESENT,false);}
 window.addEventListener('hashchange',restore);restore();

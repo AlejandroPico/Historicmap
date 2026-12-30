@@ -1,5 +1,10 @@
 # Historial de versiones
 
+## 0.121.1 · 30 de diciembre de 2026
+
+- «Acerca de»: la fecha de actualización era un texto fijo (6 de diciembre de 2026). Ahora la pone la compilación con la fecha del último commit y se escribe en el idioma de la interfaz.
+- Plan: entrega nueva P16-H (Oriente Próximo islámico, Magreb, Cáucaso, Tíbet y Oceanía, 1000–1450). Los panoramas pasan a P16-I, y P16-G nombra el resto de América.
+
 ## 0.121.0 · 30 de diciembre de 2026
 
 - Enciclopedia P16-E · África al sur del Sahara, 1000–1450: 15 páginas (≈ 46.900 palabras) y 137 imágenes.

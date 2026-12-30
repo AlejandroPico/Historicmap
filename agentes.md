@@ -2163,7 +2163,7 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - `tests/browser/hominin-tree.spec.ts`: caso nuevo que comprueba los panoramas del año 800.
 - Mapa: `CULTURE-SWAHILI` empieza en 900 y `REFERENCE-PRE-TONGA-PACIFIC` acaba en 699; para el Pacífico de los siglos VIII y IX solo hay `CULTURE-PAPUANS-2380B6B5` (800–899) y `CULTURE-AUSTRALIA`. `ITALY-MEDIEVAL` tiene huecos entre 775 y 886.
 - Método de coherencia: comparar todas las cronologías (`:::linea-tiempo` y tablas de fechas) por palabras en común y año distinto. Dio cuatro discordancias reales, en CHANGELOG. Las páginas de P16 conviene cotejarlas igual.
-- El panorama del siglo X acaba en «El relato seguirá en el panorama del siglo XI»; enlazarlo en P16-H y añadir la época siguiente al final de `alta-edad-media`.
+- El panorama del siglo X acaba en «El relato seguirá en el panorama del siglo XI»; enlazarlo en P16-I y añadir la época siguiente al final de `alta-edad-media`.
 - Por revisar en P25: proporción de la población mundial bajo los omeyas y los Tang (≈ 740), población de Constantinopla hacia el 750, fecha de la conversión de la mayoría en al-Ándalus, inscripción del anillo de Birka.
 
 ## 140. Enciclopedia · P16-A, 1.ª parte · 0.114.0 · 28/12/2026
@@ -2263,5 +2263,13 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Sin gráficos: no hay series publicadas que lo permitan para estas páginas.
 - Leídos solo por el resumen o el título: Horton (2022, cronología de Kilwa), Leitão de Almeida (2020), Muehlbauer (2025), Ciesielska (2024), Sagiya (2026). El artículo de Awfat (*Annales islamologiques* 51) se leyó en parte.
 - Mapa: `HIST-Q184536` Malí 1236–1460, `HIST-Q206789` Ghana, `HIST-Q13099593` Sosso, `HIST-Q2272880` Takrur, `HIST-Q1139762` Kanem, `HIST-Q140446` zagwe, `ETH` 1272–1299 e `HIST-Q207521` 1300–1460 Etiopía, `HIST-Q157727` Ifat, `HIST-Q2365048` Adal, `HIST-Q829356` Makuria, `HIST-Q449639` Alodia, `HIST-Q796583` Kongo desde 1440. Mapungubwe, Ife, las ciudades hausa, Kilwa, los luba y los reinos de los lagos no tienen contorno propio.
-- Hueco del plan: ninguna entrega de P16 cubre el Oriente Próximo islámico (selyúcidas, ayubíes, mamelucos, otomanos hasta 1450), el Magreb (almohades en África, meriníes, háfsidas, Ibn Jaldún) ni Oceanía entre 1000 y 1450. Propuesto al autor; falta su visto bueno.
+- Hueco del plan: ninguna entrega de P16 cubre el Oriente Próximo islámico (selyúcidas, ayubíes, mamelucos, otomanos hasta 1450), el Magreb (almohades en África, meriníes, háfsidas, Ibn Jaldún) ni Oceanía entre 1000 y 1450. Aprobado por el autor el 30/12/2026: es la nueva P16-H (ver §148).
 - Por revisar en P25: fechas de Sunjata y de los reyes de Malí (Ibn Jaldún), cifras de oro y de séquito de Mansa Musa, fechas de la Crónica de Kano y del Diwan, orden de los reyes zagwe, fecha de muerte de Sad al-Din (1403 o 1415), poblaciones de Gran Zimbabue y de las ciudades suajilis.
+
+## 148. Fecha automática en «Acerca de» y entrega P16-H · 0.121.1 · 30/12/2026
+
+- La fecha de «Acerca de» era la clave `about.fechaActualizacion`, un texto a mano. Se ha quitado. `vite.config.ts` define `__UPDATED_AT__` con `git log -1 --format=%cs` (sin git, el día de la compilación), y `updateDate()` de `src/about.ts` la escribe con `Intl.DateTimeFormat` en el idioma de la interfaz. No hay que tocarla en ninguna entrega.
+- Es la fecha del commit y no la de la compilación: repetir un despliegue sin cambios no la mueve. En `npm run dev` sale la del último commit local.
+- Prueba: `tests/about.test.ts`.
+- El historial de versiones del mismo panel sigue siendo manual (`v0NNNTitulo` y `v0NNNTexto` en `i18n/es/acerca.json`, más la línea de `src/about.ts`).
+- Plan de P16: P16-H es ahora Oriente Próximo islámico, Magreb y Oceanía. Al revisar lo escrito para 1000–1450 tampoco había página de Georgia y Armenia ni de Tíbet y Nepal, y van en la misma entrega. P16-G recoge todo América. Los panoramas son P16-I.
