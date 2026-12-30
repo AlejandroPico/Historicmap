@@ -19,7 +19,7 @@ ficha:
   Matemáticas: Zhu Shijie, *Espejo de jade de los cuatro elementos*, 1303
   Escritura: cuadrada o *phagpa*, 1269
   Imprenta: tipos móviles de madera de Wang Zhen, 1298
-relacionados: [historia-yuan, historia-mundo-mongol-1206-1450, historia-cultura-ilkanato, historia-viajeros-paz-mongola, historia-cultura-tang, historia-cultura-ciencia-china-1-600, historia-budismo-daoismo-china, historia-timuridas-1405-1450]
+relacionados: [historia-yuan, historia-mundo-mongol-1206-1450, historia-cultura-ilkanato, historia-viajeros-paz-mongola, historia-cultura-tang, historia-cultura-ciencia-china-1-600, historia-budismo-daoismo-china, historia-timuridas-1405-1450, historia-cultura-song, historia-ciencia-tecnica-song, historia-ming-1368-1450]
 fuentes:
   - titulo: Zhong Sicheng (1330) · Registro de los fantasmas (Lugui bu)
   - titulo: Watt, J. C. Y. (ed.) (2010) · The World of Khubilai Khan. Chinese Art in the Yuan Dynasty. Nueva York, The Metropolitan Museum of Art
@@ -79,7 +79,7 @@ De los cuentistas de aquellos cobertizos salieron libritos con un dibujo arriba 
 
 **Zheng Sixiao** no se sentaba nunca mirando al norte. Pintaba orquídeas sin tierra. *Me la han robado los bárbaros*. **Gong Kai**, viejo y pobre, pintó un caballo en los huesos, y puso con cuidado las quince costillas que tienen los caballos buenos. Lo hacía sobre la espalda de su hijo, porque no había mesa.
 
-En la corte de los Song había una academia, con seda, color y puntas de pincel finísimas. Sin corte no tenía sentido. A los que venían de estudiar, aquella habilidad les parecía cosa de artesano. En papel absorbente, con poca tinta y el mismo pincel con que se escribía, había que dejar ver la mano.
+En la corte de [[historia-cultura-song|los Song]] había una academia, con seda, color y puntas de pincel finísimas. Sin corte no tenía sentido. A los que venían de estudiar, aquella habilidad les parecía cosa de artesano. En papel absorbente, con poca tinta y el mismo pincel con que se escribía, había que dejar ver la mano.
 
 **Zhao Mengfu** (1254–1322) era de la familia imperial, undécima generación del fundador de los Song. En **1286** aceptó un cargo de Kublai. Se lo han reprochado setecientos años. Se contaba que un primo no lo dejaba entrar en casa más que por detrás, y que después limpiaba la silla. Fue el mejor calígrafo de la época, y la letra de muchos libros impresos se copió de la suya. En **1296** pintó para un amigo cuyos abuelos eran de Shandong, y que no había estado nunca, los ***Colores de otoño en los montes Qiao y Hua***. Son dos colinas azules que no pegan una con otra, unos árboles, unas cabras. Los tamaños están mal. Parece antiguo, y lo quiso así.
 

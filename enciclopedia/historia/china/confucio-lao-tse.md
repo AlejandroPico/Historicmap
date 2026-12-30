@@ -18,7 +18,7 @@ ficha:
   Escuela: confucianismo (rujia, «escuela de los letrados»); taoísmo (daojia, «escuela del Camino»)
   Discípulos de Confucio: Yan Hui, Zilu, Zigong, Zengzi, Zixia, Ziyou, Zizhang, Ran Qiu, Zai Wo
   Manuscritos: Laozi de Guodian (≈ 300 a. C.); Laozi de Mawangdui (antes de 168 a. C.); Lunyu de Dingzhou (antes de 55 a. C.)
-relacionados: [historia-primaveras-otonos, historia-buda-mahavira, historia-zhou-occidentales, historia-literatura-pensamiento-zhou, historia-china, historia-zoroastro-religion-irania, historia-homero-hesiodo, historia-grecia-arcaica-polis]
+relacionados: [historia-primaveras-otonos, historia-buda-mahavira, historia-zhou-occidentales, historia-literatura-pensamiento-zhou, historia-china, historia-zoroastro-religion-irania, historia-homero-hesiodo, historia-grecia-arcaica-polis, historia-cultura-song]
 fuentes:
   - titulo: Sima Qian (≈ 91 a. C.) · Shiji, capítulos 47 (Kongzi shijia), 63 (Laozi Han Fei liezhuan), 65 (Sunzi Wu Qi liezhuan) y 67 (discípulos de Confucio)
     url: https://en.wikipedia.org/wiki/Records_of_the_Grand_Historian

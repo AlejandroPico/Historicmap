@@ -17,7 +17,7 @@ ficha:
   Letras: Xu Shen, Cao Zhi, Ruan Ji, Ji Kang, Tao Yuanming, Xie Lingyun, Liu Xie, Xiao Tong
   Artes: Wang Xizhi, Gu Kaizhi, talleres de celadón de Yue, pintores anónimos de tumbas
   Agricultura: Qimin yaoshu, de Jia Sixie (hacia 540)
-relacionados: [historia-ciencia-tecnica-china-antigua, historia-han-oriental, historia-tres-reinos, historia-jin-dieciseis-reinos, historia-dinastias-norte-sur, historia-budismo-daoismo-china, historia-literatura-pensamiento-zhou, historia-cien-escuelas, historia-sima-qian, historia-mawangdui-tumbas-han, historia-sociedad-economia-han]
+relacionados: [historia-ciencia-tecnica-china-antigua, historia-han-oriental, historia-tres-reinos, historia-jin-dieciseis-reinos, historia-dinastias-norte-sur, historia-budismo-daoismo-china, historia-literatura-pensamiento-zhou, historia-cien-escuelas, historia-sima-qian, historia-mawangdui-tumbas-han, historia-sociedad-economia-han, historia-ciencia-tecnica-song]
 fuentes:
   - titulo: Lewis, M. E. (2011) · China between Empires. The Northern and Southern Dynasties. Cambridge (Mass.), Harvard University Press
     doi: 10.4159/9780674040151

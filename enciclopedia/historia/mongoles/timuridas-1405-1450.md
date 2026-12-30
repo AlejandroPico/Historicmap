@@ -19,7 +19,7 @@ ficha:
   Catálogo: 1.018 estrellas, *Zij-i Sultani*, 1437
   Obra maestra del libro: Shahnama de Baisungur, Herat, 1430
   Lenguas: persa en la corte y la ciencia; turco chagatai en la poesía
-relacionados: [historia-timur, historia-mundo-mongol-1206-1450, historia-chagatai-moghulistan, historia-cultura-ilkanato, historia-cultura-yuan, historia-ilkanato, historia-mongolia-1368-1455, historia-ciencia-saber-abasi, historia-iran-asia-central-islamicos]
+relacionados: [historia-timur, historia-mundo-mongol-1206-1450, historia-chagatai-moghulistan, historia-cultura-ilkanato, historia-cultura-yuan, historia-ilkanato, historia-mongolia-1368-1455, historia-ciencia-saber-abasi, historia-iran-asia-central-islamicos, historia-ming-1368-1450]
 fuentes:
   - titulo: Al-Kashi, Y. (h. 1421–1422) · Cartas a su padre desde Samarcanda
   - titulo: Giyaz al-Din Naqqash (1422) · Diario de la embajada a China, transmitido por Hafiz-i Abru

@@ -19,7 +19,7 @@ ficha:
   Correo: estaciones cada 30 o 40 km, con caballos de relevo
   Lenguas de la cancillería: mongol, uigur, persa, chino
   Fin de la unidad: dos elecciones rivales, mayo y junio de 1260
-relacionados: [historia-gengis-kan, historia-conquistas-mongolas, historia-mundo-mongol-1206-1450, historia-yuan, historia-ilkanato, historia-horda-de-oro, historia-chagatai-moghulistan, historia-viajeros-paz-mongola, historia-estepa-vida-mongoles, historia-rus-1054-1462, historia-cruzadas-siglo-xiii]
+relacionados: [historia-gengis-kan, historia-conquistas-mongolas, historia-mundo-mongol-1206-1450, historia-yuan, historia-ilkanato, historia-horda-de-oro, historia-chagatai-moghulistan, historia-viajeros-paz-mongola, historia-estepa-vida-mongoles, historia-rus-1054-1462, historia-cruzadas-siglo-xiii, historia-song-sur-1127-1279, historia-corea-goryeo-joseon]
 fuentes:
   - titulo: Historia secreta de los mongoles, §§ 269–282
   - titulo: Yuvaini (h. 1260) · Historia del conquistador del mundo
@@ -178,7 +178,7 @@ A Guillaume Boucher y a Paquette los vuelve a mencionar Rubruck una sola vez, al
 
 ## Agosto de 1259
 
-Mongke fue a la guerra en persona, contra los [[historia-yuan|Song]], y se empeñó en tomar en Sichuan una peña con un fuerte encima, **Diaoyu**, en pleno verano y rodeado de ríos. Hacía cinco meses que no podía. El **11 de agosto de 1259** murió. De disentería, según los persas. De una herida de piedra, según los chinos. En el lugar enseñan todavía el sitio.
+Mongke fue a la guerra en persona, contra los [[historia-yuan|Song]], y se empeñó en tomar en Sichuan una peña con un fuerte encima, [[historia-song-sur-1127-1279|**Diaoyu**]], en pleno verano y rodeado de ríos. Hacía cinco meses que no podía. El **11 de agosto de 1259** murió. De disentería, según los persas. De una herida de piedra, según los chinos. En el lugar enseñan todavía el sitio.
 
 Dejaba tres hermanos de la misma madre, y uno, Hulagu, estaba en Irán. El menor, **Ariq Boke**, estaba en Karakórum, guardando la casa, como tenía que ser, y le apoyaban los viejos y las viudas. **Kublai** estaba en el Yangtsé con un ejército. En mayo de **1260** Kublai se hizo elegir en su propio palacio, en el borde de China, que no se había hecho nunca, y con pocos primos. Un mes más tarde eligieron al otro. Kublai le cortó los carros de grano. Ariq Boke resistió cuatro años y se rindió con hambre en **1264**. *¿Quién tenía razón, querido hermano?* *Teníamos nosotros entonces y tenéis vosotros hoy*.
 

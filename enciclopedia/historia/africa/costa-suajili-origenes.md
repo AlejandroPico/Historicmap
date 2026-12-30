@@ -19,7 +19,7 @@ ficha:
   Moneda: "piezas minúsculas de plata en Shanga desde el siglo IX"
   Predecesor: "aldeas de cerámica Kwale; Azania del Periplo"
   Sucesor: "ciudades de piedra de los siglos XII–XV; sultanato de Kilwa"
-relacionados: [historia-africa-600-1000, historia-oceania-asia-insular-600-1000, historia-rutas-asia-600-1000, historia-sociedad-economia-islam, historia-abasies, historia-etiopia-600-1000, historia-africa-subsahariana-oceania-1-600, cultura-bantues-orientales-y-australes-swahilis-y-gran-zimbabue]
+relacionados: [historia-africa-600-1000, historia-oceania-asia-insular-600-1000, historia-rutas-asia-600-1000, historia-sociedad-economia-islam, historia-abasies, historia-etiopia-600-1000, historia-africa-subsahariana-oceania-1-600, cultura-bantues-orientales-y-australes-swahilis-y-gran-zimbabue, historia-zheng-he]
 fuentes:
   - titulo: Horton, M. (1996) · Shanga. The Archaeology of a Muslim Trading Community on the Coast of East Africa. Londres, British Institute in Eastern Africa
   - titulo: Wynne-Jones, S. y LaViolette, A. (eds.) (2017) · The Swahili World. Londres, Routledge

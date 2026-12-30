@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Ishanavarman I, Jayavarman II, Indravarman I, Yasovarman I; Indravarman II de Champa; Dapunta Hyang; Sanjaya, Panangkaran, Pikatan, Balitung; Ngô Quyền, Đinh Bộ Lĩnh, Lê Hoàn"
   Predecesor: "Funan, Lâm Ấp, ciudades pyu, Tarumanagara"
   Sucesor: "Angkor clásico, Champa de Vijaya, Bagan de Anawrahta, Srivijaya y Kediri, Đại Việt de los Lý"
-relacionados: [historia-funan-champa-sudeste, historia-sui-tang, historia-cinco-dinastias-song-inicio, historia-nanyue-dong-son, historia-india-600-1000, historia-cultura-religion-india-600-1000, historia-rutas-asia-600-1000, historia-oceania-asia-insular-600-1000, historia-imperio-tibetano, historia-sociedad-economia-islam, cultura-mon-y-jemeres-funan-chenla-y-lavo, cultura-birmanos-arakan-y-estados-indianizados, cultura-malayos-y-expansion-austronesia, cultura-austronesios-de-taiwan-y-filipinas, historia-invasiones-mongolas-japon]
+relacionados: [historia-funan-champa-sudeste, historia-sui-tang, historia-cinco-dinastias-song-inicio, historia-nanyue-dong-son, historia-india-600-1000, historia-cultura-religion-india-600-1000, historia-rutas-asia-600-1000, historia-oceania-asia-insular-600-1000, historia-imperio-tibetano, historia-sociedad-economia-islam, cultura-mon-y-jemeres-funan-chenla-y-lavo, cultura-birmanos-arakan-y-estados-indianizados, cultura-malayos-y-expansion-austronesia, cultura-austronesios-de-taiwan-y-filipinas, historia-invasiones-mongolas-japon, historia-zheng-he, historia-ming-1368-1450]
 fuentes:
   - titulo: Vickery, M. (1998) · Society, Economics, and Politics in Pre-Angkor Cambodia. The 7th–8th Centuries. Tokio, Toyo Bunko
   - titulo: Shimoda, I. y Shimamoto, S. (2012) · Spatial and Chronological Sketch of the Ancient City of Sambor Prei Kuk. Aséanie 30

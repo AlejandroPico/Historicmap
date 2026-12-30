@@ -17,7 +17,7 @@ ficha:
   Estados destruidos: Kara Kitai (1218), Corasmia (1221), Xi Xia (1227), Jin (1234), nizaríes de Alamut (1256), califato abasí (1258)
   Estados sometidos: uigures, Georgia, Armenia de Cilicia, selyúcidas de Rum, principados rusos, Goryeo
   Resistieron o rechazaron: Delhi, Mamelucos, Vietnam, Japón; los Song hasta 1279
-relacionados: [historia-gengis-kan, historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-estepa-vida-mongoles, historia-ilkanato, historia-horda-de-oro, historia-yuan, historia-invasiones-mongolas-japon, historia-rus-1054-1462, historia-hungria-1000-1450, historia-polonia-lituania, historia-abasies, historia-iran-asia-central-islamicos, historia-cruzadas-siglo-xiii]
+relacionados: [historia-gengis-kan, historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-estepa-vida-mongoles, historia-ilkanato, historia-horda-de-oro, historia-yuan, historia-invasiones-mongolas-japon, historia-rus-1054-1462, historia-hungria-1000-1450, historia-polonia-lituania, historia-abasies, historia-iran-asia-central-islamicos, historia-cruzadas-siglo-xiii, historia-liao-xia-jin, historia-song-sur-1127-1279, historia-corea-goryeo-joseon]
 fuentes:
   - titulo: Yuvaini (h. 1260) · Historia del conquistador del mundo (Tarij-i Yahangushay)
   - titulo: Ibn al-Azir (h. 1231) · Historia completa (al-Kamil fi l-tarij)
@@ -83,7 +83,7 @@ Los cronistas hablan de setecientos mil, de un millón y medio. En la *Historia 
 
 ## China del norte
 
-En **1211** los **Jin**, que venían de la misma clase de gente y llevaban un siglo en Pekín, tenían medio millón de soldados. En el paso de **Yehuling** los emplearon mal. *Los cuerpos se amontonaban como árboles podridos a lo largo de cien li*, y diez años después el taoísta Qiu Chuji pasó por allí y vio los huesos.
+En **1211** los [[historia-liao-xia-jin|**Jin**]], que venían de la misma clase de gente y llevaban un siglo en Pekín, tenían medio millón de soldados. En el paso de **Yehuling** los emplearon mal. *Los cuerpos se amontonaban como árboles podridos a lo largo de cien li*, y diez años después el taoísta Qiu Chuji pasó por allí y vio los huesos.
 
 **Zhongdu**, que hoy es Pekín, estuvo cercada un año. En **1215** se comían a los muertos. Al caer ardió durante un mes. Llegó una embajada de Corasmia a ver si era verdad, y desde lejos distinguieron una colina blanca. Les explicaron que eran huesos. El suelo del camino estaba grasiento.
 
@@ -174,7 +174,7 @@ En **1238**, según **Mateo París**, un monje de Saint Albans, los pescadores d
 
 De otros países se habla menos. **Chormaqan** se estableció con treinta mil soldados en las praderas de **Azerbaiyán** en 1230 y fue sometiendo a los señores de Georgia y Armenia uno a uno. El siguiente comandante, **Baiju**, se enfrentó en **1243** a los **selyúcidas** de Anatolia. En el **Köse Dağ**, el 26 de junio, el sultán salió corriendo la primera noche, y los mongoles tardaron un día en entrar en el campamento vacío, porque les olía a trampa. Anatolia pagó tributo un siglo. Los turcomanos que escapaban de ellos se fueron juntando en la frontera de Bizancio, y uno de aquellos grupitos fue el de **Osmán**.
 
-A **Corea** la invadieron seis veces desde **1231**. La corte de Goryeo se mudó a una isla, **Ganghwa**, a la vista de la costa, y desde allí mandaba a los campesinos que resistieran. En aquel encierro se grabaron en madera, para que Buda ayudase, más de ochenta mil tablas con todos los textos sagrados. Siguen en Haeinsa, sin una falta, dicen. Los campesinos morían. En 1254 se llevaron a **206.800** prisioneros, según la historia de Goryeo. En **1259** el príncipe heredero fue a rendirse, se cruzó por el camino con **Kublai** y acabaron de consuegros.
+A [[historia-corea-goryeo-joseon|**Corea**]] la invadieron seis veces desde **1231**. La corte de Goryeo se mudó a una isla, **Ganghwa**, a la vista de la costa, y desde allí mandaba a los campesinos que resistieran. En aquel encierro se grabaron en madera, para que Buda ayudase, más de ochenta mil tablas con todos los textos sagrados. Siguen en Haeinsa, sin una falta, dicen. Los campesinos morían. En 1254 se llevaron a **206.800** prisioneros, según la historia de Goryeo. En **1259** el príncipe heredero fue a rendirse, se cruzó por el camino con **Kublai** y acabaron de consuegros.
 
 ## Bagdad
 

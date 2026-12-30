@@ -20,7 +20,7 @@ ficha:
   Gobierno: secretaría central, consejo militar, censura; diez secretarías provinciales
   Religión de la corte: budismo tibetano; protegidos el budismo chino, el taoísmo, el islam y el cristianismo
   Fin en China: huida de Dadu, 10 de septiembre de 1368
-relacionados: [historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-cultura-yuan, historia-invasiones-mongolas-japon, historia-conquistas-mongolas, historia-viajeros-paz-mongola, historia-mongolia-1368-1455, historia-cinco-dinastias-song-inicio, historia-china, historia-imperio-tibetano, historia-corea-silla-goryeo]
+relacionados: [historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-cultura-yuan, historia-invasiones-mongolas-japon, historia-conquistas-mongolas, historia-viajeros-paz-mongola, historia-mongolia-1368-1455, historia-cinco-dinastias-song-inicio, historia-china, historia-imperio-tibetano, historia-corea-silla-goryeo, historia-song-sur-1127-1279, historia-ming-1368-1450, historia-economia-ciudades-song]
 fuentes:
   - titulo: Historia de los Yuan (Yuan shi, 1370)
   - titulo: Marco Polo (h. 1298) · Libro de las maravillas
@@ -46,7 +46,7 @@ fuentes:
     doi: 10.1163/9781684170524
 ---
 
-El **19 de marzo de 1279**, en **Yamen**, en la desembocadura del río de las Perlas, había niebla. Los últimos **Song** habían atado mil barcos con cadenas, en fila, y llevaban días bebiendo agua de mar, porque les habían cortado la de tierra. Al atardecer la línea se rompió. El ministro **Lu Xiufu** hizo saltar al agua a su mujer y a sus hijos. Se vistió de ceremonia, se ató a la espalda con una faja de seda al emperador, que tenía siete años, y saltó. Los cronistas cuentan que un papagayo blanco que era del niño se puso a chillar hasta que la jaula cayó también.
+El **19 de marzo de 1279**, en **Yamen**, en la desembocadura del río de las Perlas, había niebla. Los últimos [[historia-song-sur-1127-1279|**Song**]] habían atado mil barcos con cadenas, en fila, y llevaban días bebiendo agua de mar, porque les habían cortado la de tierra. Al atardecer la línea se rompió. El ministro **Lu Xiufu** hizo saltar al agua a su mujer y a sus hijos. Se vistió de ceremonia, se ató a la espalda con una faja de seda al emperador, que tenía siete años, y saltó. Los cronistas cuentan que un papagayo blanco que era del niño se puso a chillar hasta que la jaula cayó también.
 
 Era la primera vez que alguien venido de la estepa se quedaba con toda China. Al vencedor de aquella tarde, **Zhang Hongfan**, chino, le grabaron una inscripción en una roca. Más tarde alguien añadió un carácter delante de su nombre. *Song*. Un Song acabó con los Song.
 
@@ -124,7 +124,7 @@ El esquema lo ordenó un historiador, **Tu Ji**, a principios del siglo XX. Los 
 
 ### Papel
 
-Los Song habían tenido billetes. Kublai quiso que solo hubiera billetes. En **1260** salió el *zhongtong chao*, de corteza de morera, impreso en azul oscuro, con el valor escrito y también dibujado en sartas de monedas, para los que no leían. Detrás había plata, y al que falsificaba lo decapitaban. El oro y la plata había que cambiarlos en la oficina. *Os digo que el gran señor tiene la alquimia perfecta*, escribe Marco Polo. En ningún país del mundo se había hecho.
+Los Song habían tenido [[historia-economia-ciudades-song|billetes]]. Kublai quiso que solo hubiera billetes. En **1260** salió el *zhongtong chao*, de corteza de morera, impreso en azul oscuro, con el valor escrito y también dibujado en sartas de monedas, para los que no leían. Detrás había plata, y al que falsificaba lo decapitaban. El oro y la plata había que cambiarlos en la oficina. *Os digo que el gran señor tiene la alquimia perfecta*, escribe Marco Polo. En ningún país del mundo se había hecho.
 
 ![Plancha de bronce y billete chino con sartas de monedas dibujadas](medios/historia-p16c/billete-1287.jpg "Billete de dos sartas de 1287 y la plancha con que se imprimía. Debajo pone lo que se hacía a los falsificadores. Foto: PHGCOM, CC BY-SA 3.0.")
 
@@ -206,7 +206,7 @@ En la noche del **10 de septiembre de 1368** Togon Temur salió por la puerta no
 
 ## Balance
 
-En 1200, entre el norte de los Jin y el sur de los Song, vivían unos ciento diez o ciento veinte millones de personas. En **1290** el censo cuenta **58.834.711**, sin los que se escondían, los monjes y los de Yunnan. En 1393, ya con los Ming, sesenta. Aunque falten veinte, la caída es enorme, y en su mayor parte es del norte y anterior a Kublai. Bajo los Yuan el sur creció. El algodón, que antes era una rareza, llegó al Yangtsé. Lo enseñó, según la tradición, una mujer que lo había aprendido en la isla de Hainan, **Huang Daopo**.
+En 1200, entre el norte de los Jin y el sur de los Song, vivían unos ciento diez o ciento veinte millones de personas. En **1290** el censo cuenta **58.834.711**, sin los que se escondían, los monjes y los de Yunnan. En 1393, ya con [[historia-ming-1368-1450|los Ming]], sesenta. Aunque falten veinte, la caída es enorme, y en su mayor parte es del norte y anterior a Kublai. Bajo los Yuan el sur creció. El algodón, que antes era una rareza, llegó al Yangtsé. Lo enseñó, según la tradición, una mujer que lo había aprendido en la isla de Hainan, **Huang Daopo**.
 
 A las mujeres no les fue mejor. **Bettine Birge** ha seguido los pleitos. En 1271 se impuso a todo el mundo el matrimonio de la viuda con el hermano del difunto, que a un chino le daba horror. En 1276 se empezó a permitir que se negaran si juraban no volver a casarse. Hacia 1300 los confucianos lo habían aprovechado para algo que llevaban un siglo queriendo, que la viuda no pudiera llevarse la dote. La libertad de las señoras mongolas acabó, de rebote, encerrando a las chinas.
 

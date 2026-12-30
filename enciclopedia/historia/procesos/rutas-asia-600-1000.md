@@ -9,7 +9,7 @@ orden: 18
 inicio: 600
 fin: 1000
 anclaMapa: 800
-relacionados: [historia-ruta-seda-siglos-i-vi, historia-sui-tang, historia-cultura-tang, historia-xuanzong-an-lushan, historia-corea-silla-goryeo, historia-japon-asuka-nara-heian, historia-ruta-seda-origenes, historia-turquicos-uigures-kitan, historia-imperio-tibetano, historia-india-600-1000, historia-cultura-religion-india-600-1000, historia-sudeste-asiatico-600-1000, historia-oceania-asia-insular-600-1000, historia-sociedad-economia-islam, historia-iran-asia-central-islamicos, historia-arte-arquitectura-islamica-temprana, historia-plaga-justiniano, historia-jazaros, historia-viajeros-paz-mongola]
+relacionados: [historia-ruta-seda-siglos-i-vi, historia-sui-tang, historia-cultura-tang, historia-xuanzong-an-lushan, historia-corea-silla-goryeo, historia-japon-asuka-nara-heian, historia-ruta-seda-origenes, historia-turquicos-uigures-kitan, historia-imperio-tibetano, historia-india-600-1000, historia-cultura-religion-india-600-1000, historia-sudeste-asiatico-600-1000, historia-oceania-asia-insular-600-1000, historia-sociedad-economia-islam, historia-iran-asia-central-islamicos, historia-arte-arquitectura-islamica-temprana, historia-plaga-justiniano, historia-jazaros, historia-viajeros-paz-mongola, historia-economia-ciudades-song, historia-zheng-he]
 fuentes:
   - titulo: Hansen, V. (2012) · The Silk Road. A New History. Oxford, Oxford University Press
   - titulo: De la Vaissière, É. (2005) · Sogdian Traders. A History. Leiden, Brill
@@ -162,7 +162,7 @@ En el **878** o el **879**, el rebelde **Huang Chao** pidió ser gobernador de l
 **El hecho** es muy verosímil. Lo que preocupaba a Abu Zayd era además otra cosa. Los rebeldes habían talado las **moreras** del entorno, y con ellas se acabó la seda. Los barcos del Golfo dejaron de ir hasta China y se encontraban con los suyos en **Kalah**, en la península malaya.
 :::
 
-Los Song volvieron a abrir la puerta. En el **971** tuvieron una oficina del comercio marítimo en Cantón, y después en Hangzhou y Mingzhou. En el 987 mandaron a los reinos del sur cuatro misiones con oro, seda y cartas en blanco para invitar a los mercaderes. Ningún gobierno chino había hecho publicidad.
+[[historia-economia-ciudades-song|Los Song]] volvieron a abrir la puerta. En el **971** tuvieron una oficina del comercio marítimo en Cantón, y después en Hangzhou y Mingzhou. En el 987 mandaron a los reinos del sur cuatro misiones con oro, seda y cartas en blanco para invitar a los mercaderes. Ningún gobierno chino había hecho publicidad.
 
 ### A bordo
 

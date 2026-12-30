@@ -17,7 +17,7 @@ ficha:
   Responsable en Qin: general Meng Tian (m. 210 a. C.)
   Longitud: la suma oficial de todos los periodos es de 21.196,18 km; la línea Ming, de 8.851,8 km
   Protección: la Gran Muralla es Patrimonio Mundial desde 1987
-relacionados: [historia-reinos-combatientes, historia-imperio-qin, historia-qin-shi-huang, historia-guerreros-terracota, historia-primaveras-otonos, cultura-pueblos-de-las-estepas-en-la-edad-del-bronce, historia-china, historia-mongolia-1368-1455]
+relacionados: [historia-reinos-combatientes, historia-imperio-qin, historia-qin-shi-huang, historia-guerreros-terracota, historia-primaveras-otonos, cultura-pueblos-de-las-estepas-en-la-edad-del-bronce, historia-china, historia-mongolia-1368-1455, historia-liao-xia-jin, historia-ming-1368-1450]
 fuentes:
   - titulo: Waldron, A. (1990) · The Great Wall of China. From History to Myth. Cambridge University Press
     url: https://en.wikipedia.org/wiki/Great_Wall_of_China

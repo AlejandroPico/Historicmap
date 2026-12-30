@@ -18,7 +18,7 @@ ficha:
   Fuentes principales: arqueología; inscripciones oraculares y de bronces; Shiji de Sima Qian (≈ 91 a. C.); Anales de bambú (hallados en 279 d. C.)
   Cronología oficial: Proyecto de Cronología Xia-Shang-Zhou (1996–2000): Xia ≈ 2070–1600, Shang 1600–1046 a. C.
   Final del periodo: batalla de Muye y conquista Zhou (1046 a. C. según el Proyecto; 1045 o 1040 a. C. según otros cálculos)
-relacionados: [prehistoria-neolitico-china, historia-longshan-taosi-shimao, historia-erlitou-xia, historia-sanxingdui, historia-shang, historia-anyang-yinxu, historia-huesos-oraculares, historia-bronces-shang-fu-hao, prehistoria-metalurgia-temprana, cultura-pueblos-de-las-estepas-en-la-edad-del-bronce, cultura-pueblos-del-sur-de-china-wu-yue-y-protothai, historia-mesopotamia, historia-civilizacion-indo, geo-Meghalayan, historia-yuan, historia-cultura-yuan]
+relacionados: [prehistoria-neolitico-china, historia-longshan-taosi-shimao, historia-erlitou-xia, historia-sanxingdui, historia-shang, historia-anyang-yinxu, historia-huesos-oraculares, historia-bronces-shang-fu-hao, prehistoria-metalurgia-temprana, cultura-pueblos-de-las-estepas-en-la-edad-del-bronce, cultura-pueblos-del-sur-de-china-wu-yue-y-protothai, historia-mesopotamia, historia-civilizacion-indo, geo-Meghalayan, historia-yuan, historia-cultura-yuan, historia-song-norte-1005-1127, historia-song-sur-1127-1279, historia-ming-1368-1450]
 fuentes:
   - titulo: Chang, K. C. (1986) · The Archaeology of Ancient China. 4.ª ed. New Haven, Yale University Press
     url: https://en.wikipedia.org/wiki/Kwang-chih_Chang

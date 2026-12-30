@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Micheon, Sosurim, Gwanggaeto y Jangsu; Geunchogo, Muryeong y Seong; Naemul, Jijeung, Beopheung y Jinheung"
   Predecesor: "Gojoseon, Buyeo, Samhan y comandancias Han"
   Sucesor: "Silla unificada y Balhae, tras las guerras del siglo VII"
-relacionados: [historia-corea-yayoi, historia-japon-kofun, historia-han-oriental, historia-tres-reinos, historia-jin-dieciseis-reinos, historia-dinastias-norte-sur, historia-budismo-daoismo-china, historia-ruta-seda-siglos-i-vi, historia-asia-oriental-bronce, cultura-pueblos-de-la-peninsula-de-corea, cultura-donghu-tunguses-y-pastores-de-manchuria-y-mongolia]
+relacionados: [historia-corea-yayoi, historia-japon-kofun, historia-han-oriental, historia-tres-reinos, historia-jin-dieciseis-reinos, historia-dinastias-norte-sur, historia-budismo-daoismo-china, historia-ruta-seda-siglos-i-vi, historia-asia-oriental-bronce, cultura-pueblos-de-la-peninsula-de-corea, cultura-donghu-tunguses-y-pastores-de-manchuria-y-mongolia, historia-corea-goryeo-joseon]
 fuentes:
   - titulo: Kim Busik (1145) · Samguk sagi (Memorias históricas de los Tres Reinos)
     url: https://en.wikipedia.org/wiki/Samguk_sagi

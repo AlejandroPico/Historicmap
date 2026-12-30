@@ -18,7 +18,7 @@ ficha:
   Instrumentos: commenda, letra de cambio (h. 1200–1300), partida doble (h. 1300), seguro (h. 1350), cheque
   Gremios de París: 101 inscritos hacia 1268
   Fuentes principales: cartas de población, estatutos, registros de impuestos, manuales de mercaderes, archivo Datini, arqueología urbana
-relacionados: [historia-europa-occidental-1000-1450, historia-campesinos-aldea-medieval, historia-venecia-genova, historia-florencia-republica, historia-italia-comunas-senorias, historia-sacro-imperio-1250-1450, historia-mujeres-medievales, historia-judios-europa-medieval, historia-romanico-gotico, historia-francia-capetos, historia-viajeros-paz-mongola]
+relacionados: [historia-europa-occidental-1000-1450, historia-campesinos-aldea-medieval, historia-venecia-genova, historia-florencia-republica, historia-italia-comunas-senorias, historia-sacro-imperio-1250-1450, historia-mujeres-medievales, historia-judios-europa-medieval, historia-romanico-gotico, historia-francia-capetos, historia-viajeros-paz-mongola, historia-economia-ciudades-song]
 fuentes:
   - titulo: Esteban Boileau · Livre des métiers (≈ 1268)
   - titulo: Francesco Balducci Pegolotti · La pratica della mercatura (≈ 1340)

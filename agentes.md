@@ -2218,10 +2218,23 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - 16 páginas en `historia/mongoles/` (carpeta nueva), órdenes 1–16. Medios en `medios/historia-p16c/` (106).
 - Región nueva `mongoles` en `src/encyclopedia.ts` (detrás de `iran`), con su texto en `i18n/es/enciclopedia.json` (`historiaMongoles`). Una carpeta nueva dentro de `historia/` necesita las dos cosas.
 - Ids: `historia-mundo-mongol-1206-1450`, `historia-estepa-vida-mongoles`, `historia-gengis-kan`, `historia-conquistas-mongolas`, `historia-imperio-mongol-1227-1260`, `historia-yuan` (hijas `historia-cultura-yuan` e `historia-invasiones-mongolas-japon`), `historia-ilkanato` (hija `historia-cultura-ilkanato`), `historia-horda-de-oro`, `historia-chagatai-moghulistan`, `historia-viajeros-paz-mongola`, `historia-timur` (hija `historia-timuridas-1405-1450`), `historia-mongolia-1368-1455`.
-- Extensión: 3.300–5.800 palabras por página. Se quedan por debajo de 4.000 las de chagatai, Mongolia 1368–1455, timúridas, cultura del Ilkanato, Ilkanato y la síntesis, porque hay menos fuentes.
+- Extensión: 3.000–5.500 palabras por página, contadas como el compilador (la nota de la 0.118.0 decía ≈ 65.000 en total; son ≈ 59.200). Se quedan por debajo de 4.000 las de chagatai, Mongolia 1368–1455, timúridas, cultura del Ilkanato, Ilkanato y la síntesis, porque hay menos fuentes.
 - Gráficos: solo con datos publicados. Se quitaron tres que no los tenían.
 - Citas: las de crónicas en persa, árabe, mongol, latín o chino son traducciones propias desde versiones modernas, o paráfrasis en estilo indirecto.
 - Novedades incorporadas: genomas de la Horda de Oro (Askapuli, 2026); esqueletos de Karakórum (Olive-Busom, 2026); manuscrito de Olon Sum (2026); tercer pecio de Takashima (2026) y madera de aquellos barcos (Mertz e Itoh, 2026); muro del sudeste de Mongolia (Shelach-Lavi, 2025); Azak (Maslovski, 2025); pecio de Temasek (Flecker, 2025); porcelana de Timur (Bruccoleri, 2025).
 - Mapa: `GORYEO` no se ve en 1281 (sí en 1250). `CHAGATAI`, `ILKHANATE` y `MONGOL-EMPIRE` se enlazan con años dentro de su ventana; la lista se comprueba con el compilador.
 - Quedan para otras fases: Song, Jin, Goryeo, Kamakura y Delhi (P16-D); la peste negra (P16-F); Ming, Moscovia, Kazán, Crimea, kazajos y uzbekos desde 1450 (P17).
 - Por revisar en P25: muertos y efectivos de las conquistas, población de China hacia 1200 y 1290, rentas del Ilkanato según Mustawfi, fechas de los kanes de Mongolia entre 1388 y 1433, año de nacimiento de Gengis Kan y de Timur.
+
+## 145. Enciclopedia · P16-D, 1.ª parte · Asia oriental, 1005–1450 · 0.119.0 · 30/12/2026
+
+- 12 páginas: 8 en `historia/china/` (órdenes 65–72) y 4 en `historia/asia-oriental/` (31–34). Medios en `medios/historia-p16d1/` (131).
+- Ids: `historia-song-norte-1005-1127` (hijas `historia-economia-ciudades-song`, `historia-ciencia-tecnica-song`, `historia-cultura-song`, `historia-song-sur-1127-1279`), `historia-liao-xia-jin`, `historia-ming-1368-1450` (hija `historia-zheng-he`), `historia-japon-kamakura` (hijas `historia-cultura-japon-medieval`, `historia-japon-muromachi`), `historia-corea-goryeo-joseon`.
+- Extensión: 3.200–5.200 palabras por página, contadas como el compilador. Por debajo de 4.000: Muromachi, Zheng He, Song del Sur, Liao-Xia-Jin, cultura del Japón medieval, ciencia Song y, por poco, Kamakura.
+- La batalla de Yamen y las flotas mongolas contra Japón se cuentan en las páginas de los mongoles. Aquí solo se enlazan.
+- Citas de fuentes chinas, japonesas y coreanas: traducciones propias desde versiones modernas, o paráfrasis.
+- Novedades incorporadas: tumbas de Xi Xia en la Unesco (2025) y hornos de Suyukou (2026); mausoleos de los Song del Sur (2025); Nanhai I (2024–2026); papel moneda (Von Glahn, 2026); Diaoyucheng (2025–2026); comida en el muro de los Jin (Chen, 2026); madera del astillero de Nankín (Pan y Mertz, 2026); pecios Mado 4 (2025), 5 y 6 (2026); genoma de la cultura de Ojotsk (Sato, 2025).
+- Tres artículos recientes no se pudieron leer enteros; se citan sin atribuirles conclusiones.
+- Mapa: `JIN-JURCHEN` se ve desde 1126, `WESTERN-XIA` 1038–1226, `SOUTHERN-SONG` 1139–1278, `MING` desde 1375, `JOS` desde 1393. Ryūkyū es `HIST-Q55521` y el norte de los Fujiwara de Hiraizumi, `HIST-Q1050942`.
+- Quedan para la 2.ª parte: Angkor, el sudeste asiático, el sultanato de Delhi, el sur de la India y Sri Lanka, y la síntesis de Asia 1000–1450. Los Ming, Joseon y Japón desde 1450, en P17.
+- Por revisar en P25: muertos de las purgas de Hongwu, efectivos de los ejércitos, producción de hierro, población de Kaifeng y Hangzhou, tamaño de los barcos del tesoro, cifras del Nanhai I.

@@ -18,7 +18,7 @@ ficha:
   Flota de 1281, según las fuentes: 4.400 barcos y 140.000 hombres, en dos escuadras
   Restos: tres pecios en Takashima, 2011, 2014 y 2023
   Resultado: derrota en Japón y Java; Dai Viet, Champa y Pagan envían tributo sin ser ocupados
-relacionados: [historia-yuan, historia-conquistas-mongolas, historia-mundo-mongol-1206-1450, historia-cultura-yuan, historia-japon-asuka-nara-heian, historia-corea-silla-goryeo, historia-sudeste-asiatico-600-1000, historia-viajeros-paz-mongola]
+relacionados: [historia-yuan, historia-conquistas-mongolas, historia-mundo-mongol-1206-1450, historia-cultura-yuan, historia-japon-asuka-nara-heian, historia-corea-silla-goryeo, historia-sudeste-asiatico-600-1000, historia-viajeros-paz-mongola, historia-japon-kamakura, historia-corea-goryeo-joseon, historia-cultura-japon-medieval, historia-song-sur-1127-1279]
 fuentes:
   - titulo: Historia de los Yuan (Yuan shi, 1370), caps. 208–210
   - titulo: Historia de Goryeo (Goryeosa, 1451)
@@ -57,9 +57,9 @@ Quién era él y con qué país pagaba todo esto se cuenta en [[historia-yuan|la
 
 ![Páginas manuscritas con caracteres chinos](medios/historia-p16c/carta-1266.jpg "La carta de Kublai al rey de Japón, en la copia que hizo un monje del Todai-ji de Nara. Imagen: dominio público.")
 
-La corte de Kioto quiso contestar. La que mandaba, el gobierno militar de **Kamakura**, no. El regente nuevo, **Hōjō Tokimune**, tenía dieciséis años y practicaba zen. Le parecía que ahí ponía *rey de un país pequeño*. Se devolvió a los embajadores sin respuesta una vez, y otra, hasta seis.
+La corte de Kioto quiso contestar. La que mandaba, el gobierno militar de [[historia-japon-kamakura|**Kamakura**]], no. El regente nuevo, **Hōjō Tokimune**, tenía dieciséis años y practicaba zen. Le parecía que ahí ponía *rey de un país pequeño*. Se devolvió a los embajadores sin respuesta una vez, y otra, hasta seis.
 
-Los coreanos hubieran preferido que nadie se enterase de que existía Japón. En **Goryeo** acababan de rendirse. Los primeros enviados de Kublai fueron acompañados por dos nobles del país, que los llevaron a una isla en pleno invierno, les enseñaron las olas y se volvieron con ellos.
+Los coreanos hubieran preferido que nadie se enterase de que existía Japón. En [[historia-corea-goryeo-joseon|**Goryeo**]] acababan de rendirse. Los primeros enviados de Kublai fueron acompañados por dos nobles del país, que los llevaron a una isla en pleno invierno, les enseñaron las olas y se volvieron con ellos.
 
 ## 1274
 

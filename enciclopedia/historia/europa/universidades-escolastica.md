@@ -18,7 +18,7 @@ ficha:
   Estudiantes: París, 4.000–7.000; Oxford, unos 1.500–2.000 hacia 1300
   Método: lección y disputa; la quaestio
   Fuentes principales: estatutos, Chartularium de París, sermones, sumas, cartas de estudiantes
-relacionados: [historia-monarquia-papal, historia-europa-occidental-1000-1450, historia-cultura-ciencia-al-andalus, historia-italia-comunas-senorias, historia-literatura-medieval, historia-romanico-gotico, historia-aristoteles, historia-avinon-cisma, historia-judios-europa-medieval, historia-ciudades-comercio-medieval, historia-cultura-al-andalus-1031-1450, historia-alfonso-x, historia-literatura-reinos-hispanicos]
+relacionados: [historia-monarquia-papal, historia-europa-occidental-1000-1450, historia-cultura-ciencia-al-andalus, historia-italia-comunas-senorias, historia-literatura-medieval, historia-romanico-gotico, historia-aristoteles, historia-avinon-cisma, historia-judios-europa-medieval, historia-ciudades-comercio-medieval, historia-cultura-al-andalus-1031-1450, historia-alfonso-x, historia-literatura-reinos-hispanicos, historia-cultura-song]
 fuentes:
   - titulo: Pedro Abelardo · Historia calamitatum (≈ 1132)
   - titulo: Tomás de Aquino · Summa theologiae (1265–1273)

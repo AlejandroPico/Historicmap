@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Seondeok (632–647), Muyeol (654–661), Munmu (661–681), Sinmun (681–692), Gyeongdeok (742–765); Go, Mu, Mun y Seon de Balhae; Taejo (918–943), Gwangjong (949–975), Seongjong (981–997) y Hyeonjong (1009–1031) de Goryeo"
   Predecesor: Goguryeo, Baekje y Silla
   Sucesor: Goryeo hasta 1392
-relacionados: [historia-corea-tres-reinos, historia-sui-tang, historia-wu-zetian, historia-cultura-tang, historia-cinco-dinastias-song-inicio, historia-japon-asuka-nara-heian, historia-budismo-daoismo-china, cultura-pueblos-de-la-peninsula-de-corea, cultura-donghu-tunguses-y-pastores-de-manchuria-y-mongolia, historia-turquicos-uigures-kitan, historia-conquistas-mongolas, historia-invasiones-mongolas-japon]
+relacionados: [historia-corea-tres-reinos, historia-sui-tang, historia-wu-zetian, historia-cultura-tang, historia-cinco-dinastias-song-inicio, historia-japon-asuka-nara-heian, historia-budismo-daoismo-china, cultura-pueblos-de-la-peninsula-de-corea, cultura-donghu-tunguses-y-pastores-de-manchuria-y-mongolia, historia-turquicos-uigures-kitan, historia-conquistas-mongolas, historia-invasiones-mongolas-japon, historia-corea-goryeo-joseon, historia-liao-xia-jin]
 fuentes:
   - titulo: Kim, J., Kim, G. H. y Tucker, S. C. (2018) · How did the Weaker Actor Defeat the Stronger Actor? Koguryŏ's War with Sui (612–614) Revisited. Sungkyun Journal of East Asian Studies 18
     doi: 10.21866/esjeas.2018.18.2.005

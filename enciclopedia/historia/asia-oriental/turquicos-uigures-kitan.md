@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Bumin, Istemi, Muqan, Ilterish, Qapaghan, Bilge; Bayanchur y Bögü (uigures); Abaoji, Deguang y la regente Chengtian (Liao)"
   Predecesor: "rouran"
   Sucesor: "reinos uigures de Turfán y Ganzhou, karajaníes, selyúcidas; Liao hasta 1125 y Jin"
-relacionados: [historia-xiongnu, historia-sui-tang, historia-xuanzong-an-lushan, historia-cinco-dinastias-song-inicio, historia-corea-silla-goryeo, historia-dinastias-norte-sur, historia-hunos-iranios-hefthalitas, historia-ruta-seda-siglos-i-vi, historia-rutas-asia-600-1000, historia-imperio-tibetano, historia-iran-asia-central-islamicos, historia-jazaros, historia-magiares-pechenegos, historia-enfriamiento-536, historia-gran-muralla-origenes, cultura-rouran-kokturks-uigures-y-karluks, cultura-donghu-tunguses-y-pastores-de-manchuria-y-mongolia, historia-mundo-mongol-1206-1450, historia-estepa-vida-mongoles, historia-gengis-kan]
+relacionados: [historia-xiongnu, historia-sui-tang, historia-xuanzong-an-lushan, historia-cinco-dinastias-song-inicio, historia-corea-silla-goryeo, historia-dinastias-norte-sur, historia-hunos-iranios-hefthalitas, historia-ruta-seda-siglos-i-vi, historia-rutas-asia-600-1000, historia-imperio-tibetano, historia-iran-asia-central-islamicos, historia-jazaros, historia-magiares-pechenegos, historia-enfriamiento-536, historia-gran-muralla-origenes, cultura-rouran-kokturks-uigures-y-karluks, cultura-donghu-tunguses-y-pastores-de-manchuria-y-mongolia, historia-mundo-mongol-1206-1450, historia-estepa-vida-mongoles, historia-gengis-kan, historia-liao-xia-jin, historia-song-norte-1005-1127]
 fuentes:
   - titulo: Sinor, D. (1990) · The establishment and dissolution of the Türk empire. En The Cambridge History of Early Inner Asia. Cambridge, Cambridge University Press
     doi: 10.1017/chol9780521243049.012
@@ -386,6 +386,6 @@ países: MNG, CHN, KAZ, KGZ, RUS
 
 ## Importancia
 
-A estos imperios se les suele pedir cuentas por lo que hicieron a los demás. Importa también lo que inventaron para sí. Los túrquicos encontraron una manera de contar su pasado, con sus culpas, a un público que entendía la lengua. Los uigures probaron a ser a la vez pastores y ciudadanos, y cuando perdieron la estepa supieron vivir de otra cosa durante cuatro siglos. Los kitán dividieron el gobierno en dos porque tenían dos clases de súbditos, y pactaron con China de igual a igual. Los tangut, los yurchen y los mongoles copiaron piezas de las tres soluciones.
+A estos imperios se les suele pedir cuentas por lo que hicieron a los demás. Importa también lo que inventaron para sí. Los túrquicos encontraron una manera de contar su pasado, con sus culpas, a un público que entendía la lengua. Los uigures probaron a ser a la vez pastores y ciudadanos, y cuando perdieron la estepa supieron vivir de otra cosa durante cuatro siglos. Los kitán dividieron el gobierno en dos porque tenían dos clases de súbditos, y pactaron con China de igual a igual. [[historia-liao-xia-jin|Los tangut, los yurchen]] y los mongoles copiaron piezas de las tres soluciones.
 
 Tonyukuk temía las ciudades. Bilge quería una. Sus sucesores las construyeron, y perdieron unas y conservaron otras. La discusión de aquel suegro con su yerno, resumida en unas líneas por un funcionario chino, planteaba con exactitud el problema de los siguientes quinientos años.

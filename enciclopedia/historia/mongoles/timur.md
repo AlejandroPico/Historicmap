@@ -20,7 +20,7 @@ ficha:
   Esposa principal: Saray Mulk Janum
   Hijos: Yahangir, Umar Shaij, Miran Shah, Shah Ruj
   Estatura y lesiones: unos 1,70 m; rodilla y brazo derechos inutilizados (examen de 1941)
-relacionados: [historia-mundo-mongol-1206-1450, historia-chagatai-moghulistan, historia-horda-de-oro, historia-ilkanato, historia-timuridas-1405-1450, historia-gengis-kan, historia-bizancio-1204-1453, historia-castilla-1284-1454, historia-balcanes-1018-1459, historia-viajeros-paz-mongola]
+relacionados: [historia-mundo-mongol-1206-1450, historia-chagatai-moghulistan, historia-horda-de-oro, historia-ilkanato, historia-timuridas-1405-1450, historia-gengis-kan, historia-bizancio-1204-1453, historia-castilla-1284-1454, historia-balcanes-1018-1459, historia-viajeros-paz-mongola, historia-ming-1368-1450]
 fuentes:
   - titulo: Nizam al-Din Shami (1404) · Libro de la victoria (Zafarnama)
   - titulo: Ibn Arabshah (1435) · Prodigios del destino en los sucesos de Timur
@@ -150,7 +150,7 @@ En **Yasi**, en la estepa, hizo una tumba nueva a un santo turco, **Ahmad Yasawi
 
 ## Nieve
 
-Los Ming le habían tratado en una carta de vasallo. A finales de **1404** salió de Samarcanda contra **China** con doscientos mil hombres, con carros de semillas, vacas por si se acababa lo otro y tiendas forradas. Fue el invierno más frío que se recordaba. Pasaron el **Sir Daria** helado, con un metro de hielo. *Cayeron hombres y caballos, y a unos se les desprendió la nariz*. En **Otrar**, de donde había salido la otra invasión, la de Gengis, se puso a beber aguardiente y no quería comer. Le pusieron hielo en la tripa. Tosía, dice Ibn Arabshah, *como un camello al que ahogan*. Murió el **18 de febrero de 1405**. Lo embalsamaron con almizcle y lo llevaron de noche a Samarcanda, diciendo que era una princesa.
+[[historia-ming-1368-1450|Los Ming]] le habían tratado en una carta de vasallo. A finales de **1404** salió de Samarcanda contra **China** con doscientos mil hombres, con carros de semillas, vacas por si se acababa lo otro y tiendas forradas. Fue el invierno más frío que se recordaba. Pasaron el **Sir Daria** helado, con un metro de hielo. *Cayeron hombres y caballos, y a unos se les desprendió la nariz*. En **Otrar**, de donde había salido la otra invasión, la de Gengis, se puso a beber aguardiente y no quería comer. Le pusieron hielo en la tripa. Tosía, dice Ibn Arabshah, *como un camello al que ahogan*. Murió el **18 de febrero de 1405**. Lo embalsamaron con almizcle y lo llevaron de noche a Samarcanda, diciendo que era una princesa.
 
 El mausoleo, el **Gur-e Amir**, lo había hecho para un nieto muerto en Anatolia, su preferido. La cúpula está hecha de gajos, como un melón, y el azul se ve desde toda la ciudad. En la sala está su lápida, de **jade** verde casi negro, rota en dos. Se dice que la rompió **Nadir Shah** en 1740 al querer llevársela. Está debajo de los pies del jeque de Medina.
 

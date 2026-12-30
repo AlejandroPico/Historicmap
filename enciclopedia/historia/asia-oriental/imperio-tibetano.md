@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Namri Songtsen, Songtsen Gampo, Trimalö (regente), Trisong Detsen, Ralpachen, Langdarma; los ministros del clan Gar"
   Predecesor: "principados del Tíbet central; Zhangzhung en el oeste"
   Sucesor: "reinos de Guge, Purang y Ladakh; Tsongkha; señoríos locales; Dunhuang bajo la familia Zhang"
-relacionados: [historia-asia-oriental-bronce, historia-sui-tang, historia-xuanzong-an-lushan, historia-cultura-tang, historia-turquicos-uigures-kitan, historia-rutas-asia-600-1000, historia-india-600-1000, historia-cultura-religion-india-600-1000, historia-sudeste-asiatico-600-1000, historia-dinastias-norte-sur, historia-expansion-budismo-jainismo, historia-budismo-daoismo-china, historia-iran-asia-central-islamicos, cultura-pueblos-tibetanos-y-del-himalaya, historia-yuan]
+relacionados: [historia-asia-oriental-bronce, historia-sui-tang, historia-xuanzong-an-lushan, historia-cultura-tang, historia-turquicos-uigures-kitan, historia-rutas-asia-600-1000, historia-india-600-1000, historia-cultura-religion-india-600-1000, historia-sudeste-asiatico-600-1000, historia-dinastias-norte-sur, historia-expansion-budismo-jainismo, historia-budismo-daoismo-china, historia-iran-asia-central-islamicos, cultura-pueblos-tibetanos-y-del-himalaya, historia-yuan, historia-liao-xia-jin, historia-ming-1368-1450]
 fuentes:
   - titulo: Beckwith, C. I. (1987) · The Tibetan Empire in Central Asia. Princeton, Princeton University Press
     doi: 10.1515/9780691216300

@@ -20,7 +20,7 @@ ficha:
   Ejército en 1206: 95 millares y una guardia de 10.000
   Fuente principal: Historia secreta de los mongoles, 282 párrafos
   Tumba: sin localizar; la tradición la pone en el Burkhan Khaldun
-relacionados: [historia-mundo-mongol-1206-1450, historia-estepa-vida-mongoles, historia-conquistas-mongolas, historia-imperio-mongol-1227-1260, historia-turquicos-uigures-kitan, historia-xiongnu, historia-yuan, historia-timur]
+relacionados: [historia-mundo-mongol-1206-1450, historia-estepa-vida-mongoles, historia-conquistas-mongolas, historia-imperio-mongol-1227-1260, historia-turquicos-uigures-kitan, historia-xiongnu, historia-yuan, historia-timur, historia-liao-xia-jin]
 fuentes:
   - titulo: Historia secreta de los mongoles (Mongqol-un ni'uca tobca'an, h. 1228–1252)
   - titulo: Rashid al-Din (h. 1310) · Compendio de crónicas (Yami al-tawarij)
@@ -75,7 +75,7 @@ Todas las edades de esta página cuentan desde 1162 y podrían variar en cinco a
 
 ## Un huérfano
 
-En aquellas praderas vivían, a mediados del XII, cinco o seis grandes grupos y muchos pequeños. Al este, los **tártaros**, a los que el emperador **Jin** del norte de China pagaba para que tuvieran a los otros ocupados. En el centro, los **kereitas**, y al oeste, los **naimanos**, más ricos, con escribas y con bastantes cristianos nestorianos entre ellos. En los bosques del norte, los **merkitas**. Los **mongoles** eran de los menores. Habían tenido un kan, **Qabul**, que según la leyenda le tiró de la barba al emperador de China, y a otro, **Ambagai**, que los tártaros vendieron a los Jin y que murió clavado en un burro de madera.
+En aquellas praderas vivían, a mediados del XII, cinco o seis grandes grupos y muchos pequeños. Al este, los **tártaros**, a los que el emperador [[historia-liao-xia-jin|**Jin**]] del norte de China pagaba para que tuvieran a los otros ocupados. En el centro, los **kereitas**, y al oeste, los **naimanos**, más ricos, con escribas y con bastantes cristianos nestorianos entre ellos. En los bosques del norte, los **merkitas**. Los **mongoles** eran de los menores. Habían tenido un kan, **Qabul**, que según la leyenda le tiró de la barba al emperador de China, y a otro, **Ambagai**, que los tártaros vendieron a los Jin y que murió clavado en un burro de madera.
 
 ![Río ancho entre colinas verdes](medios/historia-p16c/rio-onon.jpg "El Onon, a cuya orilla se crio. Foto: Chinneeb, CC BY-SA 3.0.")
 
@@ -188,7 +188,7 @@ Aquello pudo ayudar a alimentar la expansión, y no la explica. Las victorias de
 
 ## Fuera
 
-En **1209** atacó a los **tangut**. En **1211** subió al monte Burkhan Khaldun, se quitó el sombrero, se colgó el cinturón del cuello, y a los tres días bajó diciendo que el Cielo le había prometido la victoria sobre los **Jin**. Pekín se rindió en **1215**. En **1218** el gobernador de una ciudad fronteriza de Asia central mató por codicia a cuatrocientos cincuenta comerciantes que iban en su nombre. Tres años más tarde no existía el Estado de aquel gobernador ([[historia-conquistas-mongolas|las conquistas]]).
+En **1209** atacó a los [[historia-liao-xia-jin|**tangut**]]. En **1211** subió al monte Burkhan Khaldun, se quitó el sombrero, se colgó el cinturón del cuello, y a los tres días bajó diciendo que el Cielo le había prometido la victoria sobre los **Jin**. Pekín se rindió en **1215**. En **1218** el gobernador de una ciudad fronteriza de Asia central mató por codicia a cuatrocientos cincuenta comerciantes que iban en su nombre. Tres años más tarde no existía el Estado de aquel gobernador ([[historia-conquistas-mongolas|las conquistas]]).
 
 Antes de esa última campaña habló de la sucesión, y se lo pidió una mujer. **Yisui**, una tártara, una de sus esposas, le dijo delante de todos que los seres vivos no son eternos y que a quién le dejaba el pueblo. Preguntó a Jochi, y Chagatai saltó con lo de los merkitas. Se cogieron del cuello. Un consejero anciano les recordó cómo estaba el mundo antes de que nacieran, y lo que había sufrido la madre de los dos. Al final propusieron ellos mismos a **Ogodei**, que era bebedor, generoso y no le caía mal a nadie.
 

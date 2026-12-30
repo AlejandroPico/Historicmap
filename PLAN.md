@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 30 de diciembre de 2026.
-- **Versión:** 0.118.0.
-- **Enciclopedia:** 1.234 páginas, ≈ 5,1 millones de palabras y ≈ 38.900 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.119.0.
+- **Enciclopedia:** 1.246 páginas, ≈ 5,2 millones de palabras y ≈ 39.100 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 empezada (76 páginas) |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 empezada (88 páginas) |
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P16-D · Song, Jin, Japón de Kamakura y Muromachi, Jemeres (Angkor), Delhi.
+**Siguiente paso:** P16-D, 2.ª parte · Angkor y el sudeste asiático, sultanato de Delhi, sur de la India y Sri Lanka, y la síntesis de Asia 1000–1450.
 
 ---
 
@@ -304,7 +304,8 @@ Cada fase histórica entrega para su intervalo:
 - [x] P16-B, 1.ª parte · Península ibérica: al-Ándalus, León y Castilla (0.116.0, 12 páginas: síntesis 1031–1450; taifas, almorávides, almohades, Granada nazarí, la Alhambra, ciencia y letras de al-Ándalus; León y Castilla 1037–1157, el Cid, Castilla y León 1157–1252, Alfonso X, Castilla 1284–1454).
 - [x] P16-B, 2.ª parte · Península ibérica: Corona de Aragón, Navarra, Portugal, sociedad y cultura (0.117.0, 13 páginas: Aragón y Barcelona 1035–1213, Jaime I, Corona de Aragón 1276–1410 y 1410–1458; Navarra 1035–1450; Portugal 1096–1325 y 1325–1450; repoblación, concejos, Mesta y Cortes; mudéjares; Sefarad; Camino de Santiago; literatura; arte).
 - [x] P16-C · Imperio mongol, Yuan, Ilkanato, Horda de Oro, Timur (0.118.0, 16 páginas: síntesis 1206–1450; la vida en la estepa, Gengis Kan, las conquistas, el imperio unido 1227–1260; Yuan, su cultura, las flotas contra Japón y el sudeste asiático; Ilkanato y su cultura; Horda de Oro; Chagatai, Kaidu y el Mogolistán; los viajeros; Timur, los timúridas hasta 1450; Mongolia 1368–1455).
-- [ ] P16-D · Song, Jin, Japón de Kamakura y Muromachi, Jemeres (Angkor), Delhi.
+- [x] P16-D, 1.ª parte · China, Japón y Corea (0.119.0, 12 páginas: Song del Norte, economía y ciudades, ciencia y técnica, cultura; Liao, Xia y Jin; Song del Sur; Ming 1368–1450 y Zheng He; Kamakura, cultura medieval y Muromachi; Goryeo y Joseon).
+- [ ] P16-D, 2.ª parte · Angkor y el sudeste asiático, sultanato de Delhi, sur de la India y Sri Lanka, y la síntesis de Asia 1000–1450.
 - [ ] P16-E · Mali (Mansa Musa), Gran Zimbabue, Etiopía salomónica.
 - [ ] P16-F · Peste Negra, Guerra de los Cien Años.
 - [ ] P16-G · Mexicas (Tenochtitlan), incas tempranos, Cahokia.

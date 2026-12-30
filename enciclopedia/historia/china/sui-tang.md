@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: Wendi (581–604) y Yangdi (604–618) de Sui; Gaozu (618–626), Taizong (626–649), Gaozong (649–683), Xuanzong (712–756), Dezong (779–805) y Xianzong (805–820) de Tang
   Predecesor: Zhou del Norte y Chen
   Sucesor: Liang posterior y los demás Estados de las Cinco Dinastías y los Diez Reinos
-relacionados: [historia-dinastias-norte-sur, historia-wu-zetian, historia-xuanzong-an-lushan, historia-cultura-tang, historia-cinco-dinastias-song-inicio, historia-corea-tres-reinos, historia-corea-silla-goryeo, historia-japon-asuka-nara-heian, historia-iran-asia-central-islamicos, historia-sociedad-economia-islam, historia-budismo-daoismo-china, cultura-rouran-kokturks-uigures-y-karluks, historia-imperio-tibetano, historia-sudeste-asiatico-600-1000, historia-turquicos-uigures-kitan]
+relacionados: [historia-dinastias-norte-sur, historia-wu-zetian, historia-xuanzong-an-lushan, historia-cultura-tang, historia-cinco-dinastias-song-inicio, historia-corea-tres-reinos, historia-corea-silla-goryeo, historia-japon-asuka-nara-heian, historia-iran-asia-central-islamicos, historia-sociedad-economia-islam, historia-budismo-daoismo-china, cultura-rouran-kokturks-uigures-y-karluks, historia-imperio-tibetano, historia-sudeste-asiatico-600-1000, historia-turquicos-uigures-kitan, historia-song-norte-1005-1127]
 fuentes:
   - titulo: Twitchett, D., ed. (1979) · The Cambridge History of China, vol. 3. Sui and T'ang China, 589–906, Part I. Cambridge University Press
     doi: 10.1017/chol9780521214469

@@ -17,7 +17,7 @@ ficha:
   Duración: de Tana a Pekín, unos 270–300 días según el manual de Pegolotti
   Rutas: por la estepa (Crimea, Sarái, Almaliq); por Irán (Ayas, Tabriz, Balj, Kashgar); por mar (Ormuz, Quilon, Sumatra, Quanzhou)
   Mercancías: seda y tejidos de oro, especias, perlas, porcelana, pieles, plata, caballos, personas
-relacionados: [historia-mundo-mongol-1206-1450, historia-yuan, historia-imperio-mongol-1227-1260, historia-ilkanato, historia-horda-de-oro, historia-chagatai-moghulistan, historia-cultura-yuan, historia-cultura-ilkanato, historia-venecia-genova, historia-rutas-asia-600-1000, historia-ruta-seda-siglos-i-vi, historia-corona-aragon-1276-1410, historia-timur]
+relacionados: [historia-mundo-mongol-1206-1450, historia-yuan, historia-imperio-mongol-1227-1260, historia-ilkanato, historia-horda-de-oro, historia-chagatai-moghulistan, historia-cultura-yuan, historia-cultura-ilkanato, historia-venecia-genova, historia-rutas-asia-600-1000, historia-ruta-seda-siglos-i-vi, historia-corona-aragon-1276-1410, historia-timur, historia-zheng-he, historia-economia-ciudades-song, historia-corea-goryeo-joseon]
 fuentes:
   - titulo: Marco Polo y Rustichello de Pisa (1298) · Le divisament dou monde
   - titulo: Historia de Mar Yahballaha y de Rabban Sauma (h. 1320, en siríaco)
@@ -153,7 +153,7 @@ Mirada de cerca, la paz es corta. Los cuatro Estados estuvieron en guerra entre 
 
 **La imprenta.** Hubo billetes en Tabriz, y naipes, que también se imprimen, en Barcelona hacia 1370. Rashid al-Din explicó el procedimiento. **Gutenberg** no lo necesitó, por lo que se sabe.
 
-**Las nubes y los mapas.** Las chinas, con forma de seta, se colaron en las alfombras y en los libros persas. A la inversa, dos letrados chinos vieron mapas musulmanes. En Corea se hizo con ellos en **1402** el ***Kangnido***, en el que sale África, acabada en punta, con un lago enorme dentro y un sitio al oeste llamado Alemania. A Europa le faltaban cerca de cien años para dibujar esa punta. En el otro extremo, en el **Atlas catalán** de 1375, van los Polo en fila con sus camellos ([[historia-corona-aragon-1276-1410|la Corona de Aragón]]).
+**Las nubes y los mapas.** Las chinas, con forma de seta, se colaron en las alfombras y en los libros persas. A la inversa, dos letrados chinos vieron mapas musulmanes. En [[historia-corea-goryeo-joseon|Corea]] se hizo con ellos en **1402** el ***Kangnido***, en el que sale África, acabada en punta, con un lago enorme dentro y un sitio al oeste llamado Alemania. A Europa le faltaban cerca de cien años para dibujar esa punta. En el otro extremo, en el **Atlas catalán** de 1375, van los Polo en fila con sus camellos ([[historia-corona-aragon-1276-1410|la Corona de Aragón]]).
 
 ![Mapa antiguo con China enorme en el centro y África pequeña](medios/historia-p16c/kangnido.jpg "El *Kangnido*, de 1402, en una copia de hacia 1470. A la izquierda, estrecha, está África. Imagen: dominio público.")
 

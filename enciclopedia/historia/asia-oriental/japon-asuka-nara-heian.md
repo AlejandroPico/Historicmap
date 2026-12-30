@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Suiko (592–628), Tenji (668–671), Tenmu (673–686), Jitō (690–697), Shōmu (724–749), Kanmu (781–806), Uda (887–897), Daigo (897–930); Fujiwara no Michinaga (en el poder 995–1027)"
   Predecesor: Yamato de los kofun
   Sucesor: Heian tardío y gobierno de los emperadores retirados (desde 1086)
-relacionados: [historia-japon-kofun, historia-corea-silla-goryeo, historia-corea-tres-reinos, historia-sui-tang, historia-cultura-tang, historia-wu-zetian, historia-budismo-daoismo-china, historia-cronologia-absoluta, cultura-jomon-yayoi-y-hokkaido, historia-rutas-asia-600-1000, historia-invasiones-mongolas-japon]
+relacionados: [historia-japon-kofun, historia-corea-silla-goryeo, historia-corea-tres-reinos, historia-sui-tang, historia-cultura-tang, historia-wu-zetian, historia-budismo-daoismo-china, historia-cronologia-absoluta, cultura-jomon-yayoi-y-hokkaido, historia-rutas-asia-600-1000, historia-invasiones-mongolas-japon, historia-japon-kamakura, historia-cultura-japon-medieval]
 fuentes:
   - titulo: Brown, D. M., ed. (1993) · The Cambridge History of Japan, vol. 1. Ancient Japan. Cambridge University Press
     doi: 10.1017/chol9780521223522

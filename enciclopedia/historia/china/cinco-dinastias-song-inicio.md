@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Zhu Wen (907–912), Li Cunxu (923–926), Shi Jingtang (936–942), Chai Rong (954–959); Qian Liu, Li Yu; Zhao Kuangyin (960–976), Zhao Guangyi (976–997), Zhenzong (997–1022)"
   Predecesor: dinastía Tang
   Sucesor: Song del Norte, junto a los Liao y, desde 1038, Xia Occidental
-relacionados: [historia-sui-tang, historia-xuanzong-an-lushan, historia-cultura-tang, historia-dinastias-norte-sur, historia-corea-silla-goryeo, historia-japon-asuka-nara-heian, historia-sociedad-economia-islam, historia-turquicos-uigures-kitan, historia-sudeste-asiatico-600-1000, historia-yuan, historia-conquistas-mongolas]
+relacionados: [historia-sui-tang, historia-xuanzong-an-lushan, historia-cultura-tang, historia-dinastias-norte-sur, historia-corea-silla-goryeo, historia-japon-asuka-nara-heian, historia-sociedad-economia-islam, historia-turquicos-uigures-kitan, historia-sudeste-asiatico-600-1000, historia-yuan, historia-conquistas-mongolas, historia-song-norte-1005-1127, historia-economia-ciudades-song, historia-cultura-song, historia-liao-xia-jin]
 fuentes:
   - titulo: Standen, N. (2009) · The Five Dynasties. En The Cambridge History of China, vol. 5.1, 38–132
     doi: 10.1017/chol9780521812481.003
@@ -295,4 +295,4 @@ En **2001**, antes de construir una pagoda nueva sobre los restos de la caída, 
 
 ## Importancia
 
-Los Song presentaron su victoria como el fin de una pesadilla. Quienes la habían vivido en Hangzhou, en Fuzhou o en Chengdu quizá no la recordaban así. En los reinos aprendió China que podía ser rica lejos del río Amarillo, que un país pequeño con buenos diques y buen crédito era viable y que un texto cabía en una plancha. La dinastía que los absorbió conservó esos hallazgos y añadió una convicción que no abandonaría a sus sucesoras: los generales, cuanto más lejos, mejor.
+Los Song presentaron su victoria como el fin de una pesadilla. Quienes la habían vivido en Hangzhou, en Fuzhou o en Chengdu quizá no la recordaban así. En los reinos aprendió China que podía ser rica lejos del río Amarillo, que un país pequeño con buenos diques y buen crédito era viable y que un texto cabía en una plancha. [[historia-song-norte-1005-1127|La dinastía que los absorbió]] conservó esos hallazgos y añadió una convicción que no abandonaría a sus sucesoras: los generales, cuanto más lejos, mejor.

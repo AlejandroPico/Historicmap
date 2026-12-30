@@ -1,8 +1,16 @@
 # Historial de versiones
 
+## 0.119.0 · 30 de diciembre de 2026
+
+- Enciclopedia P16-D, 1.ª parte · Asia oriental, 1005–1450: 12 páginas (≈ 47.400 palabras) y 131 imágenes.
+  - China: los Song del Norte, la economía y las ciudades, la ciencia y la técnica, la cultura; los Liao, los Xia y los Jin; los Song del Sur; los primeros Ming y las flotas de Zheng He.
+  - Japón: de los emperadores retirados a Kamakura, la cultura medieval, las dos cortes y los Ashikaga, con Ryūkyū y Ezo.
+  - Corea: Goryeo desde 1019 y Joseon hasta la muerte de Sejong.
+- Enlaces a estas páginas desde 31 anteriores y portada de Historia puesta al día.
+
 ## 0.118.0 · 30 de diciembre de 2026
 
-- Enciclopedia P16-C · El Imperio mongol y sus herederos, 1206–1450: 16 páginas (≈ 65.000 palabras) y 106 imágenes.
+- Enciclopedia P16-C · El Imperio mongol y sus herederos, 1206–1450: 16 páginas (≈ 59.200 palabras) y 106 imágenes.
   - Síntesis del mundo mongol, la vida en la estepa, Gengis Kan, las conquistas de 1209 a 1260 y el imperio unido con Karakórum.
   - Kublai y la China de los Yuan, su cultura, y las flotas enviadas contra Japón, Vietnam, Birmania y Java.
   - El Ilkanato y la cultura del Irán mongol, la Horda de Oro, los chagatai con Kaidu y el Mogolistán.

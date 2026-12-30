@@ -17,7 +17,7 @@ ficha:
   Santuarios rupestres: Mogao (desde 366), Yungang (desde 460), Longmen (desde 493), Maijishan, Binglingsi
   Daoísmo organizado: Maestros Celestiales (siglo II), Shangqing (364–370), Lingbao (hacia 400)
   Persecuciones: 446–452 y 574–577
-relacionados: [historia-dinastias-norte-sur, historia-jin-dieciseis-reinos, historia-han-oriental, historia-expansion-budismo-jainismo, historia-buda-mahavira, historia-confucio-lao-tse, historia-ruta-seda-origenes, historia-cultura-ciencia-china-1-600, historia-monacato-origenes, historia-corea-tres-reinos, historia-japon-kofun]
+relacionados: [historia-dinastias-norte-sur, historia-jin-dieciseis-reinos, historia-han-oriental, historia-expansion-budismo-jainismo, historia-buda-mahavira, historia-confucio-lao-tse, historia-ruta-seda-origenes, historia-cultura-ciencia-china-1-600, historia-monacato-origenes, historia-corea-tres-reinos, historia-japon-kofun, historia-cultura-song, historia-cultura-japon-medieval]
 fuentes:
   - titulo: Zürcher, E. (1959; 3.ª ed. 2007) · The Buddhist Conquest of China. The Spread and Adaptation of Buddhism in Early Medieval China. Leiden, Brill
     doi: 10.1163/ej.9789004156043.i-472
