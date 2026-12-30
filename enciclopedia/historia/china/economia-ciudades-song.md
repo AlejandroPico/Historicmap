@@ -17,7 +17,7 @@ ficha:
   Ciudades: Kaifeng y Hangzhou, alrededor del millón de habitantes
   Puertos con aduana: Cantón (971), Hangzhou, Mingzhou (Ningbo), Quanzhou (1087)
   Pecio principal: Nanhai I, hundido en 1183 o poco después
-relacionados: [historia-song-norte-1005-1127, historia-song-sur-1127-1279, historia-ciencia-tecnica-song, historia-cultura-song, historia-cinco-dinastias-song-inicio, historia-rutas-asia-600-1000, historia-yuan, historia-viajeros-paz-mongola, historia-ciudades-comercio-medieval]
+relacionados: [historia-song-norte-1005-1127, historia-song-sur-1127-1279, historia-ciencia-tecnica-song, historia-cultura-song, historia-cinco-dinastias-song-inicio, historia-rutas-asia-600-1000, historia-yuan, historia-viajeros-paz-mongola, historia-ciudades-comercio-medieval, historia-dai-viet-champa-1009-1450, historia-estrechos-malaca-1000-1450, historia-asia-1000-1450]
 fuentes:
   - titulo: Meng Yuanlao (1147) · Sueño de esplendor de la Capital del Este (Dongjing meng Hua lu)
   - titulo: Von Glahn, R. (2016) · The Economic History of China. From Antiquity to the Nineteenth Century. Cambridge University Press
@@ -64,7 +64,7 @@ La historia política va en dos páginas, la de [[historia-song-norte-1005-1127|
 
 ## Cien días
 
-En **1012** hubo sequía en el bajo Yangtsé. El emperador Zhenzong mandó traer de Fujian treinta mil fanegas de una semilla de arroz que ya plantaban allí, y que venía de **Champa**, en la costa de lo que hoy es Vietnam. Hizo clavar en los pueblos unos carteles con las instrucciones. El grano era pequeño y no sabía a gran cosa. Se criaba en tierras altas, con poca agua, y estaba listo en cien días en vez de en ciento cincuenta.
+En **1012** hubo sequía en el bajo Yangtsé. El emperador Zhenzong mandó traer de Fujian treinta mil fanegas de una semilla de arroz que ya plantaban allí, y que venía de [[historia-dai-viet-champa-1009-1450|**Champa**]], en la costa de lo que hoy es Vietnam. Hizo clavar en los pueblos unos carteles con las instrucciones. El grano era pequeño y no sabía a gran cosa. Se criaba en tierras altas, con poca agua, y estaba listo en cien días en vez de en ciento cincuenta.
 
 **Ho Ping-ti** explicó en **1956** lo que eso significaba. Se podía segar antes de que faltara el agua, o de que sobrara. Se podía plantar en laderas. Detrás del arroz cabía trigo, y en el extremo sur, otro arroz. Los campesinos siguieron cruzando semillas, y en el siglo XII había variedades de ochenta días y de sesenta. Las pruebas de ADN emparentan aquellos arroces con los de las colinas de Bengala, y **Randolph Barker** cree que habían ido hasta Champa con los barcos indios.
 

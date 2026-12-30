@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Qutayba ibn Muslim, Abu Múslim, Yaqub ibn al-Layth, Ismaíl Samaní, Nasr II, Adud al-Dawla, Sebüktigin"
   Predecesor: "Imperio sasánida, principados sogdianos, turcos occidentales"
   Sucesor: "Gaznavíes, karajaníes, selyúcidas"
-relacionados: [historia-mundo-islamico-600-1000, historia-sasanidas, historia-religion-cultura-sasanida, historia-hunos-iranios-hefthalitas, historia-ruta-seda-siglos-i-vi, historia-ciencia-saber-abasi, historia-sociedad-economia-islam, historia-zoroastro-religion-irania, historia-conquistas-mongolas, historia-chagatai-moghulistan, historia-ilkanato]
+relacionados: [historia-mundo-islamico-600-1000, historia-sasanidas, historia-religion-cultura-sasanida, historia-hunos-iranios-hefthalitas, historia-ruta-seda-siglos-i-vi, historia-ciencia-saber-abasi, historia-sociedad-economia-islam, historia-zoroastro-religion-irania, historia-conquistas-mongolas, historia-chagatai-moghulistan, historia-ilkanato, historia-gaznavies-guries-1030-1206]
 fuentes:
   - titulo: Crone, P. (2012) · The Nativist Prophets of Early Islamic Iran. Rural Revolt and Local Zoroastrianism. Cambridge, Cambridge University Press
     doi: 10.1017/cbo9781139088459
@@ -247,7 +247,7 @@ Un manual de gobierno del siglo XI, el del visir **Nizam al-Mulk**, recuerda, qu
 
 ## Ghazna
 
-En el 961, un general turco de los samaníes, **Alptigin**, perdió una intriga en la corte y se marchó con sus soldados a una fortaleza al sur del Hindu Kush, **Ghazna**. Uno de ellos, **Sebüktigin**, comprado años antes en Nishapur, se casó con su hija y fue elegido jefe en el **977**. Amplió el dominio hacia **Kabul** a costa de los reyes hindúes **Shahi**, y en el 994 se hizo pagar con Jorasán la ayuda que prestó a su antiguo señor.
+En el 961, un general turco de los samaníes, **Alptigin**, perdió una intriga en la corte y se marchó con sus soldados a una fortaleza al sur del Hindu Kush, [[historia-gaznavies-guries-1030-1206|**Ghazna**]]. Uno de ellos, **Sebüktigin**, comprado años antes en Nishapur, se casó con su hija y fue elegido jefe en el **977**. Amplió el dominio hacia **Kabul** a costa de los reyes hindúes **Shahi**, y en el 994 se hizo pagar con Jorasán la ayuda que prestó a su antiguo señor.
 
 Su hijo **Mahmud** (998–1030) acabó con lo que quedaba. El **23 de octubre del 999**, el karajaní **Nasr** entró en Bujará. Los predicadores, a quienes el último emir pidió que movilizaran al pueblo, contestaron que entre musulmanes no era obligatorio pelear por el reino. Mahmud y los karajaníes se repartieron el país por el Oxus. Mahmud, un sultán turco, hijo de esclavo, suní riguroso, con administradores persas y elefantes indios, reunía en su persona lo que venía. El mapa muestra el emirato de [[@HIST-Q12844800 990|Ghazna]] poco antes. Sus campañas en la India pertenecen a las páginas siguientes.
 

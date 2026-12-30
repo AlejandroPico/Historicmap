@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: Zhao Tuo (≈ 204–137 a. C.), Zhao Mo (137–122), Zhao Yingqi, Zhao Xing, Zhao Jiande; An Dương Vương, según la tradición
   Predecesor: comunidades del Bronce del sur; comandancias Qin de Nanhai, Guilin y Xiang
   Sucesor: comandancias Han (desde 111 a. C.)
-relacionados: [historia-han-occidental, historia-han-wudi, historia-sima-qian, historia-mawangdui-tumbas-han, historia-asia-oriental-bronce, historia-imperio-qin, historia-reinos-combatientes, historia-sanxingdui, historia-xiongnu, historia-ruta-seda-origenes, cultura-pueblos-del-sur-de-china-wu-yue-y-protothai, cultura-malayos-y-expansion-austronesia, cultura-austronesios-de-taiwan-y-filipinas, cultura-mon-y-jemeres-funan-chenla-y-lavo, humanidad-paleogenomica]
+relacionados: [historia-han-occidental, historia-han-wudi, historia-sima-qian, historia-mawangdui-tumbas-han, historia-asia-oriental-bronce, historia-imperio-qin, historia-reinos-combatientes, historia-sanxingdui, historia-xiongnu, historia-ruta-seda-origenes, cultura-pueblos-del-sur-de-china-wu-yue-y-protothai, cultura-malayos-y-expansion-austronesia, cultura-austronesios-de-taiwan-y-filipinas, cultura-mon-y-jemeres-funan-chenla-y-lavo, humanidad-paleogenomica, historia-dai-viet-champa-1009-1450]
 fuentes:
   - titulo: Sima Qian · Shiji, capítulos 113 (Nanyue), 114 (Dongyue) y 116 (pueblos del sudoeste)
     url: https://en.wikipedia.org/wiki/Shiji

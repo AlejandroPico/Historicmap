@@ -73,7 +73,8 @@ Encargo del propietario (7/11/2026): enciclopedia monumental, técnica, autocomp
 - [x] P16-B, 1.ª parte (0.116.0): península ibérica, al-Ándalus, León y Castilla, 12 páginas.
 - [x] P16-B, 2.ª parte (0.117.0): Corona de Aragón, Navarra, Portugal, sociedad y cultura, 13 páginas.
 - [x] P16-C (0.118.0): Imperio mongol, Yuan, Ilkanato, Horda de Oro, Chagatai, viajeros, Timur y timúridas, 16 páginas.
-- [x] P16-D, 1.ª parte (0.119.0): China de los Song, Liao, Xia, Jin y primeros Ming, Japón de Kamakura y Muromachi, y Corea, 12 páginas. Siguiente: P16-D, 2.ª parte (plan en PLAN.md).
+- [x] P16-D, 1.ª parte (0.119.0): China de los Song, Liao, Xia, Jin y primeros Ming, Japón de Kamakura y Muromachi, y Corea, 12 páginas.
+- [x] P16-D, 2.ª parte (0.120.0): Angkor y el sudeste asiático, sultanato de Delhi, sur de la India, Sri Lanka y síntesis de Asia 1000–1450, 17 páginas. Siguiente: P16-E (plan en PLAN.md).
 - [x] 0.91.0: estrellas en el globo en todas las épocas, superficie glacial del Pleistoceno y tierras emergidas por la bajada del mar.
 - [x] P10-G (29/11/2026): primeros metales, 6 páginas. P10-H en curso: 112 fichas de familias de culturas del mapa.
 - [x] P08 · «Tectónica de placas y cratones» rehecha con cortes interactivos (0.69.0).

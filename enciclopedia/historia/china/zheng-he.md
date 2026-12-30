@@ -17,7 +17,7 @@ ficha:
   Puertos más lejanos: Ormuz, Adén, La Meca, Mogadiscio, Brava, Malindi
   Testigos: Ma Huan, Fei Xin y Gong Zhen
   Inscripciones: Galle (1409), Liujiagang y Changle (1431)
-relacionados: [historia-ming-1368-1450, historia-economia-ciudades-song, historia-invasiones-mongolas-japon, historia-viajeros-paz-mongola, historia-timuridas-1405-1450, historia-costa-suajili-origenes, historia-portugal-1325-1450, historia-japon-muromachi]
+relacionados: [historia-ming-1368-1450, historia-economia-ciudades-song, historia-invasiones-mongolas-japon, historia-viajeros-paz-mongola, historia-timuridas-1405-1450, historia-costa-suajili-origenes, historia-portugal-1325-1450, historia-japon-muromachi, historia-estrechos-malaca-1000-1450, historia-sri-lanka-1000-1450, historia-java-majapahit-1000-1450, historia-tai-1200-1450]
 fuentes:
   - titulo: Ma Huan (1433; ed. 1451) · Visión completa de las costas del océano (Yingyai shenglan)
   - titulo: Dreyer, E. L. (2007) · Zheng He. China and the Oceans in the Early Ming Dynasty, 1405–1433. Nueva York, Pearson Longman
@@ -89,13 +89,13 @@ Salían del Yangtsé en otoño, esperaban en Fujian el monzón del noreste y en 
 
 ![Página impresa con columnas de caracteres](medios/historia-p16d1/ma-huan.jpg "El principio del libro de Ma Huan en una edición antigua. Imagen: dominio público.")
 
-En Java todos los hombres, desde los tres años, llevan un puñal, y se lo clavan a quien les toque la cabeza. En Champa el rey se baña en bilis humana, que se vende en frascos. En Siam a los jóvenes les cosen bajo la piel, donde se puede imaginar, unas cuentas huecas de estaño que suenan al andar. En **Calicut** cuenta despacio cómo se hacía el negocio. Un agente del rey y un corredor de la ciudad se sentaban con los de la flota, y miraban las sedas pieza por pieza. Se fijaba un precio. *Todos se daban la mano, y el corredor decía que en tal mes y tal día quedaba dicho, y que fuera caro o barato ya no se podía cambiar*. Después venían los ricos con sus perlas y sus corales. Tardaban un mes o dos, y hasta tres. Calculaban con los dedos de las manos y los de los pies, y no se equivocaban nunca.
+En [[historia-java-majapahit-1000-1450|Java]] todos los hombres, desde los tres años, llevan un puñal, y se lo clavan a quien les toque la cabeza. En Champa el rey se baña en bilis humana, que se vende en frascos. En Siam a los jóvenes les cosen bajo la piel, donde se puede imaginar, unas cuentas huecas de estaño que suenan al andar. En **Calicut** cuenta despacio cómo se hacía el negocio. Un agente del rey y un corredor de la ciudad se sentaban con los de la flota, y miraban las sedas pieza por pieza. Se fijaba un precio. *Todos se daban la mano, y el corredor decía que en tal mes y tal día quedaba dicho, y que fuera caro o barato ya no se podía cambiar*. Después venían los ricos con sus perlas y sus corales. Tardaban un mes o dos, y hasta tres. Calculaban con los dedos de las manos y los de los pies, y no se equivocaban nunca.
 
 A La Meca, adonde fueron siete personas desde Calicut con almizcle y porcelana, la encuentra de costumbres pacíficas y admirables. *Allí no hay familias pobres*. Trajeron un dibujo de la Kaaba.
 
 ### Un rey atado
 
-A la vuelta de Calicut, en 1410 o 1411, el que mandaba en el suroeste de **Ceilán**, **Alagakkonara**, hizo ir a Zheng He a su capital, cortó el camino a su espalda y mandó un ejército contra los barcos. En vez de volver corriendo, el almirante calculó que si estaban todos en el camino no habría nadie en la ciudad. Entró en ella de madrugada con dos mil hombres por un atajo. Se llevó al rey, a la mujer y a los hijos a Nankín. El emperador los perdonó, *porque son ignorantes*, y puso a otro.
+A la vuelta de Calicut, en 1410 o 1411, el que mandaba en el suroeste de [[historia-sri-lanka-1000-1450|**Ceilán**]], **Alagakkonara**, hizo ir a Zheng He a su capital, cortó el camino a su espalda y mandó un ejército contra los barcos. En vez de volver corriendo, el almirante calculó que si estaban todos en el camino no habría nadie en la ciudad. Entró en ella de madrugada con dos mil hombres por un atajo. Se llevó al rey, a la mujer y a los hijos a Nankín. El emperador los perdonó, *porque son ignorantes*, y puso a otro.
 
 :::nota Tres dioses en una piedra
 En **1911** un ingeniero inglés levantó en **Galle**, al sur de Ceilán, una losa que tapaba una alcantarilla. Estaba escrita por la cara de abajo en tres lenguas. Es de febrero de **1409**, y la habían traído grabada de Nankín. En **chino** da las gracias a Buda por el buen viaje. En **tamil**, a Tenavarai-nayanar, una forma de Vishnú. En **persa**, a Alá y a sus santos. La lista de los regalos es la misma en las tres. Mil piezas de oro, cinco mil de plata, cien de seda, dos mil quinientas libras de aceite perfumado. Nadie ponía en cada texto que se había regalado lo mismo a los demás.
@@ -127,7 +127,7 @@ Al noroeste de Nankín quedan tres estanques alargados de los trece que hubo. Er
 
 ## Qué dejaron
 
-**Tansen Sen** ha repasado en **2016** qué cambió en el Índico. Había habido comercio siempre, y muy poco Estado. Ahora llegaba una armada que decidía cuál era el puerto bueno. En la costa de Malabar los chinos apoyaron a **Cochín**, un pueblo sin importancia, contra Calicut, y le mandaron en 1416 una inscripción del emperador para poner en un monte. Cochín fue después el puerto de los portugueses. En el estrecho, un príncipe huido, **Parameswara**, tenía una aldea de pescadores, **Malaca**. La flota levantó allí una empalizada con cuatro torres para guardar la carga mientras se esperaba al viento. En **1411** fue a Nankín en persona con quinientas cuarenta personas. A los cincuenta años era la ciudad más rica del sudeste de Asia.
+**Tansen Sen** ha repasado en **2016** qué cambió en el Índico. Había habido comercio siempre, y muy poco Estado. Ahora llegaba una armada que decidía cuál era el puerto bueno. En la costa de Malabar los chinos apoyaron a **Cochín**, un pueblo sin importancia, contra Calicut, y le mandaron en 1416 una inscripción del emperador para poner en un monte. Cochín fue después el puerto de los portugueses. En el estrecho, un príncipe huido, **Parameswara**, tenía una aldea de pescadores, [[historia-estrechos-malaca-1000-1450|**Malaca**]]. La flota levantó allí una empalizada con cuatro torres para guardar la carga mientras se esperaba al viento. En **1411** fue a Nankín en persona con quinientas cuarenta personas. A los cincuenta años era la ciudad más rica del sudeste de Asia.
 
 Los reyes de Brunéi y de Sulu fueron también, y dos se murieron allí. Tienen la tumba en Nankín y en Dezhou, y los descendientes del de Sulu siguen viviendo al lado.
 

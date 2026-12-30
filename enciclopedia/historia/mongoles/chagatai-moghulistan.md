@@ -18,7 +18,7 @@ ficha:
   Religión: budismo, cristianismo de Oriente e islam; conversión de Tarmashirin (h. 1331) y de Tughlug Timur (1354)
   Lenguas: mongol y uigur en los documentos; turco oriental, que acabó llamándose *chagatai*
   Hecho más conocido: foco de peste de 1338–1339 junto al lago Issyk-Kul
-relacionados: [historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-yuan, historia-ilkanato, historia-horda-de-oro, historia-timur, historia-timuridas-1405-1450, historia-turquicos-uigures-kitan, historia-iran-asia-central-islamicos, historia-viajeros-paz-mongola, historia-mongolia-1368-1455]
+relacionados: [historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-yuan, historia-ilkanato, historia-horda-de-oro, historia-timur, historia-timuridas-1405-1450, historia-turquicos-uigures-kitan, historia-iran-asia-central-islamicos, historia-viajeros-paz-mongola, historia-mongolia-1368-1455, historia-sultanato-delhi-1206-1320]
 fuentes:
   - titulo: Biran, M. (1997) · Qaidu and the Rise of the Independent Mongol State in Central Asia. Richmond, Curzon
     doi: 10.4324/9781315026947
@@ -79,7 +79,7 @@ Llegó en 1289 a **Karakórum**. Kublai, con setenta y tres años, fue en person
 
 **Duwa** (h. 1282–1307), hijo de Baraq, había sido treinta años la mano derecha de Kaidu. En cuanto le faltó propuso a todos la paz. En **1304** los embajadores de las cuatro cortes viajaron juntos, y a Felipe el Hermoso le escribió Oljeitu que se habían reconciliado, que las postas estaban unidas *de donde nace el sol al mar*, y que los que piensen otra cosa verán. De paso Duwa se deshizo de los hijos de Kaidu. En 1310 ya no quedaba ulus de Ogodei.
 
-El país que resultó era pobre y estaba en medio. Cada vez que faltaba dinero se iba a **Delhi**. Entre 1297 y 1306 hubo una expedición casi todos los inviernos. El sultán **Alauddin** hizo torres con las cabezas y embarró con sangre mongola la argamasa de una muralla, o eso decía. A las caravanas les cobraban al entrar y al salir. En 1314 detuvieron a unos enviados de los Yuan que llevaban halcones a Irán, y hubo guerra otra vez.
+El país que resultó era pobre y estaba en medio. Cada vez que faltaba dinero se iba a [[historia-sultanato-delhi-1206-1320|**Delhi**]]. Entre 1297 y 1306 hubo una expedición casi todos los inviernos. El sultán **Alauddin** hizo torres con las cabezas y embarró con sangre mongola la argamasa de una muralla, o eso decía. A las caravanas les cobraban al entrar y al salir. En 1314 detuvieron a unos enviados de los Yuan que llevaban halcones a Irán, y hubo guerra otra vez.
 
 ### Dos maneras de vivir
 

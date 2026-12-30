@@ -19,7 +19,7 @@ ficha:
   Familia: Karuvaki y su hijo Tivara, en las inscripciones; Devi, Mahinda, Sanghamitta y Kunala, en las tradiciones
   Títulos: Devanampiya, «amado de los dioses»; Piyadasi, «el de mirada amable»
   Obras: edictos sobre roca y sobre columnas
-relacionados: [historia-imperio-maurya, historia-edictos-ashoka, historia-expansion-budismo-jainismo, historia-buda-mahavira, historia-chandragupta-kautilya, historia-india-posmaurya, historia-mundo-helenistico, historia-era-axial]
+relacionados: [historia-imperio-maurya, historia-edictos-ashoka, historia-expansion-budismo-jainismo, historia-buda-mahavira, historia-chandragupta-kautilya, historia-india-posmaurya, historia-mundo-helenistico, historia-era-axial, historia-sultanato-delhi-1320-1451]
 fuentes:
   - titulo: Olivelle, P. (2024) · Ashoka. Portrait of a Philosopher King. New Haven, Yale University Press
     doi: 10.12987/9780300274905
@@ -205,7 +205,7 @@ El *Aśokāvadāna* presenta un final melancólico. Los ministros impiden al anc
 
 Fuera de la India nunca desapareció por completo. En Sri Lanka y el sudeste asiático, los reyes invocaron su relación con la sangha. En China, la distribución de reliquias en **84.000 estupas** inspiró a gobernantes como el emperador Wu de los Liang y a la emperatriz Wu Zetian. La cifra expresa plenitud, no un inventario. En **Kanaganahalli**, Karnataka, un relieve de los primeros siglos de la era representa a una pareja real acompañada de un letrero que dice *Rāyo Asoko*, «rey Ashoka».
 
-En la India, los pilares permanecían de pie, pero sus letras se habían vuelto ilegibles. En el siglo XIV, Firuz Shah Tughlaq trasladó dos a Delhi y preguntó por su contenido a brahmanes que no pudieron leerlos. El público atribuyó otros al héroe épico Bhima y los llamó sus bastones.
+En la India, los pilares permanecían de pie, pero sus letras se habían vuelto ilegibles. En el siglo XIV, [[historia-sultanato-delhi-1320-1451|Firuz Shah Tughlaq]] trasladó dos a Delhi y preguntó por su contenido a brahmanes que no pudieron leerlos. El público atribuyó otros al héroe épico Bhima y los llamó sus bastones.
 
 ### Prinsep, Turnour y los arqueólogos
 

@@ -16,7 +16,7 @@ ficha:
   Matemáticos: "Brahmagupta, Bhaskara I, Shridhara, Mahavira"
   Escritores: "Bana, Dandin, Bhavabhuti, Magha, Pampa, Rajashekhara"
   Lenguas literarias: "sánscrito, tamil, canarés, prácritos, cingalés, pali"
-relacionados: [historia-india-600-1000, historia-cultura-ciencia-gupta, historia-gupta, historia-expansion-budismo-jainismo, historia-epica-hinduismo-antiguo, historia-buda-mahavira, historia-imperio-tibetano, historia-sudeste-asiatico-600-1000, historia-rutas-asia-600-1000, historia-ciencia-saber-abasi, cultura-reinos-tamiles-y-del-decan, cultura-megalitos-y-jefaturas-del-sur-de-la-india-y-sri-lanka]
+relacionados: [historia-india-600-1000, historia-cultura-ciencia-gupta, historia-gupta, historia-expansion-budismo-jainismo, historia-epica-hinduismo-antiguo, historia-buda-mahavira, historia-imperio-tibetano, historia-sudeste-asiatico-600-1000, historia-rutas-asia-600-1000, historia-ciencia-saber-abasi, cultura-reinos-tamiles-y-del-decan, cultura-megalitos-y-jefaturas-del-sur-de-la-india-y-sri-lanka, historia-religion-saber-india-1000-1450, historia-sri-lanka-1000-1450, historia-gaznavies-guries-1030-1206, historia-reinos-norte-india-1000-1450]
 fuentes:
   - titulo: Peterson, I. V. (1989) · Poems to Śiva. The Hymns of the Tamil Saints. Princeton, Princeton University Press
     doi: 10.1515/9781400860067
@@ -83,7 +83,7 @@ Es también el más desconfiado consigo mismo. Teme haber llorado porque los dem
 
 **Integración.** Historiadores como **R. Champakalakshmi** y **M. G. S. Narayanan** señalaron que los himnos sirvieron al templo y al rey. Atraían campesinos a un centro que recibía tierras, y el orden social no cambió fuera de sus muros. La polémica contra jainistas y budistas es feroz.
 
-**Una palabra demasiado grande.** **John Stratton Hawley** ha rastreado la idea de «el movimiento *bhakti*», una ola que nace en el sur y sube hasta Panyab en mil años. La encuentra formada en los años veinte y treinta del siglo pasado, al servicio de la unidad nacional. Hubo muchas devociones, con contenidos distintos. El molde común es moderno.
+**Una palabra demasiado grande.** [[historia-religion-saber-india-1000-1450|**John Stratton Hawley**]] ha rastreado la idea de «el movimiento *bhakti*», una ola que nace en el sur y sube hasta Panyab en mil años. La encuentra formada en los años veinte y treinta del siglo pasado, al servicio de la unidad nacional. Hubo muchas devociones, con contenidos distintos. El molde común es moderno.
 :::
 
 La leyenda de Sambandar termina en **Madurai** con ocho mil jainistas empalados tras perder un debate. Se representa aún en algunos templos. Las fuentes jainas no mencionan tal matanza, y los jainistas siguieron en el país pandya con donaciones reales. Conviene leerla como un deseo piadoso de los autores del siglo XII, y tomar nota de que lo desearon.
@@ -145,7 +145,7 @@ Con los reyes **palas**, Bihar y Bengala tuvieron una red de grandes casas. **Vi
 Se enseñaba sobre todo budismo **tántrico**. Allí se copiaron en hoja de palma los libros de la *Perfección de la sabiduría* con miniaturas de colores planos que son la pintura portátil más antigua de la India. Los **bronces** de los talleres de Nalanda y Kurkihar, pequeños y dorados, viajaban en el equipaje de los peregrinos y enseñaron a esculpir a media Asia.
 
 :::debate ¿Por qué desapareció el budismo de la India?
-**La espada.** Hacia 1200, las tropas de **Bajtiyar Jalyi** arrasaron uno o varios de estos monasterios, y la vida monástica del Ganges no se recuperó. Un cronista persa cuenta que tomaron el lugar por una fortaleza, y que después descubrieron que estaba lleno de libros. No quedaba nadie que pudiera leerlos.
+**La espada.** Hacia 1200, las tropas de [[historia-gaznavies-guries-1030-1206|**Bajtiyar Jalyi**]] arrasaron uno o varios de estos monasterios, y la vida monástica del Ganges no se recuperó. Un cronista persa cuenta que tomaron el lugar por una fortaleza, y que después descubrieron que estaba lleno de libros. No quedaba nadie que pudiera leerlos.
 
 **El vacío.** Para entonces, el budismo ya había perdido casi todo el resto del país. Xuanzang encontró en el siglo VII cientos de monasterios vacíos. Dependían de reyes y mercaderes, y los reyes preferían a los brahmanes, que sabían administrar aldeas y hacer genealogías. Los laicos no tenían ritos propios de boda o de entierro que los ataran a la comunidad.
 
@@ -198,7 +198,7 @@ Se ha calculado que hubo que sacar entre ciento cincuenta mil y doscientas mil t
 
 Desde el siglo VII se separan dos familias. En el norte, el estilo ***nagara***: la torre es un haz de líneas verticales que se curvan hacia un disco acanalado. En el sur, el ***dravida***: una pirámide de pisos con pabellones en miniatura. En el Decán se mezclaron, y en **Pattadakal** están los dos en la misma pradera.
 
-En **Khajuraho**, los chandellas inauguraron en el **954** el templo de **Lakshmana**, con una imagen de Vishnu de tres cabezas que, según la inscripción, venía del Tíbet y había pasado por un rey Shahi y por los pratiharas de Kanauj. Las torres menores trepan por los costados de la principal, como estribaciones. Había unos ochenta y cinco templos en el siglo XII y quedan veinticinco. El más célebre, el **Kandariya Mahadeva**, es algo posterior a esta página.
+En **Khajuraho**, los chandellas inauguraron en el **954** el templo de **Lakshmana**, con una imagen de Vishnu de tres cabezas que, según la inscripción, venía del Tíbet y había pasado por un rey Shahi y por los pratiharas de Kanauj. Las torres menores trepan por los costados de la principal, como estribaciones. Había unos ochenta y cinco templos en el siglo XII y quedan veinticinco. El más célebre, el [[historia-reinos-norte-india-1000-1450|**Kandariya Mahadeva**]], es algo posterior a esta página.
 
 ![Templo de Lakshmana](medios/historia-p15d2/lakshmana-khajuraho.jpg "El templo de Lakshmana, en Khajuraho, consagrado en 954. Foto: Rohit Sharma, CC BY-SA 4.0")
 
@@ -298,7 +298,7 @@ La mitad norte de la isla recibe la lluvia en unos meses y se seca. Desde los ú
 **Karl Wittfogel** habría visto en Sri Lanka una «sociedad hidráulica», con un déspota al frente de las obras. **Edmund Leach** le contestó en 1959: el sistema creció durante mil quinientos años, por agregación, y cuando los reyes se fueron, las aldeas siguieron cuidando sus estanques. **R. A. L. H. Gunawardana** añadió un tercer actor, los monasterios, que recibían embalses, los arrendaban y cobraban una parte del agua. Las excavaciones de **Gilliland** y otros en los pequeños estanques cercanos a la capital muestran que se mantenían a la vez que el centro, y que se llenaron de lodo poco después de su caída. El campesino podía hacer un dique. El conjunto necesitaba a alguien que tuviera interés en que no se rompiera la cadena.
 :::
 
-En el **993**, Rajaraja tomó la ciudad. El rey **Mahinda V** se escondió doce años en el sur y murió preso en la India. Los chola gobernaron desde **Polonnaruwa**, y la corte cingalesa que la recuperó en 1070 no volvió a Anuradhapura. La selva subió por las estupas. En el siglo XIX, los británicos las tomaron por colinas.
+En el **993**, Rajaraja tomó la ciudad. El rey **Mahinda V** se escondió doce años en el sur y murió preso en la India. Los chola gobernaron desde [[historia-sri-lanka-1000-1450|**Polonnaruwa**]], y la corte cingalesa que la recuperó en 1070 no volvió a Anuradhapura. La selva subió por las estupas. En el siglo XIX, los británicos las tomaron por colinas.
 
 ## Un cuadro de conjunto
 

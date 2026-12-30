@@ -1,5 +1,14 @@
 # Historial de versiones
 
+## 0.120.0 · 30 de diciembre de 2026
+
+- Enciclopedia P16-D, 2.ª parte · Sudeste asiático, India y Sri Lanka, 1000–1450: 17 páginas (≈ 56.700 palabras) y 159 imágenes. Con ella se cierra P16-D.
+  - Sudeste asiático: el Imperio jemer y la ciudad de Angkor, Bagan y las Birmanias, los reinos tai, Đại Việt y Champa, Java y Majapahit, y los estrechos hasta Malaca.
+  - India del norte: los reinos de Guyarat, Bengala, Odisha y Cachemira, gaznavíes y guríes, el sultanato de Delhi en dos páginas y la vida en la ciudad.
+  - India del sur y Sri Lanka: cholas, Hoysalas, Kakatiyas y Pandyas, Vijayanagara y los bahmaníes, religión, literatura y ciencia, y la isla hasta 1467.
+  - Síntesis: Asia entre 1000 y 1450.
+- Enlaces a estas páginas desde 18 anteriores y portada de Historia puesta al día.
+
 ## 0.119.0 · 30 de diciembre de 2026
 
 - Enciclopedia P16-D, 1.ª parte · Asia oriental, 1005–1450: 12 páginas (≈ 47.400 palabras) y 131 imágenes.

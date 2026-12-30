@@ -17,7 +17,7 @@ ficha:
   Duración: de Tana a Pekín, unos 270–300 días según el manual de Pegolotti
   Rutas: por la estepa (Crimea, Sarái, Almaliq); por Irán (Ayas, Tabriz, Balj, Kashgar); por mar (Ormuz, Quilon, Sumatra, Quanzhou)
   Mercancías: seda y tejidos de oro, especias, perlas, porcelana, pieles, plata, caballos, personas
-relacionados: [historia-mundo-mongol-1206-1450, historia-yuan, historia-imperio-mongol-1227-1260, historia-ilkanato, historia-horda-de-oro, historia-chagatai-moghulistan, historia-cultura-yuan, historia-cultura-ilkanato, historia-venecia-genova, historia-rutas-asia-600-1000, historia-ruta-seda-siglos-i-vi, historia-corona-aragon-1276-1410, historia-timur, historia-zheng-he, historia-economia-ciudades-song, historia-corea-goryeo-joseon]
+relacionados: [historia-mundo-mongol-1206-1450, historia-yuan, historia-imperio-mongol-1227-1260, historia-ilkanato, historia-horda-de-oro, historia-chagatai-moghulistan, historia-cultura-yuan, historia-cultura-ilkanato, historia-venecia-genova, historia-rutas-asia-600-1000, historia-ruta-seda-siglos-i-vi, historia-corona-aragon-1276-1410, historia-timur, historia-zheng-he, historia-economia-ciudades-song, historia-corea-goryeo-joseon, historia-ciudad-angkor, historia-cultura-sultanato-delhi, historia-sur-india-1000-1340, historia-sri-lanka-1000-1450, historia-estrechos-malaca-1000-1450]
 fuentes:
   - titulo: Marco Polo y Rustichello de Pisa (1298) · Le divisament dou monde
   - titulo: Historia de Mar Yahballaha y de Rabban Sauma (h. 1320, en siríaco)
@@ -105,7 +105,7 @@ Es la única Europa medieval vista por alguien de China. En Constantinopla le en
 
 El año siguiente, con papa nuevo, dijo misa en Roma según su rito. La gente se quedó contenta. *La lengua es distinta, pero el uso es el mismo*. Volvió con reliquias, una mitra y un anillo. Murió en Bagdad en enero de 1294.
 
-Pocos hacían el camino entero. **Chang De** llevó en 1259 un mensaje a Hulagu, y habla de los diamantes, de los pájaros que hablan y de un califa que se murió de hambre. **Zhou Daguan** fue a Angkor en 1296. **Wang Dayuan**, un muchacho de Nanchang, se embarcó dos veces en los años treinta, y en la descripción que publicó hay noventa y nueve países, hasta las costas de África. *Los de este libro los he visto; de lo que no he visto, no hablo*.
+Pocos hacían el camino entero. **Chang De** llevó en 1259 un mensaje a Hulagu, y habla de los diamantes, de los pájaros que hablan y de un califa que se murió de hambre. [[historia-ciudad-angkor|**Zhou Daguan**]] fue a Angkor en 1296. **Wang Dayuan**, un muchacho de Nanchang, se embarcó dos veces en los años treinta, y en la descripción que publicó hay noventa y nueve países, hasta las costas de África. *Los de este libro los he visto; de lo que no he visto, no hablo*.
 
 ## El que no se cansaba
 

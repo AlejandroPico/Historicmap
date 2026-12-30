@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Ishanavarman I, Jayavarman II, Indravarman I, Yasovarman I; Indravarman II de Champa; Dapunta Hyang; Sanjaya, Panangkaran, Pikatan, Balitung; Ngô Quyền, Đinh Bộ Lĩnh, Lê Hoàn"
   Predecesor: "Funan, Lâm Ấp, ciudades pyu, Tarumanagara"
   Sucesor: "Angkor clásico, Champa de Vijaya, Bagan de Anawrahta, Srivijaya y Kediri, Đại Việt de los Lý"
-relacionados: [historia-funan-champa-sudeste, historia-sui-tang, historia-cinco-dinastias-song-inicio, historia-nanyue-dong-son, historia-india-600-1000, historia-cultura-religion-india-600-1000, historia-rutas-asia-600-1000, historia-oceania-asia-insular-600-1000, historia-imperio-tibetano, historia-sociedad-economia-islam, cultura-mon-y-jemeres-funan-chenla-y-lavo, cultura-birmanos-arakan-y-estados-indianizados, cultura-malayos-y-expansion-austronesia, cultura-austronesios-de-taiwan-y-filipinas, historia-invasiones-mongolas-japon, historia-zheng-he, historia-ming-1368-1450]
+relacionados: [historia-funan-champa-sudeste, historia-sui-tang, historia-cinco-dinastias-song-inicio, historia-nanyue-dong-son, historia-india-600-1000, historia-cultura-religion-india-600-1000, historia-rutas-asia-600-1000, historia-oceania-asia-insular-600-1000, historia-imperio-tibetano, historia-sociedad-economia-islam, cultura-mon-y-jemeres-funan-chenla-y-lavo, cultura-birmanos-arakan-y-estados-indianizados, cultura-malayos-y-expansion-austronesia, cultura-austronesios-de-taiwan-y-filipinas, historia-invasiones-mongolas-japon, historia-zheng-he, historia-ming-1368-1450, historia-angkor-1000-1450, historia-bagan-birmania-1000-1450, historia-dai-viet-champa-1009-1450, historia-java-majapahit-1000-1450, historia-estrechos-malaca-1000-1450, historia-tai-1200-1450]
 fuentes:
   - titulo: Vickery, M. (1998) · Society, Economics, and Politics in Pre-Angkor Cambodia. The 7th–8th Centuries. Tokio, Toyo Bunko
   - titulo: Shimoda, I. y Shimamoto, S. (2012) · Spatial and Chronological Sketch of the Ancient City of Sambor Prei Kuk. Aséanie 30
@@ -162,7 +162,7 @@ En el **832**, Nanzhao saqueó una de las ciudades y deportó a tres mil persona
 
 ![Estupa Bawbawgyi](medios/historia-p15d2/bawbawgyi.jpg "La estupa cilíndrica Bawbawgyi, en Sri Ksetra, siglos VI–VII o posterior. Foto: Jakub Hałun, CC BY-SA 4.0")
 
-Aguas arriba apareció **Bagan** (Pagan). La crónica, muy posterior, fecha la muralla en el **849**. Los primeros birmanos llegaban del nordeste, quizá con Nanzhao, y se instalaron en el distrito de regadío de **Kyaukse**.
+Aguas arriba apareció [[historia-bagan-birmania-1000-1450|**Bagan**]] (Pagan). La crónica, muy posterior, fecha la muralla en el **849**. Los primeros birmanos llegaban del nordeste, quizá con Nanzhao, y se instalaron en el distrito de regadío de **Kyaukse**.
 
 :::debate ¿Quién inventó Bagan?
 **La tradición.** En 1057, el rey **Anawrahta** conquistó a los mon de Thaton y trajo de allí el budismo theravada, la escritura y treinta mil artesanos.
@@ -204,7 +204,7 @@ El monje **Yijing** estuvo allí en el **671** para aprender gramática antes de
 
 Un autor árabe oyó que el maharajá echaba cada mañana un lingote de oro a la ría, delante del palacio. Al morir, se contaban, y cuantos más hubiera, más glorioso había sido su reinado. La historia explica bien aquella economía. El oro del interior de Sumatra, el **alcanfor** de Barus, la resina y la pimienta servían para atraer gente: marineros, monjes, soldados. Sin ellos, un puerto se quedaba vacío en una estación.
 
-Hacia el 775, un «rey de Srivijaya» construyó santuarios en el istmo, en **Ligor**. A mediados del siglo IX lo era **Balaputra**, un príncipe javanés de la familia Sailendra, que financió un monasterio en Nalanda. Desde el 904, los chinos escriben **Sanfoqi**. En el 1006, otro monasterio suyo se abría en la costa chola, en Nagapattinam. Diecinueve años después, los cholas saquearon el estrecho. **Muara Jambi**, con decenas de templos de ladrillo junto al Batang Hari, tomó el relevo de Palembang.
+Hacia el 775, un «rey de Srivijaya» construyó santuarios en el istmo, en **Ligor**. A mediados del siglo IX lo era **Balaputra**, un príncipe javanés de la familia Sailendra, que financió un monasterio en Nalanda. Desde el 904, los chinos escriben **Sanfoqi**. En el 1006, otro monasterio suyo se abría en la costa chola, en Nagapattinam. Diecinueve años después, [[historia-estrechos-malaca-1000-1450|los cholas saquearon]] el estrecho. **Muara Jambi**, con decenas de templos de ladrillo junto al Batang Hari, tomó el relevo de Palembang.
 
 ## Java, entre volcanes
 
@@ -266,7 +266,7 @@ En el **929**, el rey **Sindok** firma ya en el este de la isla, en el valle del
 
 En **Wonoboyo**, cerca de Prambanan, unos obreros sacaron en 1990 tres vasijas con más de treinta y cinco kilos de **oro** y plata: cuencos con el Ramayana, un bolso, monedas como semillas. Alguien los escondió a comienzos del siglo X y no volvió.
 
-Hacia el 990, **Dharmawangsa** atacó Srivijaya sin éxito duradero. En el 1016, durante la boda de su hija, un vasallo quemó el palacio con la corte dentro. El yerno, **Airlangga**, un muchacho de dieciséis años nacido en **Bali**, huyó al bosque. La isla vecina tenía ya reyes propios. En **Sanur**, el pilar de **Blanjong** (914) usa a la vez la escritura javanesa para el sánscrito y la india para el balinés. Su autor, **Kesari Warmadewa**, no debía de tener claro quién iba a leerlo.
+Hacia el 990, **Dharmawangsa** atacó Srivijaya sin éxito duradero. En el 1016, durante la boda de su hija, un vasallo quemó el palacio con la corte dentro. El yerno, [[historia-java-majapahit-1000-1450|**Airlangga**]], un muchacho de dieciséis años nacido en **Bali**, huyó al bosque. La isla vecina tenía ya reyes propios. En **Sanur**, el pilar de **Blanjong** (914) usa a la vez la escritura javanesa para el sánscrito y la india para el balinés. Su autor, **Kesari Warmadewa**, no debía de tener claro quién iba a leerlo.
 
 ## De Annam a Đại Cồ Việt
 
@@ -292,7 +292,7 @@ En los libros de texto, el 938 cierra mil años de dominación china. **Keith Ta
 
 Ngô Quyền murió en el 944 y el país quedó en manos de **doce señores**. Los derrotó **Đinh Bộ Lĩnh**, que de niño, cuidando búfalos, jugaba a los emperadores con estandartes de caña. En el **968** fundó **Đại Cồ Việt** y puso la corte en **Hoa Lư**, entre peñascos de caliza que hacían de muralla. Delante del palacio tenía un caldero de aceite hirviendo y un tigre en una jaula para los infractores. Reconoció la superioridad de los Song y se llamó emperador dentro de casa, fórmula que Vietnam usaría durante novecientos años. Su hijo **Đinh Liễn** erigió decenas de pilares con un *sutra* de protección para el alma de un hermano pequeño al que había hecho matar.
 
-En el **979**, un funcionario asesinó a los dos mientras dormían borrachos. Había soñado que una estrella le caía en la boca. Los Song aprovecharon para invadir. La reina viuda, **Dương Vân Nga**, puso el manto imperial sobre los hombros del general **Lê Hoàn**, con quien se casó. La historiografía confuciana se lo reprochó durante siglos. Él detuvo a los chinos en el 981 y al año siguiente atacó Champa. Sus hijos fueron malos gobernantes. En el **1009**, los monjes y la guardia eligieron a un comandante criado en un templo, **Lý Công Uẩn**, que en el 1010 llevó la capital a Đại La y la llamó **Thăng Long**, «dragón que asciende». En el atlas, [[@REFERENCE-ANNAM 990|el norte de Vietnam hacia el 990]].
+En el **979**, un funcionario asesinó a los dos mientras dormían borrachos. Había soñado que una estrella le caía en la boca. Los Song aprovecharon para invadir. La reina viuda, **Dương Vân Nga**, puso el manto imperial sobre los hombros del general **Lê Hoàn**, con quien se casó. La historiografía confuciana se lo reprochó durante siglos. Él detuvo a los chinos en el 981 y al año siguiente atacó Champa. Sus hijos fueron malos gobernantes. En el **1009**, los monjes y la guardia eligieron a un comandante criado en un templo, **Lý Công Uẩn**, que en el 1010 llevó la capital a Đại La y la llamó [[historia-dai-viet-champa-1009-1450|**Thăng Long**]], «dragón que asciende». En el atlas, [[@REFERENCE-ANNAM 990|el norte de Vietnam hacia el 990]].
 
 Los monjes eran entonces los únicos letrados de confianza. Uno de ellos, **Đỗ Pháp Thuận**, se disfrazó de barquero para recibir a un embajador Song. El invitado empezó un poema sobre dos gansos, y el barquero remó y lo terminó.
 

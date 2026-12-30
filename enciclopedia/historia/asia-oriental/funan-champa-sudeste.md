@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Fan Shiman, Jayavarman y Rudravarman (Funan); Fan Wen y Bhadravarman (Champa); Mulavarman; Purnavarman; Lý Bí"
   Predecesor: "culturas de la Edad del Hierro: Dong Son, Sa Huỳnh, Buni, Samon"
   Sucesor: "Chenla, Champa clásica, Dvaravati, Srivijaya y Mataram"
-relacionados: [historia-nanyue-dong-son, historia-corea-yayoi, historia-ruta-seda-siglos-i-vi, historia-gupta, historia-cultura-ciencia-gupta, historia-expansion-budismo-jainismo, historia-han-oriental, historia-tres-reinos, historia-dinastias-norte-sur, historia-austronesios-lapita, cultura-mon-y-jemeres-funan-chenla-y-lavo, cultura-birmanos-arakan-y-estados-indianizados, cultura-malayos-y-expansion-austronesia, cultura-austronesios-de-taiwan-y-filipinas]
+relacionados: [historia-nanyue-dong-son, historia-corea-yayoi, historia-ruta-seda-siglos-i-vi, historia-gupta, historia-cultura-ciencia-gupta, historia-expansion-budismo-jainismo, historia-han-oriental, historia-tres-reinos, historia-dinastias-norte-sur, historia-austronesios-lapita, cultura-mon-y-jemeres-funan-chenla-y-lavo, cultura-birmanos-arakan-y-estados-indianizados, cultura-malayos-y-expansion-austronesia, cultura-austronesios-de-taiwan-y-filipinas, historia-angkor-1000-1450, historia-dai-viet-champa-1009-1450]
 fuentes:
   - titulo: Vickery, M. (2003) · Funan Reviewed. Deconstructing the Ancients. Bulletin de l'École française d'Extrême-Orient 90–91
     doi: 10.3406/befeo.2003.3609
@@ -73,7 +73,7 @@ Dicen además que en aquella corte encontraron a un enviado de un rey de la Indi
 
 ### El extranjero y la reina
 
-La leyenda de origen la oyó allí Kang Tai. Una mujer, **Liuye**, «Hoja de Sauce», gobernaba el país. **Hun Tian**, un hombre de tierras lejanas, soñó que su dios le daba un arco y le mandaba embarcarse. Cuando ella salió a apresar la nave, una flecha atravesó el costado de su barco. Se rindió, se casaron, y él le enseñó a vestirse. Una inscripción de Champa del **658** cuenta otra versión: el brahmán **Kaundinya** clava una jabalina y se une a **Soma**, hija del rey de las serpientes. Los reyes de Angkor contaron después una tercera.
+La leyenda de origen la oyó allí Kang Tai. Una mujer, **Liuye**, «Hoja de Sauce», gobernaba el país. **Hun Tian**, un hombre de tierras lejanas, soñó que su dios le daba un arco y le mandaba embarcarse. Cuando ella salió a apresar la nave, una flecha atravesó el costado de su barco. Se rindió, se casaron, y él le enseñó a vestirse. Una inscripción de Champa del **658** cuenta otra versión: el brahmán **Kaundinya** clava una jabalina y se une a **Soma**, hija del rey de las serpientes. Los reyes de [[historia-angkor-1000-1450|Angkor]] contaron después una tercera.
 
 :::debate ¿Existió Kaundinya?
 **George Coedès**, en su gran síntesis de 1944, convirtió la leyenda en un modelo: aventureros y brahmanes de la India llegan, se casan con princesas y fundan reinos. **Michael Vickery** lo discutió en 2003 con dureza. *Hun Tian* no es la transcripción de *Kaundinya*, y ningún texto indio ni jemer lo confirma para época tan antigua; mezclar las tres versiones para sacar un hecho es un abuso. **Éric Bourdonneau**, desde otro lado, ha insistido en que el mito funciona como un contrato, con el extranjero que llega por el mar y la señora de la tierra, y que hay paralelos en toda la región. Su valor está en lo que afirma sobre el poder: la legitimidad necesitaba a la vez un origen de fuera y un vínculo con las mujeres del país.

@@ -20,7 +20,7 @@ ficha:
   Esposa principal: Saray Mulk Janum
   Hijos: Yahangir, Umar Shaij, Miran Shah, Shah Ruj
   Estatura y lesiones: unos 1,70 m; rodilla y brazo derechos inutilizados (examen de 1941)
-relacionados: [historia-mundo-mongol-1206-1450, historia-chagatai-moghulistan, historia-horda-de-oro, historia-ilkanato, historia-timuridas-1405-1450, historia-gengis-kan, historia-bizancio-1204-1453, historia-castilla-1284-1454, historia-balcanes-1018-1459, historia-viajeros-paz-mongola, historia-ming-1368-1450]
+relacionados: [historia-mundo-mongol-1206-1450, historia-chagatai-moghulistan, historia-horda-de-oro, historia-ilkanato, historia-timuridas-1405-1450, historia-gengis-kan, historia-bizancio-1204-1453, historia-castilla-1284-1454, historia-balcanes-1018-1459, historia-viajeros-paz-mongola, historia-ming-1368-1450, historia-sultanato-delhi-1320-1451]
 fuentes:
   - titulo: Nizam al-Din Shami (1404) · Libro de la victoria (Zafarnama)
   - titulo: Ibn Arabshah (1435) · Prodigios del destino en los sucesos de Timur
@@ -108,7 +108,7 @@ De **Hafez**, el poeta de Shiraz, es un verso que dice que por el lunar de la me
 
 ### India
 
-En el otoño de **1398** cruzó el Hindu Kush. Hubo un paso en que los caballos no podían bajar por la nieve, y a él, con sesenta años largos, lo descolgaron en una litera de madera con cuerdas de cincuenta brazas, cinco veces. Venía a castigar a unos sultanes de **Delhi** demasiado amables con los hindúes. Antes de la batalla se dieron cuenta de que tenían detrás cien mil prisioneros. Mandó matarlos a todos en una hora. Un jurista que no había degollado en su vida un cordero tuvo que cumplir con quince.
+En el otoño de **1398** cruzó el Hindu Kush. Hubo un paso en que los caballos no podían bajar por la nieve, y a él, con sesenta años largos, lo descolgaron en una litera de madera con cuerdas de cincuenta brazas, cinco veces. Venía a castigar a [[historia-sultanato-delhi-1320-1451|unos sultanes de **Delhi**]] demasiado amables con los hindúes. Antes de la batalla se dieron cuenta de que tenían detrás cien mil prisioneros. Mandó matarlos a todos en una hora. Un jurista que no había degollado en su vida un cordero tuvo que cumplir con quince.
 
 Los soldados tenían miedo a los elefantes. Hizo cavar un foso y clavar en el suelo tridentes, y ató a unos camellos haces de hierba seca. Cuando vinieron los elefantes, les prendieron fuego. El **18 de diciembre** se rezó en Delhi en su nombre. A la semana empezó el saqueo, que duró tres días, y en el que no estuvo. *Yo quería perdonarlos, pero estaba escrito*. Se llevó noventa elefantes cargados de piedra y a los canteros. Durante dos meses no se movió en aquella ciudad ni un pájaro.
 

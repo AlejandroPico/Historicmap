@@ -18,7 +18,7 @@ ficha:
   Flota de 1281, según las fuentes: 4.400 barcos y 140.000 hombres, en dos escuadras
   Restos: tres pecios en Takashima, 2011, 2014 y 2023
   Resultado: derrota en Japón y Java; Dai Viet, Champa y Pagan envían tributo sin ser ocupados
-relacionados: [historia-yuan, historia-conquistas-mongolas, historia-mundo-mongol-1206-1450, historia-cultura-yuan, historia-japon-asuka-nara-heian, historia-corea-silla-goryeo, historia-sudeste-asiatico-600-1000, historia-viajeros-paz-mongola, historia-japon-kamakura, historia-corea-goryeo-joseon, historia-cultura-japon-medieval, historia-song-sur-1127-1279]
+relacionados: [historia-yuan, historia-conquistas-mongolas, historia-mundo-mongol-1206-1450, historia-cultura-yuan, historia-japon-asuka-nara-heian, historia-corea-silla-goryeo, historia-sudeste-asiatico-600-1000, historia-viajeros-paz-mongola, historia-japon-kamakura, historia-corea-goryeo-joseon, historia-cultura-japon-medieval, historia-song-sur-1127-1279, historia-dai-viet-champa-1009-1450, historia-java-majapahit-1000-1450, historia-bagan-birmania-1000-1450]
 fuentes:
   - titulo: Historia de los Yuan (Yuan shi, 1370), caps. 208–210
   - titulo: Historia de Goryeo (Goryeosa, 1451)
@@ -144,9 +144,9 @@ En **Kamakura** nadie pudo celebrarlo. En una guerra en casa se gana un país y 
 
 ## Dai Viet
 
-Los mongoles habían pasado ya por **Thăng Long**, la actual Hanói, en **1258**, de camino a atacar a los Song por detrás. La encontraron vacía. Se quedaron nueve días y se fueron por el calor. Los reyes **Trần** mandaron tributo y no fueron en persona. Era lo que hacían todos.
+Los mongoles habían pasado ya por **Thăng Long**, la actual Hanói, en **1258**, de camino a atacar a los Song por detrás. La encontraron vacía. Se quedaron nueve días y se fueron por el calor. Los reyes [[historia-dai-viet-champa-1009-1450|**Trần**]] mandaron tributo y no fueron en persona. Era lo que hacían todos.
 
-El reino vivía del arroz en unas tierras ganadas a los ríos con diques. Al sur estaba **Champa**, hindú, de marineros y piratas. En **1282** una flota mandada por **Sogetu** la atacó desde Cantón, tomó la capital, y el rey se metió en el monte. Llevaban dos años persiguiéndolo cuando a un hijo de Kublai, **Toghon**, le mandaron llegar hasta allí por tierra. Por el medio estaba Dai Viet.
+El reino vivía del arroz en unas tierras ganadas a los ríos con diques. Al sur estaba [[historia-dai-viet-champa-1009-1450|**Champa**]], hindú, de marineros y piratas. En **1282** una flota mandada por **Sogetu** la atacó desde Cantón, tomó la capital, y el rey se metió en el monte. Llevaban dos años persiguiéndolo cuando a un hijo de Kublai, **Toghon**, le mandaron llegar hasta allí por tierra. Por el medio estaba Dai Viet.
 
 A finales de **1284** el rey viejo y el joven preguntaron a los ancianos del país, reunidos en un palacio, si había que rendirse. *Diez mil bocas dijeron a la vez: luchar*. Fueron soldados que se habían tatuado en el brazo *mata tártaros*. En enero de **1285** volvía a estar vacía la capital, y se había quemado el arroz.
 
@@ -178,7 +178,7 @@ Hubo otras campañas, en 1283 y en **1287**. El rey **Narathihapate**, que en un
 
 ## Java
 
-**Kertanegara**, rey de **Singhasari**, en Java, también quería un imperio alrededor del mar. En **1289** recibió a un enviado, **Meng Qi**, que venía a pedirle sumisión, y se lo devolvió a Kublai con la cara marcada con un hierro.
+[[historia-java-majapahit-1000-1450|**Kertanegara**]], rey de **Singhasari**, en Java, también quería un imperio alrededor del mar. En **1289** recibió a un enviado, **Meng Qi**, que venía a pedirle sumisión, y se lo devolvió a Kublai con la cara marcada con un hierro.
 
 ![Estatua de piedra negra sentada con flores y tela amarilla](medios/historia-p16c/kertanegara.jpg "La estatua de Joko Dolog, en Surabaya, retrato de Kertanegara como buda. La inscripción es de 1289. Foto: Anandajoti Bhikkhu, CC BY 2.0.")
 
@@ -188,7 +188,7 @@ El yerno del muerto, **Raden Wijaya**, se les presentó muy fino. Les prometió 
 
 Tuvieron que pelear ciento cincuenta kilómetros hasta los barcos y embarcar antes de que cambiara el viento. En sesenta y ocho días estaban en casa. Faltaban tres mil. Traían oro, incienso, telas, un mapa, un censo y una carta en hojas de oro. A Shi Bi le dieron diecisiete latigazos y le quitaron un tercio de sus bienes, y a los tres años se lo devolvieron.
 
-Raden Wijaya se coronó en noviembre. La aldea se llamaba **Majapahit**, *el fruto amargo*. Fue la capital del mayor reino que ha tenido Indonesia. Sus barcos copiaron los cañones y las planchas de los que le habían ayudado.
+Raden Wijaya se coronó en noviembre. La aldea se llamaba [[historia-java-majapahit-1000-1450|**Majapahit**]], *el fruto amargo*. Fue la capital del mayor reino que ha tenido Indonesia. Sus barcos copiaron los cañones y las planchas de los que le habían ayudado.
 
 ![Puerta de ladrillo rojo alta y escalonada](medios/historia-p16c/trowulan.jpg "La puerta de Bajang Ratu, en Trowulan, donde estuvo la capital de Majapahit. Foto: Gunawan Kartapranata, CC BY-SA 3.0.")
 

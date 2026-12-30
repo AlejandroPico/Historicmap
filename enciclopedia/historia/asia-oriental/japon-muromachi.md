@@ -17,7 +17,7 @@ ficha:
   Población: de unos 6 a unos 10 millones entre 1280 y 1450, según Farris
   Ryūkyū: unificado por Shō Hashi en 1429
   Sucesor: guerras de Ōnin y de las provincias, desde 1467
-relacionados: [historia-japon-kamakura, historia-cultura-japon-medieval, historia-ming-1368-1450, historia-corea-goryeo-joseon, historia-zheng-he, historia-invasiones-mongolas-japon]
+relacionados: [historia-japon-kamakura, historia-cultura-japon-medieval, historia-ming-1368-1450, historia-corea-goryeo-joseon, historia-zheng-he, historia-invasiones-mongolas-japon, historia-estrechos-malaca-1000-1450, historia-tai-1200-1450]
 fuentes:
   - titulo: Goble, A. E. (1996) · Kenmu. Go-Daigo’s Revolution. Harvard University Asia Center
     doi: 10.1163/9781684173105
@@ -135,7 +135,7 @@ En el mar Interior mandaba quien tenía barcos. A los ***wakō*** los coreanos l
 
 ### Ryūkyū
 
-En Okinawa había desde el siglo XII unos castillos de piedra de coral con curvas, los ***gusuku***, y tres reinos que querían los tres ser recibidos en Nankín. En **1429** **Shō Hashi**, el del centro, se había quedado con todo. No tenían nada que vender y vivían de estar en medio. Los Ming solo comerciaban con quien llevaba tributo, y a ellos los dejaban ir casi cada año. Compraban pimienta y maderas en Siam, Malaca y Java, y sables en Hakata. En **1458** se colgó en el palacio de Shuri una campana. *Los barcos son nuestro puente con los diez mil países, y los tesoros de otras tierras llenan nuestras salas*. **Gregory Smits** no se fía de la versión oficial, que se escribió doscientos años más tarde. Los primeros reyes, cree, eran jefes de marineros venidos del norte, muy parecidos a los *wakō*.
+En Okinawa había desde el siglo XII unos castillos de piedra de coral con curvas, los ***gusuku***, y tres reinos que querían los tres ser recibidos en Nankín. En **1429** **Shō Hashi**, el del centro, se había quedado con todo. No tenían nada que vender y vivían de estar en medio. Los Ming solo comerciaban con quien llevaba tributo, y a ellos los dejaban ir casi cada año. Compraban pimienta y maderas en [[historia-tai-1200-1450|Siam]], [[historia-estrechos-malaca-1000-1450|Malaca]] y Java, y sables en Hakata. En **1458** se colgó en el palacio de Shuri una campana. *Los barcos son nuestro puente con los diez mil países, y los tesoros de otras tierras llenan nuestras salas*. **Gregory Smits** no se fía de la versión oficial, que se escribió doscientos años más tarde. Los primeros reyes, cree, eran jefes de marineros venidos del norte, muy parecidos a los *wakō*.
 
 ![Muralla de piedra larga y curva en lo alto de un prado](medios/historia-p16d1/nakijin.jpg "El castillo de Nakijin, en el norte de Okinawa. Foto: CEphoto, Uwe Aranas, CC BY-SA 3.0.")
 
