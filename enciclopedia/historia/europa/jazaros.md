@@ -19,7 +19,7 @@ ficha:
   Fuentes principales: Teófanes, al-Tabari, Ibn Rusta, Ibn Fadlán, al-Istajri, al-Masudi, Vida de Constantino, carta de José, documento de Schechter
   Predecesor: jaganato túrquico occidental; Gran Bulgaria
   Sucesor: oguz, pechenegos, Rus, alanos
-relacionados: [historia-eslavos-avaros-lombardos, historia-bulgaros-primer-imperio, historia-rus-kiev-origenes, historia-magiares-pechenegos, historia-omeyas-damasco, historia-abasies, historia-sociedad-economia-islam, historia-judios-mozarabes-al-andalus, historia-ultima-guerra-roma-persia, historia-califato-cordoba, cultura-bulgaros-sabires-pechenegos-y-baskires, cultura-sarmatas-y-alanos, cultura-rouran-kokturks-uigures-y-karluks]
+relacionados: [historia-eslavos-avaros-lombardos, historia-bulgaros-primer-imperio, historia-rus-kiev-origenes, historia-magiares-pechenegos, historia-omeyas-damasco, historia-abasies, historia-sociedad-economia-islam, historia-judios-mozarabes-al-andalus, historia-ultima-guerra-roma-persia, historia-califato-cordoba, cultura-bulgaros-sabires-pechenegos-y-baskires, cultura-sarmatas-y-alanos, cultura-rouran-kokturks-uigures-y-karluks, historia-horda-de-oro]
 fuentes:
   - titulo: Movses Kalankatuatsi · Historia de los albaneses II; Teófanes · Cronografía; al-Tabari · Historia de los profetas y los reyes; Ibn Fadlán · Risala; al-Istajri · Libro de los caminos y los reinos; al-Masudi · Las praderas de oro; Constantino VII · De administrando imperio 10–13 y 42
   - titulo: Golden, P. B., Ben-Shammai, H. y Róna-Tas, A. (eds.) (2007) · The World of the Khazars. New Perspectives. Leiden, Brill

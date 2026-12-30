@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Qutayba ibn Muslim, Abu Múslim, Yaqub ibn al-Layth, Ismaíl Samaní, Nasr II, Adud al-Dawla, Sebüktigin"
   Predecesor: "Imperio sasánida, principados sogdianos, turcos occidentales"
   Sucesor: "Gaznavíes, karajaníes, selyúcidas"
-relacionados: [historia-mundo-islamico-600-1000, historia-sasanidas, historia-religion-cultura-sasanida, historia-hunos-iranios-hefthalitas, historia-ruta-seda-siglos-i-vi, historia-ciencia-saber-abasi, historia-sociedad-economia-islam, historia-zoroastro-religion-irania]
+relacionados: [historia-mundo-islamico-600-1000, historia-sasanidas, historia-religion-cultura-sasanida, historia-hunos-iranios-hefthalitas, historia-ruta-seda-siglos-i-vi, historia-ciencia-saber-abasi, historia-sociedad-economia-islam, historia-zoroastro-religion-irania, historia-conquistas-mongolas, historia-chagatai-moghulistan, historia-ilkanato]
 fuentes:
   - titulo: Crone, P. (2012) · The Nativist Prophets of Early Islamic Iran. Rural Revolt and Local Zoroastrianism. Cambridge, Cambridge University Press
     doi: 10.1017/cbo9781139088459

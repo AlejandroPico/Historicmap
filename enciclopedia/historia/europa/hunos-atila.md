@@ -19,7 +19,7 @@ ficha:
   Ingresos: subsidios de Constantinopla, rescates, botín, tributo de los pueblos sometidos
   Predecesor: Alanos y godos del Ponto
   Sucesor: gépidos, ostrogodos y otros reinos del Danubio; cutrigures y utigures en la estepa
-relacionados: [historia-migraciones-reinos-sucesores, historia-xiongnu, historia-godos-origenes, historia-teodosio-caida-occidente, historia-imperio-romano-tardio, historia-visigodos-tolosa, cultura-hunos-y-avaros, cultura-sarmatas-y-alanos, cultura-godos-gepidos-herulos-y-esciros, humanidad-paleogenomica]
+relacionados: [historia-migraciones-reinos-sucesores, historia-xiongnu, historia-godos-origenes, historia-teodosio-caida-occidente, historia-imperio-romano-tardio, historia-visigodos-tolosa, cultura-hunos-y-avaros, cultura-sarmatas-y-alanos, cultura-godos-gepidos-herulos-y-esciros, humanidad-paleogenomica, historia-mundo-mongol-1206-1450]
 fuentes:
   - titulo: Maenchen-Helfen, O. J. (1973) · The World of the Huns. Studies in Their History and Culture. Berkeley, University of California Press
     doi: 10.1525/9780520310773

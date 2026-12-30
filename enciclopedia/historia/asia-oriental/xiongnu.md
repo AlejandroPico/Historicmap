@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: Touman, Modu (209–174 a. C.), Laoshang (174–161), Junchen (161–126), Yizhixie (126–114), Hulugu (96–85), Huhanye (58–31)
   Predecesor: pastores de las tumbas de losas y del Altái; grupos hu del Ordos
   Sucesor: xiongnu del sur, vasallos de los Han (desde 48 d. C.); xiongnu del norte y, después, xianbei
-relacionados: [historia-estepa-escitas-sacas, historia-ruta-seda-origenes, historia-han-occidental, historia-han-wudi, historia-sima-qian, historia-asia-oriental-bronce, historia-imperio-qin, historia-gran-muralla-origenes, historia-reinos-combatientes, historia-qin-shi-huang, historia-grecobactrianos-indogriegos, historia-rueda-carro-caballo, cultura-donghu-tunguses-y-pastores-de-manchuria-y-mongolia, cultura-hunos-y-avaros, cultura-bactria-yuezhi-kushanes-e-indoescitas, cultura-rouran-kokturks-uigures-y-karluks, cultura-pueblos-paleosiberianos, humanidad-paleogenomica]
+relacionados: [historia-estepa-escitas-sacas, historia-ruta-seda-origenes, historia-han-occidental, historia-han-wudi, historia-sima-qian, historia-asia-oriental-bronce, historia-imperio-qin, historia-gran-muralla-origenes, historia-reinos-combatientes, historia-qin-shi-huang, historia-grecobactrianos-indogriegos, historia-rueda-carro-caballo, cultura-donghu-tunguses-y-pastores-de-manchuria-y-mongolia, cultura-hunos-y-avaros, cultura-bactria-yuezhi-kushanes-e-indoescitas, cultura-rouran-kokturks-uigures-y-karluks, cultura-pueblos-paleosiberianos, humanidad-paleogenomica, historia-estepa-vida-mongoles, historia-mundo-mongol-1206-1450]
 fuentes:
   - titulo: Sima Qian · Shiji, capítulos 110 (Relato de los xiongnu), 111 (Wei Qing y Huo Qubing) y 123 (Dayuan)
     url: https://en.wikipedia.org/wiki/Shiji
@@ -108,7 +108,7 @@ El gobierno que describe Sima Qian combina parentesco y número. El chanyu era s
 | Los veinticuatro jefes | «Diez mil jinetes» | El título es nominal: algunos mandan unos millares |
 | Mandos subordinados | Jefes de mil, de cien y de diez | Cada uno nombra a sus oficiales |
 
-La **organización decimal** sirvió para movilizar guerreros, repartir pastos y botín y cruzar las lealtades de clan. Volverá a aparecer entre los túrquicos y, con Gengis Kan, entre los mongoles, aunque no puede demostrarse una transmisión ininterrumpida. También el imperio persa contaba así sus tropas.
+La **organización decimal** sirvió para movilizar guerreros, repartir pastos y botín y cruzar las lealtades de clan. Volverá a aparecer entre los túrquicos y, con [[historia-gengis-kan|Gengis Kan]], entre los mongoles, aunque no puede demostrarse una transmisión ininterrumpida. También el imperio persa contaba así sus tropas.
 
 El calendario político tenía tres reuniones. En el primer mes, los jefes acudían a la corte del chanyu; en el quinto, a **Longcheng**, la «ciudad del dragón», para sacrificar al Cielo, a la Tierra, a los antepasados y a los espíritus; en otoño, con los caballos gordos, a **Dailin**, donde se contaban las personas y los animales. Un Estado sin escritura llevaba, por tanto, un censo. El derecho cabía en pocas frases: quien desenvaina con intención de matar, muere; quien roba, pierde su casa y sus bienes; nadie pasa en prisión más de diez días, y en todo el país los presos no pasan de unos pocos. Sima Qian, que conocía las cárceles de su emperador, no añade comentarios.
 

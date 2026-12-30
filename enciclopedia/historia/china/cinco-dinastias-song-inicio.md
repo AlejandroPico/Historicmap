@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Zhu Wen (907–912), Li Cunxu (923–926), Shi Jingtang (936–942), Chai Rong (954–959); Qian Liu, Li Yu; Zhao Kuangyin (960–976), Zhao Guangyi (976–997), Zhenzong (997–1022)"
   Predecesor: dinastía Tang
   Sucesor: Song del Norte, junto a los Liao y, desde 1038, Xia Occidental
-relacionados: [historia-sui-tang, historia-xuanzong-an-lushan, historia-cultura-tang, historia-dinastias-norte-sur, historia-corea-silla-goryeo, historia-japon-asuka-nara-heian, historia-sociedad-economia-islam, historia-turquicos-uigures-kitan, historia-sudeste-asiatico-600-1000]
+relacionados: [historia-sui-tang, historia-xuanzong-an-lushan, historia-cultura-tang, historia-dinastias-norte-sur, historia-corea-silla-goryeo, historia-japon-asuka-nara-heian, historia-sociedad-economia-islam, historia-turquicos-uigures-kitan, historia-sudeste-asiatico-600-1000, historia-yuan, historia-conquistas-mongolas]
 fuentes:
   - titulo: Standen, N. (2009) · The Five Dynasties. En The Cambridge History of China, vol. 5.1, 38–132
     doi: 10.1017/chol9780521812481.003

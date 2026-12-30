@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Bumin, Istemi, Muqan, Ilterish, Qapaghan, Bilge; Bayanchur y Bögü (uigures); Abaoji, Deguang y la regente Chengtian (Liao)"
   Predecesor: "rouran"
   Sucesor: "reinos uigures de Turfán y Ganzhou, karajaníes, selyúcidas; Liao hasta 1125 y Jin"
-relacionados: [historia-xiongnu, historia-sui-tang, historia-xuanzong-an-lushan, historia-cinco-dinastias-song-inicio, historia-corea-silla-goryeo, historia-dinastias-norte-sur, historia-hunos-iranios-hefthalitas, historia-ruta-seda-siglos-i-vi, historia-rutas-asia-600-1000, historia-imperio-tibetano, historia-iran-asia-central-islamicos, historia-jazaros, historia-magiares-pechenegos, historia-enfriamiento-536, historia-gran-muralla-origenes, cultura-rouran-kokturks-uigures-y-karluks, cultura-donghu-tunguses-y-pastores-de-manchuria-y-mongolia]
+relacionados: [historia-xiongnu, historia-sui-tang, historia-xuanzong-an-lushan, historia-cinco-dinastias-song-inicio, historia-corea-silla-goryeo, historia-dinastias-norte-sur, historia-hunos-iranios-hefthalitas, historia-ruta-seda-siglos-i-vi, historia-rutas-asia-600-1000, historia-imperio-tibetano, historia-iran-asia-central-islamicos, historia-jazaros, historia-magiares-pechenegos, historia-enfriamiento-536, historia-gran-muralla-origenes, cultura-rouran-kokturks-uigures-y-karluks, cultura-donghu-tunguses-y-pastores-de-manchuria-y-mongolia, historia-mundo-mongol-1206-1450, historia-estepa-vida-mongoles, historia-gengis-kan]
 fuentes:
   - titulo: Sinor, D. (1990) · The establishment and dissolution of the Türk empire. En The Cambridge History of Early Inner Asia. Cambridge, Cambridge University Press
     doi: 10.1017/chol9780521243049.012

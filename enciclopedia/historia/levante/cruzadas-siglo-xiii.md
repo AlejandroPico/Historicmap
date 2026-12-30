@@ -18,7 +18,7 @@ ficha:
   Caída de Acre: 18 de mayo de 1291
   Reino de Chipre: 1192–1489
   Fuentes principales: Oliverio de Paderborn, Felipe de Novara, Joinville, el Templario de Tiro; Ibn Wasil, Ibn Abd al-Zahir, Abu al-Fida
-relacionados: [historia-cruzadas, historia-saladino-tercera-cruzada, historia-cuarta-cruzada, historia-ordenes-militares, historia-estados-latinos-oriente, historia-francia-capetos, historia-sacro-imperio-1024-1250, historia-monarquia-papal, historia-venecia-genova, historia-normandos-sicilia]
+relacionados: [historia-cruzadas, historia-saladino-tercera-cruzada, historia-cuarta-cruzada, historia-ordenes-militares, historia-estados-latinos-oriente, historia-francia-capetos, historia-sacro-imperio-1024-1250, historia-monarquia-papal, historia-venecia-genova, historia-normandos-sicilia, historia-conquistas-mongolas, historia-ilkanato, historia-horda-de-oro]
 fuentes:
   - titulo: Juan de Joinville · Vie de saint Louis (1309)
   - titulo: El Templario de Tiro · Gestes des Chiprois, parte III (≈ 1315–1320)
@@ -147,7 +147,7 @@ Había mandado a los **mongoles** una capilla de tela escarlata con la vida de C
 
 ## Baibars
 
-En **1258** los mongoles de Hulagu tomaron Bagdad y mataron al califa ([[historia-abasies|los abasíes]]), y en **1260**, Alepo y Damasco. **Bohemundo VI** de Antioquía se unió a ellos. Los de Acre vieron más peligro en los nuevos que en los viejos. Dejaron pasar por su territorio al ejército egipcio y le vendieron víveres. El **3 de septiembre**, en **Ain Yalut**, los mamelucos destrozaron a los mongoles. A la vuelta uno de los generales asesinó al sultán en una cacería y ocupó su sitio.
+En [[historia-conquistas-mongolas|**1258**]] los mongoles de [[historia-ilkanato|Hulagu]] tomaron Bagdad y mataron al califa ([[historia-abasies|los abasíes]]), y en **1260**, Alepo y Damasco. **Bohemundo VI** de Antioquía se unió a ellos. Los de Acre vieron más peligro en los nuevos que en los viejos. Dejaron pasar por su territorio al ejército egipcio y le vendieron víveres. El **3 de septiembre**, en **Ain Yalut**, los mamelucos destrozaron a los mongoles. A la vuelta uno de los generales asesinó al sultán en una cacería y ocupó su sitio.
 
 **Baibars** (1260–1277) era un kipchako alto, moreno, con una mancha en un ojo azul. Su primer comprador lo había devuelto por eso. Montó un correo que llevaba noticias de Damasco a El Cairo en cuatro días, con caballos y palomas. Fue treinta y ocho veces de campaña a Siria. En **1265** tomó Cesarea y Arsuf, en **1266**, Safed, donde degolló a los templarios después de prometerles la vida, y en **1268**, Jaffa y **Antioquía**. En esta última cerraron las puertas y mataron o vendieron a todos. Un niño costaba doce dirhams. El conde no estaba, y el sultán le escribió para contárselo. Si hubieras visto a tus caballeros pisoteados, tus casas saqueadas, tus cuadros de cuatro en cuatro a un dinar... Como nadie se ha salvado para informarte, te informamos nosotros.
 

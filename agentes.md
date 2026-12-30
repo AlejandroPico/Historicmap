@@ -2212,3 +2212,16 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Mapa: `CASTILE` solo se muestra desde 1230 (antes, `CASTILE-KINGDOM`); `MAJORCA-KINGDOM`, 1279–1299; Navarra figura como `FRA` entre 1285 y 1327 y como `ARAGON` desde ≈1429; `PRT` desde 1139.
 - Quedan para otras fases: la peste negra (P16-F), el final de Granada, los Reyes Católicos, la Inquisición, la expulsión de 1492 y los viajes portugueses desde 1450 (P17).
 - Por revisar en P25: estatura de Sancho VII, hogares de Navarra en 1266 y 1366, muertos en Mallorca en 1229, porcentajes de mudéjares hacia 1495, población judía hacia 1300, efectivos en Aljubarrota, longitud de las cañadas, kilómetros de costa africana (medidos en línea recta), fecha del acuerdo del cabildo de Gerona (1417).
+
+## 144. Enciclopedia · P16-C · Imperio mongol y sus herederos · 0.118.0 · 30/12/2026
+
+- 16 páginas en `historia/mongoles/` (carpeta nueva), órdenes 1–16. Medios en `medios/historia-p16c/` (106).
+- Región nueva `mongoles` en `src/encyclopedia.ts` (detrás de `iran`), con su texto en `i18n/es/enciclopedia.json` (`historiaMongoles`). Una carpeta nueva dentro de `historia/` necesita las dos cosas.
+- Ids: `historia-mundo-mongol-1206-1450`, `historia-estepa-vida-mongoles`, `historia-gengis-kan`, `historia-conquistas-mongolas`, `historia-imperio-mongol-1227-1260`, `historia-yuan` (hijas `historia-cultura-yuan` e `historia-invasiones-mongolas-japon`), `historia-ilkanato` (hija `historia-cultura-ilkanato`), `historia-horda-de-oro`, `historia-chagatai-moghulistan`, `historia-viajeros-paz-mongola`, `historia-timur` (hija `historia-timuridas-1405-1450`), `historia-mongolia-1368-1455`.
+- Extensión: 3.300–5.800 palabras por página. Se quedan por debajo de 4.000 las de chagatai, Mongolia 1368–1455, timúridas, cultura del Ilkanato, Ilkanato y la síntesis, porque hay menos fuentes.
+- Gráficos: solo con datos publicados. Se quitaron tres que no los tenían.
+- Citas: las de crónicas en persa, árabe, mongol, latín o chino son traducciones propias desde versiones modernas, o paráfrasis en estilo indirecto.
+- Novedades incorporadas: genomas de la Horda de Oro (Askapuli, 2026); esqueletos de Karakórum (Olive-Busom, 2026); manuscrito de Olon Sum (2026); tercer pecio de Takashima (2026) y madera de aquellos barcos (Mertz e Itoh, 2026); muro del sudeste de Mongolia (Shelach-Lavi, 2025); Azak (Maslovski, 2025); pecio de Temasek (Flecker, 2025); porcelana de Timur (Bruccoleri, 2025).
+- Mapa: `GORYEO` no se ve en 1281 (sí en 1250). `CHAGATAI`, `ILKHANATE` y `MONGOL-EMPIRE` se enlazan con años dentro de su ventana; la lista se comprueba con el compilador.
+- Quedan para otras fases: Song, Jin, Goryeo, Kamakura y Delhi (P16-D); la peste negra (P16-F); Ming, Moscovia, Kazán, Crimea, kazajos y uzbekos desde 1450 (P17).
+- Por revisar en P25: muertos y efectivos de las conquistas, población de China hacia 1200 y 1290, rentas del Ilkanato según Mustawfi, fechas de los kanes de Mongolia entre 1388 y 1433, año de nacimiento de Gengis Kan y de Timur.

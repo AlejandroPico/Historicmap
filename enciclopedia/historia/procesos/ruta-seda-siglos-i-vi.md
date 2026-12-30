@@ -9,7 +9,7 @@ orden: 15
 inicio: 1
 fin: 600
 anclaMapa: 330
-relacionados: [historia-ruta-seda-origenes, historia-kushanes-gandhara, historia-hunos-iranios-hefthalitas, historia-gupta, historia-han-oriental, historia-jin-dieciseis-reinos, historia-dinastias-norte-sur, historia-budismo-daoismo-china, historia-funan-champa-sudeste, historia-corea-tres-reinos, historia-zenobia-palmira, historia-peste-antonina, historia-sociedad-economia-imperio, historia-expansion-budismo-jainismo, cultura-reinos-tamiles-y-del-decan, cultura-rouran-kokturks-uigures-y-karluks]
+relacionados: [historia-ruta-seda-origenes, historia-kushanes-gandhara, historia-hunos-iranios-hefthalitas, historia-gupta, historia-han-oriental, historia-jin-dieciseis-reinos, historia-dinastias-norte-sur, historia-budismo-daoismo-china, historia-funan-champa-sudeste, historia-corea-tres-reinos, historia-zenobia-palmira, historia-peste-antonina, historia-sociedad-economia-imperio, historia-expansion-budismo-jainismo, cultura-reinos-tamiles-y-del-decan, cultura-rouran-kokturks-uigures-y-karluks, historia-viajeros-paz-mongola]
 fuentes:
   - titulo: Hansen, V. (2012) · The Silk Road. A New History. Nueva York, Oxford University Press
     url: https://en.wikipedia.org/wiki/Valerie_Hansen

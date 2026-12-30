@@ -16,7 +16,7 @@ ficha:
   Técnicas: "xilografía, cerámica plomada de tres colores, gres de cubierta verde y porcelana blanca, orfebrería repujada, mezclas de salitre y azufre"
   Religiones: "budismo (Chan, Huayan, Tierra Pura, esotérico), daoísmo, confucianismo; Iglesia del Oriente, maniqueísmo, mazdeísmo e islam entre extranjeros"
   Objeto emblemático: Sutra del Diamante impreso, 11 de mayo de 868 (Biblioteca Británica, Or.8210/P.2)
-relacionados: [historia-sui-tang, historia-wu-zetian, historia-xuanzong-an-lushan, historia-cinco-dinastias-song-inicio, historia-cultura-ciencia-china-1-600, historia-budismo-daoismo-china, historia-ruta-seda-siglos-i-vi, historia-ciencia-saber-abasi, historia-sociedad-economia-islam, historia-japon-asuka-nara-heian, historia-corea-silla-goryeo, historia-expansion-budismo-jainismo, historia-turquicos-uigures-kitan, historia-india-600-1000, historia-rutas-asia-600-1000]
+relacionados: [historia-sui-tang, historia-wu-zetian, historia-xuanzong-an-lushan, historia-cinco-dinastias-song-inicio, historia-cultura-ciencia-china-1-600, historia-budismo-daoismo-china, historia-ruta-seda-siglos-i-vi, historia-ciencia-saber-abasi, historia-sociedad-economia-islam, historia-japon-asuka-nara-heian, historia-corea-silla-goryeo, historia-expansion-budismo-jainismo, historia-turquicos-uigures-kitan, historia-india-600-1000, historia-rutas-asia-600-1000, historia-cultura-yuan]
 fuentes:
   - titulo: Owen, S. (1981) · The Great Age of Chinese Poetry. The High T'ang. New Haven, Yale University Press
   - titulo: Owen, S., trad. (2015) · The Poetry of Du Fu, 6 vols. Berlín, De Gruyter

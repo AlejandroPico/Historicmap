@@ -18,7 +18,7 @@ ficha:
   Gobernantes destacados: Idantirso, Ariapites, Escilas, Octamasades, Ateas, Esciluro; Skunkha entre los sacas; Liejiaomi entre los wusun
   Predecesor: pastores del Bronce final de la estepa; cimerios
   Sucesor: "sármatas y alanos en el oeste; yuezhi, kushanes e indoescitas en el sur; xiongnu en el este"
-relacionados: [historia-iran-bronce, historia-xiongnu, historia-grecobactrianos-indogriegos, historia-tucidides-herodoto, historia-cambises-dario, historia-ciro-imperio-persa, historia-persepolis-administracion, historia-macedonia-filipo, historia-colonizacion-griega, historia-europa-hierro-norte-este, historia-rueda-carro-caballo, historia-zoroastro-religion-irania, historia-india-posmaurya, cultura-escitas-sacas-y-pastores-iranios, cultura-sarmatas-y-alanos, cultura-cimerios-protoescitas-y-bosque-estepa-pontico, cultura-bactria-yuezhi-kushanes-e-indoescitas, humanidad-paleogenomica]
+relacionados: [historia-iran-bronce, historia-xiongnu, historia-grecobactrianos-indogriegos, historia-tucidides-herodoto, historia-cambises-dario, historia-ciro-imperio-persa, historia-persepolis-administracion, historia-macedonia-filipo, historia-colonizacion-griega, historia-europa-hierro-norte-este, historia-rueda-carro-caballo, historia-zoroastro-religion-irania, historia-india-posmaurya, cultura-escitas-sacas-y-pastores-iranios, cultura-sarmatas-y-alanos, cultura-cimerios-protoescitas-y-bosque-estepa-pontico, cultura-bactria-yuezhi-kushanes-e-indoescitas, humanidad-paleogenomica, historia-estepa-vida-mongoles]
 fuentes:
   - titulo: Heródoto · Historias, libros I, IV y VII
     url: https://es.wikipedia.org/wiki/Historias_(Heródoto)

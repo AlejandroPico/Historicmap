@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Namri Songtsen, Songtsen Gampo, Trimalö (regente), Trisong Detsen, Ralpachen, Langdarma; los ministros del clan Gar"
   Predecesor: "principados del Tíbet central; Zhangzhung en el oeste"
   Sucesor: "reinos de Guge, Purang y Ladakh; Tsongkha; señoríos locales; Dunhuang bajo la familia Zhang"
-relacionados: [historia-asia-oriental-bronce, historia-sui-tang, historia-xuanzong-an-lushan, historia-cultura-tang, historia-turquicos-uigures-kitan, historia-rutas-asia-600-1000, historia-india-600-1000, historia-cultura-religion-india-600-1000, historia-sudeste-asiatico-600-1000, historia-dinastias-norte-sur, historia-expansion-budismo-jainismo, historia-budismo-daoismo-china, historia-iran-asia-central-islamicos, cultura-pueblos-tibetanos-y-del-himalaya]
+relacionados: [historia-asia-oriental-bronce, historia-sui-tang, historia-xuanzong-an-lushan, historia-cultura-tang, historia-turquicos-uigures-kitan, historia-rutas-asia-600-1000, historia-india-600-1000, historia-cultura-religion-india-600-1000, historia-sudeste-asiatico-600-1000, historia-dinastias-norte-sur, historia-expansion-budismo-jainismo, historia-budismo-daoismo-china, historia-iran-asia-central-islamicos, cultura-pueblos-tibetanos-y-del-himalaya, historia-yuan]
 fuentes:
   - titulo: Beckwith, C. I. (1987) · The Tibetan Empire in Central Asia. Princeton, Princeton University Press
     doi: 10.1515/9780691216300
@@ -197,7 +197,7 @@ En el 814, bajo **Tride Songtsen**, un decreto fijó las reglas para verter el s
 El texto, en tibetano y en chino, parte de la igualdad de los dos soberanos, «tío y sobrino». Cada uno conservará lo que tiene. Lo que está al este es el país de la Gran China; lo que está al oeste, el del Gran Tíbet. No habrá humo ni polvo entre los dos, ni alarmas repentinas, ni siquiera la palabra *enemigo*. Los que guardan la frontera dormirán tranquilos. «Los tibetanos serán felices en el Tíbet, y los chinos, en China». Se invocó por testigos al Sol, la Luna, los planetas y las Tres Joyas, y se sacrificaron animales. Los budistas de la delegación se abstuvieron de untarse los labios con la sangre.
 
 :::debate El pilar y la política actual
-El monumento se cita hoy en los dos lados de una discusión. Quienes defienden que el Tíbet fue un Estado independiente señalan una frontera jurada entre iguales. La historiografía oficial china lo llama «pilar de la alianza entre tío y sobrino» y destaca el parentesco y la frase que habla de unir los dos dominios como si fueran uno. El texto acredita que en el 822 eran dos imperios soberanos, emparentados por matrimonio. Lo ocurrido después, con los mongoles, los Ming, los Qing y las repúblicas, no se deduce de él. La denominación también pesa: el chino *Tubo* o *Tufan* transcribe un nombre antiguo, y los tibetanos llamaban a su país *Bod*.
+El monumento se cita hoy en los dos lados de una discusión. Quienes defienden que el Tíbet fue un Estado independiente señalan una frontera jurada entre iguales. La historiografía oficial china lo llama «pilar de la alianza entre tío y sobrino» y destaca el parentesco y la frase que habla de unir los dos dominios como si fueran uno. El texto acredita que en el 822 eran dos imperios soberanos, emparentados por matrimonio. Lo ocurrido después, con [[historia-yuan|los mongoles]], los Ming, los Qing y las repúblicas, no se deduce de él. La denominación también pesa: el chino *Tubo* o *Tufan* transcribe un nombre antiguo, y los tibetanos llamaban a su país *Bod*.
 :::
 
 ## El derrumbe

@@ -9,7 +9,7 @@ orden: 11
 inicio: 750
 fin: 1000
 anclaMapa: 830
-relacionados: [historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-ciencia-imperio-galeno-ptolomeo, historia-cultura-ciencia-gupta, historia-euclides-matematica-helenistica, historia-aristoteles, historia-sasanidas]
+relacionados: [historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-ciencia-imperio-galeno-ptolomeo, historia-cultura-ciencia-gupta, historia-euclides-matematica-helenistica, historia-aristoteles, historia-sasanidas, historia-cultura-ilkanato, historia-timuridas-1405-1450]
 fuentes:
   - titulo: Gutas, D. (1998) · Greek Thought, Arabic Culture. The Graeco-Arabic Translation Movement in Baghdad and Early ʿAbbāsid Society. Londres, Routledge
     doi: 10.4324/9780203017432
@@ -94,7 +94,7 @@ Hacia el año 1000 el flujo cesó. No hubo prohibición. Según Gutas, los grieg
 
 ## La Casa de la Sabiduría
 
-La escena es conocida: una gran academia, fundada por **al-Mamún** en el 830 o el 832, con biblioteca, observatorio y traductores de todas las religiones a sueldo del califa, hasta que los mongoles arrojaron sus libros al Tigris en 1258. Aparece en manuales, documentales y videojuegos.
+La escena es conocida: una gran academia, fundada por **al-Mamún** en el 830 o el 832, con biblioteca, observatorio y traductores de todas las religiones a sueldo del califa, hasta que [[historia-conquistas-mongolas|los mongoles]] arrojaron sus libros al Tigris en 1258. Aparece en manuales, documentales y videojuegos.
 
 :::debate ¿Qué fue la Casa de la Sabiduría?
 **La gran academia.** La imagen procede de arabistas de los siglos XIX y XX que juntaron noticias dispersas y pensaron en el Museo de [[historia-alejandria-biblioteca|Alejandría]] o en una universidad moderna. **Max Meyerhof** y otros situaron allí a Hunayn como director.

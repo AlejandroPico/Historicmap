@@ -17,7 +17,7 @@ ficha:
   Periodización tradicional: Edad Antigua, Media, Moderna y Contemporánea (Cellarius, 1685–1702; la Contemporánea, de tradición francesa desde 1789)
   Cronología usada: cronología media para Mesopotamia (Hammurabi 1792–1750 a. C.); Shaw (2000) para Egipto, con Hornung, Krauss y Warburton (2006) entre paréntesis cuando difieren
   Notación: años civiles sin año cero; 1 a. C. va seguido de 1 d. C.
-  Organización: dieciséis regiones, panoramas por siglo («El mundo en *año*») y grandes procesos
+  Organización: veinte regiones, panoramas por siglo («El mundo en *año*») y grandes procesos
 relacionados: [prehistoria, historia-mesopotamia, historia-escritura-cuneiforme, historia-uruk, historia-acad, historia-ur-iii, geo-Holocene, geo-Meghalayan, geo-Northgrippian, uncertainty]
 fuentes:
   - titulo: Wikipedia · Historia
@@ -103,7 +103,7 @@ La **crítica de fuentes**, formulada sistemáticamente en el siglo XIX por la e
 
 ### Regiones
 
-La Historia se divide en **dieciséis regiones**, cada una con su propio subdesplegable en el índice, ordenado por fechas: **Mesopotamia**, **Egipto**, el **Levante** (Siria, Líbano, Palestina, Jordania y Chipre), **Anatolia**, el **Egeo**, **Irán**, la **India**, **China**, **Asia oriental** (Corea, Japón, Mongolia y el Sudeste Asiático continental e insular), **Europa**, **Iberia**, **África**, **América** y **Oceanía**, más dos agrupaciones transversales, los **panoramas** y los **procesos**. Cada región tiene una página de síntesis y páginas monográficas de cinco tipos: **entidades** (ciudades-estado, reinos, imperios y dinastías), **personas**, **eventos** (guerras, batallas, crisis), **obras** (monumentos, textos y objetos) y **temas** (sociedad, economía, religión, escritura).
+La Historia se divide en **veinte regiones**, cada una con su propio subdesplegable en el índice, ordenado por fechas: **Mesopotamia**, **Egipto**, el **Levante** (Siria, Líbano, Palestina, Jordania y Chipre), **Anatolia**, el **Egeo**, **Bizancio**, el **mundo islámico**, **Irán**, los **mongoles y Asia central**, la **India**, **China**, **Asia oriental** (Corea, Japón, las estepas hasta el siglo XII y el Sudeste Asiático continental e insular), **Roma**, **Europa**, **Iberia**, **África**, **América** y **Oceanía**, más dos agrupaciones transversales, los **panoramas** y los **procesos**. Cada región tiene una página de síntesis y páginas monográficas de cinco tipos: **entidades** (ciudades-estado, reinos, imperios y dinastías), **personas**, **eventos** (guerras, batallas, crisis), **obras** (monumentos, textos y objetos) y **temas** (sociedad, economía, religión, escritura).
 
 La Península Ibérica tiene una región propia, separada de Europa, porque la enciclopedia nace en ella y quiere tratar su historia con un detalle que no tendría cabida en una síntesis continental.
 
@@ -356,6 +356,8 @@ La [[historia-peninsula-iberica-1031-1450|península ibérica]] tiene su propia 
 La sociedad y la cultura tienen siete: [[historia-campesinos-aldea-medieval|los campesinos y la aldea]], [[historia-ciudades-comercio-medieval|las ciudades y el comercio]], [[historia-mujeres-medievales|las mujeres]], [[historia-judios-europa-medieval|los judíos]], [[historia-universidades-escolastica|las universidades y la escolástica]], [[historia-romanico-gotico|el románico y el gótico]] y [[historia-literatura-medieval|la literatura]].
 
 [[historia-cruzadas|Las Cruzadas]] forman una serie: [[historia-primera-cruzada|la primera]], [[historia-estados-latinos-oriente|los Estados latinos de Oriente]], [[historia-ordenes-militares|las órdenes militares]], [[historia-saladino-tercera-cruzada|Saladino y la tercera cruzada]], [[historia-cuarta-cruzada|la cuarta y el Imperio latino]] y [[historia-cruzadas-siglo-xiii|las del siglo XIII]].
+
+[[historia-mundo-mongol-1206-1450|El mundo mongol]] abre otra región. Empieza por [[historia-estepa-vida-mongoles|la vida en la estepa]] y por [[historia-gengis-kan|Gengis Kan]], sigue con [[historia-conquistas-mongolas|las conquistas]] y [[historia-imperio-mongol-1227-1260|el imperio unido y Karakórum]], y se reparte después como se repartió él. En China, [[historia-yuan|Kublai y los Yuan]], [[historia-cultura-yuan|su teatro, su pintura y su porcelana]] y [[historia-invasiones-mongolas-japon|las flotas contra Japón, Vietnam y Java]]. En Irán, [[historia-ilkanato|el Ilkanato]] y [[historia-cultura-ilkanato|Rashid al-Din, Maraga y Tabriz]]. En el Volga, [[historia-horda-de-oro|la Horda de Oro]]; en el centro, [[historia-chagatai-moghulistan|los chagatai]]. [[historia-viajeros-paz-mongola|Marco Polo y los otros viajeros]] van de un lado a otro. Cierran [[historia-timur|Timur]], [[historia-timuridas-1405-1450|sus herederos en Herat y Samarcanda]] y [[historia-mongolia-1368-1455|Mongolia después del imperio]].
 
 ### Lo que vendrá
 

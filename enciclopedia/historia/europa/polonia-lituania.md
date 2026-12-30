@@ -19,7 +19,7 @@ ficha:
   Lenguas: polaco, latín, alemán, ruteno (lengua escrita del gran ducado), lituano, yidis
   Batallas: Legnica (1241), Płowce (1331), Aguas Azules (1362), Vorskla (1399), Grunwald (1410)
   Fuentes principales: Galo Anónimo, Vicente Kadłubek, Janko de Czarnków, Jan Długosz, Pedro de Dusburg, Metrica de Lituania
-relacionados: [historia-rus-1054-1462, historia-hungria-1000-1450, historia-bohemia-premislidas, historia-sacro-imperio-1250-1450, historia-ordenes-militares, historia-judios-europa-medieval, historia-universidades-escolastica, historia-eslavos-siglos-vii-x, historia-europa-occidental-1000-1450]
+relacionados: [historia-rus-1054-1462, historia-hungria-1000-1450, historia-bohemia-premislidas, historia-sacro-imperio-1250-1450, historia-ordenes-militares, historia-judios-europa-medieval, historia-universidades-escolastica, historia-eslavos-siglos-vii-x, historia-europa-occidental-1000-1450, historia-conquistas-mongolas, historia-horda-de-oro]
 fuentes:
   - titulo: Galo Anónimo · Gesta principum Polonorum (≈ 1113–1117)
   - titulo: Pedro de Dusburg · Chronicon terrae Prussiae (1326)
@@ -73,7 +73,7 @@ Su hijo **Boleslao el Bravo** (992–1025) compró a los prusianos el cadáver d
 
 **Boleslao III Bocatorcida** repartió el país en **1138** entre sus hijos, con el mayor en Cracovia por encima de los demás. No funcionó ni un año. En el siglo XIII había Piast en Silesia, en Mazovia, en Cuyavia, en la Gran Polonia y en la Pequeña, con sus hermanos y sus sobrinos, y llegó a haber una veintena de ducados. **Pomerania** se fue. En **1226** el duque de Mazovia, que no podía con los paganos prusianos, llamó a la **Orden Teutónica** y le dio la comarca de Chełmno ([[historia-ordenes-militares|la Orden en Prusia]]). Se ha comparado con muchas cosas.
 
-El **9 de abril de 1241** los mongoles aniquilaron en **Legnica** al duque de Silesia, **Enrique el Piadoso**. Le pasearon la cabeza en una lanza. El cuerpo se reconoció porque tenía seis dedos en el pie izquierdo. En 1832 abrieron la tumba, y los tenía.
+El **9 de abril de 1241** los mongoles aniquilaron en [[historia-conquistas-mongolas|**Legnica**]] al duque de Silesia, **Enrique el Piadoso**. Le pasearon la cabeza en una lanza. El cuerpo se reconoció porque tenía seis dedos en el pie izquierdo. En 1832 abrieron la tumba, y los tenía.
 
 En aquel siglo el campo cambió más que en los tres anteriores. Los duques contrataban a empresarios, los *locatores*, que traían colonos de Alemania o juntaban a los de allí, medían la tierra y les daban veinte años sin pagar. Hubo cientos de ciudades nuevas con derecho de **Magdeburgo**, plaza cuadrada y calles en cruz. **Cracovia** se volvió a trazar en **1257**, y su plaza tiene doscientos metros de lado. En las aldeas y en los talleres muchos hablaban alemán. En un convento de Silesia un abad anotó hacia **1270** lo que un campesino bohemio le decía a su mujer, que estaba moliendo a mano, y es la primera frase escrita en polaco. *Deja que muela yo, y tú descansa.*
 
@@ -141,7 +141,7 @@ Los historiadores **polacos** leyeron durante mucho tiempo que Lituania se incor
 **Robert Frost** (2015) lo encuentra auténtico y deliberadamente vago. Era un contrato matrimonial. Las dos partes lo interpretaron como les convenía durante ciento ochenta y cuatro años, y volvieron a negociarlo media docena de veces. Lo que mantuvo la unión no fue el texto. Los nobles lituanos querían los derechos que tenían los polacos, y los polacos querían a los Jagellones, que sin Lituania no tenían por qué quedarse.
 :::
 
-**Vytautas**, primo del rey, al que su familia había matado al padre, se escapó de la cárcel vestido con la ropa de una criada. Se pasó dos veces a los alemanes. Desde **1392** gobernó Lituania. En **1399** quiso devolver el trono al kan **Tojtamish**, y perdió a miles de hombres en el **Vorskla**. Llegó hasta el mar Negro. En 1430 lo iban a coronar rey, y los polacos detuvieron la corona en el camino. Se murió a los ochenta, esperándola.
+**Vytautas**, primo del rey, al que su familia había matado al padre, se escapó de la cárcel vestido con la ropa de una criada. Se pasó dos veces a los alemanes. Desde **1392** gobernó Lituania. En **1399** quiso devolver el trono al kan [[historia-horda-de-oro|**Tojtamish**]], y perdió a miles de hombres en el **Vorskla**. Llegó hasta el mar Negro. En 1430 lo iban a coronar rey, y los polacos detuvieron la corona en el camino. Se murió a los ochenta, esperándola.
 
 ![Icono oscuro de la Virgen con cortes en la mejilla](medios/historia-p16a3/czestochowa.jpg "La Virgen de Częstochowa. Los cortes de la cara son de un asalto de 1430. Imagen: dominio público.")
 

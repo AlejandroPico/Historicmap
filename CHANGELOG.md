@@ -1,5 +1,15 @@
 # Historial de versiones
 
+## 0.118.0 · 30 de diciembre de 2026
+
+- Enciclopedia P16-C · El Imperio mongol y sus herederos, 1206–1450: 16 páginas (≈ 65.000 palabras) y 106 imágenes.
+  - Síntesis del mundo mongol, la vida en la estepa, Gengis Kan, las conquistas de 1209 a 1260 y el imperio unido con Karakórum.
+  - Kublai y la China de los Yuan, su cultura, y las flotas enviadas contra Japón, Vietnam, Birmania y Java.
+  - El Ilkanato y la cultura del Irán mongol, la Horda de Oro, los chagatai con Kaidu y el Mogolistán.
+  - Marco Polo y los otros viajeros, Timur, sus herederos en Herat y Samarcanda, y Mongolia hasta 1455.
+- Región nueva en el índice de Historia: «Mongoles y Asia central».
+- Enlaces a estas páginas desde 34 anteriores y portada de Historia puesta al día.
+
 ## 0.117.0 · 29 de diciembre de 2026
 
 - Enciclopedia P16-B (2.ª parte) · Península ibérica, 1035–1450: Corona de Aragón, Navarra, Portugal, sociedad y cultura: 13 páginas (≈ 63.000 palabras) y 56 imágenes. Con ella se cierra P16-B.

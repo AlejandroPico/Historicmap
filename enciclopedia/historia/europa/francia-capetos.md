@@ -20,7 +20,7 @@ ficha:
   Predecesor: '[[historia-otones-europa-siglo-x|Francia Occidental carolingia]]'
   Sucesor: casa de Valois, 1328
   Fuentes principales: Raúl Glaber, Suger, Rigord, Guillermo el Bretón, Joinville, Grandes Chroniques, registros de Felipe Augusto, estado de los fuegos de 1328
-relacionados: [historia-otones-europa-siglo-x, historia-europa-occidental-1000-1450, historia-inglaterra-1066-1216, historia-inglaterra-1216-1450, historia-cruzadas-siglo-xiii, historia-saladino-tercera-cruzada, historia-monarquia-papal, historia-avinon-cisma, historia-ordenes-militares, historia-sacro-imperio-1024-1250, historia-cruzadas, historia-romanico-gotico, historia-ciudades-comercio-medieval, historia-judios-europa-medieval, historia-universidades-escolastica, historia-literatura-medieval, historia-navarra-1035-1450, historia-aragon-barcelona-1035-1213]
+relacionados: [historia-otones-europa-siglo-x, historia-europa-occidental-1000-1450, historia-inglaterra-1066-1216, historia-inglaterra-1216-1450, historia-cruzadas-siglo-xiii, historia-saladino-tercera-cruzada, historia-monarquia-papal, historia-avinon-cisma, historia-ordenes-militares, historia-sacro-imperio-1024-1250, historia-cruzadas, historia-romanico-gotico, historia-ciudades-comercio-medieval, historia-judios-europa-medieval, historia-universidades-escolastica, historia-literatura-medieval, historia-navarra-1035-1450, historia-aragon-barcelona-1035-1213, historia-viajeros-paz-mongola]
 fuentes:
   - titulo: Suger · Vita Ludovici Grossi regis (≈ 1138–1145)
   - titulo: Guillermo el Bretón · Gesta Philippi Augusti (≈ 1214–1220)

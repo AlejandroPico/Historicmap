@@ -17,7 +17,7 @@ ficha:
   Responsable en Qin: general Meng Tian (m. 210 a. C.)
   Longitud: la suma oficial de todos los periodos es de 21.196,18 km; la línea Ming, de 8.851,8 km
   Protección: la Gran Muralla es Patrimonio Mundial desde 1987
-relacionados: [historia-reinos-combatientes, historia-imperio-qin, historia-qin-shi-huang, historia-guerreros-terracota, historia-primaveras-otonos, cultura-pueblos-de-las-estepas-en-la-edad-del-bronce, historia-china]
+relacionados: [historia-reinos-combatientes, historia-imperio-qin, historia-qin-shi-huang, historia-guerreros-terracota, historia-primaveras-otonos, cultura-pueblos-de-las-estepas-en-la-edad-del-bronce, historia-china, historia-mongolia-1368-1455]
 fuentes:
   - titulo: Waldron, A. (1990) · The Great Wall of China. From History to Myth. Cambridge University Press
     url: https://en.wikipedia.org/wiki/Great_Wall_of_China
@@ -200,7 +200,7 @@ El primer astronauta enviado por China, **Yang Liwei**, declaró tras su vuelo d
 
 ## No es la muralla de las postales
 
-Los tramos de **Badaling, Mutianyu, Jinshanling** o Simatai, con ladrillo, almenas y caminos sobre la muralla, son fundamentalmente de los **Ming** (1368–1644). Los Ming conocían la reputación de Qin, pero crearon líneas nuevas a partir sobre todo del siglo XV, revestidas en sectores durante el XVI. Se defendían de los mongoles, que habían gobernado China bajo los Yuan, y empleaban artillería y torres diferentes. El límite occidental más visitado, **Jiayuguan**, queda cientos de kilómetros al este de Yumenguan.
+Los tramos de **Badaling, Mutianyu, Jinshanling** o Simatai, con ladrillo, almenas y caminos sobre la muralla, son fundamentalmente de los **Ming** (1368–1644). Los Ming conocían la reputación de Qin, pero crearon líneas nuevas a partir sobre todo del siglo XV, revestidas en sectores durante el XVI. Se defendían de los mongoles, que habían gobernado China bajo [[historia-yuan|los Yuan]], y empleaban artillería y torres diferentes. El límite occidental más visitado, **Jiayuguan**, queda cientos de kilómetros al este de Yumenguan.
 
 | Rasgo | Qin | Han occidental | Ming |
 |---|---|---|---|

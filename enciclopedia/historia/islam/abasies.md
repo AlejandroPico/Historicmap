@@ -18,7 +18,7 @@ ficha:
   Población de la capital: "Bagdad, varios cientos de miles de habitantes en el siglo IX (estimaciones de 300.000 a más de 500.000)"
   Predecesor: "omeyas de Damasco"
   Sucesor: "continúan bajo tutela buyí y selyúcida hasta 1258"
-relacionados: [historia-mundo-islamico-600-1000, historia-omeyas-damasco, historia-ciencia-saber-abasi, historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-arte-arquitectura-islamica-temprana, historia-iran-asia-central-islamicos, historia-magreb-egipto-fatimies, historia-coran, historia-sasanidas, historia-religion-cultura-sasanida, historia-cruzadas-siglo-xiii]
+relacionados: [historia-mundo-islamico-600-1000, historia-omeyas-damasco, historia-ciencia-saber-abasi, historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-arte-arquitectura-islamica-temprana, historia-iran-asia-central-islamicos, historia-magreb-egipto-fatimies, historia-coran, historia-sasanidas, historia-religion-cultura-sasanida, historia-cruzadas-siglo-xiii, historia-conquistas-mongolas, historia-ilkanato]
 fuentes:
   - titulo: El-Hibri, T. (2021) · The Abbasid Caliphate. A History. Cambridge, Cambridge University Press
     doi: 10.1017/9781316869567
@@ -372,4 +372,4 @@ países: IRQ, IRN, SYR, SAU, TKM, UZB
 
 Los abasíes perdieron el imperio y conservaron el prestigio. Durante cinco siglos, un sultán turco o un emir andalusí supo que en Bagdad había alguien cuyo nombre valía un diploma. Con ellos, el islam dejó de ser la religión de los árabes que mandaban y se volvió la de pueblos muy diversos. La lengua árabe pasó a ser la de la matemática, la medicina y la filosofía.
 
-La ciudad que al-Mansur dibujó con fuego fue el lugar donde ocurrió. Las crecidas, los sitios y, en 1258, los mongoles borraron los edificios. Quedaron los libros copiados en sus mercados, y uno más, que nadie de la corte habría considerado digno de guardarse, en el que una mujer habla para no morir.
+La ciudad que al-Mansur dibujó con fuego fue el lugar donde ocurrió. Las crecidas, los sitios y, en 1258, [[historia-conquistas-mongolas|los mongoles]] borraron los edificios. Quedaron los libros copiados en sus mercados, y uno más, que nadie de la corte habría considerado digno de guardarse, en el que una mujer habla para no morir.

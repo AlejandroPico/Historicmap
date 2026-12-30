@@ -18,7 +18,7 @@ ficha:
   Colonias de Génova: Pera, Caffa, Quíos, Focea, Famagusta (1373–1464); Córcega
   Guerras entre las dos: 1257–1270, 1294–1299, 1350–1355, 1378–1381
   Fuentes principales: Annali genovesi de Caffaro y sucesores, Martino da Canal, Andrea Dandolo, registros notariales, documentos de los senados, geniza de El Cairo
-relacionados: [historia-italia-comunas-senorias, historia-florencia-republica, historia-cuarta-cruzada, historia-estados-latinos-oriente, historia-cruzadas-siglo-xiii, historia-bizancio-1025-1204, historia-bizancio-1204-1453, historia-ciudades-comercio-medieval, historia-magreb-egipto-fatimies, historia-normandos-sicilia, historia-europa-occidental-1000-1450, historia-granada-nazari, historia-corona-aragon-1276-1410]
+relacionados: [historia-italia-comunas-senorias, historia-florencia-republica, historia-cuarta-cruzada, historia-estados-latinos-oriente, historia-cruzadas-siglo-xiii, historia-bizancio-1025-1204, historia-bizancio-1204-1453, historia-ciudades-comercio-medieval, historia-magreb-egipto-fatimies, historia-normandos-sicilia, historia-europa-occidental-1000-1450, historia-granada-nazari, historia-corona-aragon-1276-1410, historia-viajeros-paz-mongola, historia-horda-de-oro]
 fuentes:
   - titulo: Caffaro y continuadores · Annales Ianuenses (1099–1293)
   - titulo: Martino da Canal · Les estoires de Venise (1267–1275)
@@ -142,13 +142,13 @@ Dante lo vio en invierno, con la pez hirviendo, y se le quedó para el infierno 
 
 Construía las **galeras de mercado**, que la república alquilaba por subasta cada año para cada ruta: Alejandría, Beirut, Constantinopla y Tana, y desde **1314–1317**, Flandes. Navegaban en convoy, con fecha de salida y de vuelta, a remo y a vela, con ballesteros a bordo. Solo ellas podían llevar especias. Un joven noble y pobre tenía derecho a plaza de arquero y a un baúl de mercancía sin pagar flete.
 
-En **1271** salió de la ciudad con su padre y su tío un muchacho de diecisiete años, **Marco Polo**. Volvió en 1295. Tres años después era prisionero de los genoveses, y le dictó sus viajes a un novelista de Pisa que compartía la celda. Su historia se contará con el Imperio mongol.
+En **1271** salió de la ciudad con su padre y su tío un muchacho de diecisiete años, **Marco Polo**. Volvió en 1295. Tres años después era prisionero de los genoveses, y le dictó sus viajes a un novelista de Pisa que compartía la celda. Su viaje se cuenta en [[historia-viajeros-paz-mongola|otra página]].
 
 ## Génova
 
 **Génova** está entre un puerto y una pared de montañas. Se construía hacia arriba. No había en ella Estado que se impusiese a los **alberghi**, grupos de familias que tomaban un apellido común y tenían su plaza, su iglesia y su torre. **Doria** y **Spinola** contra **Fieschi** y **Grimaldi**. Entre 1257 y 1528 cambió de gobierno unas cuantas decenas de veces, y se entregó a reyes de Nápoles y de Francia y a los duques de Milán. En **1339** el pueblo gritó en la calle el nombre de **Simone Boccanegra**, que pasaba por allí, y lo hicieron primer dux. Lo envenenaron en un banquete en 1363.
 
-En el mar no había quien los siguiese. En marzo de **1261** firmaron en **Ninfeo** con Miguel Paleólogo. Lo ayudarían a recuperar Constantinopla, y él les abriría el **mar Negro**. La recuperó antes de que llegaran los barcos y cumplió el trato. Desde **Pera**, la colonia que levantaron frente a Constantinopla, con su torre, que sigue allí, manejaban los estrechos. Hacia 1348 cobraban en aduanas siete veces más que el emperador. En Crimea compraron a los mongoles **Caffa**, y allí terminaba la ruta de la seda. En 1346 la sitió un ejército con peste.
+En el mar no había quien los siguiese. En marzo de **1261** firmaron en **Ninfeo** con Miguel Paleólogo. Lo ayudarían a recuperar Constantinopla, y él les abriría el **mar Negro**. La recuperó antes de que llegaran los barcos y cumplió el trato. Desde **Pera**, la colonia que levantaron frente a Constantinopla, con su torre, que sigue allí, manejaban los estrechos. Hacia 1348 cobraban en aduanas siete veces más que el emperador. En Crimea compraron a [[historia-horda-de-oro|los mongoles]] **Caffa**, y allí terminaba la ruta de la seda. En 1346 la sitió un ejército con peste.
 
 ![Torre redonda de piedra con remate cónico sobre las casas de una ladera, vista desde el agua](medios/historia-p16a3/torre-galata.jpg "La torre de Gálata, que los genoveses levantaron en 1348 para defender Pera. El remate es turco. Foto: Jorge Franganillo, CC BY 2.0.")
 

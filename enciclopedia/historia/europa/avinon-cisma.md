@@ -18,7 +18,7 @@ ficha:
   Críticos: Marsilio de Padua, Guillermo de Ockham, Juan Wyclif, Jan Hus
   Santas y políticas: Brígida de Suecia, Catalina de Siena
   Fuentes principales: registros y cuentas de la Cámara Apostólica, cartas de Petrarca y de Catalina, Dietrich von Nieheim, Ulrico de Richental
-relacionados: [historia-monarquia-papal, historia-reforma-gregoriana-investiduras, historia-ordenes-militares, historia-sacro-imperio-1250-1450, historia-francia-capetos, historia-inglaterra-1216-1450, historia-europa-occidental-1000-1450, historia-cruzadas, historia-florencia-republica, historia-italia-comunas-senorias, historia-bizancio-1204-1453, historia-universidades-escolastica, historia-corona-aragon-1410-1458]
+relacionados: [historia-monarquia-papal, historia-reforma-gregoriana-investiduras, historia-ordenes-militares, historia-sacro-imperio-1250-1450, historia-francia-capetos, historia-inglaterra-1216-1450, historia-europa-occidental-1000-1450, historia-cruzadas, historia-florencia-republica, historia-italia-comunas-senorias, historia-bizancio-1204-1453, historia-universidades-escolastica, historia-corona-aragon-1410-1458, historia-viajeros-paz-mongola]
 fuentes:
   - titulo: Dietrich von Nieheim · De schismate (1410)
   - titulo: Ulrico de Richental · Chronik des Konstanzer Konzils (≈ 1420)
@@ -101,7 +101,7 @@ Los reyes tomaban nota y pedían su parte. **Inglaterra** se quejó de que aquel
 :::debate ¿Tan malo fue Aviñón?
 **La cautividad.** Para **Petrarca**, para **Catalina de Siena**, para los alemanes y para los protestantes, que copiaron la expresión, fueron setenta años de servidumbre al rey de Francia y de avaricia.
 
-**La administración.** **Guillaume Mollat** (1912) y **Bernard Guillemain** (1962), que abrieron los archivos, describen un gobierno sobrio y competente, con un personal de cuatro o quinientas personas, que mandó misioneros hasta **Pekín** y a menudo pagaba a Francia porque quería. Clemente V y Clemente VI fueron muy franceses. Juan XXII y Benedicto XII, bastante menos.
+**La administración.** **Guillaume Mollat** (1912) y **Bernard Guillemain** (1962), que abrieron los archivos, describen un gobierno sobrio y competente, con un personal de cuatro o quinientas personas, que mandó misioneros hasta [[historia-viajeros-paz-mongola|**Pekín**]] y a menudo pagaba a Francia porque quería. Clemente V y Clemente VI fueron muy franceses. Juan XXII y Benedicto XII, bastante menos.
 
 **La ciudad.** **Joëlle Rollo-Koster** (2015) la mira desde abajo, desde los inmigrantes, las lavanderas y las cofradías. Fue un imán para medio continente, y vivía bien gracias a la peor fama de su época.
 :::
