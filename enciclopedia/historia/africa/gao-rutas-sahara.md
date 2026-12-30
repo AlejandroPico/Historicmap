@@ -18,7 +18,7 @@ ficha:
   Escritura: "epigrafía árabe en Tadmekka desde 1013–1014; tifinag en las rocas"
   Predecesor: "aldeas del Níger medio; redes garamantes"
   Sucesor: "Gao de las estelas reales (siglos XI–XIII); Tombuctú; Malí; imperio songhay"
-relacionados: [historia-africa-600-1000, historia-ghana-wagadu, historia-kanem-chad-600-1000, historia-igbo-ukwu, historia-magreb-egipto-fatimies, historia-sociedad-economia-islam, historia-africa-subsahariana-oceania-1-600, historia-califato-cordoba, cultura-nomadas-del-sahara-y-tuaregs, cultura-agricultores-y-reinos-del-sahel-occidental, cultura-pueblos-bereberes-del-magreb]
+relacionados: [historia-africa-600-1000, historia-ghana-wagadu, historia-kanem-chad-600-1000, historia-igbo-ukwu, historia-magreb-egipto-fatimies, historia-sociedad-economia-islam, historia-africa-subsahariana-oceania-1-600, historia-califato-cordoba, cultura-nomadas-del-sahara-y-tuaregs, cultura-agricultores-y-reinos-del-sahel-occidental, cultura-pueblos-bereberes-del-magreb, historia-sahel-1000-1235, historia-mali-1235-1450, historia-vida-mali-siglo-xiv]
 fuentes:
   - titulo: Nixon, S., Rehren, T. y Guerra, M. F. (2011) · New light on the early Islamic West African gold trade. Coin moulds from Tadmekka, Mali. Antiquity 85
     doi: 10.1017/s0003598x00062104
@@ -128,7 +128,7 @@ La ciudad del rey estaría bajo la actual, en el barrio de **Gao antiguo**. El e
 En 1993, Insoll encontró en Gao, en una fosa bien ordenada, más de cincuenta **colmillos de hipopótamo**. Eran de los siglos IX al XI. Al principio pensó en un rito, porque en las leyendas songhay los hipopótamos son peligrosos y mágicos. Después le pareció más sencillo un almacén. El marfil de hipopótamo es más duro que el de elefante, no amarillea y se apreciaba en los talleres del Mediterráneo. Alguien lo guardó a la espera de una caravana y no volvió. En las arquetas de Córdoba y de Sicilia hay piezas talladas en ese material.
 :::
 
-En la segunda mitad del siglo XI, un cementerio de Gao Saney recibió estelas de **mármol** con letra cúfica florida, encargadas en **Almería**. Llevan los nombres de reyes y reinas de Gao que se llaman Muhammad, Abu Bakr y Umar. El primer rey convertido, según la crónica de Tombuctú, había sido **Kosoy**, en **1009–1010**. Al-Muhallabi sugiere que alguno se le adelantó.
+En la segunda mitad del siglo XI, un cementerio de Gao Saney recibió estelas de **mármol** con letra cúfica florida, encargadas en **Almería**. Llevan los nombres de [[historia-sahel-1000-1235|reyes y reinas de Gao]] que se llaman Muhammad, Abu Bakr y Umar. El primer rey convertido, según la crónica de Tombuctú, había sido **Kosoy**, en **1009–1010**. Al-Muhallabi sugiere que alguno se le adelantó.
 
 :::debate ¿Quiénes reinaban en Gao?
 **Los za.** Las crónicas del siglo XVII empiezan en **Kukiya**, río abajo, donde un extranjero del Yemen, **Alayaman**, mata a un pez demoníaco con un anillo en la nariz al que la gente adoraba. Funda la dinastía de los *za*. El nombre y el Yemen son un arreglo tardío para dar a los reyes un antepasado árabe.

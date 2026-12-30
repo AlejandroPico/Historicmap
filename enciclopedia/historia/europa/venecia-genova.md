@@ -18,7 +18,7 @@ ficha:
   Colonias de Génova: Pera, Caffa, Quíos, Focea, Famagusta (1373–1464); Córcega
   Guerras entre las dos: 1257–1270, 1294–1299, 1350–1355, 1378–1381
   Fuentes principales: Annali genovesi de Caffaro y sucesores, Martino da Canal, Andrea Dandolo, registros notariales, documentos de los senados, geniza de El Cairo
-relacionados: [historia-italia-comunas-senorias, historia-florencia-republica, historia-cuarta-cruzada, historia-estados-latinos-oriente, historia-cruzadas-siglo-xiii, historia-bizancio-1025-1204, historia-bizancio-1204-1453, historia-ciudades-comercio-medieval, historia-magreb-egipto-fatimies, historia-normandos-sicilia, historia-europa-occidental-1000-1450, historia-granada-nazari, historia-corona-aragon-1276-1410, historia-viajeros-paz-mongola, historia-horda-de-oro]
+relacionados: [historia-italia-comunas-senorias, historia-florencia-republica, historia-cuarta-cruzada, historia-estados-latinos-oriente, historia-cruzadas-siglo-xiii, historia-bizancio-1025-1204, historia-bizancio-1204-1453, historia-ciudades-comercio-medieval, historia-magreb-egipto-fatimies, historia-normandos-sicilia, historia-europa-occidental-1000-1450, historia-granada-nazari, historia-corona-aragon-1276-1410, historia-viajeros-paz-mongola, historia-horda-de-oro, historia-etiopia-1270-1450]
 fuentes:
   - titulo: Caffaro y continuadores · Annales Ianuenses (1099–1293)
   - titulo: Martino da Canal · Les estoires de Venise (1267–1275)

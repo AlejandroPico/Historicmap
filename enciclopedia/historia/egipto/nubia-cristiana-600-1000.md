@@ -20,7 +20,7 @@ ficha:
   Arte: "pintura mural de Faras, Banganarti y Dongola"
   Predecesor: "Nobatia, Makuria y Alodia recién convertidas"
   Sucesor: "Makuria hasta el siglo XV; Alodia hasta ≈ 1500"
-relacionados: [historia-nubia-1-600, historia-califas-conquistas-arabes, historia-magreb-egipto-fatimies, historia-etiopia-600-1000, historia-africa-600-1000, historia-kanem-chad-600-1000, historia-bizancio-602-1025, historia-meroe-clasica, cultura-nubia-y-desierto-oriental-blemios-bejas-y-nobatia]
+relacionados: [historia-nubia-1-600, historia-califas-conquistas-arabes, historia-magreb-egipto-fatimies, historia-etiopia-600-1000, historia-africa-600-1000, historia-kanem-chad-600-1000, historia-bizancio-602-1025, historia-meroe-clasica, cultura-nubia-y-desierto-oriental-blemios-bejas-y-nobatia, historia-nubia-1000-1450]
 fuentes:
   - titulo: Ruffini, G. R. (2012) · Medieval Nubia. A Social and Economic History. Oxford, Oxford University Press
     doi: 10.1093/acprof:oso/9780199891634.001.0001
@@ -136,7 +136,7 @@ Los dos reinos estaban emparentados. Un príncipe perdedor en uno se refugiaba e
 
 Desde **1964**, una misión de la Universidad de Varsovia, primero con **Kazimierz Michałowski** y **Stefan Jakobielski**, después con **Włodzimierz Godlewski** y ahora con **Artur Obłuski**, excava la Vieja **Dongola**, en la orilla derecha del Nilo, entre dunas que se tragan los muros cada año. En lo alto, una ciudadela. Alrededor, barrios, iglesias y monasterios en más de doscientas hectáreas.
 
-En el siglo IX se construyó un edificio macizo de ladrillo de dos plantas, sobre un espolón de roca. La de abajo no tiene casi ventanas. En la de arriba, a la que se subía por una escalera monumental, hay una sala cuadrada sostenida por cuatro columnas, con vistas al río por los cuatro costados: la **sala del trono**. En **1317** se convirtió en mezquita, y lo fue hasta 1969. Gracias a eso sigue en pie.
+En el siglo IX se construyó un edificio macizo de ladrillo de dos plantas, sobre un espolón de roca. La de abajo no tiene casi ventanas. En la de arriba, a la que se subía por una escalera monumental, hay una sala cuadrada sostenida por cuatro columnas, con vistas al río por los cuatro costados: la **sala del trono**. En [[historia-nubia-1000-1450|**1317**]] se convirtió en mezquita, y lo fue hasta 1969. Gracias a eso sigue en pie.
 
 :::curiosidad Agua caliente en el siglo VII
 Varias casas de Dongola, de los siglos VII a IX, tenían en la planta alta un cuarto de baño con bañera, depósito y una estufa que calentaba el agua por tuberías de cerámica. En otra habitación había un **retrete** con taza de barro cocido, un asiento con forma de herradura parecido a los de hoy, y un recipiente al lado para lavarse. En el monasterio de **Ghazali**, los monjes disponían de una quincena, en un edificio propio.
@@ -211,7 +211,7 @@ En sudanés se dice «como la ruina de Soba» de algo que se fue a pique sin rem
 
 Entre el Nilo y el mar Rojo mandaban los **bejas**, pastores de camellos que no eran del todo de nadie. Atacaban a los peregrinos y a los mineros. En el **831** y el **855**, el califato los sometió con dos campañas. En la segunda, el general **al-Qummi** ató campanas al cuello de sus caballos, y los camellos de los bejas huyeron espantados. Su jefe **Ali Baba** fue a Samarra a pedir perdón y entró llevando un ídolo de piedra. Los árabes **rabía** se casaron con sus hijas, y como entre ellos la herencia iba también por las mujeres, en dos generaciones los hijos de los inmigrantes eran los jefes.
 
-Los nubios vieron de cerca ese procedimiento. En los siglos XIII y XIV les ocurriría a ellos.
+Los nubios vieron de cerca ese procedimiento. En los siglos XIII y XIV [[historia-nubia-1000-1450|les ocurriría a ellos]].
 
 ## Cronología
 

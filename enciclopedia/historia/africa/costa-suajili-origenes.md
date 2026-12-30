@@ -19,7 +19,7 @@ ficha:
   Moneda: "piezas minúsculas de plata en Shanga desde el siglo IX"
   Predecesor: "aldeas de cerámica Kwale; Azania del Periplo"
   Sucesor: "ciudades de piedra de los siglos XII–XV; sultanato de Kilwa"
-relacionados: [historia-africa-600-1000, historia-oceania-asia-insular-600-1000, historia-rutas-asia-600-1000, historia-sociedad-economia-islam, historia-abasies, historia-etiopia-600-1000, historia-africa-subsahariana-oceania-1-600, cultura-bantues-orientales-y-australes-swahilis-y-gran-zimbabue, historia-zheng-he]
+relacionados: [historia-africa-600-1000, historia-oceania-asia-insular-600-1000, historia-rutas-asia-600-1000, historia-sociedad-economia-islam, historia-abasies, historia-etiopia-600-1000, historia-africa-subsahariana-oceania-1-600, cultura-bantues-orientales-y-australes-swahilis-y-gran-zimbabue, historia-zheng-he, historia-costa-suajili-1050-1450, historia-gran-zimbabue]
 fuentes:
   - titulo: Horton, M. (1996) · Shanga. The Archaeology of a Muslim Trading Community on the Coast of East Africa. Londres, British Institute in Eastern Africa
   - titulo: Wynne-Jones, S. y LaViolette, A. (eds.) (2017) · The Swahili World. Londres, Routledge
@@ -186,7 +186,7 @@ En Kilwa, las excavaciones dan un poblado de barro del siglo **IX**, con la mism
 
 En 1984, en la islita de **Mtambwe Mkuu**, frente a Pemba, un aldeano encontró en la playa, dentro de los restos de una bolsa de tela, más de dos mil monedas minúsculas de plata y una decena de **dinares de oro** fatimíes y de otras cecas. El más moderno es del **1066**. Entre las de plata figuran una decena de gobernantes de la costa con nombre, y uno de ellos es otra vez un Ali ibn al-Hasan. Los que las acuñaban ponían en una cara su nombre y en la otra una frase que rimaba con él.
 
-Con los suajilis de ese siglo empieza una etapa distinta: ciudades de coral con puertas talladas, oro de Zimbabue por Sofala, e **Ibn Battuta** de visita. El atlas los señala desde entonces: [[@CULTURE-SWAHILI 950|ciudades y redes suajilis hacia el 950]] y [[@CULTURE-SWAHILI 1030|hacia el 1030]]. Su continuación está en [[cultura-bantues-orientales-y-australes-swahilis-y-gran-zimbabue|la ficha de los bantúes orientales]].
+Con los suajilis de ese siglo empieza una etapa distinta: [[historia-costa-suajili-1050-1450|ciudades de coral]] con puertas talladas, oro de [[historia-gran-zimbabue|Zimbabue]] por Sofala, e **Ibn Battuta** de visita. El atlas los señala desde entonces: [[@CULTURE-SWAHILI 950|ciudades y redes suajilis hacia el 950]] y [[@CULTURE-SWAHILI 1030|hacia el 1030]]. Su continuación está en [[historia-costa-suajili-1050-1450|Las ciudades suajilis, 1050–1450]] y, resumida, en [[cultura-bantues-orientales-y-australes-swahilis-y-gran-zimbabue|la ficha de los bantúes orientales]].
 
 ## Vecinos
 

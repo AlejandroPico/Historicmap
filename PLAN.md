@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 30 de diciembre de 2026.
-- **Versión:** 0.120.0.
-- **Enciclopedia:** 1.263 páginas, ≈ 5,2 millones de palabras y ≈ 39.600 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.121.0.
+- **Enciclopedia:** 1.278 páginas, ≈ 5,3 millones de palabras y ≈ 39.900 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 empezada (105 páginas) |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 empezada (120 páginas) |
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P16-E · Mali (Mansa Musa), Gran Zimbabue, Etiopía salomónica.
+**Siguiente paso:** P16-F · Peste Negra, Guerra de los Cien Años.
 
 ---
 
@@ -306,7 +306,7 @@ Cada fase histórica entrega para su intervalo:
 - [x] P16-C · Imperio mongol, Yuan, Ilkanato, Horda de Oro, Timur (0.118.0, 16 páginas: síntesis 1206–1450; la vida en la estepa, Gengis Kan, las conquistas, el imperio unido 1227–1260; Yuan, su cultura, las flotas contra Japón y el sudeste asiático; Ilkanato y su cultura; Horda de Oro; Chagatai, Kaidu y el Mogolistán; los viajeros; Timur, los timúridas hasta 1450; Mongolia 1368–1455).
 - [x] P16-D, 1.ª parte · China, Japón y Corea (0.119.0, 12 páginas: Song del Norte, economía y ciudades, ciencia y técnica, cultura; Liao, Xia y Jin; Song del Sur; Ming 1368–1450 y Zheng He; Kamakura, cultura medieval y Muromachi; Goryeo y Joseon).
 - [x] P16-D, 2.ª parte · Sudeste asiático, India y Sri Lanka (0.120.0, 17 páginas: Angkor y su ciudad, Bagan, los tai, Đại Việt y Champa, Java, los estrechos; reinos del norte de la India, gaznavíes y guríes, sultanato de Delhi en dos páginas y su cultura; sur de la India, Vijayanagara y bahmaníes, religión y ciencia; Sri Lanka; síntesis de Asia 1000–1450).
-- [ ] P16-E · Mali (Mansa Musa), Gran Zimbabue, Etiopía salomónica.
+- [x] P16-E · África al sur del Sahara (0.121.0, 15 páginas: síntesis 1000–1450; el Sahel entre Ghana y Malí, el imperio de Malí, Mansa Musa, la vida en Malí, Ife y Benín, Kanem-Borno y los hausa; Mapungubwe, Gran Zimbabue, costa suajili, África central y Grandes Lagos; zagwe y Lalibela, Etiopía salomónica, sultanatos del Cuerno, Nubia).
 - [ ] P16-F · Peste Negra, Guerra de los Cien Años.
 - [ ] P16-G · Mexicas (Tenochtitlan), incas tempranos, Cahokia.
 - [ ] P16-H · Panoramas de época y de siglo, 1000–1450 (los anales anuales pasan a P24).

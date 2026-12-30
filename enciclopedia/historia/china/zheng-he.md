@@ -17,7 +17,7 @@ ficha:
   Puertos más lejanos: Ormuz, Adén, La Meca, Mogadiscio, Brava, Malindi
   Testigos: Ma Huan, Fei Xin y Gong Zhen
   Inscripciones: Galle (1409), Liujiagang y Changle (1431)
-relacionados: [historia-ming-1368-1450, historia-economia-ciudades-song, historia-invasiones-mongolas-japon, historia-viajeros-paz-mongola, historia-timuridas-1405-1450, historia-costa-suajili-origenes, historia-portugal-1325-1450, historia-japon-muromachi, historia-estrechos-malaca-1000-1450, historia-sri-lanka-1000-1450, historia-java-majapahit-1000-1450, historia-tai-1200-1450]
+relacionados: [historia-ming-1368-1450, historia-economia-ciudades-song, historia-invasiones-mongolas-japon, historia-viajeros-paz-mongola, historia-timuridas-1405-1450, historia-costa-suajili-origenes, historia-portugal-1325-1450, historia-japon-muromachi, historia-estrechos-malaca-1000-1450, historia-sri-lanka-1000-1450, historia-java-majapahit-1000-1450, historia-tai-1200-1450, historia-costa-suajili-1050-1450]
 fuentes:
   - titulo: Ma Huan (1433; ed. 1451) · Visión completa de las costas del océano (Yingyai shenglan)
   - titulo: Dreyer, E. L. (2007) · Zheng He. China and the Oceans in the Early Ming Dynasty, 1405–1433. Nueva York, Pearson Longman
@@ -41,7 +41,7 @@ fuentes:
 
 El **20 de septiembre de 1414** entró en Nankín un animal que no había visto nadie. Lo traía una embajada de **Bengala**, de regalo. Tenía el cuerpo de ciervo, la cola de buey, cuernos cubiertos de piel, manchas como nubes, y medía cinco metros. Comía hierba y no hacía daño. En su idioma los marineros le habían oído llamar *girin*. Los chinos esperaban desde hacía dos mil años al ***qilin***, que tiene cuerpo de ciervo y cola de buey, no pisa a los bichos y aparece solo cuando reina un sabio. Los ministros se arrodillaron a felicitar al emperador. Yongle contestó que si el mundo estaba en paz ya se notaría, sin necesidad de qilin. Le hizo pintar el retrato.
 
-Era una **jirafa**. A los bengalíes se la había dado un rey de África, y al año siguiente vino otra directamente de **Malindi**.
+Era una **jirafa**. A los bengalíes se la había dado un rey de África, y al año siguiente vino otra directamente de [[historia-costa-suajili-1050-1450|**Malindi**]].
 
 ![Pintura de una jirafa con un hombre que la lleva de una cuerda y un texto encima](medios/historia-p16d1/jirafa.jpg "La jirafa, con el elogio de Shen Du. Copia posterior. Imagen: dominio público.")
 

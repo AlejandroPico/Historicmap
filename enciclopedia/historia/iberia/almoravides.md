@@ -23,7 +23,7 @@ ficha:
   Predecesor: '[[historia-taifas|Reinos de taifas]]'
   Sucesor: '[[historia-almohades|Imperio almohade]]'
   Fuentes principales: al-Bakri, Abd Allah de Granada, Ibn Idhari, Ibn Abi Zar, al-Hulal al-mawshiyya, monedas
-relacionados: [historia-peninsula-iberica-1031-1450, historia-taifas, historia-almohades, historia-ghana-wagadu, historia-magreb-egipto-fatimies, historia-leon-castilla-1037-1157, historia-cid, historia-cultura-al-andalus-1031-1450, historia-judios-mozarabes-al-andalus, cultura-nomadas-del-sahara-y-tuaregs, cultura-pueblos-bereberes-del-magreb, historia-aragon-barcelona-1035-1213, historia-portugal-1096-1325]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-taifas, historia-almohades, historia-ghana-wagadu, historia-magreb-egipto-fatimies, historia-leon-castilla-1037-1157, historia-cid, historia-cultura-al-andalus-1031-1450, historia-judios-mozarabes-al-andalus, cultura-nomadas-del-sahara-y-tuaregs, cultura-pueblos-bereberes-del-magreb, historia-aragon-barcelona-1035-1213, historia-portugal-1096-1325, historia-sahel-1000-1235]
 fuentes:
   - titulo: al-Bakri (1068) · Kitab al-masalik wa-l-mamalik (Libro de los caminos y los reinos)
   - titulo: Ibn Idhari (h. 1312; trad. de A. Huici Miranda, 1963) · al-Bayan al-Mugrib. Nuevos fragmentos almorávides y almohades. Valencia, Anubar

@@ -20,7 +20,7 @@ ficha:
   Exportaciones: paños, coral, azafrán, loza, cueros, esclavos
   Numeración: los reyes Pedro y Alfonso se cuentan aquí al modo aragonés; ellos y los historiadores catalanes les dan un número menos
   Fuentes principales: crónicas de Desclot, Muntaner y Pedro el Ceremonioso; Archivo de la Corona de Aragón
-relacionados: [historia-peninsula-iberica-1031-1450, historia-jaime-i, historia-corona-aragon-1410-1458, historia-aragon-barcelona-1035-1213, historia-normandos-sicilia, historia-bizancio-1204-1453, historia-venecia-genova, historia-mudejares, historia-sefarad-1031-1450, historia-castilla-1284-1454, historia-literatura-reinos-hispanicos, historia-arte-reinos-hispanicos, historia-avinon-cisma, historia-repoblacion-concejos-cortes, historia-viajeros-paz-mongola]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-jaime-i, historia-corona-aragon-1410-1458, historia-aragon-barcelona-1035-1213, historia-normandos-sicilia, historia-bizancio-1204-1453, historia-venecia-genova, historia-mudejares, historia-sefarad-1031-1450, historia-castilla-1284-1454, historia-literatura-reinos-hispanicos, historia-arte-reinos-hispanicos, historia-avinon-cisma, historia-repoblacion-concejos-cortes, historia-viajeros-paz-mongola, historia-mansa-musa]
 fuentes:
   - titulo: Pedro IV (h. 1375–1386; trad. inglesa de M. y J. N. Hillgarth, 1980) · Pere III of Catalonia. Chronicle. Toronto, Pontifical Institute of Mediaeval Studies
   - titulo: Muntaner, R. (h. 1325–1328) · Crònica
@@ -145,7 +145,7 @@ Mientras tanto había en **Perpiñán** y **Mallorca** un reino en dos pedazos c
 
 ### Un mapa
 
-De aquella isla salieron las cartas de navegar de media Europa. Las hacían judíos. En **1375** **Cresques Abraham**, *maestro de mapamundis y brújulas*, con su hijo **Jafudà**, dibujó en seis tablas el mundo desde las Canarias hasta China, con lo que sabían los pilotos y lo que contaba Marco Polo. Hay un rey de Malí con una pepita en la mano, *el más rico de toda esa tierra*, y la caravana que va a [[historia-viajeros-paz-mongola|Catay]]. Es el ***Atlas catalán***. Estaba en París ya en 1380. Que lo regalara Pedro IV, o su hijo Juan, a un rey de Francia que tenía pasión por los libros, es lo que se cree.
+De aquella isla salieron las cartas de navegar de media Europa. Las hacían judíos. En **1375** **Cresques Abraham**, *maestro de mapamundis y brújulas*, con su hijo **Jafudà**, dibujó en seis tablas el mundo desde las Canarias hasta China, con lo que sabían los pilotos y lo que contaba Marco Polo. Hay un rey de Malí con una pepita en la mano, *el más rico de toda esa tierra*, y la caravana que va a [[historia-viajeros-paz-mongola|Catay]]. Es el ***Atlas catalán***, el del [[historia-mansa-musa|rey de Malí con la bola de oro]]. Estaba en París ya en 1380. Que lo regalara Pedro IV, o su hijo Juan, a un rey de Francia que tenía pasión por los libros, es lo que se cree.
 
 ![Mapa medieval iluminado de Europa occidental](medios/historia-p16b2/atlas-catalan.jpg "La hoja occidental del *Atlas catalán*, de 1375. París, BnF. Imagen: dominio público.")
 

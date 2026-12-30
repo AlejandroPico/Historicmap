@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Ibrahim ibn al-Aglab, Idris II, Abd al-Rahmán ibn Rustam, Ahmad ibn Tulun, Kafur, al-Mahdi, al-Muizz, al-Aziz"
   Predecesor: "Exarcado bizantino de África, reinos mauros, Egipto bizantino"
   Sucesor: "Ziríes en Ifriqiya, califato fatimí de El Cairo (hasta 1171), almorávides"
-relacionados: [historia-mundo-islamico-600-1000, historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-arte-arquitectura-islamica-temprana, historia-vandalos-africa, historia-africa-egipto-romanos, historia-nubia-1-600, historia-numidia-mauritania, historia-saladino-tercera-cruzada, historia-estados-latinos-oriente, historia-almoravides, historia-almohades]
+relacionados: [historia-mundo-islamico-600-1000, historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-arte-arquitectura-islamica-temprana, historia-vandalos-africa, historia-africa-egipto-romanos, historia-nubia-1-600, historia-numidia-mauritania, historia-saladino-tercera-cruzada, historia-estados-latinos-oriente, historia-almoravides, historia-almohades, historia-sahel-1000-1235, historia-nubia-1000-1450]
 fuentes:
   - titulo: Fenwick, C. (2020) · Early Islamic North Africa. A New Perspective. Londres, Bloomsbury
   - titulo: Brett, M. (2017) · The Fatimid Empire. Edimburgo, Edinburgh University Press
@@ -169,7 +169,7 @@ En el **935** el califa confió Egipto a **Muhammad ibn Tughch**, de familia cen
 
 ## El oro del otro lado
 
-El desierto se cruzaba en unos dos meses. Los camellos habían hecho posible el viaje regular siglos antes; lo que cambió desde el VIII fue la demanda. Los ibadíes de Tahert, Yerba y Uargla, con parientes de confianza en cada oasis, abrieron la mayor parte de las rutas.
+El [[historia-sahel-1000-1235|desierto]] se cruzaba en unos dos meses. Los camellos habían hecho posible el viaje regular siglos antes; lo que cambió desde el VIII fue la demanda. Los ibadíes de Tahert, Yerba y Uargla, con parientes de confianza en cada oasis, abrieron la mayor parte de las rutas.
 
 | Ruta | De – a | Mercancías | Época |
 |---|---|---|---|

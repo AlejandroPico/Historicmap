@@ -20,7 +20,7 @@ ficha:
   Primera mención: "al-Fazari, ≈ 770–780"
   Predecesor: "tradición de Tichitt y comunidades del Dhar Néma y la Méma"
   Sucesor: "Ghana islámica del siglo XII; Sosso; Malí"
-relacionados: [historia-africa-600-1000, historia-gao-rutas-sahara, historia-dhar-tichitt, historia-africa-subsahariana-oceania-1-600, historia-magreb-egipto-fatimies, historia-sociedad-economia-islam, historia-califato-cordoba, cultura-agricultores-y-reinos-del-sahel-occidental, cultura-nomadas-del-sahara-y-tuaregs, historia-almoravides]
+relacionados: [historia-africa-600-1000, historia-gao-rutas-sahara, historia-dhar-tichitt, historia-africa-subsahariana-oceania-1-600, historia-magreb-egipto-fatimies, historia-sociedad-economia-islam, historia-califato-cordoba, cultura-agricultores-y-reinos-del-sahel-occidental, cultura-nomadas-del-sahara-y-tuaregs, historia-almoravides, historia-sahel-1000-1235, historia-mali-1235-1450]
 fuentes:
   - titulo: Levtzion, N. y Hopkins, J. F. P. (eds.) (1981) · Corpus of Early Arabic Sources for West African History. Cambridge, Cambridge University Press
   - titulo: Levtzion, N. (1973) · Ancient Ghana and Mali. Londres, Methuen
@@ -171,7 +171,7 @@ A lo largo del Níger medio, en la región de los **Lagos**, hay centenares de e
 
 Al oeste de Ghana, el **Senegal** medio riega cada otoño una faja verde entre dos desiertos. Los **McIntosh** y **Hamady Bocoum** excavaron en los noventa montículos como **Cubalel**, **Siwré** y **Sincu Bara**. Las aldeas existen desde el siglo I. Hasta el 800 cambian poco. Después se multiplican, aparecen fusayolas para hilar **algodón**, más cobre, hornos de hierro por decenas de miles en la orilla mauritana, y en **Ogo**, tiestos llegados del norte. Los herreros de **Sincu Bara** hicieron con latón y plata discos calados, cascabeles y placas de arnés.
 
-Los textos sitúan en ese valle dos ciudades, **Takrur** y **Silla**. Su rey **War Jabi** se hizo musulmán y obligó a los suyos a serlo. Murió en **1040**, de modo que la conversión es de las décadas anteriores, la primera de una corte entera en África occidental que se puede fechar. En árabe, *takruri* acabó significando cualquier peregrino negro que llegaba a La Meca. En el atlas, [[@REFERENCE-TAKRUR 1000|la referencia de Takrur hacia el 1000]].
+Los textos sitúan en ese valle dos ciudades, **Takrur** y **Silla**. Su rey [[historia-sahel-1000-1235|**War Jabi**]] se hizo musulmán y obligó a los suyos a serlo. Murió en **1040**, de modo que la conversión es de las décadas anteriores, la primera de una corte entera en África occidental que se puede fechar. En árabe, *takruri* acabó significando cualquier peregrino negro que llegaba a La Meca. En el atlas, [[@REFERENCE-TAKRUR 1000|la referencia de Takrur hacia el 1000]].
 
 :::debate ¿Había un Estado en Takrur?
 Los excavadores esperaban una jerarquía de ciudades y encontraron muchas aldeas parecidas entre sí, con pocos objetos de lujo. **Susan McIntosh** se inclina por un poder débil o por varios centros. Otros piensan que la inundación ha borrado lo principal: ni Takrur ni Silla se han localizado.
@@ -187,7 +187,7 @@ La mayoría de esos detalles vale para el siglo XI. Aplicarlos al IX sin decirlo
 
 ## Lo que vino después
 
-En 1068, cuando escribe al-Bakri, reina **Tunka Manin**, y Ghana parece en su apogeo. Unos años más tarde es un reino musulmán. Los manuales explicaban el cambio con una conquista almorávide en **1076** que habría destruido el imperio. **David Conrad** y **Humphrey Fisher** buscaron en 1982 las fuentes de ese hecho y no encontraron ninguna: una frase de al-Zuhri dice que Ghana se convirtió en tiempos de la salida de los lamtuna, e Ibn Jaldún, tres siglos posterior, la amplió. Las tradiciones orales no recuerdan ninguna invasión. Hubo presión, conversión de la corte y quizá violencia. La capital siguió creciendo durante un siglo.
+En 1068, cuando escribe al-Bakri, reina **Tunka Manin**, y Ghana parece en su apogeo. Unos años más tarde es un reino musulmán. Los manuales explicaban el cambio con una conquista almorávide en **1076** que habría destruido el imperio. **David Conrad** y **Humphrey Fisher** buscaron en 1982 las fuentes de ese hecho y no encontraron ninguna: una frase de al-Zuhri dice que Ghana se convirtió en tiempos de la salida de los lamtuna, e Ibn Jaldún, tres siglos posterior, la amplió. Las tradiciones orales no recuerdan ninguna invasión. Hubo presión, conversión de la corte y quizá violencia. La capital siguió creciendo durante un siglo. Lo que pasó después, hasta que mandaron los de Sosso y los de Malí, está en [[historia-sahel-1000-1235|la página siguiente]].
 
 Cuando la **Costa del Oro** se independizó en **1957**, su primer dirigente, **Kwame Nkrumah**, eligió llamarla **Ghana**. Está a ochocientos kilómetros del antiguo reino y sus pueblos no descienden de él, salvo en alguna tradición. Nkrumah lo sabía. Quería un nombre que fuera anterior a los barcos.
 

@@ -20,7 +20,7 @@ ficha:
   Fechas: "siglo IX según Shaw (1970); siglos X–XIII según las dataciones de 2022"
   Predecesor: "aldeas de la Edad del Hierro de Nsukka y Lejja"
   Sucesor: "Nri; tradiciones de bronce del bajo Níger; Ife y Benín, sin relación directa probada"
-relacionados: [historia-africa-600-1000, historia-gao-rutas-sahara, historia-kanem-chad-600-1000, historia-nok-hierro-africano, historia-nubia-cristiana-600-1000, historia-bronce-estano, historia-africa-subsahariana-oceania-1-600, cultura-pueblos-bantues-de-africa-central]
+relacionados: [historia-africa-600-1000, historia-gao-rutas-sahara, historia-kanem-chad-600-1000, historia-nok-hierro-africano, historia-nubia-cristiana-600-1000, historia-bronce-estano, historia-africa-subsahariana-oceania-1-600, cultura-pueblos-bantues-de-africa-central, historia-ife-benin-selva-1000-1450]
 fuentes:
   - titulo: Shaw, T. (1970) · Igbo-Ukwu. An Account of Archaeological Discoveries in Eastern Nigeria. 2 vols. Londres, Faber
   - titulo: McIntosh, S. K. et al. (2022) · Igbo-Ukwu at 50. A Symposium on Recent Archaeological Research and Analysis. African Archaeological Review 39
@@ -170,7 +170,7 @@ En 2025, investigadores de la zona publicaron un balance de lo que han significa
 
 ### Ife antes de las cabezas
 
-A trescientos cincuenta kilómetros al oeste, **Ilé-Ifẹ̀**, donde los **yorubas** sitúan la creación del mundo, era entre los siglos VIII y X un grupo de trece aldeas, según las tradiciones que ha estudiado **Akinwumi Ogundiran**. En los siglos XI y XII se fundieron en una ciudad con muralla, un rey divino, el **ooni**, y calles pavimentadas con tiestos. Las cabezas de bronce y barro, serenas y estriadas, que asombraron a **Leo Frobenius** son de los siglos XII a XV. Pertenecen a otra página.
+A trescientos cincuenta kilómetros al oeste, **Ilé-Ifẹ̀**, donde los **yorubas** sitúan la creación del mundo, era entre los siglos VIII y X un grupo de trece aldeas, según las tradiciones que ha estudiado **Akinwumi Ogundiran**. En los siglos XI y XII se fundieron en una ciudad con muralla, un rey divino, el **ooni**, y calles pavimentadas con tiestos. Las cabezas de bronce y barro, serenas y estriadas, que asombraron a **Leo Frobenius** son de los siglos XII a XV. Tienen [[historia-ife-benin-selva-1000-1450|su propia página]].
 
 Lo que ya se hacía desde el siglo XI, y quizá antes, era **vidrio**. En el bosquecillo de **Igbo Olokun**, en el norte de la ciudad, Babalola ha excavado crisoles, desechos y miles de cuentas azules. La receta, con arena granítica y conchas de caracol, no se conoce en ninguna otra parte del mundo. Se inventó allí. Cuentas de Ife han aparecido en Gao, en Mauritania y en Kanem. Desde el siglo XII llegó a la ciudad **trigo**, que en ese clima no se puede cultivar. Alguien lo trajo a través del Sahara para comer pan.
 

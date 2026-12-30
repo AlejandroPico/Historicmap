@@ -19,7 +19,7 @@ ficha:
   Moneda: "oro, plata y cobre, desde ≈ 270 hasta comienzos del siglo VII"
   Predecesor: "jefaturas de Bieta Giyorgis; D'mt"
   Sucesor: "reinos cristianos de las tierras altas; dinastía zagüe (siglo XII)"
-relacionados: [historia-axum-origenes, historia-arabia-preislamica, historia-nubia-1-600, historia-meroe-clasica, historia-ruta-seda-siglos-i-vi, historia-cristianismo-siglos-iii-v, historia-monacato-origenes, historia-armenia-caucaso-1-600, historia-sabeos-arabia, cultura-pueblos-del-cuerno-de-africa, historia-etiopia-600-1000]
+relacionados: [historia-axum-origenes, historia-arabia-preislamica, historia-nubia-1-600, historia-meroe-clasica, historia-ruta-seda-siglos-i-vi, historia-cristianismo-siglos-iii-v, historia-monacato-origenes, historia-armenia-caucaso-1-600, historia-sabeos-arabia, cultura-pueblos-del-cuerno-de-africa, historia-etiopia-600-1000, historia-lalibela-zagwe, historia-etiopia-1270-1450]
 fuentes:
   - titulo: Phillipson, D. W. (2012) · Foundations of an African Civilisation. Aksum and the Northern Horn, 1000 BC–AD 1300
     doi: 10.1515/9781846158735

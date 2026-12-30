@@ -1,5 +1,15 @@
 # Historial de versiones
 
+## 0.121.0 · 30 de diciembre de 2026
+
+- Enciclopedia P16-E · África al sur del Sahara, 1000–1450: 15 páginas (≈ 46.900 palabras) y 137 imágenes.
+  - África occidental: el Sahel entre Ghana y Malí, el imperio de Malí, Mansa Musa, la vida en el Malí del siglo XIV, Ife y Benín, y Kanem-Borno con las ciudades hausa.
+  - Sur y centro: Mapungubwe, el Gran Zimbabue, y del Congo a los Grandes Lagos.
+  - Costa del Índico: las ciudades suajilis, con las Comoras y Madagascar.
+  - Nordeste: los zagwe y Lalibela, la Etiopía salomónica, los sultanatos musulmanes del Cuerno y el final de la Nubia cristiana.
+  - Síntesis: África entre 1000 y 1450.
+- Enlaces a estas páginas desde unas veinticinco anteriores y portada de Historia puesta al día.
+
 ## 0.120.0 · 30 de diciembre de 2026
 
 - Enciclopedia P16-D, 2.ª parte · Sudeste asiático, India y Sri Lanka, 1000–1450: 17 páginas (≈ 56.700 palabras) y 159 imágenes. Con ella se cierra P16-D.

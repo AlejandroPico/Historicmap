@@ -18,7 +18,7 @@ ficha:
   Yacimientos o lugares clave: Filé, Kalabsha (Talmis), Ballana, Qustul, Qasr Ibrim, Faras (Pachoras), Berenice, Sikait (Mons Smaragdus), uadi Allaqi, Kulubnarti, Aidhab
   Culturas del mapa que agrupa: Blemmyes · Bega · Nobatia
   Descendientes o herederos: pueblos bejas actuales (bisharin, hadendowa, amarar, ababda, beni amer) de Egipto, Sudán y Eritrea; los nubios de lengua nobiin del valle del Nilo; el reino cristiano de Makuria
-relacionados: [cultura-khoe-san-y-cazadores-recolectores-del-sur, cultura-reinos-de-arabia-del-sur, cultura-calcolitico-de-mesopotamia-el-levante-y-el-nilo-ubaid-gasul-y-naqada, prehistoria-sahel-sahara-neolitico, entidad-HIST-Q568523, entidad-HIST-Q829356, entidad-HIST-Q449639, entidad-HIST-Q241790, entidad-HIST-Q139377, entidad-PTOLEMAIC-EGYPT, geo-Meghalayan, historia-nubia-cristiana-600-1000]
+relacionados: [cultura-khoe-san-y-cazadores-recolectores-del-sur, cultura-reinos-de-arabia-del-sur, cultura-calcolitico-de-mesopotamia-el-levante-y-el-nilo-ubaid-gasul-y-naqada, prehistoria-sahel-sahara-neolitico, entidad-HIST-Q568523, entidad-HIST-Q829356, entidad-HIST-Q449639, entidad-HIST-Q241790, entidad-HIST-Q139377, entidad-PTOLEMAIC-EGYPT, geo-Meghalayan, historia-nubia-cristiana-600-1000, historia-nubia-1000-1450]
 fuentes:
   - titulo: Welsby, D. A. (2002) · The Medieval Kingdoms of Nubia. Pagans, Christians and Muslims along the Middle Nile. Londres, British Museum Press
     url: https://en.wikipedia.org/wiki/Nobatia

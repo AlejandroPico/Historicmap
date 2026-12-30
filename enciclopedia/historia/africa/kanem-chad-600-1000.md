@@ -18,7 +18,7 @@ ficha:
   Primera mención: "al-Yaqubi, 872"
   Predecesor: "culturas del Hierro del Borku y del Bodélé; aldeas de Daima"
   Sucesor: "Kanem de los sefuwa (desde ≈ 1075); Borno"
-relacionados: [historia-africa-600-1000, historia-gao-rutas-sahara, historia-nubia-cristiana-600-1000, historia-igbo-ukwu, historia-africa-subsahariana-oceania-1-600, historia-magreb-egipto-fatimies, cultura-nomadas-del-sahara-y-tuaregs, cultura-agricultores-y-reinos-del-sahel-occidental]
+relacionados: [historia-africa-600-1000, historia-gao-rutas-sahara, historia-nubia-cristiana-600-1000, historia-igbo-ukwu, historia-africa-subsahariana-oceania-1-600, historia-magreb-egipto-fatimies, cultura-nomadas-del-sahara-y-tuaregs, cultura-agricultores-y-reinos-del-sahel-occidental, historia-kanem-borno-hausa-1050-1450]
 fuentes:
   - titulo: Lange, D. (1977) · Le Dīwān des sultans du (Kānem-)Bornū. Chronologie et histoire d’un royaume africain. Wiesbaden, Franz Steiner
   - titulo: Holl, A. F. C. (2014) · The Diwan Revisited. Literacy, State Formation and the Rise of Kanuri Domination (AD 1200–1600). Londres, Routledge
@@ -114,7 +114,7 @@ Contando hacia atrás desde fechas conocidas del siglo XIII, y corrigiendo los r
 :::debate ¿Quién fundó Kanem?
 **Nómadas.** La versión clásica, de **Yves Urvoy** y otros, habla de pastores a camello que caen sobre campesinos indefensos. Se apoyaba en la doctrina de que los Estados los crean los conquistadores, y a veces en la de que los conquistadores eran más claros de piel.
 
-**Comerciantes y vecinos.** **Dierk Lange**, editor del *Diwan*, sostuvo que los *duguwa* y los zaghawa de los textos eran los mismos, y que el paso a los **sefuwa** hacia 1075 fue un golpe de Estado musulmán. **John Lavers** y **Bawuro Barkindo** pensaron en un proceso más lento. Al crecer el desierto, varios grupos se juntaron en los valles húmedos, y uno impuso su familia. **Augustin Holl** ha estudiado el texto como lo que es, un instrumento político escrito y reescrito por la corte desde el siglo XIII. Los reyes anteriores sirven de prólogo.
+**Comerciantes y vecinos.** **Dierk Lange**, editor del *Diwan*, sostuvo que los *duguwa* y los zaghawa de los textos eran los mismos, y que el paso a los [[historia-kanem-borno-hausa-1050-1450|**sefuwa**]] hacia 1075 fue un golpe de Estado musulmán. **John Lavers** y **Bawuro Barkindo** pensaron en un proceso más lento. Al crecer el desierto, varios grupos se juntaron en los valles húmedos, y uno impuso su familia. **Augustin Holl** ha estudiado el texto como lo que es, un instrumento político escrito y reescrito por la corte desde el siglo XIII. Los reyes anteriores sirven de prólogo.
 
 **Los asirios.** Desde 2004, Lange defiende que Kanem, los hausas, los yorubas y otros descienden de refugiados del **Imperio asirio**, llegados después del 612 a. C., porque los primeros nombres de la lista se parecerían a los de Sargón y otros reyes de Mesopotamia. Ningún resto material lo sostiene, y los especialistas no lo han aceptado. Se menciona aquí porque aparece con frecuencia en internet, donde rara vez se advierte.
 :::
