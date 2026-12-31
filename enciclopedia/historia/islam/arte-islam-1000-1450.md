@@ -125,7 +125,7 @@ Las personas pintadas no entraban en la mezquita. En los libros y en las casas, 
 En las sedas y en las **alfombras** no ponían la fecha. En la mezquita de Alaeddin, en Konya, aparecieron en 1905, debajo de otras, ocho de lana del siglo XIII, rojas y azules, con un borde de letras tan estiradas que no se sabe si dicen algo.
 
 :::linea-tiempo Hacer
-1000 | Corán de Ibn al-Bawwab
+1000 | Corán de Ibn al-Bawwab | 1000–1001
 1067 | Primera torre de Jarragán
 1088 | Cúpula norte de Isfahán
 1127 | Alminar de Kalyan, en Bujará

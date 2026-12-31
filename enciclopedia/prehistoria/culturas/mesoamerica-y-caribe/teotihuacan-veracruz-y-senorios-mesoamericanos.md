@@ -200,7 +200,7 @@ países: MEX, GTM, HND
 800 / 1150 | Apogeo de El Tajín
 900 / 1150 | Tula, capital tolteca
 1325 | Fundación de México-Tenochtitlan según la tradición
-1428 | Triple Alianza
+1428 / 1430 | Cae Azcapotzalco; Triple Alianza
 1478 | Los purépechas derrotan a los mexicas
 1519 / 1521 | Conquista española de México-Tenochtitlan
 1962 | Proyecto del Mapa de Teotihuacan de René Millon

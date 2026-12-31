@@ -154,7 +154,7 @@ Es tentador decir que todo fue uno. Parte lo fue. El tiempo cambió en todo el h
 1303 | Bonifacio VIII, humillado en Anagni; los papas se van a Aviñón en 1309
 1315 | Empieza la Gran Hambruna
 1337 | Guerra entre Francia e Inglaterra
-1345 | Quiebra de los Bardi | Entre 1343 y 1346
+1346 | Quiebra de los Bardi | La de los Peruzzi, en 1343
 1347 | La peste entra en Sicilia
 1358 | Jacquerie
 1361 | La peste de los niños

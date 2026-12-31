@@ -1,5 +1,14 @@
 # Historial de versiones
 
+## 0.126.0 · 31 de diciembre de 2026
+
+- Enciclopedia P16-I · Panoramas 1000–1450: 6 páginas (≈ 31.100 palabras) y 6 imágenes. Con esto queda cerrada la fase P16 (224 páginas).
+  - Época: los mongoles y las ciudades (1001–1450), con tabla de Estados comparados, tabla sincrónica, cronología y mapa de centros.
+  - Siglos XI, XII, XIII, XIV y XV, región por región, cada uno con una tabla de más de 60 fechas. El siglo XV va entero, hasta 1500.
+- «El mundo en *año*» tiene ya texto propio para todos los años entre 1001 y 1500.
+- Fechas unificadas entre páginas: Triple Alianza (1428–1430), inscripción de Myazedi (1112 o 1113), Corán de Ibn al-Bawwab (1000–1001) y quiebra de los Bardi (1346).
+- Portada de Historia, panorama 601–1000, siglo X y ocho síntesis regionales enlazadas con los panoramas nuevos.
+
 ## 0.125.0 · 31 de diciembre de 2026
 
 - Enciclopedia P16-H, 2.ª parte · Cáucaso, Himalaya y Oceanía, 1000–1450: 24 páginas (≈ 46.200 palabras) y 179 imágenes.

@@ -307,7 +307,7 @@ Los que lo oían por primera vez en el siglo VII lo distinguieron de la poesía 
 903 | Comentario de al-Tabari, ya difundido | Aproximada
 936 | Muere Ibn Muyáhid; siete lecturas
 965 | Traducción persa samaní | Entre 961 y 976
-1001 | Corán de Ibn al-Bawwab
+1000 | Corán de Ibn al-Bawwab | 1000–1001
 1143 | Traducción latina de Robert de Ketton
 1538 | Edición de Venecia | 1537–1538
 1860 | *Historia del Corán* de Nöldeke

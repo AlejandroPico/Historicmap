@@ -98,7 +98,7 @@ Las fuentes chinas de la dinastía Tang describen el reino de *Piao* como un pa�
 
 ### Pagan y el nacimiento de Birmania
 
-Los **bamar** o birmanos propiamente dichos, de la rama lolo-birmana de las lenguas tibetobirmanas, descendieron desde Yunnan hacia el Irawadi en el siglo IX, probablemente en relación con las campañas de Nanzhao, y se instalaron en la llanura de Kyaukse, la más fértil de la zona seca gracias a sus canales. La crónica tradicional fecha la fundación de **Pagan** (Bagan) en el 849. Con **Anawrahta** (1044–1077), Pagan unificó el valle del Irawadi y, según la tradición, conquistó la ciudad mon de Thaton en 1057, un relato que **Michael Aung-Thwin** ha discutido como construcción posterior. Los reyes de Pagan adoptaron el **budismo theravada** y cubrieron la llanura con más de 2.000 templos y estupas conservados. La **inscripción de Myazedi** (1113), en pyu, mon, birmano antiguo y pali, es la «piedra de Rosetta» que permitió descifrar el pyu. El reino se hundió tras las invasiones mongolas de 1287. Véase la ficha del [[entidad-HIST-Q888574|reino de Pagan]].
+Los **bamar** o birmanos propiamente dichos, de la rama lolo-birmana de las lenguas tibetobirmanas, descendieron desde Yunnan hacia el Irawadi en el siglo IX, probablemente en relación con las campañas de Nanzhao, y se instalaron en la llanura de Kyaukse, la más fértil de la zona seca gracias a sus canales. La crónica tradicional fecha la fundación de **Pagan** (Bagan) en el 849. Con **Anawrahta** (1044–1077), Pagan unificó el valle del Irawadi y, según la tradición, conquistó la ciudad mon de Thaton en 1057, un relato que **Michael Aung-Thwin** ha discutido como construcción posterior. Los reyes de Pagan adoptaron el **budismo theravada** y cubrieron la llanura con más de 2.000 templos y estupas conservados. La **inscripción de Myazedi** (1112 o 1113), en pyu, mon, birmano antiguo y pali, es la «piedra de Rosetta» que permitió descifrar el pyu. El reino se hundió tras las invasiones mongolas de 1287. Véase la ficha del [[entidad-HIST-Q888574|reino de Pagan]].
 
 ## Arakán
 
@@ -193,7 +193,7 @@ países: MMR, THA, MYS, IDN, BRN
 832 | Nanzhao saquea Halin
 849 | Fundación tradicional de Pagan
 1044 / 1077 | Anawrahta unifica el Irawadi
-1113 | Inscripción cuatrilingüe de Myazedi
+1112 | Inscripción cuatrilingüe de Myazedi
 1287 | Invasión mongola y fin del reino de Pagan
 1430 | Fundación de Mrauk U
 1785 | Conquista birmana de Arakán

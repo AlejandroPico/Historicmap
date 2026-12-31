@@ -2321,3 +2321,12 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Tradición oral: las genealogías de Hawái, Tonga, Pohnpei, Aotearoa y Rapa Nui se cuentan como tradición y las fechas se dan por radiocarbono o torio.
 - Mapa: `HIST-Q154667` y `HIST-Q4962` Georgia, `HIST-Q2622868` Armenia bagrátida, `CILICIA-PRINCIPALITY`, `CILICIA-KINGDOM`, `TREBIZOND`, `HIST-Q187985` y `HIST-Q521263` Tíbet, `REFERENCE-TUI-TONGA-EMPIRE` (900–1200), `CULTURE-HAWAII`, `CULTURE-RAPA-NUI`, `CULTURE-MAORI-2565AD9A` (desde 1250), `CULTURE-PAPUANS-F13CA8F8`, `CULTURE-AUSTRALIA`, `CULTURE-TASMANIA`. Sin contorno en el atlas: Polinesia oriental, Micronesia, Fiyi, Samoa y Nepal.
 - Por revisar en P25: fechas del poblamiento de Hawái y Rapa Nui, orden y años de los reyes de Guge, población de Ani, causa de la erupción de 1458–1459 y relación con Kuwae.
+
+## 153. Enciclopedia · P16-I · Panoramas 1000–1450 y cierre de P16 · 0.126.0 · 31/12/2026
+
+- 6 páginas en `historia/panoramas/`: `mongoles-ciudades.md` (id `historia-panorama-1001-1450`, orden 12) y `siglo-11-dc.md` a `siglo-15-dc.md` (ids `historia-panorama-siglo-11-dc` … `-15-dc`, orden 50–54). Medios en `medios/historia-p16i/` (6, menos de 1 MB).
+- El siglo XV se ha escrito entero (1401–1500) para que «El mundo en *año*» no tenga un hueco entre 1451 y 1500. La segunda mitad resume hechos que tendrán página propia en P17; al escribir P17 hay que contrastarla y enlazarla. En P17-G faltan solo los siglos XVI y XVII y el panorama de época.
+- Cada siglo tiene una tabla «Fechas del siglo» pensada para los anales de P24.
+- Repaso de coherencia: se han comparado las líneas de tiempo de las páginas de P16 entre sí y con las fichas de culturas. Corregido: Triple Alianza y Myazedi en dos fichas de `prehistoria/culturas`; Corán de Ibn al-Bawwab (391 de la hégira, 1000–1001) y quiebra de los Bardi (1346) en tres cronologías. Se dejan dos diferencias de un año que dependen de la fuente: nacimiento de Saladino (1137 o 1138) y Pabellón de Oro (se empieza en 1397, se termina en 1398).
+- Fuentes: los hechos salen de las páginas de P16 y se han cotejado con ellas; los DOI, contra Crossref. Del trabajo de Broadberry, Guan y Li se ha leído el resumen y artículos divulgativos de los autores.
+- Por revisar en P25: poblaciones de ciudades, porcentaje de muertos por la peste fuera de Europa, comparación de renta por habitante y datación del mapa de Ebstorf.

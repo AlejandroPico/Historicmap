@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 31 de diciembre de 2026.
-- **Versión:** 0.125.0.
-- **Enciclopedia:** 1.376 páginas, ≈ 5,5 millones de palabras y ≈ 42.300 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.126.0.
+- **Enciclopedia:** 1.382 páginas, ≈ 5,5 millones de palabras y ≈ 43.300 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 empezada (218 páginas) |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 cerrada (224 páginas) |
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P16-I · Panoramas de época y de siglo, 1000–1450.
+**Siguiente paso:** P17-A · Caída de Constantinopla e Imperio otomano, 1450–1650.
 
 ---
 
@@ -297,7 +297,7 @@ Cada fase histórica entrega para su intervalo:
 - [x] P15-E · Ghana, Swahili, Kanem; maya clásico tardío, Tiahuanaco y Wari (0.112.0, 16 páginas: síntesis de África, Ghana, Gao y las rutas del Sahara, Kanem, Igbo-Ukwu, costa suajili, Etiopía, Nubia cristiana; mayas del Clásico tardío, Palenque, Copán y las cortes, Clásico terminal y Chichén Itzá, Epiclásico, Wari, Tiwanaku, costa norte, Andes del norte, Amazonia y Caribe, Norteamérica).
 - [x] P15-F · Panoramas del 600 al 1000 (0.113.0, 5 páginas: 1 de época —los califatos y los Tang— y 4 de siglo, VII–X, con tablas de más de 60 fechas para P24).
 
-### P16 · 1000–1450 🟡 (~250)
+### P16 · 1000–1450 ✅ (0.114.0–0.126.0 · 224 páginas, ≈ 746.000 palabras)
 
 - [x] P16-A, 1.ª parte · Cruzadas, Sacro Imperio, papado, Francia e Inglaterra (0.114.0, 16 páginas: síntesis de Europa occidental 1000–1450; las Cruzadas, la primera, los Estados latinos de Oriente, las órdenes militares, Saladino y la tercera, la cuarta y el Imperio latino, las del siglo XIII; reforma gregoriana e investiduras, monarquía papal y herejías, Aviñón y el Cisma; Sacro Imperio 1024–1250 y 1250–1450; Francia de los Capetos; Inglaterra 1066–1216 y 1216–1450).
 - [x] P16-A, 2.ª parte · Italia, Bizancio, Europa central, del este y del norte, sociedad y cultura (0.115.0, 19 páginas: normandos y reino de Sicilia, comunas y señorías, Florencia, Venecia y Génova; Bizancio 1025–1204 y 1204–1453; Balcanes, Hungría, Polonia y Lituania, Bohemia, la Rus, Escandinavia; campesinos, ciudades y comercio, universidades y escolástica, románico y gótico, literatura, mujeres, judíos).
@@ -311,7 +311,7 @@ Cada fase histórica entrega para su intervalo:
 - [x] P16-G · América 1000–1450 (0.123.0, 28 páginas: síntesis de América; toltecas, Mayapán, mayas del altiplano, mixtecos y zapotecos, purépechas, costa del Golfo, cuenca de México, mexicas, vida en Tenochtitlan, dioses y códices; Chimor, costa central y sur del Perú, señoríos de la sierra, Andes septentrionales, incas tempranos; muiscas y taironas, istmo, Amazonia, cono sur, Caribe; Cahokia, misisipianos, Chaco y Mesa Verde, hohokam y Paquimé, bosques y llanuras, costa del Pacífico, thule).
 - [x] P16-H, 1.ª parte · Oriente Próximo islámico y Magreb, 1000–1450 (0.124.0, 28 páginas: síntesis del mundo islámico; selyúcidas, Alamut, karajánidas y Corasmia, Rum, turcomanos, otomanos hasta 1402 y hasta 1451, Bagdad, fatimíes, zenguíes y ayubíes, mamelucos en dos páginas, El Cairo y Damasco, Arabia, Yemen; ziríes y hammadíes, meriníes, háfsidas, ziyánidas; Ibn Battuta, Ibn Jaldún; ciencia, medicina y técnica, religión y saber, literatura, arte, sociedad).
 - [x] P16-H, 2.ª parte · Cáucaso, Himalaya y Oceanía, 1000–1450 (0.125.0, 24 páginas: Armenia y Georgia 600–1020, Ani, Armenia 1045–1450, Cilicia, Georgia en tres páginas, Trebisonda; Guge y Ladakh, el Tíbet 1000–1240 y 1240–1450 y su cultura, Nepal; síntesis de Oceanía, navegación, Tonga–Samoa–Fiyi, Polinesia oriental, Hawái, Rapa Nui, Aotearoa, Micronesia, Nan Madol, Melanesia y Nueva Guinea, Australia).
-- [ ] P16-I · Panoramas de época y de siglo, 1000–1450 (los anales anuales pasan a P24).
+- [x] P16-I · Panoramas de época y de siglo, 1000–1450 (0.126.0, 6 páginas: 1 de época —los mongoles y las ciudades— y 5 de siglo, XI–XV, con tablas de más de 60 fechas para P24; el siglo XV va entero, hasta 1500).
 
 ### P17 · 1450–1650 ⬜ (~260); posible división
 
@@ -321,7 +321,7 @@ Cada fase histórica entrega para su intervalo:
 - [ ] P17-D · Renacimiento, Reforma y Contrarreforma, Guerra de los Treinta Años.
 - [ ] P17-E · Ming, Japón Sengoku y Tokugawa, Mogoles (Babur, Akbar), Safávidas.
 - [ ] P17-F · Songhai, Kongo, trata atlántica.
-- [ ] P17-G · Panoramas de época y de siglo, 1450–1650 (los anales anuales pasan a P24).
+- [ ] P17-G · Panoramas de época y de los siglos XVI y XVII (el XV se hizo en P16-I y habrá que contrastarlo con las páginas de P17; los anales anuales pasan a P24).
 
 ### P18 · 1650–1789 ⬜ (~220)
 
