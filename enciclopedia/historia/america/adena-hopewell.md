@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: anónimos
   Predecesor: Arcaico tardío y Woodland temprano
   Sucesor: Hopewell pleno (hasta ≈ 400 d. C.) y Woodland tardío
-relacionados: [historia-poverty-point-arcaico, cultura-cultura-de-los-monticulos-poverty-point-adena-y-hopewell, cultura-woodland-medio-del-sureste, cultura-pueblos-pueblo-y-mogollon, cultura-cazadores-de-bisontes-de-las-llanuras, cultura-cazadores-recolectores-arcaicos-de-norteamerica, historia-america-formativo]
+relacionados: [historia-poverty-point-arcaico, cultura-cultura-de-los-monticulos-poverty-point-adena-y-hopewell, cultura-woodland-medio-del-sureste, cultura-pueblos-pueblo-y-mogollon, cultura-cazadores-de-bisontes-de-las-llanuras, cultura-cazadores-recolectores-arcaicos-de-norteamerica, historia-america-formativo, historia-bosques-llanuras-1000-1450, historia-misisipianos-1100-1450]
 fuentes:
   - titulo: UNESCO · Hopewell Ceremonial Earthworks (2023)
     url: https://whc.unesco.org/en/list/1689
@@ -113,7 +113,7 @@ El **cobre** nativo del lago Superior, martillado en frío y recocido, se convir
 
 Alrededor de muchos túmulos se cavó un foso circular con el terraplén **por fuera**, al revés que en una fortaleza. Tienen entre 20 y 200 m de diámetro y una entrada. Servían para separar un interior de un exterior. En **Winchester Farm**, en Kentucky, un estudio de 2021 mostró que uno de ellos se hizo, se usó y se rellenó de forma ritual en momentos espaciados. De esos círculos deriva, a mayor escala, la geometría de Hopewell.
 
-El **Serpent Mound**, en el condado de Adams, con su cuerpo ondulado de más de 400 m, ha oscilado entre Adena y la cultura Fort Ancient, posterior en más de mil años. **William Romain** y **Edward Herrmann** defienden una construcción hacia el **300 a. C.** con reparaciones posteriores, y Lepper, que ve en la serpiente un mito siouano medieval, la mantiene hacia el 1070 d. C. La ficha cultural expone el debate; sigue sin resolverse.
+El [[historia-bosques-llanuras-1000-1450|**Serpent Mound**]], en el condado de Adams, con su cuerpo ondulado de más de 400 m, ha oscilado entre Adena y la cultura Fort Ancient, posterior en más de mil años. **William Romain** y **Edward Herrmann** defienden una construcción hacia el **300 a. C.** con reparaciones posteriores, y Lepper, que ve en la serpiente un mito siouano medieval, la mantiene hacia el 1070 d. C. La ficha cultural expone el debate; sigue sin resolverse.
 
 El mapa del atlas ofrece [[@CULTURE-ADENA-CULTURE-4EB5EEF5 -300|el ámbito de Adena hacia el 300 a. C.]]
 

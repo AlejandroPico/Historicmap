@@ -18,7 +18,7 @@ ficha:
   Gobernantes destacados: anónimos; Señor de Sipán, Viejo Señor de Sipán, Señora de Cao, Señor de Úcupe, sacerdotisas de San José de Moro
   Predecesor: Cupisnique, Salinar, Gallinazo (Virú)
   Sucesor: Lambayeque o Sicán y, después, Chimú
-relacionados: [historia-paracas-nazca-inicios, cultura-culturas-andinas-paracas-nazca-moche-y-senorios, historia-nazca-lima-tiwanaku-recuay, historia-formativo-andino, historia-chavin, historia-estado-ciudad, historia-andes-norte-amazonia-caribe-600-1000, historia-wari]
+relacionados: [historia-paracas-nazca-inicios, cultura-culturas-andinas-paracas-nazca-moche-y-senorios, historia-nazca-lima-tiwanaku-recuay, historia-formativo-andino, historia-chavin, historia-estado-ciudad, historia-andes-norte-amazonia-caribe-600-1000, historia-wari, historia-chimor-chan-chan]
 fuentes:
   - titulo: Koons, M. L. et al. (2024) · Moche chronology of ancient Peru. Bayesian assessment of radiocarbon dates and ceramic styles from north to south. Quaternary International
     doi: 10.1016/j.quaint.2024.05.008
@@ -258,7 +258,7 @@ Al mismo tiempo entran modas extranjeras. En las tumbas de Moro hay cerámica **
 
 **Wari.** Su influencia ideológica es visible. Su dominio militar, no.
 
-**Continuidad.** En Lambayeque, de los mismos valles y con técnicas parecidas, surge hacia 850–900 la sociedad **Sicán**, y en el de Moche, los **chimúes**. **Sutter** no encuentra un reemplazo de población. Lo que termina es una religión de señores.
+**Continuidad.** En Lambayeque, de los mismos valles y con técnicas parecidas, surge hacia 850–900 la sociedad **Sicán**, y en el de Moche, los [[historia-chimor-chan-chan|**chimúes**]]. **Sutter** no encuentra un reemplazo de población. Lo que termina es una religión de señores.
 :::
 
 ## Después

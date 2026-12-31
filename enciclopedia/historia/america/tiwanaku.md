@@ -20,7 +20,7 @@ ficha:
   Patrimonio mundial: "2000"
   Predecesor: "centros del Formativo del Titicaca"
   Sucesor: "señoríos aimaras: collas, lupacas, pacajes"
-relacionados: [historia-wari, historia-nazca-lima-tiwanaku-recuay, historia-andes-norte-amazonia-caribe-600-1000, cultura-culturas-andinas-paracas-nazca-moche-y-senorios]
+relacionados: [historia-wari, historia-nazca-lima-tiwanaku-recuay, historia-andes-norte-amazonia-caribe-600-1000, cultura-culturas-andinas-paracas-nazca-moche-y-senorios, historia-senorios-andinos-1000-1450, historia-incas-origen-1000-1450, historia-cono-sur-1000-1450]
 fuentes:
   - titulo: Janusek, J. W. (2008) · Ancient Tiwanaku. Cambridge, Cambridge University Press
   - titulo: Marsh, E. J. et al. (2023) · The center cannot hold. A Bayesian chronology for the collapse of Tiwanaku. PLOS ONE 18

@@ -19,7 +19,7 @@ ficha:
   Economía: ganado, cereal, arenque de Escania, bacalao de Bergen, hierro y cobre suecos
   Leyes: provinciales en los tres reinos; código nacional en Noruega (1274) y Suecia (h. 1350)
   Fuentes principales: Adán de Bremen, Saxo Gramático, Snorri Sturluson, sagas contemporáneas, Eufemiavisor, Crónica de Erico, cartas y diplomas
-relacionados: [historia-vikingos, historia-vikingos-atlantico-norte, historia-sacro-imperio-1250-1450, historia-inglaterra-1066-1216, historia-rus-1054-1462, historia-ordenes-militares, historia-europa-occidental-1000-1450, historia-literatura-medieval, historia-peste-negra]
+relacionados: [historia-vikingos, historia-vikingos-atlantico-norte, historia-sacro-imperio-1250-1450, historia-inglaterra-1066-1216, historia-rus-1054-1462, historia-ordenes-militares, historia-europa-occidental-1000-1450, historia-literatura-medieval, historia-peste-negra, historia-thule-inuit-1000-1450]
 fuentes:
   - titulo: Saxo Gramático · Gesta Danorum (≈ 1208)
   - titulo: Snorri Sturluson · Heimskringla (≈ 1230)

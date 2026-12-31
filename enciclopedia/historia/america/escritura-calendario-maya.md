@@ -16,7 +16,7 @@ ficha:
   Textos conservados: más de diez mil, sobre piedra, estuco, cerámica, hueso, concha y madera; cuatro libros
   Comienzo de la cuenta larga: 11 de agosto de 3114 a. C. (13.0.0.0.0 4 Ajaw 8 Kumk'u, correlación 584283)
   Ciclos principales: 260 días, 365 días, 18.980 días (Rueda Calendárica) y 1.872.000 días (13 b'ak'tunes)
-relacionados: [historia-mayas-clasico-temprano, historia-mayas-preclasico-tardio, entidad-MAYA-TIKAL, entidad-MAYA-COPAN, historia-invencion-escritura, historia-zapotecos-oaxaca-formativo, historia-teotihuacan, historia-olmecas-la-venta]
+relacionados: [historia-mayas-clasico-temprano, historia-mayas-preclasico-tardio, entidad-MAYA-TIKAL, entidad-MAYA-COPAN, historia-invencion-escritura, historia-zapotecos-oaxaca-formativo, historia-teotihuacan, historia-olmecas-la-venta, historia-mayas-yucatan-1000-1450, historia-mayas-altiplano-1000-1450, historia-dioses-calendario-codices]
 fuentes:
   - titulo: Coe, M. D. (2012) · Breaking the Maya Code. 3.ª ed. Thames and Hudson
   - titulo: Houston, S. D., Robertson, J. y Stuart, D. (2000) · The Language of Classic Maya Inscriptions. Current Anthropology 41
@@ -282,7 +282,7 @@ El 22 de diciembre fue 13.0.0.0.1.
 
 En los pueblos **k'iche'**, **ixil** o **mam** de Guatemala, los *ajq'ij*, «los del día», llevan la cuenta de 260 sin interrupción conocida. **Barbara Tedlock**, que se formó como una de ellos en Momostenango, describió en 1982 cómo el calendario sirve para curar, aconsejar y recordar a los difuntos. Coincide día por día con el de los textos antiguos.
 
-La escritura sí se perdió. A comienzos del siglo XVIII no quedaba quien la leyera, y los mayas escribían desde hacía mucho sus libros en alfabeto latino, el ***Popol Vuh*** en k'iche' y los *Chilam Balam* en yucateco. Desde los talleres de Schele y sus colegas **Kathryn Josserand** y **Nicholas Hopkins**, varias generaciones de maestras, artistas y epigrafistas mayas la han recuperado. Se han vuelto a tallar estelas con fechas del siglo XXI. En las escuelas se enseñan los números de barras y puntos, y sirven para entender por qué en nuestro sistema el lugar de una cifra importa.
+La escritura sí se perdió. A comienzos del siglo XVIII no quedaba quien la leyera, y los mayas escribían desde hacía mucho sus libros en alfabeto latino, el [[historia-mayas-altiplano-1000-1450|***Popol Vuh***]] en k'iche' y los *Chilam Balam* en yucateco. Desde los talleres de Schele y sus colegas **Kathryn Josserand** y **Nicholas Hopkins**, varias generaciones de maestras, artistas y epigrafistas mayas la han recuperado. Se han vuelto a tallar estelas con fechas del siglo XXI. En las escuelas se enseñan los números de barras y puntos, y sirven para entender por qué en nuestro sistema el lugar de una cifra importa.
 
 En el atlas, las ciudades que escribieron estos textos se muestran como comunidades [[@REFERENCE-MAYA-CITY-STATES -280|hacia el 280 a. C.]], cuando se pintó el 7 Venado de San Bartolo, [[@REFERENCE-MAYA-CITY-STATES 357|en el 357]], año del cero de Uaxactún, y [[@HIST-Q28567 750|en torno al 750]], cuando la escritura pública alcanzó su máximo.
 

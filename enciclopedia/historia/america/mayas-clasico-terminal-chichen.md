@@ -20,7 +20,7 @@ ficha:
   Causas: "guerra, exceso de nobles, sequías repetidas, cambio de rutas y pérdida de fe en los reyes, con peso distinto en cada lugar"
   Última fecha de Cuenta Larga: "909, en Toniná; en el norte hay textos hasta 998"
   Sucesor: "Mayapán, los itzaes del Petén, los reinos del altiplano de Guatemala"
-relacionados: [historia-mayas-clasico-tardio, historia-palenque-copan-corte-maya, historia-epiclasico-mesoamerica, historia-escritura-calendario-maya, historia-mayas-clasico-temprano, historia-teotihuacan]
+relacionados: [historia-mayas-clasico-tardio, historia-palenque-copan-corte-maya, historia-epiclasico-mesoamerica, historia-escritura-calendario-maya, historia-mayas-clasico-temprano, historia-teotihuacan, historia-mayas-yucatan-1000-1450, historia-mayas-altiplano-1000-1450, historia-toltecas-tula]
 fuentes:
   - titulo: Aimers, J. J. (2007) · What Maya Collapse? Terminal Classic Variation in the Maya Lowlands. Journal of Archaeological Research 15
     doi: 10.1007/s10814-007-9015-x
@@ -192,7 +192,7 @@ Después cambia todo. Al norte se nivela una plataforma inmensa y sobre ella se 
 ![Chacmool](medios/historia-p15e2/chichen-chacmool.jpg "Chacmool y serpientes emplumadas en lo alto del Templo de los Guerreros. Foto: Bjørn Christian Tørrissen, CC BY-SA 3.0")
 
 :::debate ¿Toltecas en Yucatán?
-En 1887, **Désiré Charnay** comparó Chichén con **Tula**, a mil doscientos kilómetros, cerca de la Ciudad de México. El parecido no es casual: el mismo patio de columnas, los mismos chacmoles, los mismos jaguares devorando corazones.
+En 1887, **Désiré Charnay** comparó Chichén con [[historia-toltecas-tula|**Tula**]], a mil doscientos kilómetros, cerca de la Ciudad de México. El parecido no es casual: el mismo patio de columnas, los mismos chacmoles, los mismos jaguares devorando corazones.
 
 **La conquista.** Las crónicas aztecas contaban que el rey-sacerdote **Quetzalcóatl** se fue de Tula hacia el este. Las mayas, que **K'uk'ulkan** llegó desde el oeste. Encajaba demasiado bien, y durante un siglo se enseñó como historia. Los toltecas habrían conquistado Chichén en el 987.
 

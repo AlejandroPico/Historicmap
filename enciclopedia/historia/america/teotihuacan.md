@@ -19,7 +19,7 @@ ficha:
   Gobernantes destacados: ninguno conocido por fuentes locales; los textos mayas nombran a «Búho Lanzadardos» (≈ 374–439), que quizá reinó aquí
   Predecesor: la ciudad de las fases Patlachique y Tzacualli
   Sucesor: comunidades de la fase Coyotlatelco; Cholula, Cacaxtla, Xochicalco y, más tarde, Tula
-relacionados: [historia-monte-alban-teotihuacan-inicios, cultura-teotihuacan-veracruz-y-senorios-mesoamericanos, historia-mayas-clasico-temprano, historia-monte-alban-clasico-occidente-golfo, historia-escritura-calendario-maya, historia-estado-ciudad, prehistoria-mesoamerica-neolitica, historia-epiclasico-mesoamerica]
+relacionados: [historia-monte-alban-teotihuacan-inicios, cultura-teotihuacan-veracruz-y-senorios-mesoamericanos, historia-mayas-clasico-temprano, historia-monte-alban-clasico-occidente-golfo, historia-escritura-calendario-maya, historia-estado-ciudad, prehistoria-mesoamerica-neolitica, historia-epiclasico-mesoamerica, historia-mexicas-1325-1450, historia-dioses-calendario-codices, historia-toltecas-tula]
 fuentes:
   - titulo: Cowgill, G. L. (2015) · Ancient Teotihuacan. Early Urbanism in Central Mexico. Cambridge University Press
     doi: 10.1017/cbo9781139046817
@@ -209,7 +209,7 @@ Se conservan cientos de murales, y son la mejor entrada en el modo de pensar teo
 
 ![Mural de Tepantitla](medios/historia-p14f1/tepantitla-tlalocan.jpg "El ser frontal y la montaña de agua de Tepantitla, en una reproducción del mural. Foto: Escocia1, CC BY-SA 3.0")
 
-El más famoso está en **Tepantitla**. Un ser frontal, con tocado de ave y manos que derraman agua, preside el muro. Debajo, decenas de figurillas juegan a la pelota con palo, cazan mariposas, nadan y lloran en torno a una montaña de la que brota un río. **Alfonso Caso** lo identificó en 1942 con el **Tlalocan**, el paraíso de los ahogados que describían los mexicas. Hoy se prefiere hablar de una montaña florida o de los rituales y juegos que se celebraban en la ciudad.
+El más famoso está en **Tepantitla**. Un ser frontal, con tocado de ave y manos que derraman agua, preside el muro. Debajo, decenas de figurillas juegan a la pelota con palo, cazan mariposas, nadan y lloran en torno a una montaña de la que brota un río. **Alfonso Caso** lo identificó en 1942 con el **Tlalocan**, el paraíso de los ahogados que [[historia-dioses-calendario-codices|describían los mexicas]]. Hoy se prefiere hablar de una montaña florida o de los rituales y juegos que se celebraban en la ciudad.
 
 ### ¿Una Gran Diosa?
 
@@ -288,7 +288,7 @@ Después del incendio, la ciudad perdió al menos la mitad de sus habitantes. Qu
 
 ## Recuerdo y excavación
 
-Los **mexicas** peregrinaban a las ruinas setecientos años después. Les pusieron nombre, situaron allí el nacimiento del sol, recogieron máscaras para enterrarlas en el Templo Mayor y copiaron su talud-tablero en pequeños santuarios. Fueron, a su manera, los primeros en excavar. En 1675 **Carlos de Sigüenza y Góngora** hizo abrir un túnel junto a la pirámide de la Luna, una de las primeras exploraciones documentadas del continente.
+Los [[historia-mexicas-1325-1450|**mexicas**]] peregrinaban a las ruinas setecientos años después. Les pusieron nombre, situaron allí el nacimiento del sol, recogieron máscaras para enterrarlas en el Templo Mayor y copiaron su talud-tablero en pequeños santuarios. Fueron, a su manera, los primeros en excavar. En 1675 **Carlos de Sigüenza y Góngora** hizo abrir un túnel junto a la pirámide de la Luna, una de las primeras exploraciones documentadas del continente.
 
 **Batres** trabajó desde los años ochenta del siglo XIX con más energía que método. **Manuel Gamio** publicó en 1922 *La población del valle de Teotihuacán*, un estudio que unía la ciudad antigua, los pueblos coloniales y los campesinos vivos, y que fundó la antropología mexicana. **Sigvald Linné** excavó conjuntos en 1932. Las grandes obras de **Ignacio Bernal** (1962–1964) dejaron la calzada como se ve, con reconstrucciones muy criticadas. El **mapa de Millon**, publicado en 1973, con más de cinco mil parcelas recorridas a pie, cambió de golpe el asunto, porque demostró que alrededor de los templos había una ciudad. En 1987 el sitio entró en la lista del Patrimonio Mundial.
 

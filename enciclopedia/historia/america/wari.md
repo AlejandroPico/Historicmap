@@ -20,7 +20,7 @@ ficha:
   Escritura: "ninguna; quipus de cordeles forrados de color"
   Predecesor: "Huarpa, con aportes de Nazca y del Altiplano"
   Sucesor: "señoríos regionales; chancas, incas"
-relacionados: [historia-tiwanaku, historia-nazca-lima-tiwanaku-recuay, historia-moche, historia-andes-norte-amazonia-caribe-600-1000, cultura-culturas-andinas-paracas-nazca-moche-y-senorios]
+relacionados: [historia-tiwanaku, historia-nazca-lima-tiwanaku-recuay, historia-moche, historia-andes-norte-amazonia-caribe-600-1000, cultura-culturas-andinas-paracas-nazca-moche-y-senorios, historia-senorios-andinos-1000-1450, historia-incas-origen-1000-1450, historia-costa-central-sur-peru-1000-1450]
 fuentes:
   - titulo: Isbell, W. H. (2016) · Wari (Huari) culture. En The Encyclopedia of Empire. Chichester, Wiley
     doi: 10.1002/9781118455074.wbeoe080
@@ -184,7 +184,7 @@ En **2024**, **Ryan Williams**, con colegas de varias de esas posiciones, reuni�
 En el valle de **Chicha-Soras**, el equipo de Meddens ha descrito en 2024 cómo era obedecer: siete aldeas nuevas de colonos para maíz y tejido, y otro pueblo en la puna, **Naupallacta**, dedicado a criar llamas para ellas. La producción sobrante iba a algún sitio.
 
 :::curiosidad El ídolo
-En **Pachacamac**, cerca de Lima, los incas consultaban a un oráculo de madera, un poste con dos caras. **Hernando Pizarro** entró en 1533 en su cámara oscura y contó que mandó romperlo. En 2020, **Marcela Sepúlveda** dató un poste tallado que se conserva desde 1938. Es de los siglos **VIII–IX**, de época wari, y estuvo pintado de rojo, blanco y amarillo. Durante setecientos años acudió gente a preguntarle.
+En [[historia-costa-central-sur-peru-1000-1450|**Pachacamac**]], cerca de Lima, los incas consultaban a un oráculo de madera, un poste con dos caras. **Hernando Pizarro** entró en 1533 en su cámara oscura y contó que mandó romperlo. En 2020, **Marcela Sepúlveda** dató un poste tallado que se conserva desde 1938. Es de los siglos **VIII–IX**, de época wari, y estuvo pintado de rojo, blanco y amarillo. Durante setecientos años acudió gente a preguntarle.
 :::
 
 ## El final
@@ -236,6 +236,6 @@ países: PER, BOL
 
 ## Importancia
 
-Cuando los incas empezaron a construir un Estado, en el siglo XV, encontraron hechas muchas de sus piezas. Los caminos de la sierra, los andenes de maíz, el centro provincial con una plaza para convidar, las mujeres apartadas para tejer y hacer chicha, el cordel que recuerda, los matrimonios como política. Ninguna crónica reconoce la deuda. A Cieza le hablaron de unos hombres barbados.
+Cuando [[historia-incas-origen-1000-1450|los incas]] empezaron a construir un Estado, en el siglo XV, encontraron hechas muchas de sus piezas. Los caminos de la sierra, los andenes de maíz, el centro provincial con una plaza para convidar, las mujeres apartadas para tejer y hacer chicha, el cordel que recuerda, los matrimonios como política. Ninguna crónica reconoce la deuda. A Cieza le hablaron de unos hombres barbados.
 
 La escena de Cerro Baúl explica cómo se sostenía aquello mejor que las murallas de Pikillaqta. Un señor local subía seiscientos metros a pie, bebía de un vaso hecho para él y bajaba en deuda. La última noche, los dueños de la casa bebieron ellos mismos. Rompieron la vajilla para que no pudiera servir a otro anfitrión.

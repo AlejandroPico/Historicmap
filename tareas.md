@@ -77,13 +77,14 @@ Encargo del propietario (7/11/2026): enciclopedia monumental, técnica, autocomp
 - [x] P16-D, 2.ª parte (0.120.0): Angkor y el sudeste asiático, sultanato de Delhi, sur de la India, Sri Lanka y síntesis de Asia 1000–1450, 17 páginas.
 - [x] P16-E (0.121.0): África al sur del Sahara 1000–1450, 15 páginas.
 - [x] 0.121.1: fecha automática en «Acerca de» y entrega P16-H añadida al plan.
-- [x] P16-F (0.122.0): Peste Negra y Guerra de los Cien Años, 18 páginas. Siguiente: P16-G (plan en PLAN.md).
+- [x] P16-F (0.122.0): Peste Negra y Guerra de los Cien Años, 18 páginas.
+- [x] P16-G (0.123.0): América 1000–1450, 28 páginas. Siguiente: P16-H (plan en PLAN.md).
 - [x] 0.91.0: estrellas en el globo en todas las épocas, superficie glacial del Pleistoceno y tierras emergidas por la bajada del mar.
 - [x] P10-G (29/11/2026): primeros metales, 6 páginas. P10-H en curso: 112 fichas de familias de culturas del mapa.
 - [x] P08 · «Tectónica de placas y cratones» rehecha con cortes interactivos (0.69.0).
 - [ ] P05–P25 y opcionales PX1/PX2 según el plan.
 
-Riesgo anotado: el sitio publicado ocupa ≈1,3 GB (límite recomendado de Pages: 1 GB). Si el despliegue vuelve a agotar el plazo, relanzar el trabajo; a medio plazo conviene sacar retratos/datos pesados de Pages.
+Riesgo anotado: el sitio publicado ocupa ≈2,5 GB en 0.123.0 (1,3 GB son imágenes de la enciclopedia; límite recomendado de Pages: 1 GB). Si el despliegue vuelve a agotar el plazo, relanzar el trabajo; a medio plazo conviene sacar retratos/datos pesados de Pages.
 
 Pendientes conocidos tras P01: el contenido heredado de Tierra/ conserva su redacción anterior hasta las fases P03–P10; las 177 unidades geológicas sin página propia muestran una ficha generada; las fichas del mapa aún no enlazan a las fichas de dirigentes (P02). En el entorno de trabajo, varias esperas de carga del globo agotan su tiempo también con 0.56.0; CI es la referencia.
 

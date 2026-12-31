@@ -18,7 +18,7 @@ ficha:
   Economía: "riego, pesca, metalurgia, concha Spondylus, maíz, yuca y árboles frutales"
   Predecesor: "Moche; Jama-Coaque; Quimbaya clásico; Saladoide en las Antillas"
   Sucesor: "Chimú; manteños; taironas y muiscas; taínos y lucayos"
-relacionados: [historia-moche, historia-wari, historia-nazca-lima-tiwanaku-recuay, historia-epiclasico-mesoamerica, cultura-pueblos-amazonicos-y-tupies, cultura-arahuacos-tainos-y-kalinagos]
+relacionados: [historia-moche, historia-wari, historia-nazca-lima-tiwanaku-recuay, historia-epiclasico-mesoamerica, cultura-pueblos-amazonicos-y-tupies, cultura-arahuacos-tainos-y-kalinagos, historia-chimor-chan-chan, historia-andes-septentrionales-1000-1450, historia-muiscas-taironas-1000-1450, historia-istmo-centroamericano-1000-1450, historia-amazonia-1000-1450, historia-caribe-1000-1450, historia-america-1000-1450]
 fuentes:
   - titulo: Shimada, I. et al. (2003) · Sicán. En Grove Art Online. Oxford University Press
     doi: 10.1093/gao/9781884446054.article.t078493
@@ -72,7 +72,7 @@ Fuera de los dos grandes Estados de la sierra, la América del Sur de los siglos
 
 La historia de los **moche** termina entre el 750 y el 850 en su [[historia-moche|propia página]]. En **San José de Moro**, donde se enterraba a las sacerdotisas, **Luis Jaime Castillo** ha seguido lo que ocurrió en las tumbas. A partir del siglo VII entran en ellas cántaros **wari**, como un lujo. En el VIII, los alfareros locales copian los colores de Ayacucho sobre formas mochicas. Hacia el 850 ya no se pinta a la sacerdotisa. Hay vajillas de cinco o seis procedencias en una misma tumba, con mucha cerámica de **Cajamarca**, y ningún estilo manda.
 
-En el valle de Moche, junto al mar, unos señores construyen entonces en la playa el primer palacio de adobe de **Chan Chan**. El Estado **chimú** que saldrá de allí es asunto de la época siguiente. En el atlas, [[@CULTURE-MOCHE 700|los moche hacia el 700]] y [[@HIST-Q581741 950|Chimor en 950]].
+En el valle de Moche, junto al mar, unos señores construyen entonces en la playa el primer palacio de adobe de **Chan Chan**. El Estado [[historia-chimor-chan-chan|**chimú**]] que saldrá de allí es asunto de la época siguiente. En el atlas, [[@CULTURE-MOCHE 700|los moche hacia el 700]] y [[@HIST-Q581741 950|Chimor en 950]].
 
 ### Sicán
 
@@ -98,7 +98,7 @@ Hacia el **1050–1100**, tras una sequía y unas inundaciones, alguien amonton�
 
 ## Los que bajaban a por la concha
 
-Al norte del golfo de Guayaquil, el mar es cálido. Allí vive el *Spondylus*, a entre quince y treinta metros de profundidad, y allí vivían los **manteños**, desde el siglo VII u VIII en unas aldeas y con plenitud desde el 850 más o menos. Tenían pueblos con casas de cimientos de piedra, **asientos** en forma de U sostenidos por hombres agachados y terrazas con pozos que recogían la niebla de los cerros.
+Al norte del golfo de Guayaquil, el mar es cálido. Allí vive el *Spondylus*, a entre quince y treinta metros de profundidad, y allí vivían los [[historia-andes-septentrionales-1000-1450|**manteños**]], desde el siglo VII u VIII en unas aldeas y con plenitud desde el 850 más o menos. Tenían pueblos con casas de cimientos de piedra, **asientos** en forma de U sostenidos por hombres agachados y terrazas con pozos que recogían la niebla de los cerros.
 
 Eran el pueblo marinero de Sudamérica. Las **balsas** de troncos con vela y varias orzas que se subían y bajaban para gobernarlas sorprendieron a los españoles en 1526, cuando dieron con una en alta mar, cargada. **Leslie Dewan** y **Dorothy Hosler** calcularon en 2008 su resistencia, su desplazamiento y cuánto tardaba la madera en empaparse. Una balsa podía llevar entre diez y treinta toneladas hasta México, ida y vuelta dos veces, antes de que los teredos la inutilizaran. Por esa vía llegó allí [[historia-epiclasico-mesoamerica|la metalurgia]].
 
@@ -114,7 +114,7 @@ Al norte de Ecuador no hubo imperios ni pirámides. Hubo, en cambio, los mejores
 
 El estilo más célebre, el **Quimbaya** clásico del Cauca medio, se había agotado hacia el **600**. Sus señores desnudos, de ojos cerrados, guardaban en frascos de oro la **cal** para mascar coca. El mayor conjunto, ciento veintidós piezas de una tumba saqueada en 1890, lo regaló un presidente colombiano a la reina de España, y Colombia lo reclama. Después del 800, en la misma región, los pueblos son más grandes, los objetos más toscos y las tumbas más numerosas. Los especialistas no están seguros de si llegó otra gente o cambiaron las costumbres.
 
-En el altiplano de Bogotá empieza hacia el **800–1000** el periodo **muisca**, con aldeas de labradores de maíz y papa que explotaban la **sal** de Zipaquirá. En la Sierra Nevada de Santa Marta, a la vez, los antepasados de los **taironas** subieron desde la costa y tallaron terrazas en laderas por las que hoy cuesta caminar. **Teyuna**, la *Ciudad Perdida*, tiene unas doscientas, unidas por escaleras de losas. Se empezó en torno al siglo VII, y los saqueadores la encontraron en 1972. Los **kogui**, que viven al lado, dicen que nunca estuvo perdida.
+En el altiplano de Bogotá empieza hacia el **800–1000** el periodo [[historia-muiscas-taironas-1000-1450|**muisca**]], con aldeas de labradores de maíz y papa que explotaban la **sal** de Zipaquirá. En la Sierra Nevada de Santa Marta, a la vez, los antepasados de los **taironas** subieron desde la costa y tallaron terrazas en laderas por las que hoy cuesta caminar. [[historia-muiscas-taironas-1000-1450|**Teyuna**, la *Ciudad Perdida*]], tiene unas doscientas, unidas por escaleras de losas. Se empezó en torno al siglo VII, y los saqueadores la encontraron en 1972. Los **kogui**, que viven al lado, dicen que nunca estuvo perdida.
 
 ### Panamá y Costa Rica
 
@@ -122,13 +122,13 @@ En **Sitio Conte**, en la provincia panameña de Coclé, un río destapó a prin
 
 En el poblado vecino de **Cerro Juan Díaz**, un estudio de isótopos de 2025 muestra de dónde salían esas diferencias. Hasta el **700** todos comían maíz y pescado. A partir de entonces, unos y otros comen cosas distintas, y hay quien viene de fuera.
 
-En **Costa Rica**, el oro sustituyó al **jade** como adorno de los jefes hacia el 700–800. En el delta del **Diquís**, la gente tallaba **esferas** de granodiorita casi perfectas, algunas de más de dos metros y quince toneladas, y las alineaba ante las casas grandes. Quedan más de trescientas. Las de menor tamaño decoran hoy jardines y bancos. Se fechan entre el 600 y el 1500, con mucha imprecisión, porque casi todas se movieron.
+En **Costa Rica**, el oro sustituyó al **jade** como adorno de los jefes hacia el 700–800. En el delta del **Diquís**, la gente tallaba [[historia-istmo-centroamericano-1000-1450|**esferas**]] de granodiorita casi perfectas, algunas de más de dos metros y quince toneladas, y las alineaba ante las casas grandes. Quedan más de trescientas. Las de menor tamaño decoran hoy jardines y bancos. Se fechan entre el 600 y el 1500, con mucha imprecisión, porque casi todas se movieron.
 
 ## La Amazonia
 
 ### Una ciudad de tierra en Bolivia
 
-En los **Llanos de Mojos**, una sabana del tamaño de Inglaterra que se inunda la mitad del año, hay cientos de colinas en un sitio donde no debería haber ninguna. Son artificiales. En **2022**, **Heiko Prümers** y **Carla Jaimes Betancourt** publicaron el lidar de una zona de la cultura **Casarabe**, que vivió entre el **500 y el 1400**.
+En los **Llanos de Mojos**, una sabana del tamaño de Inglaterra que se inunda la mitad del año, hay cientos de colinas en un sitio donde no debería haber ninguna. Son artificiales. En **2022**, **Heiko Prümers** y **Carla Jaimes Betancourt** publicaron el lidar de una zona de la cultura [[historia-amazonia-1000-1450|**Casarabe**]], que vivió entre el **500 y el 1400**.
 
 Los dos centros mayores, **Cotoca** y **Landívar**, ocupan ciento cuarenta y siete y trescientas quince hectáreas. Los rodean varios anillos de terraplenes. En el medio hay plataformas escalonadas, edificios en forma de U y **pirámides** cónicas de hasta veintidós metros, todos orientados al nor-noroeste, quizá hacia un punto del cielo. De cada centro parten **calzadas** rectas de varios kilómetros hasta los pueblos menores, y canales que traen agua desde un lago. Los autores hablan de «urbanismo de baja densidad», la expresión que se usa para los [[historia-mayas-clasico-tardio|mayas]] y para Angkor.
 
@@ -182,7 +182,7 @@ Hacia el **600** echaron a andar otra vez. La loza se simplifica, y los arqueól
 
 En el sur de Puerto Rico, los vecinos de **Tibes** rodearon de piedra hacia el **700–900** unas plazas rectangulares y redondas construidas junto a un cementerio más antiguo. Son los primeros **bateyes**, donde se jugaba a la pelota de caucho, se bailaba y se juntaban varios pueblos. Aparecen a la vez **asientos** de madera, espátulas para vomitar antes del rito, inhaladores de *cohoba*, que es la misma **vilca** de Tiwanaku, y piedras de tres puntas con cara, los **cemíes**. Se heredaban.
 
-De esa mezcla de fiesta y antepasado saldrán los cacicazgos **taínos** que encontró Colón ([[cultura-arahuacos-tainos-y-kalinagos|arahuacos, taínos y kalinagos]]). Los que lo recibieron el 12 de octubre de 1492, los **lucayos** de las Bahamas, descendían de los que quemaron el bosque de Ábaco. En el atlas, [[@CULTURE-CARIBBEAN 750|el Caribe en 750]] y [[@CULTURE-TAINO 950|los taínos en 950]].
+De esa mezcla de fiesta y antepasado saldrán los cacicazgos [[historia-caribe-1000-1450|**taínos**]] que encontró Colón ([[cultura-arahuacos-tainos-y-kalinagos|arahuacos, taínos y kalinagos]]). Los que lo recibieron el 12 de octubre de 1492, los **lucayos** de las Bahamas, descendían de los que quemaron el bosque de Ábaco. En el atlas, [[@CULTURE-CARIBBEAN 750|el Caribe en 750]] y [[@CULTURE-TAINO 950|los taínos en 950]].
 
 ## Un cuadro
 

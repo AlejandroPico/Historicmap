@@ -18,7 +18,7 @@ ficha:
   Economía: "maíz, frijol y calabaza en el sudoeste; plantas locales y, desde el 900, maíz en el este; bisonte, salmón y ballena en otras regiones"
   Predecesor: "Basketmaker III, Hopewell y las culturas de los siglos I–VI"
   Sucesor: "Chaco clásico, hohokam clásico, Misisipiano, Thule"
-relacionados: [historia-norteamerica-1-600, historia-epiclasico-mesoamerica, cultura-pueblos-pueblo-y-mogollon, historia-vikingos-atlantico-norte]
+relacionados: [historia-norteamerica-1-600, historia-epiclasico-mesoamerica, cultura-pueblos-pueblo-y-mogollon, historia-vikingos-atlantico-norte, historia-cahokia, historia-misisipianos-1100-1450, historia-chaco-mesa-verde, historia-hohokam-paquime-1100-1450, historia-bosques-llanuras-1000-1450, historia-costa-pacifico-norteamerica-1000-1450, historia-thule-inuit-1000-1450, historia-america-1000-1450]
 fuentes:
   - titulo: Wilshusen, R. H., Schachner, G. y Allison, J. R. (eds.) (2012) · Crucible of Pueblos. The Early Pueblo Period in the Northern Southwest. Los Ángeles, Cotsen Institute
     doi: 10.2307/j.ctvdjrqmn
@@ -96,7 +96,7 @@ Los que dejaron el norte bajaron al **Chaco**, un cañón ancho, sin árboles, h
 
 La cripta del cuarto 33 estaba en el centro de esa primera construcción. **Stephen Plog** y **Carrie Heitman** defendieron en 2010 que la desigualdad en Chaco empezó con aquellos hombres, siglo y medio antes de lo admitido, y que lo que se hizo después fue rodear a unos antepasados. La genética lo confirmó, y añadió que el rango pasaba por las **mujeres**. Entre los hopis y los zuñis, los clanes siguen siendo maternos. Algunos portavoces de esos pueblos han recordado que nadie les consultó antes de analizar a sus muertos.
 
-Hacia el **900–975** llegaron al cañón **guacamayos rojos** vivos, criados a mil ochocientos kilómetros, en la costa de Veracruz o de Chiapas. Alguien los trajo a pie, de polluelos, dándoles de comer papilla. Es el primer dato seguro de un trato regular con [[historia-epiclasico-mesoamerica|Mesoamérica]], en el que se pagaba con turquesa. La gran época de Chaco, con sus caminos y sus doce grandes casas, viene después del 1020. En el atlas, [[@PUEBLO-CHACO-CULTURAL 830|el Chaco en 830]] y [[@HIST-Q478805 950|en 950]].
+Hacia el **900–975** llegaron al cañón **guacamayos rojos** vivos, criados a mil ochocientos kilómetros, en la costa de Veracruz o de Chiapas. Alguien los trajo a pie, de polluelos, dándoles de comer papilla. Es el primer dato seguro de un trato regular con [[historia-epiclasico-mesoamerica|Mesoamérica]], en el que se pagaba con turquesa. La [[historia-chaco-mesa-verde|gran época de Chaco]], con sus caminos y sus doce grandes casas, viene después del 1020. En el atlas, [[@PUEBLO-CHACO-CULTURAL 830|el Chaco en 830]] y [[@HIST-Q478805 950|en 950]].
 
 ## Los hohokam
 
@@ -108,7 +108,7 @@ Hacia el **750–800** aparecen en los pueblos unos **óvalos** hundidos con tal
 
 Se los enterraba **quemados**, con paletas de piedra y figurillas rotas. Grababan conchas del golfo de California con el ácido fermentado del **saguaro**, siglos antes de que en Europa se conociera el aguafuerte. **Emil Haury** excavó Snaketown dos veces, en 1934 y en 1964, la segunda para comprobar si se había equivocado en las fechas. En 2024 se han publicado nuevas dataciones que combinan el radiocarbono con los anillos de los árboles. Las ruinas pertenecen a la comunidad india del río Gila, que las mantiene enterradas y sin señalizar, por decisión propia.
 
-En las montañas del este, los **mogollón** hacían pueblos de casas hundidas con una gran sala comunal. Hacia el **900–1000**, en el valle de los **Mimbres**, empiezan a pintar en el fondo de sus cuencos las liebres y los insectos que los han hecho famosos.
+En las montañas del este, los **mogollón** hacían pueblos de casas hundidas con una gran sala comunal. Hacia el **900–1000**, en el valle de los [[historia-hohokam-paquime-1100-1450|**Mimbres**]], empiezan a pintar en el fondo de sus cuencos las liebres y los insectos que los han hecho famosos.
 
 ## Los fremont
 
@@ -150,9 +150,9 @@ Entre el **900 y el 1000**, casi de golpe, entre Oklahoma y Ohio la química de 
 **¿Por qué entonces?** Puede que se adaptara una variedad de verano corto. Puede que el clima se templara. Puede que se aprendiera a cocerlo con ceniza, sin lo cual produce pelagra. **George Milner** y **Jesper Boldsen** han mostrado en 2023 lo que ocurrió con la población: nacían más niños y morían más niños. Creció. Unos siglos después, el efecto se agotó.
 :::
 
-En la llanura frente a la actual San Luis, unas aldeas de cabañas alrededor de un patio, con un poste en medio, empezaron a juntarse hacia el **900**. Eran varios cientos de personas, que sembraban maíz y hacían vasijas rojas. En el **1050**, en el mismo sitio, se alzaría de pronto **Cahokia**, la mayor ciudad al norte de México. Un análisis de 2026 sobre el terreno medido con láser indica que ya los primeros montículos se colocaron a la vista unos de otros. El plan pudo venir de antes. Su historia corresponde a la época siguiente.
+En la llanura frente a la actual San Luis, unas aldeas de cabañas alrededor de un patio, con un poste en medio, empezaron a juntarse hacia el **900**. Eran varios cientos de personas, que sembraban maíz y hacían vasijas rojas. En el **1050**, en el mismo sitio, se alzaría de pronto [[historia-cahokia|**Cahokia**]], la mayor ciudad al norte de México. Un análisis de 2026 sobre el terreno medido con láser indica que ya los primeros montículos se colocaron a la vista unos de otros. El plan pudo venir de antes. Su historia corresponde a la época siguiente.
 
-En los Grandes Lagos, los antepasados de los **iroqueses** sembraban desde el siglo VI en las vegas de Ontario, sin dejar de moverse. En las Llanuras del norte, los cazadores despeñaban bisontes en **Head-Smashed-In**, como desde hacía cuatro mil años, y ahora los remataban con flechas.
+En los Grandes Lagos, los antepasados de los [[historia-bosques-llanuras-1000-1450|**iroqueses**]] sembraban desde el siglo VI en las vegas de Ontario, sin dejar de moverse. En las Llanuras del norte, los cazadores despeñaban bisontes en **Head-Smashed-In**, como desde hacía cuatro mil años, y ahora los remataban con flechas.
 
 ## Un volcán y una lengua
 
@@ -164,7 +164,7 @@ En el atlas, [[@CULTURE-ATHABASKAN 870|los atabascanos hacia el 870]].
 
 ## El Pacífico
 
-En la costa noroeste seguía la vida de las grandes casas de cedro, con más fortines que antes. En el canal de **Santa Bárbara**, en California, los **chumash** construían desde hacía poco el ***tomol***, una canoa de tablas cosidas con fibra y calafateadas con asfalto natural. **Lynn Gamble** ha fechado restos de tablas y de brea de hace al menos mil trescientos años, hacia el **700**. Con ella iban a las islas a por pez espada y traían **cuentas** de concha, que se usaron pronto como moneda. Quien tenía un *tomol* tenía parientes en todas partes.
+En la costa noroeste seguía la vida de las grandes casas de cedro, con más fortines que antes. En el canal de **Santa Bárbara**, en California, los [[historia-costa-pacifico-norteamerica-1000-1450|**chumash**]] construían desde hacía poco el ***tomol***, una canoa de tablas cosidas con fibra y calafateadas con asfalto natural. **Lynn Gamble** ha fechado restos de tablas y de brea de hace al menos mil trescientos años, hacia el **700**. Con ella iban a las islas a por pez espada y traían **cuentas** de concha, que se usaron pronto como moneda. Quien tenía un *tomol* tenía parientes en todas partes.
 
 En el atlas, [[@CULTURE-PACIFIC-NORTHWEST 850|la costa noroeste]] y [[@CULTURE-PLAINS 850|las Llanuras]].
 
@@ -174,7 +174,7 @@ En el Ártico oriental, los **dorset** ocupaban desde Labrador hasta el extremo 
 
 ![Oso dorset](medios/historia-p15e2/dorset-oso.jpg "Oso nadando, de marfil, de la región de Igloolik (Canadá). Es del Dorset medio, de la época anterior; el motivo siguió vivo hasta el final. Foto: Jean-Pierre Dalbéra, CC BY 2.0")
 
-En el norte de **Alaska**, mientras tanto, los **birnirk** aprendían a cazar **ballenas** de cuarenta toneladas desde barcas de cuero, con arpones de flotador. Entre ellos se formó hacia el **1000** la cultura **thule**, de la que descienden todos los **inuit**. Tenían trineos de perros, arcos reforzados y ganas de hierro.
+En el norte de **Alaska**, mientras tanto, los **birnirk** aprendían a cazar **ballenas** de cuarenta toneladas desde barcas de cuero, con arpones de flotador. Entre ellos se formó hacia el **1000** la cultura [[historia-thule-inuit-1000-1450|**thule**]], de la que descienden todos los **inuit**. Tenían trineos de perros, arcos reforzados y ganas de hierro.
 
 :::debate ¿Se conocieron?
 Los thule cruzaron el Ártico, de Alaska a Groenlandia, en pocas generaciones, hoy se cree que después del **1200**. Los dorset desaparecen por esas mismas fechas. El ADN no detecta mezcla. Las leyendas inuit hablan de los **tunit**, gente enorme, fuerte y tímida que huía. **Robert Park** cree que los segundos llegaron a casas ya vacías y copiaron cosas que encontraban en el suelo. **Otros** ven coincidir a los dos en algunos sitios durante décadas.

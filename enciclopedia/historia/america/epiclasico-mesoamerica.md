@@ -19,7 +19,7 @@ ficha:
   Final: "incendio de Xochicalco (≈ 900) y Tula Chico (≈ 850); abandono de Cacaxtla (≈ 900–950); El Tajín sigue hasta 1150–1200"
   Predecesor: "Teotihuacán"
   Sucesor: "Tula tolteca; Cholula posclásica; señoríos mixtecos y zapotecos"
-relacionados: [historia-teotihuacan, historia-monte-alban-clasico-occidente-golfo, historia-mayas-clasico-terminal-chichen, historia-mayas-clasico-tardio, cultura-teotihuacan-veracruz-y-senorios-mesoamericanos, cultura-oaxaca-zapotecas-monte-alban-y-mixtecas]
+relacionados: [historia-teotihuacan, historia-monte-alban-clasico-occidente-golfo, historia-mayas-clasico-terminal-chichen, historia-mayas-clasico-tardio, cultura-teotihuacan-veracruz-y-senorios-mesoamericanos, cultura-oaxaca-zapotecas-monte-alban-y-mixtecas, historia-toltecas-tula, historia-cuenca-mexico-1150-1428, historia-golfo-huasteca-1000-1450, historia-purepechas-occidente-1000-1450]
 fuentes:
   - titulo: Diehl, R. A. y Berlo, J. C. (eds.) (1989) · Mesoamerica after the Decline of Teotihuacan, AD 700–900. Washington, Dumbarton Oaks
   - titulo: Hirth, K. G. (1984) · Xochicalco. Urban Growth and State Formation in Central Mexico. Science 225
@@ -166,11 +166,11 @@ La pirámide de **Cholula** tiene cuatrocientos metros de lado y unos **cuatro m
 
 Se hizo en cuatro grandes etapas, desde el siglo I. **Geoffrey McCafferty** ha mostrado que las últimas, con el **Patio de los Altares** y sus estelas de estilo de El Tajín, son del Epiclásico. La ciudad perdió población hacia el 650 o 700, tal vez por ceniza del **Popocatépetl**, y no la perdió toda. Cambió de vecinos, de vajilla y de orientación hacia el Golfo. La llamaban **Tlachihualtépetl**, «cerro hecho a mano».
 
-Siguió siendo un lugar santo. En el siglo XVI, los señores de media Mesoamérica acudían a Cholula a que los sacerdotes de **Quetzalcóatl** les perforaran la nariz y confirmaran su título. **William Ringle** cree que la costumbre empezó ahora, y que explica la difusión de la serpiente emplumada desde Xochicalco hasta [[historia-mayas-clasico-terminal-chichen|Chichén Itzá]]. Sin imperio, la legitimidad se buscaba en un santuario.
+Siguió siendo un lugar santo. En el siglo XVI, los señores de media Mesoamérica acudían a [[historia-cuenca-mexico-1150-1428|Cholula]] a que los sacerdotes de **Quetzalcóatl** les perforaran la nariz y confirmaran su título. **William Ringle** cree que la costumbre empezó ahora, y que explica la difusión de la serpiente emplumada desde Xochicalco hasta [[historia-mayas-clasico-terminal-chichen|Chichén Itzá]]. Sin imperio, la legitimidad se buscaba en un santuario.
 
 ## Tula antes de Tula
 
-Al noroeste, en el borde de las tierras secas, un grupo de aldeas Coyotlatelco bajó de sus cerros hacia el **650–700** y se juntó en **Tula Chico**. Tenía una plaza con dos canchas de pelota y pirámides con relieves de guerreros reclinados. Hacia el **850** el conjunto se incendió. Los habitantes no reconstruyeron. Dejaron la plaza quemada en el centro de la ciudad, sin tocarla, durante trescientos años, y levantaron otra a kilómetro y medio, girada diecisiete grados. Esa es la **Tula Grande** de los atlantes.
+Al noroeste, en el borde de las tierras secas, un grupo de aldeas Coyotlatelco bajó de sus cerros hacia el **650–700** y se juntó en **Tula Chico**. Tenía una plaza con dos canchas de pelota y pirámides con relieves de guerreros reclinados. Hacia el **850** el conjunto se incendió. Los habitantes no reconstruyeron. Dejaron la plaza quemada en el centro de la ciudad, sin tocarla, durante trescientos años, y levantaron otra a kilómetro y medio, girada diecisiete grados. Esa es la [[historia-toltecas-tula|**Tula Grande**]] de los atlantes.
 
 **Dan Healan** y **Robert Cobean** han fijado las fechas en 2021 con sesenta y ocho muestras de carbono. Parece una lucha entre dos facciones, y las leyendas aztecas sobre la expulsión de Quetzalcóatl por Tezcatlipoca podrían guardar su eco. La historia de los **toltecas** empieza aquí y se cuenta en la época siguiente. En el atlas, [[@REFERENCE-TOLTEC-EMPIRE 850|el altiplano hacia el 850]] y [[@HIST-Q187897 940|los toltecas en 940]].
 

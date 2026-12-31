@@ -18,7 +18,7 @@ ficha:
   Economía: ovejas, vacas, pesca, focas; lana y marfil de morsa para la exportación
   Fuentes principales: Dicuil, Ari el Sabio, Landnámabók, sagas de Vinlandia, Adán de Bremen, arqueología, ADN
   Consecuencias: República islandesa hasta 1262–1264; colonia groenlandesa hasta el siglo XV; ningún asentamiento duradero en América
-relacionados: [historia-vikingos, historia-inglaterra-anglosajona, historia-europa-occidental-600-1000, historia-irlanda-pictos-escotos, prehistoria-artico, cultura-pueblos-del-artico-americano-paleoinuit-dorset-y-thule, cultura-subartico-oriental-laurel-innu-y-beothuk, cultura-daneses-vikingos-y-union-de-kalmar, humanidad-paleogenomica, historia-norteamerica-1-600, historia-escandinavia-1000-1450]
+relacionados: [historia-vikingos, historia-inglaterra-anglosajona, historia-europa-occidental-600-1000, historia-irlanda-pictos-escotos, prehistoria-artico, cultura-pueblos-del-artico-americano-paleoinuit-dorset-y-thule, cultura-subartico-oriental-laurel-innu-y-beothuk, cultura-daneses-vikingos-y-union-de-kalmar, humanidad-paleogenomica, historia-norteamerica-1-600, historia-escandinavia-1000-1450, historia-thule-inuit-1000-1450]
 fuentes:
   - titulo: Ari Þorgilsson · Libro de los islandeses (≈ 1122–1133); Landnámabók; Saga de los groenlandeses; Saga de Erik el Rojo
   - titulo: Kuitems, M. et al. (2022) · Evidence for European presence in the Americas in AD 1021. Nature 601, 388–391
@@ -166,7 +166,7 @@ La población vivió allí cuatrocientos cincuenta años, el tiempo que separa a
 
 **El mercado.** Desde el 1300 llegó a Europa marfil de elefante, la peste mató a media Noruega y dejaron de venir barcos.
 
-**Los inuit.** Las relaciones van del comercio a la violencia. Los anales de 1379 hablan de dieciocho hombres muertos por los *skrælingar*. Nada indica una destrucción general.
+[[historia-thule-inuit-1000-1450|**Los inuit.**]] Las relaciones van del comercio a la violencia. Los anales de 1379 hablan de dieciocho hombres muertos por los *skrælingar*. Nada indica una destrucción general.
 
 **Andrew Dugmore** y **Thomas McGovern** proponen una combinación: se habían adaptado tanto a un modo de vida concreto que, al fallar varias cosas a la vez, no quedaba margen. No hay señales de matanza ni de hambre generalizada en las últimas tumbas. Lo más probable es que los jóvenes se fueran marchando.
 :::

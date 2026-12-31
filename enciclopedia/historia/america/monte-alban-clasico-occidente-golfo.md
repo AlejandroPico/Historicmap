@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: 12 Jaguar de Monte Albán, conocido por sus propias estelas
   Predecesor: Monte Albán II; Formativo tardío del occidente y del Golfo
   Sucesor: Monte Albán IIIB–IV (fase Xoo); tradiciones epiclásicas del occidente; El Tajín clásico tardío
-relacionados: [historia-monte-alban-teotihuacan-inicios, historia-teotihuacan, cultura-oaxaca-zapotecas-monte-alban-y-mixtecas, cultura-teotihuacan-veracruz-y-senorios-mesoamericanos, historia-mayas-clasico-temprano, historia-olmecas-la-venta, cultura-arahuacos-tainos-y-kalinagos, historia-epiclasico-mesoamerica]
+relacionados: [historia-monte-alban-teotihuacan-inicios, historia-teotihuacan, cultura-oaxaca-zapotecas-monte-alban-y-mixtecas, cultura-teotihuacan-veracruz-y-senorios-mesoamericanos, historia-mayas-clasico-temprano, historia-olmecas-la-venta, cultura-arahuacos-tainos-y-kalinagos, historia-epiclasico-mesoamerica, historia-mixtecos-zapotecos-1000-1450, historia-purepechas-occidente-1000-1450, historia-golfo-huasteca-1000-1450, historia-istmo-centroamericano-1000-1450]
 fuentes:
   - titulo: Marcus, J. y Flannery, K. V. (1996) · Zapotec Civilization. How Urban Society Evolved in Mexico's Oaxaca Valley. Thames and Hudson
   - titulo: Joyce, A. A. (2009) · Mixtecs, Zapotecs, and Chatinos. Ancient Peoples of Southern Mexico. Wiley-Blackwell

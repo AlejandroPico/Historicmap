@@ -1,5 +1,15 @@
 # Historial de versiones
 
+## 0.123.0 · 31 de diciembre de 2026
+
+- Enciclopedia P16-G · América, 1000–1450: 28 páginas (≈ 73.300 palabras) y 264 imágenes.
+  - Síntesis: América entre 1000 y 1450, con la guía de las otras veintisiete.
+  - Mesoamérica: Tula y los toltecas, Mayapán, k'iche's y kaqchikeles, mixtecos y zapotecos, purépechas y el Occidente, la costa del Golfo, la cuenca de México, los mexicas, la vida en Tenochtitlan, y los dioses, el calendario y los códices.
+  - Andes: Chimor, Chancay–Pachacámac–Chincha, los señoríos de la sierra, de Chachapoyas a Quito, y los incas antes del imperio.
+  - Colombia y el istmo, la Amazonia, el sur del continente y el Caribe.
+  - Norteamérica y el Ártico: Cahokia, los montículos del sudeste, Chaco y Mesa Verde, los hohokam y Paquimé, los bosques y las llanuras, la costa del Pacífico, y los thule.
+- Enlaces a estas páginas desde quince anteriores y portada de Historia puesta al día.
+
 ## 0.122.0 · 31 de diciembre de 2026
 
 - Enciclopedia P16-F · Peste Negra y Guerra de los Cien Años: 18 páginas (≈ 49.400 palabras) y 182 imágenes.
