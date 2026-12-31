@@ -18,7 +18,7 @@ ficha:
   Yacimientos o lugares clave: Budj Bim y el lago Condah, Wurdi Youang, Murujuga (península de Burrup), Puntutjarpa, Kenniff Cave, Madura Cave, Ubirr, Uluru, Rocky Cape, Preminghana, Wybalenna (isla Flinders), Risdon Cove
   Culturas del mapa que agrupa: Pueblos aborígenes australianos · referencia regional · Pueblos aborígenes de Australia (con el registro duplicado sin mancha Australian aboriginal hunter-gatherers) · Pueblos de Lutruwita / Tasmania (con el registro duplicado sin mancha Tasmanian hunter-gatherers)
   Descendientes o herederos: los pueblos aborígenes de Australia, unas 812.000 personas según el censo de 2021, contando a los isleños del estrecho de Torres, y la comunidad palawa de Tasmania
-relacionados: [prehistoria-sahul, prehistoria-wallacea-sudeste-asiatico, prehistoria-arte-rupestre, prehistoria-pacifico-remoto, cultura-pueblos-papues-de-nueva-guinea, cultura-malayos-y-expansion-austronesia, humanidad-paleogenomica, entidad-AUS, geo-Holocene, geo-Meghalayan]
+relacionados: [prehistoria-sahul, prehistoria-wallacea-sudeste-asiatico, prehistoria-arte-rupestre, prehistoria-pacifico-remoto, cultura-pueblos-papues-de-nueva-guinea, cultura-malayos-y-expansion-austronesia, humanidad-paleogenomica, entidad-AUS, geo-Holocene, geo-Meghalayan, historia-australia-1000-1450]
 fuentes:
   - titulo: Mulvaney, J. y Kamminga, J. (1999) · Prehistory of Australia. Sídney, Allen & Unwin
     url: https://en.wikipedia.org/wiki/Prehistory_of_Australia

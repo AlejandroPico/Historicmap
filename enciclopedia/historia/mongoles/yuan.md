@@ -20,7 +20,7 @@ ficha:
   Gobierno: secretaría central, consejo militar, censura; diez secretarías provinciales
   Religión de la corte: budismo tibetano; protegidos el budismo chino, el taoísmo, el islam y el cristianismo
   Fin en China: huida de Dadu, 10 de septiembre de 1368
-relacionados: [historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-cultura-yuan, historia-invasiones-mongolas-japon, historia-conquistas-mongolas, historia-viajeros-paz-mongola, historia-mongolia-1368-1455, historia-cinco-dinastias-song-inicio, historia-china, historia-imperio-tibetano, historia-corea-silla-goryeo, historia-song-sur-1127-1279, historia-ming-1368-1450, historia-economia-ciudades-song]
+relacionados: [historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-cultura-yuan, historia-invasiones-mongolas-japon, historia-conquistas-mongolas, historia-viajeros-paz-mongola, historia-mongolia-1368-1455, historia-cinco-dinastias-song-inicio, historia-china, historia-imperio-tibetano, historia-corea-silla-goryeo, historia-song-sur-1127-1279, historia-ming-1368-1450, historia-economia-ciudades-song, historia-tibet-1240-1450, historia-nepal-400-1482]
 fuentes:
   - titulo: Historia de los Yuan (Yuan shi, 1370)
   - titulo: Marco Polo (h. 1298) · Libro de las maravillas
@@ -86,7 +86,7 @@ En **1260** el sur tenía el arroz, las ciudades y la mayor flota de guerra del 
 
 No servía correr. El país estaba cortado por canales, arrozales y murallas de ladrillo. La puerta eran dos ciudades gemelas en el río Han, **Xiangyang** y **Fancheng**. El sitio empezó en **1268**. Un general que se había pasado de los Song aconsejó barcos. Hicieron cinco mil y enseñaron a remar a setenta mil hombres. Pasaron cinco años. El sobrino de Kublai que mandaba en Irán le envió a dos ingenieros, **Ismail** y **Ala al-Din**, que sabían hacer las catapultas con contrapeso que usaban los cruzados. La primera piedra pesaba casi noventa kilos y se llevó por delante la torre del tambor. *El ruido sacudió cielo y tierra*. Fancheng fue pasada a cuchillo a la vista de la otra. En **1273** el comandante, **Lü Wenhuan**, se rindió, y desde entonces fue de fortaleza en fortaleza convenciendo a sus antiguos compañeros.
 
-Los mandaba **Bayan**, de la tribu barin, criado en Irán, alto, callado. Bajó por el Yangtsé con las órdenes de Kublai de no matar. Lo cumplió hasta **Changzhou**, que resistió. A principios de **1276** estaba a las puertas de **Hangzhou**, la ciudad más grande que había. La emperatriz abuela **Xie** le mandó el sello. Al emperador, de cuatro años, se lo llevaron al norte. Chabi cuidó de la familia. El niño se hizo monje budista en el Tíbet, estudió la lengua y tradujo libros. En **1323** lo obligaron a matarse, y se dice que por un poema.
+Los mandaba **Bayan**, de la tribu barin, criado en Irán, alto, callado. Bajó por el Yangtsé con las órdenes de Kublai de no matar. Lo cumplió hasta **Changzhou**, que resistió. A principios de **1276** estaba a las puertas de **Hangzhou**, la ciudad más grande que había. La emperatriz abuela **Xie** le mandó el sello. Al emperador, de cuatro años, se lo llevaron al norte. Chabi cuidó de la familia. El niño se hizo monje budista en [[historia-tibet-1240-1450|el Tíbet]], estudió la lengua y tradujo libros. En **1323** lo obligaron a matarse, y se dice que por un poema.
 
 A dos hermanos suyos los habían sacado por la noche. Uno murió de unas fiebres después de caerse de un barco. El otro es el de Yamen.
 
@@ -155,7 +155,7 @@ El siguiente, **Lu Shirong**, chino, duró cuatro meses. El siguiente, **Sangha*
 
 ## El Tíbet y la mesa de los dioses
 
-**Phagpa** vino de rehén, con diez años, detrás de su tío. En **1270** era *preceptor del emperador* y mandaba en los monjes de todo el país y en el Tíbet, cosa que no volvió a separarse del todo. Se cuenta que hubo un problema sobre quién se sentaba más alto. Chabi lo resolvió. En las lecciones, el lama. En público, el kan. Le hizo a Kublai una escritura nueva, cuadrada, para poner por escrito todas las lenguas del imperio ([[historia-cultura-yuan|la cultura]]).
+[[historia-tibet-1240-1450|**Phagpa**]] vino de rehén, con diez años, detrás de su tío. En **1270** era *preceptor del emperador* y mandaba en los monjes de todo el país y en el Tíbet, cosa que no volvió a separarse del todo. Se cuenta que hubo un problema sobre quién se sentaba más alto. Chabi lo resolvió. En las lecciones, el lama. En público, el kan. Le hizo a Kublai una escritura nueva, cuadrada, para poner por escrito todas las lenguas del imperio ([[historia-cultura-yuan|la cultura]]).
 
 A los taoístas, que habían ocupado templos budistas gracias al papel que les dio Gengis, los hizo discutir en 1258 con los otros y perdieron. Diecisiete se tuvieron que rapar. En 1281 mandó quemar sus libros, menos el *Laozi*. A los **musulmanes** les fue bien, menos entre 1280 y 1287. Unos comerciantes no quisieron comer de lo que él les daba porque estaba degollado a la mongola, y prohibió degollar a la manera del islam. Dejaron de llegar barcos. Lo quitó.
 

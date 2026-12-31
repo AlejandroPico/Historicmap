@@ -20,7 +20,7 @@ ficha:
   Esposa principal: Saray Mulk Janum
   Hijos: Yahangir, Umar Shaij, Miran Shah, Shah Ruj
   Estatura y lesiones: unos 1,70 m; rodilla y brazo derechos inutilizados (examen de 1941)
-relacionados: [historia-mundo-mongol-1206-1450, historia-chagatai-moghulistan, historia-horda-de-oro, historia-ilkanato, historia-timuridas-1405-1450, historia-gengis-kan, historia-bizancio-1204-1453, historia-castilla-1284-1454, historia-balcanes-1018-1459, historia-viajeros-paz-mongola, historia-ming-1368-1450, historia-sultanato-delhi-1320-1451, historia-ibn-jaldun, historia-otomanos-1299-1402, historia-turcomanos-1335-1467, historia-mamelucos-1382-1450]
+relacionados: [historia-mundo-mongol-1206-1450, historia-chagatai-moghulistan, historia-horda-de-oro, historia-ilkanato, historia-timuridas-1405-1450, historia-gengis-kan, historia-bizancio-1204-1453, historia-castilla-1284-1454, historia-balcanes-1018-1459, historia-viajeros-paz-mongola, historia-ming-1368-1450, historia-sultanato-delhi-1320-1451, historia-ibn-jaldun, historia-otomanos-1299-1402, historia-turcomanos-1335-1467, historia-mamelucos-1382-1450, historia-georgia-1223-1450, historia-trebisonda-1204-1461]
 fuentes:
   - titulo: Nizam al-Din Shami (1404) · Libro de la victoria (Zafarnama)
   - titulo: Ibn Arabshah (1435) · Prodigios del destino en los sucesos de Timur

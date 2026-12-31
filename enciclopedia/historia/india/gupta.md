@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: Chandragupta I, Samudragupta, Chandragupta II, Kumaragupta I, Skandagupta, Budhagupta
   Predecesor: "kushanes, nagas y repúblicas guerreras del norte"
   Sucesor: "maukharis, guptas tardíos, maitrakas y aulikaras; poder alkhan en el noroeste"
-relacionados: [historia-kushanes-gandhara, historia-cultura-ciencia-gupta, historia-hunos-iranios-hefthalitas, historia-india-posmaurya, historia-epica-hinduismo-antiguo, historia-imperio-maurya, historia-expansion-budismo-jainismo, historia-ruta-seda-siglos-i-vi, historia-funan-champa-sudeste, cultura-india-vedica-y-reinos-del-ganges, cultura-reinos-tamiles-y-del-decan, cultura-reinos-de-la-india-altomedieval]
+relacionados: [historia-kushanes-gandhara, historia-cultura-ciencia-gupta, historia-hunos-iranios-hefthalitas, historia-india-posmaurya, historia-epica-hinduismo-antiguo, historia-imperio-maurya, historia-expansion-budismo-jainismo, historia-ruta-seda-siglos-i-vi, historia-funan-champa-sudeste, cultura-india-vedica-y-reinos-del-ganges, cultura-reinos-tamiles-y-del-decan, cultura-reinos-de-la-india-altomedieval, historia-nepal-400-1482]
 fuentes:
   - titulo: Fleet, J. F. (1888) · Inscriptions of the Early Gupta Kings and Their Successors. Corpus Inscriptionum Indicarum III. Calcuta
     url: https://en.wikipedia.org/wiki/Corpus_Inscriptionum_Indicarum
@@ -71,7 +71,7 @@ La cronología descansa en la **era gupta**. Muchas inscripciones dan el año, p
 
 ### Un matrimonio en las monedas
 
-Los dos primeros de la lista, **Gupta** y **Ghatotkacha**, llevan solo el título de *maharaja*, que entonces usaban señores muy modestos. El tercero, **Chandragupta I**, es ya *maharajadhiraja*, «gran rey de reyes». Una emisión de oro lo representa ofreciendo un anillo o un objeto a su esposa, **Kumaradevi**; en el reverso, una diosa sentada sobre un león, y la palabra **Licchavayah**, «los licchavis». Su hijo se titularía siempre «nieto por hija de los licchavis».
+Los dos primeros de la lista, **Gupta** y **Ghatotkacha**, llevan solo el título de *maharaja*, que entonces usaban señores muy modestos. El tercero, **Chandragupta I**, es ya *maharajadhiraja*, «gran rey de reyes». Una emisión de oro lo representa ofreciendo un anillo o un objeto a su esposa, **Kumaradevi**; en el reverso, una diosa sentada sobre un león, y la palabra [[historia-nepal-400-1482|**Licchavayah**]], «los licchavis». Su hijo se titularía siempre «nieto por hija de los licchavis».
 
 Los licchavis eran el antiguo clan de Vaishali que ya figuraba entre las repúblicas de tiempos del Buda (véase [[historia-mahajanapadas|los mahajanapadas]]). La boda daba nobleza y tierras al norte del Ganges a una familia cuyo origen social no se declara. Las discusiones sobre si los Gupta fueron vaishyas, brahmanes o jats dicen más de la India del siglo XX que de la del IV.
 

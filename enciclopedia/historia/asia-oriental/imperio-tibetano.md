@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Namri Songtsen, Songtsen Gampo, Trimalö (regente), Trisong Detsen, Ralpachen, Langdarma; los ministros del clan Gar"
   Predecesor: "principados del Tíbet central; Zhangzhung en el oeste"
   Sucesor: "reinos de Guge, Purang y Ladakh; Tsongkha; señoríos locales; Dunhuang bajo la familia Zhang"
-relacionados: [historia-asia-oriental-bronce, historia-sui-tang, historia-xuanzong-an-lushan, historia-cultura-tang, historia-turquicos-uigures-kitan, historia-rutas-asia-600-1000, historia-india-600-1000, historia-cultura-religion-india-600-1000, historia-sudeste-asiatico-600-1000, historia-dinastias-norte-sur, historia-expansion-budismo-jainismo, historia-budismo-daoismo-china, historia-iran-asia-central-islamicos, cultura-pueblos-tibetanos-y-del-himalaya, historia-yuan, historia-liao-xia-jin, historia-ming-1368-1450, historia-reinos-norte-india-1000-1450, historia-gaznavies-guries-1030-1206]
+relacionados: [historia-asia-oriental-bronce, historia-sui-tang, historia-xuanzong-an-lushan, historia-cultura-tang, historia-turquicos-uigures-kitan, historia-rutas-asia-600-1000, historia-india-600-1000, historia-cultura-religion-india-600-1000, historia-sudeste-asiatico-600-1000, historia-dinastias-norte-sur, historia-expansion-budismo-jainismo, historia-budismo-daoismo-china, historia-iran-asia-central-islamicos, cultura-pueblos-tibetanos-y-del-himalaya, historia-yuan, historia-liao-xia-jin, historia-ming-1368-1450, historia-reinos-norte-india-1000-1450, historia-gaznavies-guries-1030-1206, historia-guge-ladakh-950-1450, historia-tibet-1000-1240, historia-tibet-1240-1450, historia-cultura-tibet-1000-1450]
 fuentes:
   - titulo: Beckwith, C. I. (1987) · The Tibetan Empire in Central Asia. Princeton, Princeton University Press
     doi: 10.1515/9780691216300
@@ -90,7 +90,7 @@ En el 634 llegó a Chang'an la primera embajada. Songtsen había oído que otros
 
 ![Taizong recibe al embajador tibetano](medios/historia-p15d2/taizong-embajador-tibetano.jpg "El emperador Taizong recibe a Gar Tongtsen, con túnica estampada. Rollo atribuido a Yan Liben, siglo VII; el ejemplar conservado puede ser una copia Song. Museo del Palacio, Pekín. Dominio público")
 
-La tradición añade una segunda mujer, **Bhrikuti**, hija del rey de Nepal, y atribuye a una y a otra los templos de **Jokhang** y **Ramoche**, la llegada de estatuas y hasta la conversión del rey.
+La tradición añade una segunda mujer, **Bhrikuti**, hija del rey de [[historia-nepal-400-1482|Nepal]], y atribuye a una y a otra los templos de **Jokhang** y **Ramoche**, la llegada de estatuas y hasta la conversión del rey.
 
 :::debate ¿Existió Bhrikuti?
 Los Anales, la Crónica y los textos chinos no dicen una palabra de ella. Aparece en obras posteriores al siglo XI, con un papel simétrico al de Wencheng: de la India y de China vino la doctrina, por sendas esposas. **Giuseppe Tucci** la consideró un personaje de leyenda. Otros historiadores la defienden con un argumento de contexto. En el 641, **Narendradeva**, un príncipe nepalí refugiado en el Tíbet, recuperó su trono con tropas tibetanas, y una boda habría sido lo normal. El caso está abierto.
@@ -216,7 +216,7 @@ Dos niños, **Ösung** y **Yumten**, fueron presentados como herederos por facci
 
 ![León de Chongye](medios/historia-p15d2/leon-chongye.jpg "León de piedra sobre un túmulo real del valle de Chongye, atribuido al de Ralpachen. Foto de Hugh Richardson, hacia 1949, dominio público")
 
-El [[@CULTURE-TIBET 950|altiplano del siglo X]] fue un país de fortalezas. Un bisnieto de Langdarma, **Kyide Nyimagön**, se fue al oeste y repartió entre sus hijos **Ladakh**, **Purang** y **Guge**. Allí, el rey y monje **Yeshe Ö** envió a finales del siglo a unos jóvenes a estudiar a Cachemira. Murieron casi todos de calor y fiebres. Volvió **Rinchen Zangpo** (958–1055), que tradujo sin descanso y fundó templos, entre ellos **Toling** (996) y Tabo. En el noreste, unos monjes que habían huido con sus libros en mulas ordenaron a nuevos discípulos. De los dos extremos salió la segunda difusión del budismo, la que hizo el Tíbet de los monasterios.
+El [[@CULTURE-TIBET 950|altiplano del siglo X]] fue un país de fortalezas. Un bisnieto de Langdarma, **Kyide Nyimagön**, se fue al oeste y repartió entre sus hijos [[historia-guge-ladakh-950-1450|**Ladakh**]], **Purang** y **Guge**. Allí, el rey y monje **Yeshe Ö** envió a finales del siglo a unos jóvenes a estudiar a Cachemira. Murieron casi todos de calor y fiebres. Volvió [[historia-guge-ladakh-950-1450|**Rinchen Zangpo**]] (958–1055), que tradujo sin descanso y fundó templos, entre ellos **Toling** (996) y Tabo. En el noreste, unos monjes que habían huido con sus libros en mulas ordenaron a nuevos discípulos. De los dos extremos salió la segunda difusión del budismo, la que hizo el Tíbet de los monasterios.
 
 ## La muerte y los objetos
 

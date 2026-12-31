@@ -16,7 +16,7 @@ ficha:
   Matemáticas: Bhaskara II (Lilavati, 1150), Madhava (h. 1340–1425)
   Religiones: hinduismo, jainismo, islam; el budismo, casi solo en el Himalaya y Bengala
   Lenguas nuevas en los libros: canarés, maratí, cachemir, hindi, guyaratí, telugu
-relacionados: [historia-cultura-religion-india-600-1000, historia-gaznavies-guries-1030-1206, historia-cultura-sultanato-delhi, historia-sur-india-1000-1340, historia-vijayanagara-bahmani-1336-1450, historia-reinos-norte-india-1000-1450, historia-sri-lanka-1000-1450, historia-imperio-tibetano, historia-epica-hinduismo-antiguo]
+relacionados: [historia-cultura-religion-india-600-1000, historia-gaznavies-guries-1030-1206, historia-cultura-sultanato-delhi, historia-sur-india-1000-1340, historia-vijayanagara-bahmani-1336-1450, historia-reinos-norte-india-1000-1450, historia-sri-lanka-1000-1450, historia-imperio-tibetano, historia-epica-hinduismo-antiguo, historia-tibet-1000-1240, historia-cultura-tibet-1000-1450, historia-nepal-400-1482]
 fuentes:
   - titulo: Hawley, J. S. (2015) · A Storm of Songs. India and the Idea of the Bhakti Movement. Cambridge (Massachusetts), Harvard University Press
     doi: 10.4159/9780674425262

@@ -18,7 +18,7 @@ ficha:
   Sultanes principales: Baybars (1260–1277), Qalawun (1279–1290), al-Nasir Muhammad (tres veces entre 1293 y 1341), Hasan (1347–1351 y 1354–1361)
   Batallas: Ayn Yalut (1260), Homs (1281), Acre (1291), Shaqhab (1303)
   Reparto de tierras: catastros de 1298 y 1313–1325
-relacionados: [historia-zenguies-ayubies-1127-1250, historia-mamelucos-1382-1450, historia-el-cairo-damasco, historia-conquistas-mongolas, historia-ilkanato, historia-cruzadas-siglo-xiii, historia-horda-de-oro, historia-bagdad-1000-1258, historia-peste-negra-islam-bizancio, historia-arabia-1000-1450, historia-nubia-1000-1450, historia-medicina-tecnica-islam-1000-1450, historia-arte-islam-1000-1450, historia-sociedad-islam-1000-1450]
+relacionados: [historia-zenguies-ayubies-1127-1250, historia-mamelucos-1382-1450, historia-el-cairo-damasco, historia-conquistas-mongolas, historia-ilkanato, historia-cruzadas-siglo-xiii, historia-horda-de-oro, historia-bagdad-1000-1258, historia-peste-negra-islam-bizancio, historia-arabia-1000-1450, historia-nubia-1000-1450, historia-medicina-tecnica-islam-1000-1450, historia-arte-islam-1000-1450, historia-sociedad-islam-1000-1450, historia-cilicia-armenia-1080-1375]
 fuentes:
   - titulo: Amitai-Preiss, R. (1995) · Mongols and Mamluks. The Mamluk–Īlkhānid War, 1260–1281. Cambridge, Cambridge University Press
     doi: 10.1017/cbo9780511563485

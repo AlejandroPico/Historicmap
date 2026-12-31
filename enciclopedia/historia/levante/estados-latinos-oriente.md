@@ -19,7 +19,7 @@ ficha:
   Ejército: unos 675 caballeros de servicio feudal en el reino, sin contar las órdenes militares
   Moneda: besante de oro, imitación del dinar fatimí; dineros de vellón
   Fuentes principales: Fulquerio de Chartres, Guillermo de Tiro, Usama ibn Múnqid, Ibn al-Qalanisi, Ibn Yubair, Juan de Ibelín
-relacionados: [historia-cruzadas, historia-primera-cruzada, historia-ordenes-militares, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-bizancio-602-1025, historia-abasies, historia-magreb-egipto-fatimies, historia-sociedad-economia-islam, historia-venecia-genova, historia-bizancio-1025-1204, historia-zenguies-ayubies-1127-1250, historia-nizaries-alamut, historia-fatimies-egipto-1000-1171]
+relacionados: [historia-cruzadas, historia-primera-cruzada, historia-ordenes-militares, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-bizancio-602-1025, historia-abasies, historia-magreb-egipto-fatimies, historia-sociedad-economia-islam, historia-venecia-genova, historia-bizancio-1025-1204, historia-zenguies-ayubies-1127-1250, historia-nizaries-alamut, historia-fatimies-egipto-1000-1171, historia-cilicia-armenia-1080-1375]
 fuentes:
   - titulo: Guillermo de Tiro · Chronicon (≈ 1170–1184)
   - titulo: Usama ibn Múnqid · Kitab al-Itibar, Libro de las enseñanzas con ejemplos (≈ 1183)
@@ -45,7 +45,7 @@ Entre Torón y la costa pasó por aldeas de musulmanes y tomó unas notas que le
 Los francos llevaban allí ochenta y cinco años. Esta página cuenta cómo se instalaron y cómo vivían hasta la derrota de 1187. La conquista inicial está en [[historia-primera-cruzada|la primera cruzada]]; los templarios y hospitalarios, en [[historia-ordenes-militares|las órdenes militares]]; Hattin, en [[historia-saladino-tercera-cruzada|Saladino y la tercera cruzada]], y el reino de Acre, en [[historia-cruzadas-siglo-xiii|las cruzadas del siglo XIII]].
 
 :::clave
-Entre 1098 y 1109 los francos crearon cuatro Estados entre Cilicia y el mar Rojo. Tomaron los puertos gracias a las flotas italianas y sobrevivieron porque sus vecinos no se ponían de acuerdo. Una minoría de quizá la quinta parte de la población gobernaba a cristianos orientales, musulmanes y judíos, a los que cobraba impuestos y dejaba en paz con sus jueces y sus templos. Les faltó siempre gente. Cuando Siria y Egipto quedaron en las mismas manos, después de 1174, el reino se podía perder en una tarde.
+Entre 1098 y 1109 los francos crearon cuatro Estados entre [[historia-cilicia-armenia-1080-1375|Cilicia]] y el mar Rojo. Tomaron los puertos gracias a las flotas italianas y sobrevivieron porque sus vecinos no se ponían de acuerdo. Una minoría de quizá la quinta parte de la población gobernaba a cristianos orientales, musulmanes y judíos, a los que cobraba impuestos y dejaba en paz con sus jueces y sus templos. Les faltó siempre gente. Cuando Siria y Egipto quedaron en las mismas manos, después de 1174, el reino se podía perder en una tarde.
 :::
 
 ## Con qué se cuenta

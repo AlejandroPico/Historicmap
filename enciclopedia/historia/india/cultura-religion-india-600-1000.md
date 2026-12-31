@@ -16,7 +16,7 @@ ficha:
   Matemáticos: "Brahmagupta, Bhaskara I, Shridhara, Mahavira"
   Escritores: "Bana, Dandin, Bhavabhuti, Magha, Pampa, Rajashekhara"
   Lenguas literarias: "sánscrito, tamil, canarés, prácritos, cingalés, pali"
-relacionados: [historia-india-600-1000, historia-cultura-ciencia-gupta, historia-gupta, historia-expansion-budismo-jainismo, historia-epica-hinduismo-antiguo, historia-buda-mahavira, historia-imperio-tibetano, historia-sudeste-asiatico-600-1000, historia-rutas-asia-600-1000, historia-ciencia-saber-abasi, cultura-reinos-tamiles-y-del-decan, cultura-megalitos-y-jefaturas-del-sur-de-la-india-y-sri-lanka, historia-religion-saber-india-1000-1450, historia-sri-lanka-1000-1450, historia-gaznavies-guries-1030-1206, historia-reinos-norte-india-1000-1450]
+relacionados: [historia-india-600-1000, historia-cultura-ciencia-gupta, historia-gupta, historia-expansion-budismo-jainismo, historia-epica-hinduismo-antiguo, historia-buda-mahavira, historia-imperio-tibetano, historia-sudeste-asiatico-600-1000, historia-rutas-asia-600-1000, historia-ciencia-saber-abasi, cultura-reinos-tamiles-y-del-decan, cultura-megalitos-y-jefaturas-del-sur-de-la-india-y-sri-lanka, historia-religion-saber-india-1000-1450, historia-sri-lanka-1000-1450, historia-gaznavies-guries-1030-1206, historia-reinos-norte-india-1000-1450, historia-guge-ladakh-950-1450, historia-nepal-400-1482, historia-cultura-tibet-1000-1450]
 fuentes:
   - titulo: Peterson, I. V. (1989) · Poems to Śiva. The Hymns of the Tamil Saints. Princeton, Princeton University Press
     doi: 10.1515/9781400860067
@@ -138,7 +138,7 @@ Se estudiaban lógica, gramática, medicina y los Vedas junto a los textos budis
 
 ### Los monasterios de los palas
 
-Con los reyes **palas**, Bihar y Bengala tuvieron una red de grandes casas. **Vikramashila**, fundada por Dharmapala hacia el 800, se excavó en Antichak entre 1960 y 1982: un cuadrado de trescientos treinta metros de lado, con doscientas ocho celdas y una estupa en cruz en medio. **Somapura** (Paharpur), en Bangladés, tiene ciento setenta y siete y la misma planta. El modelo se reconoce en Java y Birmania, y quizá en Samye. De Vikramashila salió hacia el 1040 **Atisha**, camino [[historia-imperio-tibetano|del Tíbet]].
+Con los reyes **palas**, Bihar y Bengala tuvieron una red de grandes casas. **Vikramashila**, fundada por Dharmapala hacia el 800, se excavó en Antichak entre 1960 y 1982: un cuadrado de trescientos treinta metros de lado, con doscientas ocho celdas y una estupa en cruz en medio. **Somapura** (Paharpur), en Bangladés, tiene ciento setenta y siete y la misma planta. El modelo se reconoce en Java y Birmania, y quizá en Samye. De Vikramashila salió hacia el 1040 [[historia-guge-ladakh-950-1450|**Atisha**]], camino [[historia-imperio-tibetano|del Tíbet]].
 
 ![Estupa de Vikramashila](medios/historia-p15d2/vikramashila.jpg "La gran estupa de Vikramashila, de planta en cruz, en Antichak (Bihar), comienzos del siglo IX. Foto: Deepak Kumar Sharma, CC BY-SA 3.0")
 

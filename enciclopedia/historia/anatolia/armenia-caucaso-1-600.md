@@ -18,7 +18,7 @@ ficha:
   Gobernantes destacados: "Tirídates I y III, Arshak II, Vramshapuh (Armenia); Mirian III y Vajtang I (Iberia); Gubaces II (Lázica); Vachagán III (Albania)"
   Predecesor: "Armenia artáxida; Cólquide, Iberia y Albania antiguas"
   Sucesor: "provincias romanas y persas; principados cristianos bajo el califato"
-relacionados: [historia-armenia-caucaso-antiguo, historia-sasanidas, historia-partia-final, historia-religion-cultura-sasanida, historia-cristianismo-siglos-iii-v, historia-neron, historia-trajano, historia-juliano-valentiniano-adrianopolis, historia-oriente-romano, cultura-armenia-y-albania-caucasica, historia-axum-reino]
+relacionados: [historia-armenia-caucaso-antiguo, historia-sasanidas, historia-partia-final, historia-religion-cultura-sasanida, historia-cristianismo-siglos-iii-v, historia-neron, historia-trajano, historia-juliano-valentiniano-adrianopolis, historia-oriente-romano, cultura-armenia-y-albania-caucasica, historia-axum-reino, historia-armenia-georgia-600-1020]
 fuentes:
   - titulo: Braund, D. (1994) · Georgia in Antiquity. A History of Colchis and Transcaucasian Iberia, 550 BC–AD 562. Oxford, Oxford University Press
     doi: 10.1093/oso/9780198144731.001.0001
@@ -126,7 +126,7 @@ Diodoro menciona unas «letras sirias» en Oriente, Koriún habla de caracteres 
 
 ## Fin de la monarquía y Avarayr
 
-En el **428**, los nobles pidieron a Bahram V que destituyera a su rey, **Artashés IV**, un joven disoluto. Sahak se opuso: prefería una oveja enferma a un lobo sano. Lo depusieron a él también. Un **marzbán**, un gobernador persa, se instaló en **Dvin**. Los nobles creyeron que ganaban. Conservaron sus tierras y sus tropas, y durante veinte años la vida cambió poco.
+En el **428**, los nobles pidieron a Bahram V que destituyera a su rey, **Artashés IV**, un joven disoluto. Sahak se opuso: prefería una oveja enferma a un lobo sano. Lo depusieron a él también. Un **marzbán**, un gobernador persa, se instaló en [[historia-armenia-georgia-600-1020|**Dvin**]]. Los nobles creyeron que ganaban. Conservaron sus tierras y sus tropas, y durante veinte años la vida cambió poco.
 
 **Yazdegerd II** rompió el equilibrio. Tras censar el país y gravar a la Iglesia, exigió en el **449** que los nobles cristianos adoptaran la religión de Mazda. Convocados a Ctesifonte y amenazados, fingieron aceptar, y volvieron con setecientos magos para construir templos del fuego. Los campesinos y los clérigos los recibieron con piedras. **Vardán Mamikonian**, nieto de Sahak por parte de madre, encabezó la rebelión. Pidió socorro a Constantinopla, y el nuevo emperador, Marciano, con Atila en las fronteras, avisó a los persas de que no intervendría. El gobernador **Vasak de Siunia**, armenio también, eligió el otro bando.
 

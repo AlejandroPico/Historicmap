@@ -18,7 +18,7 @@ ficha:
   Yacimientos o lugares clave: Kuk, Wañelek, Yuku, Kosipe, Ivane, Lachitu, Talepakemalai (Mussau), Mailu, Maprik y Apangai, valle del Baliem, valle del Wahgi, Tari
   Culturas del mapa que agrupa: Papuan neolithic farmers (Comunidades agrícolas de Nueva Guinea) · Papuan · Papuans (siglo IX) · Papuans (desde el siglo XIII)
   Descendientes o herederos: los pueblos de Papúa Nueva Guinea (unos 10 millones de habitantes) y los papúes de las provincias indonesias de Papúa, así como las poblaciones de lengua papú de las islas vecinas
-relacionados: [prehistoria-nueva-guinea-asia-meridional, prehistoria-sahul, prehistoria-pacifico-remoto, prehistoria-animales-domesticos, cultura-pueblos-aborigenes-de-australia-y-tasmania, cultura-malayos-y-expansion-austronesia, cultura-austronesios-de-taiwan-y-filipinas, humanidad-paleogenomica, entidad-PNG, entidad-IDN, geo-Meghalayan]
+relacionados: [prehistoria-nueva-guinea-asia-meridional, prehistoria-sahul, prehistoria-pacifico-remoto, prehistoria-animales-domesticos, cultura-pueblos-aborigenes-de-australia-y-tasmania, cultura-malayos-y-expansion-austronesia, cultura-austronesios-de-taiwan-y-filipinas, humanidad-paleogenomica, entidad-PNG, entidad-IDN, geo-Meghalayan, historia-melanesia-nueva-guinea-1000-1450]
 fuentes:
   - titulo: Denham, T. P. et al. (2003) · Origins of agriculture at Kuk Swamp in the Highlands of New Guinea. Science 301, 189–193
     url: https://doi.org/10.1126/science.1085255

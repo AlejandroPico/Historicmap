@@ -16,7 +16,7 @@ ficha:
   Montañas: Cachemira, valle de Nepal, Ahom en Assam desde 1228
   Lenguas escritas: sánscrito, prácritos, guyaratí y bengalí antiguos, persa, newari, ahom
   Obras: Rani ki Vav, Kandariya Mahadeva, Konark, Dilwara, mezquita Adina
-relacionados: [historia-india-600-1000, historia-cultura-religion-india-600-1000, historia-gaznavies-guries-1030-1206, historia-sultanato-delhi-1206-1320, historia-sultanato-delhi-1320-1451, historia-religion-saber-india-1000-1450, historia-sur-india-1000-1340, historia-imperio-tibetano, historia-bagan-birmania-1000-1450, historia-estrechos-malaca-1000-1450, historia-tai-1200-1450]
+relacionados: [historia-india-600-1000, historia-cultura-religion-india-600-1000, historia-gaznavies-guries-1030-1206, historia-sultanato-delhi-1206-1320, historia-sultanato-delhi-1320-1451, historia-religion-saber-india-1000-1450, historia-sur-india-1000-1340, historia-imperio-tibetano, historia-bagan-birmania-1000-1450, historia-estrechos-malaca-1000-1450, historia-tai-1200-1450, historia-nepal-400-1482, historia-tibet-1000-1240]
 fuentes:
   - titulo: Kalhana (1149; trad. M. A. Stein, 1900) · Rājataraṅgiṇī. A Chronicle of the Kings of Kaśmīr. Westminster, Constable
   - titulo: Pollock, S. (2006) · The Language of the Gods in the World of Men. Sanskrit, Culture, and Power in Premodern India. Berkeley, University of California Press
@@ -40,7 +40,7 @@ En **Bhojpur**, cerca de la actual Bhopal, hay un templo sin torre. Dentro tiene
 El que pagaba era **Bhoja**, rey de **Malwa** de la familia de los Paramaras (h. 1010–1055). Se le atribuyen ochenta y cuatro libros. Los hay de gramática, de yoga, de poesía, de caballos, de leyes, de medicina y de cómo criar niños. En uno de arquitectura se describen **máquinas**, un elefante de madera que bebe, un portero que da golpes a los ladrones y un pájaro que vuela con mercurio caliente. El autor avisa de que cómo se fabrican no lo dice, para que no lo haga cualquiera.
 
 :::clave
-Entre el año **1000** y el **1200** el norte de la India tuvo una docena de cortes ricas y rivales, llamadas luego **rajputs**. Construyeron los templos más altos del país. Después de **1192** unas desaparecieron, otras pagaron tributo a los sultanes de Delhi y algunas siguieron por su cuenta en el desierto y en las montañas. Desde mediados del siglo XIV **Bengala**, **Guyarat** y **Cachemira** fueron sultanatos propios, con lengua, arquitectura y santos de cada sitio. **Odisha**, **Nepal** y **Assam** no los conquistó nadie en esta época.
+Entre el año **1000** y el **1200** el norte de la India tuvo una docena de cortes ricas y rivales, llamadas luego **rajputs**. Construyeron los templos más altos del país. Después de **1192** unas desaparecieron, otras pagaron tributo a los sultanes de Delhi y algunas siguieron por su cuenta en el desierto y en las montañas. Desde mediados del siglo XIV **Bengala**, **Guyarat** y **Cachemira** fueron sultanatos propios, con lengua, arquitectura y santos de cada sitio. **Odisha**, [[historia-nepal-400-1482|**Nepal**]] y **Assam** no los conquistó nadie en esta época.
 :::
 
 Cómo se formaron estos reinos está en [[historia-india-600-1000|la página de los siglos anteriores]], y la conquista, en [[historia-gaznavies-guries-1030-1206|De Ghazna a Delhi]].

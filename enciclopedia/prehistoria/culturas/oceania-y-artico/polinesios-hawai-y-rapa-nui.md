@@ -18,7 +18,7 @@ ficha:
   Yacimientos o lugares clave: Bellows (Oʻahu), Puʻukoholā Heiau, Puako, cantera de Mauna Kea, sistema agrícola de Kohala, Kealakekua, valle de Waipiʻo; Anakena, Rano Raraku, Ahu Tongariki, Ahu Vinapu, Orongo, Puna Pau, Hanga Roa
   Culturas del mapa que agrupa: Comunidades de Hawái · poblamiento polinesio (con la etiqueta inicial Poblamiento polinesio de Hawái · referencia) · Comunidades de Rapa Nui
   Descendientes o herederos: los kānaka maoli o nativos hawaianos del estado de Hawái y de la diáspora, y el pueblo rapanui de la isla y de Chile continental
-relacionados: [prehistoria-pacifico-remoto, cultura-malayos-y-expansion-austronesia, cultura-austronesios-de-taiwan-y-filipinas, cultura-pueblos-papues-de-nueva-guinea, humanidad-paleogenomica, entidad-USA, entidad-CHL, geo-Meghalayan]
+relacionados: [prehistoria-pacifico-remoto, cultura-malayos-y-expansion-austronesia, cultura-austronesios-de-taiwan-y-filipinas, cultura-pueblos-papues-de-nueva-guinea, humanidad-paleogenomica, entidad-USA, entidad-CHL, geo-Meghalayan, historia-tonga-samoa-fiyi-1000-1450, historia-polinesia-oriental-1000-1450, historia-hawai-1000-1450, historia-rapa-nui, historia-aotearoa-1250-1450, historia-navegacion-pacifico]
 fuentes:
   - titulo: Kirch, P. V. (2010) · How Chiefs Became Kings. Divine Kingship and the Rise of Archaic States in Ancient Hawaiʻi. Berkeley, University of California Press
     url: https://en.wikipedia.org/wiki/Ancient_Hawaii

@@ -18,7 +18,7 @@ ficha:
   Yacimientos o lugares clave: Dvin, Vagharshapat (Echmiadzín), Zvartnots, Garni, Artashat, Ani, Aruch, Mren, Talin; Kabalaka (Qabala), Partav (Barda), Derbent, Shamakhi, Kish, Mingachevir, Gandzasar
   Culturas del mapa que agrupa: Armenia · Caucasian Albania
   Descendientes o herederos: los armenios y la Armenia bagrátida; los udis de Azerbaiyán y Georgia; parte de la población de Azerbaiyán, Daguestán y Karabaj, islamizada o armenizada
-relacionados: [cultura-sarmatas-y-alanos, cultura-arameos-frigios-y-reinos-de-la-edad-del-hierro, cultura-escitas-sacas-y-pastores-iranios, entidad-HIST-Q208404, entidad-HIST-Q177076, entidad-HIST-Q2622868, entidad-HIST-Q19083, entidad-SASANIAN, entidad-BYZANTINE, entidad-UMAYYAD-CALIPHATE, entidad-ABBASID, entidad-HIST-Q173282, entidad-CILICIA-KINGDOM, geo-Meghalayan]
+relacionados: [cultura-sarmatas-y-alanos, cultura-arameos-frigios-y-reinos-de-la-edad-del-hierro, cultura-escitas-sacas-y-pastores-iranios, entidad-HIST-Q208404, entidad-HIST-Q177076, entidad-HIST-Q2622868, entidad-HIST-Q19083, entidad-SASANIAN, entidad-BYZANTINE, entidad-UMAYYAD-CALIPHATE, entidad-ABBASID, entidad-HIST-Q173282, entidad-CILICIA-KINGDOM, geo-Meghalayan, historia-armenia-georgia-600-1020, historia-ani, historia-armenia-1045-1450, historia-cilicia-armenia-1080-1375]
 fuentes:
   - titulo: Garsoïan, N. G. (1997) · The Arab invasions and the rise of the Bagratuni (640–884), en R. G. Hovannisian (ed.), The Armenian People from Ancient to Modern Times, vol. I. Nueva York, St. Martin's Press
     url: https://en.wikipedia.org/wiki/Arminiya

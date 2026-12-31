@@ -15,7 +15,7 @@ ficha:
   Economía: mijo, sorgo, caupí, arroz africano, ñame, aceite de palma, ganado; taro, plátano, ñame, cocotero, pesca; caza y recolección gestionada
   Centros conocidos: Garama, Jenné-jeno, Dia, Daima, Kissi; Pohnpei, Palaos, Tongatapu
   Fuentes: arqueología, lingüística histórica, genética; textos solo para los garamantes y la costa oriental africana
-relacionados: [historia-nok-hierro-africano, historia-polinesia-occidental, cultura-pueblos-bantues-de-africa-central, cultura-bantues-orientales-y-australes-swahilis-y-gran-zimbabue, cultura-agricultores-y-reinos-del-sahel-occidental, cultura-nomadas-del-sahara-y-tuaregs, cultura-khoe-san-y-cazadores-recolectores-del-sur, historia-austronesios-lapita, prehistoria-pacifico-remoto, cultura-pueblos-papues-de-nueva-guinea, cultura-pueblos-aborigenes-de-australia-y-tasmania, historia-africa-600-1000]
+relacionados: [historia-nok-hierro-africano, historia-polinesia-occidental, cultura-pueblos-bantues-de-africa-central, cultura-bantues-orientales-y-australes-swahilis-y-gran-zimbabue, cultura-agricultores-y-reinos-del-sahel-occidental, cultura-nomadas-del-sahara-y-tuaregs, cultura-khoe-san-y-cazadores-recolectores-del-sur, historia-austronesios-lapita, prehistoria-pacifico-remoto, cultura-pueblos-papues-de-nueva-guinea, cultura-pueblos-aborigenes-de-australia-y-tasmania, historia-africa-600-1000, historia-oceania-1000-1450, historia-australia-1000-1450, historia-melanesia-nueva-guinea-1000-1450]
 fuentes:
   - titulo: Fortes-Lima, C. A. et al. (2024) · The genetic legacy of the expansion of Bantu-speaking peoples in Africa. Nature 625
     doi: 10.1038/s41586-023-06770-6

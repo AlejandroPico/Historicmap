@@ -17,7 +17,7 @@ ficha:
   Ciudades mayores: El Cairo, Bagdad, Damasco, Tabriz, Isfahán, Nishapur, Merv, Konya, Fez, Túnez
   Califas: abasíes en Bagdad hasta 1258 y en El Cairo desde 1261; fatimíes hasta 1171; almohades y háfsidas en el Magreb
   Golpes: sequías del siglo XI, mongoles (1219–1260), peste (desde 1347), Timur (1386–1405)
-relacionados: [historia-selyucidas-1037-1194, historia-mamelucos-1250-1382, historia-otomanos-1299-1402, historia-fatimies-egipto-1000-1171, historia-merinies-1244-1465, historia-ibn-jaldun, historia-ibn-battuta, historia-mundo-islamico-600-1000, historia-mundo-mongol-1206-1450, historia-africa-1000-1450, historia-asia-1000-1450, historia-cruzadas, historia-almohades, historia-peste-negra-islam-bizancio, historia-america-1000-1450]
+relacionados: [historia-selyucidas-1037-1194, historia-mamelucos-1250-1382, historia-otomanos-1299-1402, historia-fatimies-egipto-1000-1171, historia-merinies-1244-1465, historia-ibn-jaldun, historia-ibn-battuta, historia-mundo-islamico-600-1000, historia-mundo-mongol-1206-1450, historia-africa-1000-1450, historia-asia-1000-1450, historia-cruzadas, historia-almohades, historia-peste-negra-islam-bizancio, historia-america-1000-1450, historia-armenia-1045-1450, historia-cilicia-armenia-1080-1375, historia-georgia-1008-1184]
 fuentes:
   - titulo: Hodgson, M. G. S. (1974) · The Venture of Islam 2. The Expansion of Islam in the Middle Periods. Chicago, University of Chicago Press
   - titulo: Peacock, A. C. S. (2015) · The Great Seljuk Empire. Edimburgo, Edinburgh University Press

@@ -19,7 +19,7 @@ ficha:
   Capitales: Karakórum, Dadu, Shangdu, Tabriz, Sultaniya, Sarái, Almaliq; Samarcanda y Herat con los timúridas
   Fechas: 1206, 1215 Pekín, 1220 Bujará, 1241 Mohi, 1258 Bagdad, 1260 división, 1279 fin de los Song, 1335 fin del Ilkanato, 1368 los Ming, 1405 muere Timur
   Antecedente: '[[historia-turquicos-uigures-kitan|Túrquicos, uigures y kitán]]'
-relacionados: [historia-estepa-vida-mongoles, historia-gengis-kan, historia-conquistas-mongolas, historia-imperio-mongol-1227-1260, historia-yuan, historia-cultura-yuan, historia-invasiones-mongolas-japon, historia-ilkanato, historia-cultura-ilkanato, historia-horda-de-oro, historia-chagatai-moghulistan, historia-viajeros-paz-mongola, historia-timur, historia-timuridas-1405-1450, historia-mongolia-1368-1455, historia-turquicos-uigures-kitan, historia-xiongnu, historia-rus-1054-1462, historia-europa-occidental-1000-1450, historia-song-sur-1127-1279, historia-liao-xia-jin, historia-ming-1368-1450, historia-asia-1000-1450, historia-sultanato-delhi-1206-1320, historia-peste-negra, historia-karajanidas-corasmia-1000-1231, historia-selyucidas-1037-1194, historia-mundo-islamico-1000-1450]
+relacionados: [historia-estepa-vida-mongoles, historia-gengis-kan, historia-conquistas-mongolas, historia-imperio-mongol-1227-1260, historia-yuan, historia-cultura-yuan, historia-invasiones-mongolas-japon, historia-ilkanato, historia-cultura-ilkanato, historia-horda-de-oro, historia-chagatai-moghulistan, historia-viajeros-paz-mongola, historia-timur, historia-timuridas-1405-1450, historia-mongolia-1368-1455, historia-turquicos-uigures-kitan, historia-xiongnu, historia-rus-1054-1462, historia-europa-occidental-1000-1450, historia-song-sur-1127-1279, historia-liao-xia-jin, historia-ming-1368-1450, historia-asia-1000-1450, historia-sultanato-delhi-1206-1320, historia-peste-negra, historia-karajanidas-corasmia-1000-1231, historia-selyucidas-1037-1194, historia-mundo-islamico-1000-1450, historia-tibet-1240-1450, historia-georgia-1223-1450, historia-cilicia-armenia-1080-1375]
 fuentes:
   - titulo: Biran, M. y Kim, H. (eds.) (2023) · The Cambridge History of the Mongol Empire. Cambridge, Cambridge University Press
     doi: 10.1017/9781316337424
@@ -69,7 +69,7 @@ En la meseta había unas cuantas confederaciones, y ninguna crónica de fuera qu
 |---|---|---|
 | **Gengis** | 1206–1227 | Los tangut, el norte de los Jin, Asia central, Jorasán |
 | **Ogodei** | 1229–1241 | El resto de los Jin, Irán, el Cáucaso, las estepas del oeste, la Rus |
-| **Guyuk** | 1246–1248 | Anatolia y Georgia como vasallas |
+| **Guyuk** | 1246–1248 | Anatolia y [[historia-georgia-1223-1450|Georgia]] como vasallas |
 | **Mongke** | 1251–1259 | Bagdad, Alamut, Dali, Corea |
 | **Kublai** | 1260–1294 | Los Song |
 

@@ -19,7 +19,7 @@ ficha:
   Recorrido: entre 3.500 y 5.000 km según la ruta
   Resultado: conquista de Nicea, Edesa, Antioquía y Jerusalén; cuatro Estados latinos en Siria
   Fuentes principales: Gesta Francorum, Raimundo de Aguilers, Fulquerio de Chartres, Alberto de Aquisgrán; cartas de Esteban de Blois; Ana Comnena; Ibn al-Qalanisi, Ibn al-Athir
-relacionados: [historia-cruzadas, historia-estados-latinos-oriente, historia-reforma-gregoriana-investiduras, historia-saladino-tercera-cruzada, historia-ordenes-militares, historia-bizancio-602-1025, historia-magreb-egipto-fatimies, historia-francia-capetos, historia-sacro-imperio-1024-1250, historia-bizancio-1025-1204, historia-judios-europa-medieval, historia-selyucidas-rum-1077-1308, historia-fatimies-egipto-1000-1171, historia-selyucidas-1037-1194]
+relacionados: [historia-cruzadas, historia-estados-latinos-oriente, historia-reforma-gregoriana-investiduras, historia-saladino-tercera-cruzada, historia-ordenes-militares, historia-bizancio-602-1025, historia-magreb-egipto-fatimies, historia-francia-capetos, historia-sacro-imperio-1024-1250, historia-bizancio-1025-1204, historia-judios-europa-medieval, historia-selyucidas-rum-1077-1308, historia-fatimies-egipto-1000-1171, historia-selyucidas-1037-1194, historia-cilicia-armenia-1080-1375]
 fuentes:
   - titulo: Gesta Francorum et aliorum Hierosolimitanorum (≈ 1100). Ed. y trad. R. Hill, 1962
   - titulo: Raimundo de Aguilers · Historia Francorum qui ceperunt Iherusalem (≈ 1101)
@@ -130,7 +130,7 @@ El mismo autor hace a los vencidos el elogio más alto que tenía. Si fueran cri
 
 Quedaban mil kilómetros. Kilij Arslan se retiraba quemando los campos y cegando los pozos. Era julio. Mascaban espinas por el jugo. Los caballos murieron por miles, y los caballeros siguieron a pie, sobre bueyes, o cargando el equipaje en cabras, carneros y perros. En Iconio los vecinos les enseñaron a llevar agua en odres. En el **Antitauro**, en octubre, con lluvia y sin senda, las mulas se despeñaban atadas unas a otras, y algunos vendieron la armadura por lo que les dieron para no tener que llevarla.
 
-**Balduino**, el hermano de Godofredo, se separó con cien caballeros y se encaminó al Éufrates. **Toros**, el señor armenio y griego de **Edesa**, lo adoptó como hijo metiéndolo entre su camisa y su piel, según el rito. A las pocas semanas un motín mató a Toros. Balduino, que tal vez estaba enterado, se quedó con la ciudad el 10 de marzo de **1098**. Fue el [[@EDESSA 1101|primer Estado latino de Oriente]] y ni siquiera era para combatir a los turcos.
+**Balduino**, el hermano de Godofredo, se separó con cien caballeros y se encaminó al Éufrates. **Toros**, el señor [[historia-cilicia-armenia-1080-1375|armenio]] y griego de **Edesa**, lo adoptó como hijo metiéndolo entre su camisa y su piel, según el rito. A las pocas semanas un motín mató a Toros. Balduino, que tal vez estaba enterado, se quedó con la ciudad el 10 de marzo de **1098**. Fue el [[@EDESSA 1101|primer Estado latino de Oriente]] y ni siquiera era para combatir a los turcos.
 
 ## Antioquía
 

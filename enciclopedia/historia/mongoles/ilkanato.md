@@ -19,7 +19,7 @@ ficha:
   Enemigos: Mamelucos, Horda de Oro, Chagatai
   Ingresos: unos 17–21 millones de dinares hacia 1300–1335; más de 100 en época selyúcida, según Mustawfi
   Fin: muerte de Abu Said sin herederos, 30 de noviembre de 1335
-relacionados: [historia-mundo-mongol-1206-1450, historia-cultura-ilkanato, historia-conquistas-mongolas, historia-imperio-mongol-1227-1260, historia-horda-de-oro, historia-chagatai-moghulistan, historia-timur, historia-viajeros-paz-mongola, historia-abasies, historia-iran-asia-central-islamicos, historia-cruzadas-siglo-xiii, historia-bizancio-1204-1453, historia-turcomanos-1335-1467, historia-mamelucos-1250-1382, historia-selyucidas-rum-1077-1308]
+relacionados: [historia-mundo-mongol-1206-1450, historia-cultura-ilkanato, historia-conquistas-mongolas, historia-imperio-mongol-1227-1260, historia-horda-de-oro, historia-chagatai-moghulistan, historia-timur, historia-viajeros-paz-mongola, historia-abasies, historia-iran-asia-central-islamicos, historia-cruzadas-siglo-xiii, historia-bizancio-1204-1453, historia-turcomanos-1335-1467, historia-mamelucos-1250-1382, historia-selyucidas-rum-1077-1308, historia-armenia-1045-1450, historia-cilicia-armenia-1080-1375, historia-georgia-1223-1450]
 fuentes:
   - titulo: Rashid al-Din (h. 1310) · Compendio de crónicas
   - titulo: Bar Hebraeus (1286) · Cronografía

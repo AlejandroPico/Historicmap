@@ -16,7 +16,7 @@ ficha:
   Escrituras: kitán grande (920) y pequeña; tangut (1036), unos seis mil signos; yurchen grande (1119) y pequeña (1138)
   Población de los Jin: 53,5 millones en 1207
   Continuación: Liao Occidentales o Karakitai, en Asia central, 1131–1218
-relacionados: [historia-turquicos-uigures-kitan, historia-song-norte-1005-1127, historia-song-sur-1127-1279, historia-gengis-kan, historia-conquistas-mongolas, historia-cinco-dinastias-song-inicio, historia-corea-goryeo-joseon, historia-imperio-tibetano, historia-gran-muralla-origenes, historia-karajanidas-corasmia-1000-1231]
+relacionados: [historia-turquicos-uigures-kitan, historia-song-norte-1005-1127, historia-song-sur-1127-1279, historia-gengis-kan, historia-conquistas-mongolas, historia-cinco-dinastias-song-inicio, historia-corea-goryeo-joseon, historia-imperio-tibetano, historia-gran-muralla-origenes, historia-karajanidas-corasmia-1000-1231, historia-tibet-1000-1240]
 fuentes:
   - titulo: Twitchett, D. y Tietze, K.-P. (1994) · The Liao. En The Cambridge History of China, vol. 6. Cambridge University Press
     doi: 10.1017/chol9780521243315.003

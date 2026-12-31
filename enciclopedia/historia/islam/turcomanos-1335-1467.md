@@ -18,7 +18,7 @@ ficha:
   Lenguas: turco y mongol en las tribus, persa en la corte, árabe, armenio, siríaco y kurdo en el campo
   Interrupción: las campañas de Timur, 1386–1405
   Cierre: batalla de Chapakchur, noviembre de 1467
-relacionados: [historia-ilkanato, historia-cultura-ilkanato, historia-timur, historia-timuridas-1405-1450, historia-otomanos-1402-1451, historia-literatura-islam-1000-1450, historia-arte-islam-1000-1450, historia-bagdad-1000-1258, historia-mamelucos-1382-1450, historia-mundo-islamico-1000-1450]
+relacionados: [historia-ilkanato, historia-cultura-ilkanato, historia-timur, historia-timuridas-1405-1450, historia-otomanos-1402-1451, historia-literatura-islam-1000-1450, historia-arte-islam-1000-1450, historia-bagdad-1000-1258, historia-mamelucos-1382-1450, historia-mundo-islamico-1000-1450, historia-trebisonda-1204-1461, historia-georgia-1223-1450, historia-armenia-1045-1450]
 fuentes:
   - titulo: Wing, P. (2016) · The Jalayirids. Dynastic State Formation in the Mongol Middle East. Edimburgo, Edinburgh University Press
     doi: 10.3366/edinburgh/9781474402255.001.0001
@@ -87,7 +87,7 @@ Al norte de Bagdad, entre el lago **Van** y el Tigris, los turcomanos subían en
 
 Eran ***kara koyunlu***, «los de la oveja negra», y ***ak koyunlu***, «los de la blanca». Por qué se llamaban así no se sabe. Puede que por el color del rebaño, o por el dibujo de la bandera, o por un animal al que respetaban. Lo segundo aparece en lápidas de Azerbaiyán y de Armenia, con forma de **carnero** de piedra, y se siguen encontrando.
 
-Los **Blancos** pastaban por Diyarbakir. En **1352** una princesa de **Trebisonda**, María Comneno, se casó con el hijo de su jefe, porque su hermano, el emperador, prefería tener parientes a tener guerra. Le llevaban la mercancía, la lana y los caballos, y se hicieron bodas durante un siglo. **Kara Yuluk Osman**, *la sanguijuela negra*, eligió en 1400 al lado de **Timur**, que le dio Diyarbakir. Mandó hasta los ochenta años. En **1435** se cayó en el foso de Erzurum peleando con los Negros. Le cortaron la cabeza y la mandaron a El Cairo, donde la pasearon.
+Los **Blancos** pastaban por Diyarbakir. En **1352** una princesa de [[historia-trebisonda-1204-1461|**Trebisonda**]], María Comneno, se casó con el hijo de su jefe, porque su hermano, el emperador, prefería tener parientes a tener guerra. Le llevaban la mercancía, la lana y los caballos, y se hicieron bodas durante un siglo. **Kara Yuluk Osman**, *la sanguijuela negra*, eligió en 1400 al lado de **Timur**, que le dio Diyarbakir. Mandó hasta los ochenta años. En **1435** se cayó en el foso de Erzurum peleando con los Negros. Le cortaron la cabeza y la mandaron a El Cairo, donde la pasearon.
 
 Los **Negros** habían sido vasallos de los yalayíridas. **Kara Yusuf** había elegido el lado contrario. Perseguido por Timur, había sido bandido, huésped de Bayaceto y preso en Damasco, y en la cárcel le nació un hijo. En **1408**, en **Sardrud**, junto a Tabriz, mató a **Miran Shah**, hijo de Timur. Tenía desde Erzincan hasta Bagdad. Se murió en **1420**, camino de una batalla, y el campamento se deshizo esa misma noche. Al cadáver le cortaron las **orejas** para quitarle los pendientes.
 

@@ -1,5 +1,14 @@
 # Historial de versiones
 
+## 0.125.0 · 31 de diciembre de 2026
+
+- Enciclopedia P16-H, 2.ª parte · Cáucaso, Himalaya y Oceanía, 1000–1450: 24 páginas (≈ 46.200 palabras) y 179 imágenes.
+  - Cáucaso: Armenia y Georgia 600–1020, Ani, Armenia 1045–1450, el reino armenio de Cilicia, y Georgia en tres páginas (hasta 1184, Tamar, 1223–1450).
+  - Trebisonda, 1204–1461.
+  - Himalaya: Guge y Ladakh 950–1450, el Tíbet en dos páginas, su cultura y Nepal 400–1482.
+  - Oceanía: síntesis, navegación, Tonga–Samoa–Fiyi, Polinesia oriental, Hawái, Rapa Nui, Aotearoa, Micronesia, Nan Madol, Melanesia y Nueva Guinea, Australia.
+- Enlaces a estas páginas desde unas cuarenta anteriores y portada de Historia puesta al día.
+
 ## 0.124.0 · 31 de diciembre de 2026
 
 - Enciclopedia P16-H, 1.ª parte · Oriente Próximo islámico y Magreb, 1000–1450: 28 páginas (≈ 59.700 palabras) y 214 imágenes.

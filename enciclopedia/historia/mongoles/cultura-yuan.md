@@ -19,7 +19,7 @@ ficha:
   Matemáticas: Zhu Shijie, *Espejo de jade de los cuatro elementos*, 1303
   Escritura: cuadrada o *phagpa*, 1269
   Imprenta: tipos móviles de madera de Wang Zhen, 1298
-relacionados: [historia-yuan, historia-mundo-mongol-1206-1450, historia-cultura-ilkanato, historia-viajeros-paz-mongola, historia-cultura-tang, historia-cultura-ciencia-china-1-600, historia-budismo-daoismo-china, historia-timuridas-1405-1450, historia-cultura-song, historia-ciencia-tecnica-song, historia-ming-1368-1450]
+relacionados: [historia-yuan, historia-mundo-mongol-1206-1450, historia-cultura-ilkanato, historia-viajeros-paz-mongola, historia-cultura-tang, historia-cultura-ciencia-china-1-600, historia-budismo-daoismo-china, historia-timuridas-1405-1450, historia-cultura-song, historia-ciencia-tecnica-song, historia-ming-1368-1450, historia-cultura-tibet-1000-1450, historia-nepal-400-1482]
 fuentes:
   - titulo: Zhong Sicheng (1330) · Registro de los fantasmas (Lugui bu)
   - titulo: Watt, J. C. Y. (ed.) (2010) · The World of Khubilai Khan. Chinese Art in the Yuan Dynasty. Nueva York, The Metropolitan Museum of Art
@@ -148,7 +148,7 @@ En **1303** un maestro ambulante, **Zhu Shijie**, que llevaba veinte años dando
 
 ## Letras
 
-A **Phagpa** le encargó Kublai una escritura con la que se pudiera apuntar *todas las lenguas*. La tuvo lista en **1269**. Tiene cuarenta y un signos sacados del tibetano, cuadrados, que se escriben de arriba abajo. Había que usarla en los documentos. Se abrieron escuelas, se dieron premios, se riñó a los funcionarios. Está en los sellos, en las tablillas de los correos, en los billetes. En casa cada uno siguió con lo suyo. A los lingüistas les ha venido muy bien, porque dice cómo se pronunciaba el chino hacia 1300, cosa que los caracteres se callan.
+A [[historia-tibet-1240-1450|**Phagpa**]] le encargó Kublai una escritura con la que se pudiera apuntar *todas las lenguas*. La tuvo lista en **1269**. Tiene cuarenta y un signos sacados del tibetano, cuadrados, que se escriben de arriba abajo. Había que usarla en los documentos. Se abrieron escuelas, se dieron premios, se riñó a los funcionarios. Está en los sellos, en las tablillas de los correos, en los billetes. En casa cada uno siguió con lo suyo. A los lingüistas les ha venido muy bien, porque dice cómo se pronunciaba el chino hacia 1300, cosa que los caracteres se callan.
 
 En el paso de **Juyongguan**, al norte de Pekín, hay un arco de mármol de **1345** por el que se pasaba al salir a la estepa. Dentro está la misma oración en seis escrituras, sánscrito, tibetano, phagpa, uigur, chino y **tangut**. Gracias a esta última se pudo empezar a leer una lengua que llevaba siglos sin hablar nadie.
 

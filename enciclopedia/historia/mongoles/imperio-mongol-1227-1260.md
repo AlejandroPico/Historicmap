@@ -19,7 +19,7 @@ ficha:
   Correo: estaciones cada 30 o 40 km, con caballos de relevo
   Lenguas de la cancillería: mongol, uigur, persa, chino
   Fin de la unidad: dos elecciones rivales, mayo y junio de 1260
-relacionados: [historia-gengis-kan, historia-conquistas-mongolas, historia-mundo-mongol-1206-1450, historia-yuan, historia-ilkanato, historia-horda-de-oro, historia-chagatai-moghulistan, historia-viajeros-paz-mongola, historia-estepa-vida-mongoles, historia-rus-1054-1462, historia-cruzadas-siglo-xiii, historia-song-sur-1127-1279, historia-corea-goryeo-joseon]
+relacionados: [historia-gengis-kan, historia-conquistas-mongolas, historia-mundo-mongol-1206-1450, historia-yuan, historia-ilkanato, historia-horda-de-oro, historia-chagatai-moghulistan, historia-viajeros-paz-mongola, historia-estepa-vida-mongoles, historia-rus-1054-1462, historia-cruzadas-siglo-xiii, historia-song-sur-1127-1279, historia-corea-goryeo-joseon, historia-tibet-1240-1450, historia-cilicia-armenia-1080-1375]
 fuentes:
   - titulo: Historia secreta de los mongoles, §§ 269–282
   - titulo: Yuvaini (h. 1260) · Historia del conquistador del mundo

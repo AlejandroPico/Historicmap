@@ -18,7 +18,7 @@ ficha:
   Religiones: islam; budismo, cristianismo y maniqueísmo en el este
   Obras: Diwan Lughat al-Turk (1072–1077), Kutadgu Bilig (1069–1070)
   Final: invasión mongola, 1218–1221; muerte de Yalal al-Din, 1231
-relacionados: [historia-selyucidas-1037-1194, historia-iran-asia-central-islamicos, historia-gaznavies-guries-1030-1206, historia-conquistas-mongolas, historia-gengis-kan, historia-liao-xia-jin, historia-chagatai-moghulistan, historia-bagdad-1000-1258, historia-selyucidas-rum-1077-1308, historia-mundo-islamico-1000-1450]
+relacionados: [historia-selyucidas-1037-1194, historia-iran-asia-central-islamicos, historia-gaznavies-guries-1030-1206, historia-conquistas-mongolas, historia-gengis-kan, historia-liao-xia-jin, historia-chagatai-moghulistan, historia-bagdad-1000-1258, historia-selyucidas-rum-1077-1308, historia-mundo-islamico-1000-1450, historia-georgia-1223-1450]
 fuentes:
   - titulo: Biran, M. (2005) · The Empire of the Qara Khitai in Eurasian History. Between China and the Islamic World. Cambridge, Cambridge University Press
   - titulo: Biran, M. (2020) · The Qara Khitai. Oxford Research Encyclopedia of Asian History
@@ -121,7 +121,7 @@ A su madre la cogieron en un castillo de la montaña, cuatro meses sitiada, en e
 
 Su padre lo nombró heredero en la isla. Era hijo de una concubina, moreno, bajo, callado. En **Parwan**, al norte de Kabul, en **1221**, ganó a los mongoles, que no habían perdido nunca una batalla así. Aquella noche sus emires se pelearon por un caballo, y la mitad se marchó. En noviembre Gengis lo acorraló contra el **Indo**. Cuando no quedaba nadie, espoleó al caballo con armadura y bandera y saltó al río desde diez metros de alto. El kan, que lo miraba desde la orilla, no dejó que le tiraran flechas. *Un padre querría tener un hijo así*, les dijo a los suyos, según el cronista persa.
 
-Volvió de la India, reunió un ejército y estuvo diez años por Irán, Georgia, Armenia y Siria, sin parar. Saqueó **Tiflis** en 1226 y se peleó con todos los que podían haberlo ayudado. En **1230** lo derrotaron juntos los sultanes de [[historia-selyucidas-rum-1077-1308|Rum]] y de Siria. En agosto de **1231**, huyendo de noche de los mongoles, borracho según unos, lo mató un **kurdo** en una montaña de Diyarbakir. Quería su caballo, o vengar a un hermano. Durante veinte años aparecieron hombres que decían ser él.
+Volvió de la India, reunió un ejército y estuvo diez años por Irán, Georgia, [[historia-armenia-1045-1450|Armenia]] y Siria, sin parar. Saqueó [[historia-georgia-1223-1450|**Tiflis**]] en 1226 y se peleó con todos los que podían haberlo ayudado. En **1230** lo derrotaron juntos los sultanes de [[historia-selyucidas-rum-1077-1308|Rum]] y de Siria. En agosto de **1231**, huyendo de noche de los mongoles, borracho según unos, lo mató un **kurdo** en una montaña de Diyarbakir. Quería su caballo, o vengar a un hermano. Durante veinte años aparecieron hombres que decían ser él.
 :::
 
 Los soldados que le quedaban, unos diez mil, se alquilaron. En el verano de **1244**, camino de Egipto, que los había contratado, entraron en **Jerusalén** y la saquearon. No volvió a ser de los cristianos hasta 1917.

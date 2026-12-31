@@ -19,7 +19,7 @@ ficha:
   Derrota: Köse Dağ, 26 de junio de 1243, ante los mongoles
   Último sultán: Masud II, muerto hacia 1308
   Herederos: una veintena de beylicatos, entre ellos Karamán y los otomanos
-relacionados: [historia-selyucidas-1037-1194, historia-bizancio-1025-1204, historia-bizancio-1204-1453, historia-otomanos-1299-1402, historia-ilkanato, historia-conquistas-mongolas, historia-primera-cruzada, historia-karajanidas-corasmia-1000-1231, historia-mamelucos-1250-1382, historia-religion-saber-islam-1000-1450, historia-arte-islam-1000-1450]
+relacionados: [historia-selyucidas-1037-1194, historia-bizancio-1025-1204, historia-bizancio-1204-1453, historia-otomanos-1299-1402, historia-ilkanato, historia-conquistas-mongolas, historia-primera-cruzada, historia-karajanidas-corasmia-1000-1231, historia-mamelucos-1250-1382, historia-religion-saber-islam-1000-1450, historia-arte-islam-1000-1450, historia-cilicia-armenia-1080-1375, historia-trebisonda-1204-1461, historia-tamar-georgia-1184-1223]
 fuentes:
   - titulo: Peacock, A. C. S. y Yıldız, S. N. (eds.) (2013) · The Seljuks of Anatolia. Court and Society in the Medieval Middle East. Londres, I. B. Tauris
     doi: 10.5040/9780755693368
@@ -100,7 +100,7 @@ Su visir fue por su cuenta a buscar al general mongol y le ofreció tributo. Tre
 
 ## El Mariposa
 
-Siguieron reinando los hijos, de dos en dos y hasta de tres en tres, con el sello a medias. El que mandaba en los años sesenta y setenta era un persa, **Muin al-Din Suleimán**. Su cargo, el que guardaba el sello y repartía las tierras, se llamaba ***pervane***, «mariposa». Se casó con la viuda georgiana. Les pagó a Rumi y a sus derviches casas, fiestas y tumbas. Escribía también a los [[historia-mamelucos-1250-1382|mamelucos]] de Egipto, por si acaso.
+Siguieron reinando los hijos, de dos en dos y hasta de tres en tres, con el sello a medias. El que mandaba en los años sesenta y setenta era un persa, **Muin al-Din Suleimán**. Su cargo, el que guardaba el sello y repartía las tierras, se llamaba ***pervane***, «mariposa». Se casó con la viuda [[historia-georgia-1223-1450|georgiana]]. Les pagó a Rumi y a sus derviches casas, fiestas y tumbas. Escribía también a los [[historia-mamelucos-1250-1382|mamelucos]] de Egipto, por si acaso.
 
 En abril de **1277**, el sultán **Baybars** entró en Anatolia y destrozó en **Elbistán** a la guarnición mongola. Se sentó en el trono de Kayseri una semana, comió en vajilla de oro y esperó a que se le uniera la gente. No fue nadie, y se volvió. El Pervane se había quedado mirando. El kan **Abaqa** llegó, vio a sus muertos amontonados y a ningún selyúcida entre ellos, y lloró. A él lo mataron en agosto. **Hayton de Armenia** cuenta que cortaron el cuerpo y lo echaron en la comida, y que Abaqa probó un trozo. A los armenios les gustaba contar esas cosas de él.
 

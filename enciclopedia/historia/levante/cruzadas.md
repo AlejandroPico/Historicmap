@@ -17,7 +17,7 @@ ficha:
   Fin en Tierra Santa: caída de Acre, 18 de mayo de 1291; el isleño fuerte de Ruad, en 1302
   Estados creados: Edesa, Antioquía, Jerusalén, Trípoli, Chipre, Imperio latino, Acaya, Estado teutónico
   Fuentes principales: Fulquerio de Chartres, Guillermo de Tiro, Villehardouin, Joinville; Ibn al-Qalanisi, Usama ibn Múnqid, Imad al-Din, Ibn al-Athir; Ana Comnena; crónicas hebreas de 1096; Mateo de Edesa
-relacionados: [historia-primera-cruzada, historia-estados-latinos-oriente, historia-ordenes-militares, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-cuarta-cruzada, historia-europa-occidental-1000-1450, historia-reforma-gregoriana-investiduras, historia-monarquia-papal, historia-bizancio-602-1025, historia-mundo-islamico-600-1000, historia-magreb-egipto-fatimies, historia-otones-europa-siglo-x, historia-reinos-cristianos-711-1035, historia-judios-europa-medieval, historia-venecia-genova, historia-bizancio-1025-1204, historia-castilla-leon-1157-1252, historia-almohades, historia-portugal-1096-1325, historia-selyucidas-1037-1194, historia-fatimies-egipto-1000-1171, historia-zenguies-ayubies-1127-1250, historia-mamelucos-1250-1382]
+relacionados: [historia-primera-cruzada, historia-estados-latinos-oriente, historia-ordenes-militares, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-cuarta-cruzada, historia-europa-occidental-1000-1450, historia-reforma-gregoriana-investiduras, historia-monarquia-papal, historia-bizancio-602-1025, historia-mundo-islamico-600-1000, historia-magreb-egipto-fatimies, historia-otones-europa-siglo-x, historia-reinos-cristianos-711-1035, historia-judios-europa-medieval, historia-venecia-genova, historia-bizancio-1025-1204, historia-castilla-leon-1157-1252, historia-almohades, historia-portugal-1096-1325, historia-selyucidas-1037-1194, historia-fatimies-egipto-1000-1171, historia-zenguies-ayubies-1127-1250, historia-mamelucos-1250-1382, historia-cilicia-armenia-1080-1375, historia-trebisonda-1204-1461]
 fuentes:
   - titulo: Tyerman, C. (2019) · The World of the Crusades. An Illustrated History. New Haven, Yale University Press
     doi: 10.12987/9780300245455
@@ -207,7 +207,7 @@ Los poderosos hicieron lo de siempre, pactar con quien conviniera. En 1115 los e
 
 ### Los cristianos de Oriente
 
-Los griegos los temían. **Ana Comnena** recordaba, cuarenta años después, el mar de gente y la voz de Bohemundo, más alto que nadie, afeitado, con una risa que era una amenaza. **Mateo de Edesa**, armenio, los recibió como la profecía cumplida y acabó escribiendo que eran unos ladrones. Los **sirios**, jacobitas y melquitas, siguieron siendo la mayor parte de los campesinos de Palestina, con sus iglesias y sin voz en el gobierno ([[historia-estados-latinos-oriente|los Estados latinos]]).
+Los griegos los temían. **Ana Comnena** recordaba, cuarenta años después, el mar de gente y la voz de Bohemundo, más alto que nadie, afeitado, con una risa que era una amenaza. [[historia-armenia-1045-1450|**Mateo de Edesa**]], armenio, los recibió como la profecía cumplida y acabó escribiendo que eran unos ladrones. Los **sirios**, jacobitas y melquitas, siguieron siendo la mayor parte de los campesinos de Palestina, con sus iglesias y sin voz en el gobierno ([[historia-estados-latinos-oriente|los Estados latinos]]).
 
 ## Lo que quedó
 

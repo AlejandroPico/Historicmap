@@ -19,7 +19,7 @@ ficha:
   Visir más conocido: Nizam al-Mulk (1064–1092)
   Final: Tughril III, muerto ante Rayy en 1194
   Sucesores: atabegs, Corasmia, los selyúcidas de Rum
-relacionados: [historia-mundo-islamico-1000-1450, historia-iran-asia-central-islamicos, historia-nizaries-alamut, historia-karajanidas-corasmia-1000-1231, historia-selyucidas-rum-1077-1308, historia-bagdad-1000-1258, historia-gaznavies-guries-1030-1206, historia-bizancio-1025-1204, historia-primera-cruzada, historia-religion-saber-islam-1000-1450]
+relacionados: [historia-mundo-islamico-1000-1450, historia-iran-asia-central-islamicos, historia-nizaries-alamut, historia-karajanidas-corasmia-1000-1231, historia-selyucidas-rum-1077-1308, historia-bagdad-1000-1258, historia-gaznavies-guries-1030-1206, historia-bizancio-1025-1204, historia-primera-cruzada, historia-religion-saber-islam-1000-1450, historia-ani, historia-georgia-1008-1184, historia-armenia-1045-1450]
 fuentes:
   - titulo: Peacock, A. C. S. (2015) · The Great Seljuk Empire. Edimburgo, Edinburgh University Press
     doi: 10.1515/9780748638277
@@ -76,7 +76,7 @@ Pidió luego casarse con una **hija** del califa. No había pasado nunca. Al-Qai
 
 ## Alp Arslan y Malik Shah
 
-A Tughril, sin hijos, lo sucedió el de su hermano, **Alp Arslan**, «león heroico», en **1063**. Dicen que se ataba los bigotes a la espalda para que no se le engancharan al tirar con el arco. Pasó nueve años a caballo. En **1064** tomó **Ani**, la capital de Armenia. En **2026** los arqueólogos turcos han encontrado en su cementerio una estela con el nombre de **Mahoma** en letra cúfica, y en el bazar, un almacén con cinco tinajas.
+A Tughril, sin hijos, lo sucedió el de su hermano, **Alp Arslan**, «león heroico», en **1063**. Dicen que se ataba los bigotes a la espalda para que no se le engancharan al tirar con el arco. Pasó nueve años a caballo. En **1064** tomó [[historia-ani|**Ani**]], la capital de Armenia. En **2026** los arqueólogos turcos han encontrado en su cementerio una estela con el nombre de **Mahoma** en letra cúfica, y en el bazar, un almacén con cinco tinajas.
 
 Los turcomanos que iban con él, o por delante de él, entraban en Anatolia a por ganado. El emperador **Romano Diógenes** quiso cortarlo, y el 26 de agosto de **1071**, en **Manzikert**, junto al lago Van, lo hicieron prisionero. La historia desde el otro lado está en [[historia-bizancio-1025-1204|Bizancio de 1025 a 1204]]. A Alp Arslan no le importaba mucho Anatolia. Quería Egipto, donde mandaban los fatimíes, que eran herejes. Le puso el pie en el cuello al emperador, según el protocolo o según los cronistas, y a la semana lo soltó con escolta.
 
