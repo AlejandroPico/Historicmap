@@ -2273,3 +2273,15 @@ Siguiente: P08 (grandes procesos del tiempo profundo y bestiario; incluye rehace
 - Prueba: `tests/about.test.ts`.
 - El historial de versiones del mismo panel sigue siendo manual (`v0NNNTitulo` y `v0NNNTexto` en `i18n/es/acerca.json`, más la línea de `src/about.ts`).
 - Plan de P16: P16-H es ahora Oriente Próximo islámico, Magreb y Oceanía. Al revisar lo escrito para 1000–1450 tampoco había página de Georgia y Armenia ni de Tíbet y Nepal, y van en la misma entrega. P16-G recoge todo América. Los panoramas son P16-I.
+
+## 149. Enciclopedia · P16-F · Peste Negra y Guerra de los Cien Años · 0.122.0 · 31/12/2026
+
+- 18 páginas en `historia/procesos/` (5) y `historia/europa/` (13), órdenes 100–117. Raíz: `historia-crisis-siglo-xiv`, hija de `historia-europa-occidental-1000-1450`. Medios en `medios/historia-p16f/` (182).
+- Ids: `historia-gran-hambruna-1315`, `historia-peste-negra` (hijas `historia-peste-negra-testigos` e `historia-peste-negra-islam-bizancio`), `historia-despues-de-la-peste`, `historia-revueltas-1300-1450`, `historia-arte-macabro`, `historia-guerra-cien-anos` (hijas `-1337-1360`, `-1360-1413`, `-1431-1453`, `historia-azincourt-troyes`, `historia-juana-de-arco`, `historia-ejercitos-guerra-cien-anos`, `historia-vivir-en-guerra-1337-1453`), `historia-francia-valois-1328-1461`, `historia-borgona-flandes-1328-1467`.
+- Extensión: 2.200–3.400 palabras de texto por página.
+- Novedades incorporadas: volcán y trigo (Bauch y Büntgen, 2025), maqamas mamelucas (Omar y Fancy, 2025), filocronología de la segunda pandemia (Keller, 2026), fosa de Erfurt (Hein, 2026), Tàrrega (Pallarés-Viña, 2026), dientes y hambre (DeWitte, 2025), abandono de tierras y plantas (Gordon, 2026), discusión sobre selección genética (Barton, 2025, contra Klunk, 2022), reinado de Carlos VI (Gauvard, 2025), noticias de 1381 (Schoon, 2024).
+- Citas de cronistas (Boccaccio, Agnolo di Tura, Venette, Froissart, Le Bel, Burgués de París, al-Maqrizi, Ibn al-Wardi, Cantacuceno) y del proceso de Juana: versiones propias abreviadas o paráfrasis, sin cotejar con edición crítica.
+- Comprobación de hechos contra 151 artículos de Wikipedia en inglés y los DOI contra Crossref. Los libros se citan por lo que se conoce de ellos; solo se han leído enteros los artículos en acceso abierto.
+- Mapa: `FRA`, `ENGLAND`, `HIST-Q7703611` Aquitania 1000–1439, `HIST-Q71747` Bretaña, `HIST-Q157070` Flandes hasta 1384, `BURGUNDY-DUCHY` 1003–1017 y 1385–1481, `HIST-Q208169` Ragusa 1385–1455.
+- Cursivas: `src/style.css` pone `font-synthesis:none` y carga DM Sans sin cursiva, así que `<em>` salía recta en toda la enciclopedia. `src/encyclopedia.css` permite ahora sintetizarla dentro de `#encyclopedia`. El resumen de la cabecera y de las tarjetas pasa por `richTitle` (`src/encyclopedia.ts`), y los rótulos SVG de líneas de tiempo, mapas y gráficos, por `svgText`/`plain` (`src/encyclopedia/components.ts`).
+- Por revisar en P25: poblaciones de ciudades y países antes de 1348, cifras de Azincourt y Crécy, muertos de Limoges (1370), exportación de vino de Burdeos, lugar de Crécy (propuesta de Livingston), poblaciones de El Cairo.

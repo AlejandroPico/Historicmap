@@ -18,7 +18,7 @@ ficha:
   Mortalidad: casi la mitad antes de los veinte años
   Servidumbre: desaparece en Francia e Italia entre los siglos XIII y XIV, en Inglaterra en el XV y en Cataluña en 1486; se endurece al este del Elba desde 1450
   Fuentes principales: cuentas y tribunales señoriales, registro de Fournier, tratados de Walter de Henley, calendarios, arqueología de despoblados
-relacionados: [historia-europa-occidental-1000-1450, historia-ciudades-comercio-medieval, historia-mujeres-medievales, historia-inglaterra-1216-1450, historia-francia-capetos, historia-polonia-lituania, historia-carlomagno-imperio, historia-sociedad-cultura-bizancio-medio, historia-repoblacion-concejos-cortes, historia-corona-aragon-1410-1458]
+relacionados: [historia-europa-occidental-1000-1450, historia-ciudades-comercio-medieval, historia-mujeres-medievales, historia-inglaterra-1216-1450, historia-francia-capetos, historia-polonia-lituania, historia-carlomagno-imperio, historia-sociedad-cultura-bizancio-medio, historia-repoblacion-concejos-cortes, historia-corona-aragon-1410-1458, historia-revueltas-1300-1450, historia-despues-de-la-peste, historia-gran-hambruna-1315, historia-vivir-en-guerra-1337-1453]
 fuentes:
   - titulo: Walter de Henley · Husbandry (≈ 1280)
   - titulo: Registro de inquisición de Jacques Fournier, obispo de Pamiers (1318–1325)
@@ -156,7 +156,7 @@ No todo eran revueltas. Se resistía de otras maneras. Se llegaba tarde a la cor
 
 Se iban, sobre todo. Un año y un día en una ciudad, o en las tierras nuevas del este y del sur. **Valencia**, **Prusia** o **Silesia** ofrecían más tierra y menos señor. En **1289** la comuna de **Florencia** declaró que la libertad no depende de la voluntad de otro y liberó a los siervos del campo cercano. **Bolonia** lo había hecho en **1256** con cinco mil ochocientos cincuenta y cinco, pagándoselos a sus dueños, y dejó la lista en un libro que se llama *Paraíso*.
 
-Y a veces se levantaban. En **Normandía**, el año **996**, según un monje, unos campesinos eligieron delegados para hablar de bosques y aguas, y el conde les cortó a todos las manos y los pies. En **Frisia** y en **Dithmarschen** los de los pantanos no tuvieron señor nunca, porque derrotaron a cuantos fueron. En **Flandes** aguantaron cinco años, de **1323** a 1328. Después de la peste vinieron la **Jacquerie** y la revuelta inglesa de [[historia-inglaterra-1216-1450|1381]], donde un cura preguntaba quién era el señor cuando Adán cavaba y Eva hilaba. Perdieron casi siempre, y lo que pedían lo tuvieron sus nietos.
+Y a veces se levantaban. En **Normandía**, el año **996**, según un monje, unos campesinos eligieron delegados para hablar de bosques y aguas, y el conde les cortó a todos las manos y los pies. En **Frisia** y en **Dithmarschen** los de los pantanos no tuvieron señor nunca, porque derrotaron a cuantos fueron. En **Flandes** aguantaron cinco años, de [[historia-revueltas-1300-1450|**1323**]] a 1328. Después de la peste vinieron la **Jacquerie** y la revuelta inglesa de [[historia-inglaterra-1216-1450|1381]], donde un cura preguntaba quién era el señor cuando Adán cavaba y Eva hilaba. Perdieron casi siempre, y lo que pedían lo tuvieron sus nietos.
 
 Los que ganaron de verdad fueron los ***remences***. Se organizaron en **1448**, con permiso del rey, en unas asambleas en las que se inscribieron más de diez mil cabezas de familia. Hicieron dos guerras. El **21 de abril de 1486**, en **Guadalupe**, **Fernando el Católico** abolió los malos usos a cambio de sesenta sueldos por casa. Unos campesinos del interior de Cataluña pasaron a tener masías en propiedad de hecho. Las tienen todavía.
 
@@ -172,7 +172,7 @@ Los señores multaban a los siervos por mandar a un hijo a la **escuela** sin pe
 
 ## Despoblados
 
-Hacia **1400** los pueblos se iban quedando sin nadie. A veces fue la peste, en unas semanas. Lo normal es que tardasen cien años. Se marchaban a tierras mejores, que ahora sobraban, y un día quedaban tres casas. El dueño de **Wharram** echó a las últimas cuatro familias hacia **1500**, para meter ovejas. Desde el aire se ven los surcos, las calles hundidas y los rectángulos de las casas debajo de la hierba.
+Hacia **1400** los pueblos se iban quedando [[historia-despues-de-la-peste|sin nadie]]. A veces fue la peste, en unas semanas. Lo normal es que tardasen cien años. Se marchaban a tierras mejores, que ahora sobraban, y un día quedaban tres casas. El dueño de **Wharram** echó a las últimas cuatro familias hacia **1500**, para meter ovejas. Desde el aire se ven los surcos, las calles hundidas y los rectángulos de las casas debajo de la hierba.
 
 En Alemania se los llama *Wüstungen*. En Castilla se contaban por cientos, y en Cerdeña y Sicilia desapareció la mitad. Los que se fueron no lo sintieron mucho, que se sepa. Tenían más tierra, comían carne y no debían días de trabajo. Los poetas empezaron a quejarse de que los labradores querían dos platos calientes y que las criadas llevaban seda.
 

@@ -18,7 +18,7 @@ ficha:
   Soporte: pergamino; papel desde el siglo XIII, corriente en el XV
   Pérdidas: quizá nueve de cada diez manuscritos y un tercio de las obras (Kestemont y otros, 2022)
   Fuentes principales: cancioneros, colecciones, vidas y razós de trovadores, inventarios de bibliotecas
-relacionados: [historia-europa-occidental-1000-1450, historia-florencia-republica, historia-italia-comunas-senorias, historia-francia-capetos, historia-mujeres-medievales, historia-universidades-escolastica, historia-escandinavia-1000-1450, historia-normandos-sicilia, historia-carlomagno-imperio, historia-britania-posromana-anglosajones, historia-inglaterra-1216-1450, historia-cid, historia-alfonso-x, historia-cultura-al-andalus-1031-1450, historia-literatura-reinos-hispanicos]
+relacionados: [historia-europa-occidental-1000-1450, historia-florencia-republica, historia-italia-comunas-senorias, historia-francia-capetos, historia-mujeres-medievales, historia-universidades-escolastica, historia-escandinavia-1000-1450, historia-normandos-sicilia, historia-carlomagno-imperio, historia-britania-posromana-anglosajones, historia-inglaterra-1216-1450, historia-cid, historia-alfonso-x, historia-cultura-al-andalus-1031-1450, historia-literatura-reinos-hispanicos, historia-peste-negra-testigos, historia-arte-macabro]
 fuentes:
   - titulo: Cantar de Roldán (manuscrito de Oxford, siglo XII)
   - titulo: Dante Alighieri · Commedia (≈ 1307–1321)
@@ -149,7 +149,7 @@ Lo escribió en **toscano**, y no en latín, y en otro libro explicó por qué. 
 
 **Francesco Petrarca** (1304–1374), hijo de otro desterrado de Florencia, vio a **Laura** en una iglesia de Aviñón el 6 de abril de **1327**. Le escribió trescientos sesenta y seis poemas, y los estuvo corrigiendo hasta la muerte, con las fechas y las dudas apuntadas en latín al margen. En **1336** subió al **Mont Ventoux** para ver el paisaje, y arriba abrió a san Agustín y se avergonzó. Encontró cartas de Cicerón que nadie había leído, se enfadó con él por escrito y le contestó. Lo coronaron de laurel en Roma en **1341**. Esperaba la fama por una epopeya en latín que nadie ha terminado de leer.
 
-**Giovanni Boccaccio** (1313–1375), amigo suyo, abrió el ***Decamerón*** con la peste. Siete muchachas y tres muchachos se marchan de la ciudad y se cuentan cien cuentos en diez días. Hay monjas que meten a un hortelano mudo en el convento, y no es mudo, un judío que se hace cristiano después de ver cómo se vive en Roma, porque una religión que resiste a eso tiene que ser verdadera, una muchacha que guarda en una maceta de albahaca la cabeza de su amante. De viejo se arrepintió, y su amigo no lo dejó quemar los papeles.
+**Giovanni Boccaccio** (1313–1375), amigo suyo, abrió el ***Decamerón*** con [[historia-peste-negra-testigos|la peste]]. Siete muchachas y tres muchachos se marchan de la ciudad y se cuentan cien cuentos en diez días. Hay monjas que meten a un hortelano mudo en el convento, y no es mudo, un judío que se hace cristiano después de ver cómo se vive en Roma, porque una religión que resiste a eso tiene que ser verdadera, una muchacha que guarda en una maceta de albahaca la cabeza de su amante. De viejo se arrepintió, y su amigo no lo dejó quemar los papeles.
 
 ## Hablar inglés
 

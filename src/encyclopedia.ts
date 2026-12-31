@@ -438,7 +438,7 @@ async function render(composeAll = false) {
   byId('encyclopedia-article').innerHTML = `<article data-article="${esc(page.id)}" class="enc-page">
 <header class="enc-head">
 ${page.breadcrumb.length ? `<nav class="encyclopedia-breadcrumb" aria-label="${tx('encyclopedia.jerarquia')}">${page.breadcrumb.map(b => `<button data-encyclopedia-entry="${esc(b.id)}">${esc(b.title)}</button>`).join('<span>›</span>')}</nav>` : ''}
-<div class="encyclopedia-kicker">${esc(page.kind)}</div><h1 tabindex="-1">${richTitle(page.title)}</h1>${page.summary ? `<p class="encyclopedia-lead">${esc(page.summary)}</p>` : ''}
+<div class="encyclopedia-kicker">${esc(page.kind)}</div><h1 tabindex="-1">${richTitle(page.title)}</h1>${page.summary ? `<p class="encyclopedia-lead">${richTitle(page.summary)}</p>` : ''}
 <div class="encyclopedia-actions"><button class="primary-button" data-encyclopedia-map="${page.year}">${tx('encyclopedia.verEnElMapa')} ${formatYear(page.year)}</button>${descendants ? `<button class="enc-compose" data-encyclopedia-compose="${composeAll ? 'off' : 'on'}" aria-pressed="${composeAll}">${composeAll ? tx('encyclopedia.leerSoloEstaPagina') : tx('encyclopedia.leerCompletoIncluyeSubdivisiones',{descendants})}</button>` : ''}</div>
 </header>
 <div class="enc-columns"><div class="enc-main">
@@ -446,7 +446,7 @@ ${page.infobox.length || page.portrait ? `<aside class="enc-infobox" aria-label=
 ${page.top}
 ${toc.length > 1 ? `<nav class="encyclopedia-contents" aria-label="${tx('encyclopedia.enEsteArticulo')}"><strong>${tx('encyclopedia.enEsteArticulo')}</strong>${toc.map(h => `<a href="#${esc(h.anchor)}">${esc(h.text)}</a>`).join('')}</nav>` : ''}
 <div class="enc-body">${page.html}</div>
-${composeAll ? `<div class="enc-composition">${composed}</div>` : page.children.length ? `<section id="enc-contenido"><h2>Contenido</h2><div class="enc-children">${page.children.map(c => `<button data-encyclopedia-entry="${esc(c.id)}"><strong>${esc(c.title)}</strong>${c.meta ? `<small>${esc(c.meta)}</small>` : ''}${c.summary ? `<span>${esc(c.summary)}</span>` : ''}</button>`).join('')}</div></section>` : ''}
+${composeAll ? `<div class="enc-composition">${composed}</div>` : page.children.length ? `<section id="enc-contenido"><h2>Contenido</h2><div class="enc-children">${page.children.map(c => `<button data-encyclopedia-entry="${esc(c.id)}"><strong>${richTitle(c.title)}</strong>${c.meta ? `<small>${esc(c.meta)}</small>` : ''}${c.summary ? `<span>${richTitle(c.summary)}</span>` : ''}</button>`).join('')}</div></section>` : ''}
 ${related.length ? `<section><h2>${tx('encyclopedia.continuaExplorando')}</h2><div class="encyclopedia-related">${related.map(r => `<button data-encyclopedia-entry="${esc(r.id)}">${esc(r.title!)} →</button>`).join('')}</div></section>` : ''}
 ${page.sources.length || page.note ? `<section class="encyclopedia-references"><h2>Fuentes</h2>${page.sources.map(s => s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)} ↗</a>` : `<span>${esc(s.title)}</span>`).join('')}${page.note ? `<p>${esc(page.note)}</p>` : ''}</section>` : ''}
 </div></div>

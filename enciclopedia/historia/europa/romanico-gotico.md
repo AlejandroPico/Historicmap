@@ -18,7 +18,7 @@ ficha:
   Origen de los nombres: gótico, insulto del siglo XVI; románico, 1818
   Oficios: maestro de obras, cantero, carpintero, herrero, vidriero, imaginero
   Fuentes principales: edificios, cuentas de obra, Suger, Gervasio de Canterbury, cuaderno de Villard de Honnecourt, dendrocronología
-relacionados: [historia-francia-capetos, historia-europa-occidental-1000-1450, historia-universidades-escolastica, historia-florencia-republica, historia-normandos-sicilia, historia-monarquia-papal, historia-ciudades-comercio-medieval, historia-sacro-imperio-1250-1450, historia-inglaterra-1066-1216, historia-carlomagno-imperio, historia-bizancio-1204-1453, historia-alhambra, historia-arte-reinos-hispanicos, historia-camino-santiago]
+relacionados: [historia-francia-capetos, historia-europa-occidental-1000-1450, historia-universidades-escolastica, historia-florencia-republica, historia-normandos-sicilia, historia-monarquia-papal, historia-ciudades-comercio-medieval, historia-sacro-imperio-1250-1450, historia-inglaterra-1066-1216, historia-carlomagno-imperio, historia-bizancio-1204-1453, historia-alhambra, historia-arte-reinos-hispanicos, historia-camino-santiago, historia-arte-macabro]
 fuentes:
   - titulo: Suger · De administratione y De consecratione (≈ 1144–1148)
   - titulo: Gervasio de Canterbury · Tractatus de combustione (≈ 1185)

@@ -19,7 +19,7 @@ ficha:
   Economía: ganado, cereal, arenque de Escania, bacalao de Bergen, hierro y cobre suecos
   Leyes: provinciales en los tres reinos; código nacional en Noruega (1274) y Suecia (h. 1350)
   Fuentes principales: Adán de Bremen, Saxo Gramático, Snorri Sturluson, sagas contemporáneas, Eufemiavisor, Crónica de Erico, cartas y diplomas
-relacionados: [historia-vikingos, historia-vikingos-atlantico-norte, historia-sacro-imperio-1250-1450, historia-inglaterra-1066-1216, historia-rus-1054-1462, historia-ordenes-militares, historia-europa-occidental-1000-1450, historia-literatura-medieval]
+relacionados: [historia-vikingos, historia-vikingos-atlantico-norte, historia-sacro-imperio-1250-1450, historia-inglaterra-1066-1216, historia-rus-1054-1462, historia-ordenes-militares, historia-europa-occidental-1000-1450, historia-literatura-medieval, historia-peste-negra]
 fuentes:
   - titulo: Saxo Gramático · Gesta Danorum (≈ 1208)
   - titulo: Snorri Sturluson · Heimskringla (≈ 1230)
@@ -109,7 +109,7 @@ Hasta 1900 se creía que se habían recitado palabra por palabra desde el año 1
 
 ## Pescado, madera y alemanes
 
-La **peste** entró en Bergen en **1349** en un barco inglés, según los anales. Noruega fue el país de Europa que más perdió, quizá el **60 %**, y tardó tres siglos en volver a tener la gente de 1300. La mitad de las granjas se quedaron vacías. De unos doscientos setenta nobles con título de caballero, en 1350 quedaban unos sesenta.
+La [[historia-peste-negra|**peste**]] entró en Bergen en **1349** en un barco inglés, según los anales. Noruega fue el país de Europa que más perdió, quizá el **60 %**, y tardó tres siglos en volver a tener la gente de 1300. La mitad de las granjas se quedaron vacías. De unos doscientos setenta nobles con título de caballero, en 1350 quedaban unos sesenta.
 
 El comercio era de la **Hansa** ([[historia-sacro-imperio-1250-1450|las ciudades hanseáticas]]). En el estrecho, delante de **Escania**, los arenques en agosto venían tan juntos, dice Saxo, que se paraban los remos y se podían coger con la mano. Se vendían cientos de miles de toneles. En **Bergen** mil alemanes solteros compraban el bacalao seco de las Lofoten. Los mineros de **Falun** sacaban cobre, y tenían desde **1288** una compañía con acciones, que existe todavía con otro nombre.
 

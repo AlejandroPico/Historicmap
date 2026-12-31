@@ -1,5 +1,16 @@
 # Historial de versiones
 
+## 0.122.0 · 31 de diciembre de 2026
+
+- Enciclopedia P16-F · Peste Negra y Guerra de los Cien Años: 18 páginas (≈ 49.400 palabras) y 182 imágenes.
+  - Síntesis: la crisis del siglo XIV en Europa, 1300–1450.
+  - Hambre y peste: la Gran Hambruna de 1315, la Peste Negra, los que la contaron, la peste en el islam y en Bizancio, y lo que cambió después.
+  - Las revueltas de 1300–1450 y el arte macabro.
+  - La Guerra de los Cien Años: visión general, 1337–1360, 1360–1413, Azincourt y Troyes, Juana de Arco y 1431–1453.
+  - La Francia de los primeros Valois, Borgoña y Flandes, los ejércitos y la vida de la gente en guerra.
+- La enciclopedia muestra por fin las cursivas: citas de los cronistas, títulos de obras y nombres científicos salían en letra normal. Tampoco quedan asteriscos a la vista en los resúmenes, las líneas de tiempo, los mapas y los gráficos (unas cuatrocientas páginas).
+- Enlaces a estas páginas desde treinta y seis anteriores y portada de Historia puesta al día.
+
 ## 0.121.1 · 30 de diciembre de 2026
 
 - «Acerca de»: la fecha de actualización era un texto fijo (6 de diciembre de 2026). Ahora la pone la compilación con la fecha del último commit y se escribe en el idioma de la interfaz.

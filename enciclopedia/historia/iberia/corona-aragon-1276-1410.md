@@ -20,7 +20,7 @@ ficha:
   Exportaciones: paños, coral, azafrán, loza, cueros, esclavos
   Numeración: los reyes Pedro y Alfonso se cuentan aquí al modo aragonés; ellos y los historiadores catalanes les dan un número menos
   Fuentes principales: crónicas de Desclot, Muntaner y Pedro el Ceremonioso; Archivo de la Corona de Aragón
-relacionados: [historia-peninsula-iberica-1031-1450, historia-jaime-i, historia-corona-aragon-1410-1458, historia-aragon-barcelona-1035-1213, historia-normandos-sicilia, historia-bizancio-1204-1453, historia-venecia-genova, historia-mudejares, historia-sefarad-1031-1450, historia-castilla-1284-1454, historia-literatura-reinos-hispanicos, historia-arte-reinos-hispanicos, historia-avinon-cisma, historia-repoblacion-concejos-cortes, historia-viajeros-paz-mongola, historia-mansa-musa]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-jaime-i, historia-corona-aragon-1410-1458, historia-aragon-barcelona-1035-1213, historia-normandos-sicilia, historia-bizancio-1204-1453, historia-venecia-genova, historia-mudejares, historia-sefarad-1031-1450, historia-castilla-1284-1454, historia-literatura-reinos-hispanicos, historia-arte-reinos-hispanicos, historia-avinon-cisma, historia-repoblacion-concejos-cortes, historia-viajeros-paz-mongola, historia-mansa-musa, historia-peste-negra, historia-peste-negra-testigos, historia-despues-de-la-peste]
 fuentes:
   - titulo: Pedro IV (h. 1375–1386; trad. inglesa de M. y J. N. Hillgarth, 1980) · Pere III of Catalonia. Chronicle. Toronto, Pontifical Institute of Mediaeval Studies
   - titulo: Muntaner, R. (h. 1325–1328) · Crònica
@@ -174,7 +174,7 @@ recuento; hogares
 1497; 59544
 :::
 
-La peste llegó a Mallorca en marzo de 1348, a Barcelona en mayo. En la diócesis de Barcelona murieron en un año unos seis de cada diez clérigos con parroquia o beneficio. En la basílica de **Sant Just** aparecieron hace unos años, debajo de una sacristía, ciento veinte esqueletos apilados y cubiertos de cal. De los dientes de una víctima barcelonesa se sacó en **2016** uno de los primeros genomas de la bacteria que la causó, idéntico casi al de Londres del mismo año.
+[[historia-peste-negra|La peste]] llegó a Mallorca en marzo de 1348, a Barcelona en mayo. En la diócesis de Barcelona murieron en un año unos seis de cada diez clérigos con parroquia o beneficio. En la basílica de **Sant Just** aparecieron hace unos años, debajo de una sacristía, ciento veinte esqueletos apilados y cubiertos de cal. De los dientes de una víctima barcelonesa se sacó en **2016** uno de los primeros genomas de la bacteria que la causó, idéntico casi al de Londres del mismo año.
 
 Había empezado antes. A **1333** lo llaman los anales de Barcelona *lo mal any primer*, el primer año malo. Murieron diez mil, dicen, de no comer. Después de la peste vinieron otra en 1362, de niños, langostas en 1358, otra en 1371, terremotos en 1373. En **Tàrrega**, en julio de 1348, unos vecinos mataron a los judíos del pueblo; se han encontrado los cuerpos ([[historia-sefarad-1031-1450|los judíos de Sefarad]]). No hay acuerdo en cuánta gente había en total. Cataluña tendría medio millón en 1300, y en 1497 menos de trescientas mil personas. **Gaspar Feliu** avisa de que los recuentos servían para cobrar, y que un hogar que no podía pagar no se contaba.
 
@@ -214,7 +214,7 @@ A partir de ahí a **Valencia** le fue mejor. Tenía detrás una huerta de regad
 
 La ley catalana y valenciana era romana, y consideraba a la mujer honesta, débil y necesitada de tutor. **Marie Kelleher** (2010) ha leído cientos de pleitos y muestra que ellas conocían muy bien ese artículo y lo usaban. Se presentaban como mujeres ignorantes del derecho para demandar a un marido que dilapidaba la dote, y recuperaban el dinero. Las que no podían demostrar que eran honestas, una criada, una esclava, una mujer que vivía con un cura, tenían ese mismo artículo en contra. En Barcelona trabajaban en el textil y en el mercado, y no entraban en los gremios más que como viudas.
 
-En el campo catalán, el *payés de remensa* seguía atado, y después de la peste el señor necesitaba más que nunca que no se fuera. Un tercio de las masías estaba vacío. En **1388** unos campesinos plantaron cruces y fosas abiertas en los caminos del Ampurdán. Era una amenaza ([[historia-corona-aragon-1410-1458|lo que siguió]]).
+En el campo catalán, el [[historia-despues-de-la-peste|*payés de remensa*]] seguía atado, y después de la peste el señor necesitaba más que nunca que no se fuera. Un tercio de las masías estaba vacío. En **1388** unos campesinos plantaron cruces y fosas abiertas en los caminos del Ampurdán. Era una amenaza ([[historia-corona-aragon-1410-1458|lo que siguió]]).
 
 ## Los dos hermanos
 

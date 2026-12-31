@@ -17,7 +17,7 @@ ficha:
   Estados destruidos: Kara Kitai (1218), Corasmia (1221), Xi Xia (1227), Jin (1234), nizaríes de Alamut (1256), califato abasí (1258)
   Estados sometidos: uigures, Georgia, Armenia de Cilicia, selyúcidas de Rum, principados rusos, Goryeo
   Resistieron o rechazaron: Delhi, Mamelucos, Vietnam, Japón; los Song hasta 1279
-relacionados: [historia-gengis-kan, historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-estepa-vida-mongoles, historia-ilkanato, historia-horda-de-oro, historia-yuan, historia-invasiones-mongolas-japon, historia-rus-1054-1462, historia-hungria-1000-1450, historia-polonia-lituania, historia-abasies, historia-iran-asia-central-islamicos, historia-cruzadas-siglo-xiii, historia-liao-xia-jin, historia-song-sur-1127-1279, historia-corea-goryeo-joseon]
+relacionados: [historia-gengis-kan, historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-estepa-vida-mongoles, historia-ilkanato, historia-horda-de-oro, historia-yuan, historia-invasiones-mongolas-japon, historia-rus-1054-1462, historia-hungria-1000-1450, historia-polonia-lituania, historia-abasies, historia-iran-asia-central-islamicos, historia-cruzadas-siglo-xiii, historia-liao-xia-jin, historia-song-sur-1127-1279, historia-corea-goryeo-joseon, historia-peste-negra]
 fuentes:
   - titulo: Yuvaini (h. 1260) · Historia del conquistador del mundo (Tarij-i Yahangushay)
   - titulo: Ibn al-Azir (h. 1231) · Historia completa (al-Kamil fi l-tarij)
@@ -199,7 +199,7 @@ Cuentan que el Tigris bajó un día rojo de sangre y otro negro de tinta. Es una
 ![Portada monumental de ladrillo labrado](medios/historia-p16c/mustansiriya.jpg "La portada de la madrasa Mustansiriya, de 1234. Siguió abierta después de los mongoles. Foto: Makaay31, CC BY-SA 3.0.")
 
 :::debate ¿También la peste?
-Dos cronistas cuentan que a los que salieron de los sótanos los fue matando una epidemia. En **2021** **Nahyan Fancy** y **Monica Green** propusieron que fue la peste bubónica, casi un siglo antes de la peste negra, llevada desde las montañas de Asia central en los sacos de grano del ejército. La bacteria se había dividido más o menos por entonces en varias ramas. **Jonathan Brack**, **Michal Biran** y **Reuven Amitai** han vuelto a leer los textos y no ven bubones, sino hambre, agua podrida y cadáveres. Haría falta un esqueleto de aquel año con ADN de la bacteria. No se ha encontrado.
+Dos cronistas cuentan que a los que salieron de los sótanos los fue matando una epidemia. En **2021** **Nahyan Fancy** y **Monica Green** propusieron que fue la peste bubónica, casi un siglo antes de la [[historia-peste-negra|peste negra]], llevada desde las montañas de Asia central en los sacos de grano del ejército. La bacteria se había dividido más o menos por entonces en varias ramas. **Jonathan Brack**, **Michal Biran** y **Reuven Amitai** han vuelto a leer los textos y no ven bubones, sino hambre, agua podrida y cadáveres. Haría falta un esqueleto de aquel año con ADN de la bacteria. No se ha encontrado.
 :::
 
 ## Ain Yalut

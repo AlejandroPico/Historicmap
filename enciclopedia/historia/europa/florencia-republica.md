@@ -19,7 +19,7 @@ ficha:
   Hechos militares: Montaperti (1260), Campaldino (1289), conquista de Pisa (1406)
   Final del periodo: regreso de Cosme de Médici, octubre de 1434
   Fuentes principales: Dino Compagni, Giovanni Villani, Marchionne di Coppo Stefani, Provvisioni, libros de comercio, catastro de 1427
-relacionados: [historia-italia-comunas-senorias, historia-venecia-genova, historia-literatura-medieval, historia-ciudades-comercio-medieval, historia-avinon-cisma, historia-normandos-sicilia, historia-inglaterra-1216-1450, historia-europa-occidental-1000-1450, historia-romanico-gotico]
+relacionados: [historia-italia-comunas-senorias, historia-venecia-genova, historia-literatura-medieval, historia-ciudades-comercio-medieval, historia-avinon-cisma, historia-normandos-sicilia, historia-inglaterra-1216-1450, historia-europa-occidental-1000-1450, historia-romanico-gotico, historia-peste-negra-testigos, historia-revueltas-1300-1450, historia-despues-de-la-peste, historia-gran-hambruna-1315]
 fuentes:
   - titulo: Dino Compagni · Cronica (1310–1312)
   - titulo: Giovanni Villani · Nuova cronica (≈ 1300–1348)
@@ -106,7 +106,7 @@ En **1343** los Peruzzi quebraron. Los Acciaiuoli, el mismo año, y los Bardi, e
 
 El remedio político fue peor. En septiembre de **1342** aclamaron señor vitalicio a **Gualterio de Brienne**, **duque de Atenas** sin Atenas. Exprimió a los ricos y dio fiestas a los obreros. El 26 de julio de **1343**, fiesta de Santa Ana, se levantaron todos. Le sacaron por una puerta al ejecutor de la justicia y a su hijo de dieciocho años, y los hicieron pedazos. Hubo quien comió de la carne, asegura Villani. Se conserva un fresco con el duque huyendo.
 
-La **peste** mató en 1348 a más de la mitad. **Boccaccio** empieza con ella el *Decamerón*. Los que quedaron heredaron. Hubo diez brotes más en cien años, y en el catastro de 1427 la ciudad tenía menos de **cuarenta mil** habitantes, dentro de una muralla para tres veces más.
+La [[historia-peste-negra-testigos|**peste**]] mató en 1348 a más de la mitad. **Boccaccio** empieza con ella el *Decamerón*. Los que quedaron heredaron. Hubo diez brotes más en cien años, y en el catastro de 1427 la ciudad tenía menos de **cuarenta mil** habitantes, dentro de una muralla para tres veces más.
 
 ## Dentro de casa
 

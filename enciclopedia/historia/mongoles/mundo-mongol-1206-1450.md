@@ -19,7 +19,7 @@ ficha:
   Capitales: Karakórum, Dadu, Shangdu, Tabriz, Sultaniya, Sarái, Almaliq; Samarcanda y Herat con los timúridas
   Fechas: 1206, 1215 Pekín, 1220 Bujará, 1241 Mohi, 1258 Bagdad, 1260 división, 1279 fin de los Song, 1335 fin del Ilkanato, 1368 los Ming, 1405 muere Timur
   Antecedente: '[[historia-turquicos-uigures-kitan|Túrquicos, uigures y kitán]]'
-relacionados: [historia-estepa-vida-mongoles, historia-gengis-kan, historia-conquistas-mongolas, historia-imperio-mongol-1227-1260, historia-yuan, historia-cultura-yuan, historia-invasiones-mongolas-japon, historia-ilkanato, historia-cultura-ilkanato, historia-horda-de-oro, historia-chagatai-moghulistan, historia-viajeros-paz-mongola, historia-timur, historia-timuridas-1405-1450, historia-mongolia-1368-1455, historia-turquicos-uigures-kitan, historia-xiongnu, historia-rus-1054-1462, historia-europa-occidental-1000-1450, historia-song-sur-1127-1279, historia-liao-xia-jin, historia-ming-1368-1450, historia-asia-1000-1450, historia-sultanato-delhi-1206-1320]
+relacionados: [historia-estepa-vida-mongoles, historia-gengis-kan, historia-conquistas-mongolas, historia-imperio-mongol-1227-1260, historia-yuan, historia-cultura-yuan, historia-invasiones-mongolas-japon, historia-ilkanato, historia-cultura-ilkanato, historia-horda-de-oro, historia-chagatai-moghulistan, historia-viajeros-paz-mongola, historia-timur, historia-timuridas-1405-1450, historia-mongolia-1368-1455, historia-turquicos-uigures-kitan, historia-xiongnu, historia-rus-1054-1462, historia-europa-occidental-1000-1450, historia-song-sur-1127-1279, historia-liao-xia-jin, historia-ming-1368-1450, historia-asia-1000-1450, historia-sultanato-delhi-1206-1320, historia-peste-negra]
 fuentes:
   - titulo: Biran, M. y Kim, H. (eds.) (2023) · The Cambridge History of the Mongol Empire. Cambridge, Cambridge University Press
     doi: 10.1017/9781316337424
@@ -143,7 +143,7 @@ Se cayeron a la vez, y eso pide una explicación. En **1335** se extinguieron lo
 
 Lo que tenían en común era la **familia**. En todas partes mataba a sus propios herederos, y no había otra manera de tener derecho al trono. En cada corte los generales habían aprendido a poner a un niño. Los nómadas del ejército llevaban tres generaciones viviendo de sueldos y aldeas, y no obedecían como antes.
 
-Lo segundo es la **peste**. La hubo en el Issyk-Kul en 1338, en la Horda en 1346, en Irán y en Egipto en 1347 y 1348. De China no hay esqueletos con la bacteria, y las epidemias de 1344 y de los cincuenta se describen mal. Vaciaba precisamente los sitios de paso, las ciudades del Volga, los oasis, los puertos.
+Lo segundo es la [[historia-peste-negra|**peste**]]. La hubo en el Issyk-Kul en 1338, en la Horda en 1346, en Irán y en Egipto en 1347 y 1348. De China no hay esqueletos con la bacteria, y las epidemias de 1344 y de los cincuenta se describen mal. Vaciaba precisamente los sitios de paso, las ciudades del Volga, los oasis, los puertos.
 
 Lo tercero es el **frío**. Hacia 1300 empieza la parte dura de la Pequeña Edad de Hielo. En China hay treinta años de inundaciones, y en la estepa, inviernos de los que matan al ganado. No está probado que ninguna de las tres baste. **Peter Jackson** (2024) dedica medio libro a la pregunta. Lo dice con prudencia. El comercio había hecho que los cuatro dependieran de lo mismo.
 

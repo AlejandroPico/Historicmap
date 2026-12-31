@@ -19,7 +19,7 @@ ficha:
   Escritoras: Hildegarda, Eloísa, María de Francia, Matilde de Magdeburgo, Hadewijch, Margarita Porete, Juliana de Norwich, Cristina de Pizán
   Copistas: al menos el 1,1 % de los colofones latinos (Ommundsen y otros, 2025)
   Fuentes principales: testamentos, tribunales, vidas de santas, cartas, cuentas, osteología
-relacionados: [historia-europa-occidental-1000-1450, historia-campesinos-aldea-medieval, historia-ciudades-comercio-medieval, historia-literatura-medieval, historia-universidades-escolastica, historia-monarquia-papal, historia-francia-capetos, historia-inglaterra-1066-1216, historia-florencia-republica, historia-bizancio-1025-1204, historia-judios-europa-medieval, historia-escandinavia-1000-1450, historia-leon-castilla-1037-1157, historia-castilla-leon-1157-1252]
+relacionados: [historia-europa-occidental-1000-1450, historia-campesinos-aldea-medieval, historia-ciudades-comercio-medieval, historia-literatura-medieval, historia-universidades-escolastica, historia-monarquia-papal, historia-francia-capetos, historia-inglaterra-1066-1216, historia-florencia-republica, historia-bizancio-1025-1204, historia-judios-europa-medieval, historia-escandinavia-1000-1450, historia-leon-castilla-1037-1157, historia-castilla-leon-1157-1252, historia-juana-de-arco, historia-vivir-en-guerra-1337-1453]
 fuentes:
   - titulo: Hildegarda de Bingen · Scivias (1141–1151) y cartas
   - titulo: Margarita Porete · Le miroir des simples âmes (≈ 1295)
@@ -160,7 +160,7 @@ En **1401** se atrevió con el libro que todo el mundo admiraba, el *Roman de la
 
 ![Miniatura con tres damas coronadas y dos mujeres que construyen un muro](medios/historia-p16a3/ciudad-damas.jpg "Razón, Rectitud y Justicia, y la primera pared de *La ciudad de las damas*. Taller parisino, hacia 1410–1414. Imagen: dominio público.")
 
-En julio de **1429**, en el convento donde llevaba once años refugiada, se enteró de que una muchacha de diecisiete, vestida de hombre, había levantado el sitio de Orleans. Le dedicó el primer poema que se hizo sobre **Juana de Arco**. No escribió más. A la otra la quemaron en **1431**, y uno de los cargos fue la ropa.
+En julio de **1429**, en el convento donde llevaba once años refugiada, se enteró de que una muchacha de diecisiete, vestida de hombre, había levantado el sitio de Orleans. Le dedicó el primer poema que se hizo sobre [[historia-juana-de-arco|**Juana de Arco**]]. No escribió más. A la otra la quemaron en **1431**, y uno de los cargos fue la ropa.
 
 :::curiosidad
 En el **ajedrez** que vino de Oriente había al lado del rey un consejero, el *firz*, que solo se movía una casilla en diagonal. En Occidente lo convirtieron en una **reina**. Está ya en un poema del monasterio de Einsiedeln, de hacia el año **1000**. Durante cinco siglos siguió andando de una en una. En **Valencia**, hacia **1475**, alguien cambió las reglas y la soltó por todo el tablero. Los franceses llamaron al juego nuevo *ajedrez de la dama rabiosa*.

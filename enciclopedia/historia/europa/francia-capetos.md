@@ -20,7 +20,7 @@ ficha:
   Predecesor: '[[historia-otones-europa-siglo-x|Francia Occidental carolingia]]'
   Sucesor: casa de Valois, 1328
   Fuentes principales: Raúl Glaber, Suger, Rigord, Guillermo el Bretón, Joinville, Grandes Chroniques, registros de Felipe Augusto, estado de los fuegos de 1328
-relacionados: [historia-otones-europa-siglo-x, historia-europa-occidental-1000-1450, historia-inglaterra-1066-1216, historia-inglaterra-1216-1450, historia-cruzadas-siglo-xiii, historia-saladino-tercera-cruzada, historia-monarquia-papal, historia-avinon-cisma, historia-ordenes-militares, historia-sacro-imperio-1024-1250, historia-cruzadas, historia-romanico-gotico, historia-ciudades-comercio-medieval, historia-judios-europa-medieval, historia-universidades-escolastica, historia-literatura-medieval, historia-navarra-1035-1450, historia-aragon-barcelona-1035-1213, historia-viajeros-paz-mongola]
+relacionados: [historia-otones-europa-siglo-x, historia-europa-occidental-1000-1450, historia-inglaterra-1066-1216, historia-inglaterra-1216-1450, historia-cruzadas-siglo-xiii, historia-saladino-tercera-cruzada, historia-monarquia-papal, historia-avinon-cisma, historia-ordenes-militares, historia-sacro-imperio-1024-1250, historia-cruzadas, historia-romanico-gotico, historia-ciudades-comercio-medieval, historia-judios-europa-medieval, historia-universidades-escolastica, historia-literatura-medieval, historia-navarra-1035-1450, historia-aragon-barcelona-1035-1213, historia-viajeros-paz-mongola, historia-francia-valois-1328-1461, historia-guerra-cien-anos, historia-crisis-siglo-xiv]
 fuentes:
   - titulo: Suger · Vita Ludovici Grossi regis (≈ 1138–1145)
   - titulo: Guillermo el Bretón · Gesta Philippi Augusti (≈ 1214–1220)
@@ -184,9 +184,9 @@ En abril de aquel mismo 1302, en Notre-Dame, había reunido a nobles, clérigos 
 
 En la primavera de **1314** se descubrió que **Margarita** y **Blanca**, casadas con los dos hijos del rey, tenían amantes, dos hermanos, los **Aunay**. Los desollaron vivos en Pontoise. Margarita murió en Château Gaillard, sin leña y con el pelo cortado. La tercera nuera lo sabía. La denunciante había sido, según parece, la hija, **Isabel**, reina de Inglaterra.
 
-Felipe murió en noviembre, a los cuarenta y seis años. **Luis X** dejó una niña de paternidad discutida y a la reina embarazada. El niño vivió cinco días, en noviembre de **1316**. Su tío **Felipe V** se hizo coronar deprisa, con las puertas cerradas, y en febrero una asamblea declaró que en Francia las mujeres no heredan el trono. No citaron la **ley sálica**. Se encontró en una biblioteca y se le echó la culpa cuarenta años más tarde. Felipe solo tuvo hijas. **Carlos IV**, el último, dejó embarazada a su viuda, y el 1 de abril de **1328** nació otra niña.
+Felipe murió en noviembre, a los cuarenta y seis años. **Luis X** dejó una niña de paternidad discutida y a la reina embarazada. El niño vivió cinco días, en noviembre de **1316**. Su tío **Felipe V** se hizo coronar deprisa, con las puertas cerradas, y en febrero una asamblea declaró que en Francia las mujeres no heredan el trono. No citaron la [[historia-guerra-cien-anos|**ley sálica**]]. Se encontró en una biblioteca y se le echó la culpa cuarenta años más tarde. Felipe solo tuvo hijas. **Carlos IV**, el último, dejó embarazada a su viuda, y el 1 de abril de **1328** nació otra niña.
 
-Quedaban dos candidatos. **Felipe de Valois**, primo, por línea de varón. Y el hijo de Isabel, sobrino de los tres, que tenía quince años y era rey de Inglaterra, **Eduardo III**. Escogieron al que estaba en casa. No había costumbre, comentó un cronista, de que el reino de Francia se sometiera al gobierno del rey de Inglaterra.
+Quedaban dos candidatos. **Felipe de Valois**, primo, por línea de varón. Y el hijo de Isabel, sobrino de los tres, que tenía quince años y era rey de Inglaterra, **Eduardo III**. Escogieron al que estaba en casa. Por ahí empieza [[historia-guerra-cien-anos|la Guerra de los Cien Años]] y siguen [[historia-francia-valois-1328-1461|los Valois]]. No había costumbre, comentó un cronista, de que el reino de Francia se sometiera al gobierno del rey de Inglaterra.
 
 ## El reino en 1328
 

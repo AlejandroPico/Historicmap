@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 30 de diciembre de 2026.
-- **Versión:** 0.121.1.
-- **Enciclopedia:** 1.278 páginas, ≈ 5,3 millones de palabras y ≈ 39.900 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.122.0.
+- **Enciclopedia:** 1.296 páginas, ≈ 5,3 millones de palabras y ≈ 40.400 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 empezada (120 páginas) |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 empezada (138 páginas) |
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P16-F · Peste Negra, Guerra de los Cien Años.
+**Siguiente paso:** P16-G · América 1000–1450.
 
 ---
 
@@ -307,7 +307,7 @@ Cada fase histórica entrega para su intervalo:
 - [x] P16-D, 1.ª parte · China, Japón y Corea (0.119.0, 12 páginas: Song del Norte, economía y ciudades, ciencia y técnica, cultura; Liao, Xia y Jin; Song del Sur; Ming 1368–1450 y Zheng He; Kamakura, cultura medieval y Muromachi; Goryeo y Joseon).
 - [x] P16-D, 2.ª parte · Sudeste asiático, India y Sri Lanka (0.120.0, 17 páginas: Angkor y su ciudad, Bagan, los tai, Đại Việt y Champa, Java, los estrechos; reinos del norte de la India, gaznavíes y guríes, sultanato de Delhi en dos páginas y su cultura; sur de la India, Vijayanagara y bahmaníes, religión y ciencia; Sri Lanka; síntesis de Asia 1000–1450).
 - [x] P16-E · África al sur del Sahara (0.121.0, 15 páginas: síntesis 1000–1450; el Sahel entre Ghana y Malí, el imperio de Malí, Mansa Musa, la vida en Malí, Ife y Benín, Kanem-Borno y los hausa; Mapungubwe, Gran Zimbabue, costa suajili, África central y Grandes Lagos; zagwe y Lalibela, Etiopía salomónica, sultanatos del Cuerno, Nubia).
-- [ ] P16-F · Peste Negra, Guerra de los Cien Años.
+- [x] P16-F · Peste Negra, Guerra de los Cien Años (0.122.0, 18 páginas: síntesis de la crisis del siglo XIV; Gran Hambruna de 1315, Peste Negra, sus testigos, la peste en el islam y Bizancio, lo que cambió después; revueltas 1300–1450 y arte macabro; Guerra de los Cien Años en general, 1337–1360, 1360–1413, Azincourt y Troyes, Juana de Arco, 1431–1453; Francia de los Valois, Borgoña y Flandes, los ejércitos, vivir en guerra).
 - [ ] P16-G · América 1000–1450: mexicas (Tenochtitlan), incas tempranos, Cahokia; con lo que hay alrededor (toltecas y Mayapán, mixtecas y tarascos, chimúes y señoríos andinos, muiscas, Amazonia y Caribe, pueblos del suroeste y Thule).
 - [ ] P16-H · Oriente Próximo islámico, Magreb y Oceanía, 1000–1450 (añadida el 30/12/2026 para no dejar huecos): selyúcidas y Corasmia, ayubíes, mamelucos, Rum y los primeros otomanos, Arabia y Yemen; Magreb de ziríes, hammadíes, almohades, meriníes, ziyánidas y háfsidas, con Ibn Jaldún; ciencia y sociedad del islam en estos siglos; Georgia y Armenia; Tíbet y Nepal; Oceanía (Nueva Zelanda, Rapa Nui, Hawái, Tonga, Micronesia).
 - [ ] P16-I · Panoramas de época y de siglo, 1000–1450 (los anales anuales pasan a P24).

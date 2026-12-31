@@ -313,3 +313,5 @@ button.enc-toggle::before{content:'▸';display:inline-block;transition:transfor
 .human-tree-link{margin:6px 0 18px}
 /* Enlaces de la enciclopedia a un yacimiento del mapa */
 .enc-maplink{white-space:nowrap}.enc-maplink::after{content:"\2316";margin-left:3px;font-size:.85em;opacity:.75}
+/* La página usa DM Sans redonda con font-synthesis:none; sin esto las cursivas de los artículos salen rectas. */
+#encyclopedia :is(em,i,cite,blockquote,tspan,.enc-pending){font-synthesis:style}

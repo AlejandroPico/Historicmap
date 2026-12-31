@@ -18,7 +18,7 @@ ficha:
   Extensión segura: Mediterráneo, Oriente Próximo, Galia, Hispania, Baviera, Britania
   Testigos principales: Procopio, Juan de Éfeso, Evagrio, Gregorio de Tours
   Mortalidad: muy discutida; no hay cifras fiables
-relacionados: [historia-peste-antonina, historia-enfriamiento-536, historia-justiniano-teodora, historia-imperio-oriente-395-602, historia-guerras-justiniano, historia-ruta-seda-siglos-i-vi, historia-hispania-visigoda-siglo-vi, historia-francos-clodoveo, historia-axum-reino, historia-burgundios-alamanes-otros, historia-britania-posromana-anglosajones, prehistoria-yamnaya-indoeuropeos]
+relacionados: [historia-peste-antonina, historia-enfriamiento-536, historia-justiniano-teodora, historia-imperio-oriente-395-602, historia-guerras-justiniano, historia-ruta-seda-siglos-i-vi, historia-hispania-visigoda-siglo-vi, historia-francos-clodoveo, historia-axum-reino, historia-burgundios-alamanes-otros, historia-britania-posromana-anglosajones, prehistoria-yamnaya-indoeuropeos, historia-peste-negra, historia-peste-negra-islam-bizancio]
 fuentes:
   - titulo: Procopio · Guerras II, 22–23; Juan de Éfeso · Historia eclesiástica, en la Crónica de Zuqnin; Evagrio · Historia eclesiástica IV, 29; Gregorio de Tours · Historias IV, IX y X
   - titulo: Little, L. K. (ed.) (2006) · Plague and the End of Antiquity. The Pandemic of 541–750. Cambridge, Cambridge University Press
@@ -157,7 +157,7 @@ Los tres testigos señalan hacia el sur. Procopio, a Egipto. Juan y Evagrio, a E
 
 **Desde África.** Pudo haber llegado al nordeste africano mucho antes y tener focos propios. **Peter Sarris** ha defendido esta posibilidad. El médico **Rufo de Éfeso**, hacia el año 100, ya hablaba de bubones pestilentes y mortales en Libia, Egipto y Siria. En [[historia-axum-reino|Axum]] no hay prueba arqueológica.
 
-**Por la estepa o por Persia.** Es la vía de la peste negra. Contradice a los testigos, porque Persia enfermó después que Egipto.
+**Por la estepa o por Persia.** Es la vía de la [[historia-peste-negra|peste negra]]. Contradice a los testigos, porque Persia enfermó después que Egipto.
 
 **Johannes Preiser-Kapeller** y un equipo de historiadores, genetistas y climatólogos revisaron las tres en **2025**. El hombre del Tian Shan vivió trescientos años antes, y su rama se había separado ya de la otra. Prueba que la enfermedad estaba en Asia central y no cómo salió. Consideran Arabia del sur o Axum la última etapa verosímil antes de Pelusio. El origen inmediato, concluyen, no se puede precisar.
 :::

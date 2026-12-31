@@ -18,7 +18,7 @@ ficha:
   Críticos: Marsilio de Padua, Guillermo de Ockham, Juan Wyclif, Jan Hus
   Santas y políticas: Brígida de Suecia, Catalina de Siena
   Fuentes principales: registros y cuentas de la Cámara Apostólica, cartas de Petrarca y de Catalina, Dietrich von Nieheim, Ulrico de Richental
-relacionados: [historia-monarquia-papal, historia-reforma-gregoriana-investiduras, historia-ordenes-militares, historia-sacro-imperio-1250-1450, historia-francia-capetos, historia-inglaterra-1216-1450, historia-europa-occidental-1000-1450, historia-cruzadas, historia-florencia-republica, historia-italia-comunas-senorias, historia-bizancio-1204-1453, historia-universidades-escolastica, historia-corona-aragon-1410-1458, historia-viajeros-paz-mongola]
+relacionados: [historia-monarquia-papal, historia-reforma-gregoriana-investiduras, historia-ordenes-militares, historia-sacro-imperio-1250-1450, historia-francia-capetos, historia-inglaterra-1216-1450, historia-europa-occidental-1000-1450, historia-cruzadas, historia-florencia-republica, historia-italia-comunas-senorias, historia-bizancio-1204-1453, historia-universidades-escolastica, historia-corona-aragon-1410-1458, historia-viajeros-paz-mongola, historia-crisis-siglo-xiv, historia-peste-negra, historia-guerra-cien-anos]
 fuentes:
   - titulo: Dietrich von Nieheim · De schismate (1410)
   - titulo: Ulrico de Richental · Chronik des Konstanzer Konzils (≈ 1420)
@@ -63,7 +63,7 @@ No era raro que un papa no estuviera en Roma. Desde 1100 habían pasado fuera m�
 | **Clemente V** | 1305–1314 | Gascón | Suprimió el Temple; cinco parientes cardenales |
 | **Juan XXII** | 1316–1334 | Cahors | Elegido con 72 años; reinó 18; ordenó las finanzas |
 | **Benedicto XII** | 1334–1342 | Foix; antes inquisidor de [[historia-monarquia-papal|Montaillou]] | Austero; empezó el palacio |
-| **Clemente VI** | 1342–1352 | Limoges | Compró la ciudad; protegió a los judíos en la peste |
+| **Clemente VI** | 1342–1352 | Limoges | Compró la ciudad; protegió a los judíos en [[historia-peste-negra-testigos|la peste]] |
 | **Inocencio VI** | 1352–1362 | Limoges | Mandó a Albornoz a Italia; murallas |
 | **Urbano V** | 1362–1370 | Gévaudan | Volvió a Roma en 1367 y se arrepintió en 1370 |
 | **Gregorio XI** | 1370–1378 | Limoges; sobrino de Clemente VI | Volvió en 1377 |
@@ -183,7 +183,7 @@ Un decreto, *Frequens*, obligaba a celebrar concilio cada diez años. El de **Ba
 
 Eugenio jugó mejor. El emperador bizantino, **Juan VIII**, con los turcos en la puerta, buscaba la unión de las Iglesias, y prefirió tratar con el papa. En abril de 1438 llegaron a **Ferrara** setecientos griegos, con el patriarca, y al año siguiente, por la peste y por el dinero de los **Médici**, se pasaron a **Florencia**. El 6 de julio de **1439** se leyó bajo la cúpula nueva de Brunelleschi, en latín y en griego, el decreto de **unión**. Lo firmaron todos menos **Marcos de Éfeso**. En Constantinopla nadie lo aceptó. Un sabio de la comitiva, **Pletón**, dio unas charlas sobre Platón que no se olvidaron en la ciudad, y **Besarión** se quedó y dejó sus manuscritos a Venecia.
 
-Los de Basilea depusieron a Eugenio y eligieron al duque de **Saboya**, viudo y ermitaño a orillas del lago Lemán. **Félix V** fue el último antipapa. Los reyes habían ido sacando a cada parte lo que querían. Francia, por la **Pragmática Sanción** de Bourges (1438), y los príncipes alemanes, por concordatos, se quedaron con la mano puesta en los nombramientos y el dinero. En **1449** Félix renunció a cambio de un capelo, y se acabó. Al año siguiente hubo jubileo en Roma, y tanta gente que en el puente de Sant'Angelo se aplastaron casi doscientos.
+Los de Basilea depusieron a Eugenio y eligieron al duque de **Saboya**, viudo y ermitaño a orillas del lago Lemán. **Félix V** fue el último antipapa. Los reyes habían ido sacando a cada parte lo que querían. Francia, por la [[historia-francia-valois-1328-1461|**Pragmática Sanción**]] de Bourges (1438), y los príncipes alemanes, por concordatos, se quedaron con la mano puesta en los nombramientos y el dinero. En **1449** Félix renunció a cambio de un capelo, y se acabó. Al año siguiente hubo jubileo en Roma, y tanta gente que en el puente de Sant'Angelo se aplastaron casi doscientos.
 
 :::linea-tiempo Aviñón, el Cisma y los concilios
 1305 | Clemente V

@@ -18,7 +18,7 @@ ficha:
   Colonias de Génova: Pera, Caffa, Quíos, Focea, Famagusta (1373–1464); Córcega
   Guerras entre las dos: 1257–1270, 1294–1299, 1350–1355, 1378–1381
   Fuentes principales: Annali genovesi de Caffaro y sucesores, Martino da Canal, Andrea Dandolo, registros notariales, documentos de los senados, geniza de El Cairo
-relacionados: [historia-italia-comunas-senorias, historia-florencia-republica, historia-cuarta-cruzada, historia-estados-latinos-oriente, historia-cruzadas-siglo-xiii, historia-bizancio-1025-1204, historia-bizancio-1204-1453, historia-ciudades-comercio-medieval, historia-magreb-egipto-fatimies, historia-normandos-sicilia, historia-europa-occidental-1000-1450, historia-granada-nazari, historia-corona-aragon-1276-1410, historia-viajeros-paz-mongola, historia-horda-de-oro, historia-etiopia-1270-1450]
+relacionados: [historia-italia-comunas-senorias, historia-florencia-republica, historia-cuarta-cruzada, historia-estados-latinos-oriente, historia-cruzadas-siglo-xiii, historia-bizancio-1025-1204, historia-bizancio-1204-1453, historia-ciudades-comercio-medieval, historia-magreb-egipto-fatimies, historia-normandos-sicilia, historia-europa-occidental-1000-1450, historia-granada-nazari, historia-corona-aragon-1276-1410, historia-viajeros-paz-mongola, historia-horda-de-oro, historia-etiopia-1270-1450, historia-despues-de-la-peste, historia-peste-negra]
 fuentes:
   - titulo: Caffaro y continuadores · Annales Ianuenses (1099–1293)
   - titulo: Martino da Canal · Les estoires de Venise (1267–1275)
@@ -165,7 +165,7 @@ La última empezó en **1378** por la isla de **Ténedos**. En agosto de **1379*
 Se firmó en Turín al año siguiente, a medias. Génova no se repuso. A Venecia le quedó la costumbre de pensar que hacía falta protegerse por detrás, y se fue apoderando de **tierra firme**: Treviso, Padua, Verona, Brescia, Bérgamo. El viejo dux **Tomaso Mocenigo** les leyó en **1423** las cuentas de lo que tenían, diez millones de ducados en movimiento cada año, tres mil trescientos barcos y treinta y seis mil marineros. Si seguís con la guerra, les dijo, el que tiene diez mil tendrá mil, y el que tiene diez casas tendrá una. Eligieron a **Francesco Foscari**, que quería la guerra.
 
 :::curiosidad
-Venecia sabía que los barcos traían la peste. En **1423** abrió en una isla de la laguna, Santa María de Nazaret, el primer hospital permanente para apestados. De *Nazareto* y de san Lázaro salió **lazareto**. Su colonia de **Ragusa** se le había adelantado en otra cosa. El 27 de julio de **1377** ordenó que quien viniera de un lugar infectado pasara un mes en un islote antes de entrar. Después fueron cuarenta días, y se llamó **cuarentena**.
+Venecia sabía que los barcos traían la peste. En **1423** abrió en una isla de la laguna, Santa María de Nazaret, el primer hospital permanente para apestados. De *Nazareto* y de san Lázaro salió **lazareto**. Su colonia de **Ragusa** se le había adelantado en otra cosa. El 27 de julio de **1377** ordenó que quien viniera de un lugar infectado pasara un mes en un islote antes de entrar. Después fueron cuarenta días, y se llamó [[historia-despues-de-la-peste|**cuarentena**]].
 :::
 
 :::linea-tiempo Las repúblicas del mar

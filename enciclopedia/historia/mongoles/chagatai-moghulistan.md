@@ -18,7 +18,7 @@ ficha:
   Religión: budismo, cristianismo de Oriente e islam; conversión de Tarmashirin (h. 1331) y de Tughlug Timur (1354)
   Lenguas: mongol y uigur en los documentos; turco oriental, que acabó llamándose *chagatai*
   Hecho más conocido: foco de peste de 1338–1339 junto al lago Issyk-Kul
-relacionados: [historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-yuan, historia-ilkanato, historia-horda-de-oro, historia-timur, historia-timuridas-1405-1450, historia-turquicos-uigures-kitan, historia-iran-asia-central-islamicos, historia-viajeros-paz-mongola, historia-mongolia-1368-1455, historia-sultanato-delhi-1206-1320]
+relacionados: [historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-yuan, historia-ilkanato, historia-horda-de-oro, historia-timur, historia-timuridas-1405-1450, historia-turquicos-uigures-kitan, historia-iran-asia-central-islamicos, historia-viajeros-paz-mongola, historia-mongolia-1368-1455, historia-sultanato-delhi-1206-1320, historia-peste-negra]
 fuentes:
   - titulo: Biran, M. (1997) · Qaidu and the Rise of the Independent Mongol State in Central Asia. Richmond, Curzon
     doi: 10.4324/9781315026947
@@ -97,7 +97,7 @@ En **1885** unos campesinos rusos que araban al oeste del lago **Issyk-Kul**, en
 
 ![Dos piedras redondeadas con cruces grabadas](medios/historia-p16c/lapidas-almaliq.jpg "Lápidas de cristianos de Almaliq, iguales que las del Issyk-Kul. Foto: HaziiDozen, CC BY-SA 4.0.")
 
-**Philip Slavin**, historiador de las epidemias, volvió sobre aquellas cifras y buscó los huesos, que estaban en San Petersburgo. En los dientes de tres personas **Maria Spyrou** y sus compañeros encontraron en **2022** el ADN de ***Yersinia pestis***. Es la rama que está justo en el punto en que la bacteria se abre en cuatro, y de una de las cuatro baja la **peste negra**. En las marmotas del **Tian Shan** vive todavía la parienta más próxima.
+**Philip Slavin**, historiador de las epidemias, volvió sobre aquellas cifras y buscó los huesos, que estaban en San Petersburgo. En los dientes de tres personas **Maria Spyrou** y sus compañeros encontraron en **2022** el ADN de ***Yersinia pestis***. Es la rama que está justo en el punto en que la bacteria se abre en cuatro, y de una de las cuatro baja la [[historia-peste-negra|**peste negra**]]. En las marmotas del **Tian Shan** vive todavía la parienta más próxima.
 
 :::debate ¿Empezó ahí?
 Los autores dicen que por allí cerca y en la primera mitad del siglo XIV. **Robert Hymes** y **Monica Green** creen que la bacteria se había abierto cien años antes, y que la movieron los ejércitos de Gengis Kan. Eso haría sospechosas las epidemias de los sitios chinos y la de Bagdad ([[historia-conquistas-mongolas|las conquistas]]). El lago sería una estación en un viaje empezado.

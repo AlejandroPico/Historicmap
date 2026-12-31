@@ -12,6 +12,10 @@ import { tectonicPlates } from './tectonics';
 import { homininTree } from './hominin-tree';
 import { civilYear } from '../../scripts/lib/encyclopedia-format.mjs';
 
+/** Los rótulos de los SVG admiten *cursiva*: `svgText` la dibuja y `plain` la quita donde solo cabe texto (<title>). */
+const plain = (s: string) => s.replace(/\*{1,3}([^*]+)\*{1,3}/g, '$1');
+const svgText = (s: string) => esc(s).replace(/\*{1,3}([^*]+)\*{1,3}/g, '<tspan font-style="italic">$1</tspan>');
+
 export interface ComponentContext { year: number; media?: (path: string) => string | undefined; credit?: (path: string) => string | undefined }
 type Component = (args: string, ctx: ComponentContext, content: string) => string;
 
@@ -105,19 +109,19 @@ function chart(args: string, _ctx: ComponentContext, content: string) {
   const X = (i: number) => categorical ? L + (W - L - R) * (i + .5) / rows.length : L + (W - L - R) * fx(xs[i]);
   const grid = yt.map(v => `<line x1="${L}" x2="${W - R}" y1="${Y(v).toFixed(1)}" y2="${Y(v).toFixed(1)}" class="enc-grid"/><text x="${L - 8}" y="${(Y(v) + 4).toFixed(1)}" text-anchor="end" class="enc-tick">${esc(fmt(v))}</text>`).join('');
   const every = Math.max(1, Math.ceil(rows.length / 10));
-  const xlabels = categorical ? rows.map((r, i) => i % every ? '' : `<text x="${X(i).toFixed(1)}" y="${H - B + 18}" text-anchor="middle" class="enc-tick">${esc(r[0])}</text>`).join('')
+  const xlabels = categorical ? rows.map((r, i) => i % every ? '' : `<text x="${X(i).toFixed(1)}" y="${H - B + 18}" text-anchor="middle" class="enc-tick">${svgText(r[0])}</text>`).join('')
     : niceTicks(xMin, xMax, 6).map(v => { const x = L + (W - L - R) * fx(v); return `<text x="${x.toFixed(1)}" y="${H - B + 18}" text-anchor="middle" class="enc-tick">${esc(fmt(v))}</text>`; }).join('');
   let marks = '';
   series.forEach((name, s) => {
     const color = PALETTE[s % PALETTE.length];
     if (kind === 'barras') {
       const bw = (W - L - R) / rows.length / (series.length + .6);
-      marks += rows.map((r, i) => { const v = num(r[s + 1]); if (!Number.isFinite(v)) return ''; const x = X(i) - bw * series.length / 2 + bw * s; return `<rect x="${x.toFixed(1)}" y="${Math.min(Y(v), Y(0)).toFixed(1)}" width="${(bw * .92).toFixed(1)}" height="${Math.abs(Y(0) - Y(v)).toFixed(1)}" fill="${color}"><title>${esc(r[0])} · ${esc(name)}: ${esc(fmt(v))} ${esc(yUnit)}</title></rect>`; }).join('');
+      marks += rows.map((r, i) => { const v = num(r[s + 1]); if (!Number.isFinite(v)) return ''; const x = X(i) - bw * series.length / 2 + bw * s; return `<rect x="${x.toFixed(1)}" y="${Math.min(Y(v), Y(0)).toFixed(1)}" width="${(bw * .92).toFixed(1)}" height="${Math.abs(Y(0) - Y(v)).toFixed(1)}" fill="${color}"><title>${esc(plain(r[0]))} · ${esc(name)}: ${esc(fmt(v))} ${esc(yUnit)}</title></rect>`; }).join('');
     } else {
       const pts = rows.map((r, i) => [X(i), num(r[s + 1]), r[0]] as const).filter(p => Number.isFinite(p[1]));
       const d = pts.map((p, i) => `${i ? 'L' : 'M'}${p[0].toFixed(1)} ${Y(p[1]).toFixed(1)}`).join(' ');
       if (kind === 'area' && pts.length) marks += `<path d="${d} L${pts[pts.length - 1][0].toFixed(1)} ${Y(Math.max(0, y0)).toFixed(1)} L${pts[0][0].toFixed(1)} ${Y(Math.max(0, y0)).toFixed(1)}Z" fill="${color}" opacity=".22"/>`;
-      marks += `<path d="${d}" fill="none" stroke="${color}" stroke-width="2.2"/>` + pts.map(p => `<circle cx="${p[0].toFixed(1)}" cy="${Y(p[1]).toFixed(1)}" r="3.4" fill="${color}"><title>${esc(p[2])} · ${esc(name)}: ${esc(fmt(p[1]))} ${esc(yUnit)}</title></circle>`).join('');
+      marks += `<path d="${d}" fill="none" stroke="${color}" stroke-width="2.2"/>` + pts.map(p => `<circle cx="${p[0].toFixed(1)}" cy="${Y(p[1]).toFixed(1)}" r="3.4" fill="${color}"><title>${esc(plain(p[2]))} · ${esc(name)}: ${esc(fmt(p[1]))} ${esc(yUnit)}</title></circle>`).join('');
     }
   });
   const legend = series.length > 1 ? `<div class="enc-legend">${series.map((n, s) => `<span><i style="background:${PALETTE[s % PALETTE.length]}"></i>${esc(n)}</span>`).join('')}</div>` : '';
@@ -138,7 +142,7 @@ function timeline(args: string, _ctx: ComponentContext, content: string) {
   const X = (y: number) => 30 + (W - 30 - RIGHT) * ((y - min) / (max - min || 1));
   const placed = items.map(it => { const x1 = X(it.start), x2 = it.end ? X(it.end) : x1, need = x2 + Math.max(90, it.label.length * 6.6); let lane = lanes.findIndex(e => e < x1 - 6); if (lane < 0) { lane = lanes.length; lanes.push(0); } lanes[lane] = need; return { ...it, x1, x2, lane }; });
   const H = H0 + lanes.length * laneH + 10;
-  const marks = placed.map(p => `<g class="enc-tl-item" tabindex="0"><title>${esc(p.when)} · ${esc(p.label)}${p.text ? ' — ' + esc(p.text.replace(/\[\[[^|\]]+\|?([^\]]*)\]\]/g, '$1')) : ''}</title>${p.end ? `<rect x="${p.x1.toFixed(1)}" y="${H0 + p.lane * laneH - 4}" width="${Math.max(3, p.x2 - p.x1).toFixed(1)}" height="8" rx="4"/>` : `<circle cx="${p.x1.toFixed(1)}" cy="${H0 + p.lane * laneH}" r="5"/>`}<text x="${(p.x1 + 9).toFixed(1)}" y="${H0 + p.lane * laneH + 14}">${esc(p.label)}</text></g>`).join('');
+  const marks = placed.map(p => `<g class="enc-tl-item" tabindex="0"><title>${esc(p.when)} · ${esc(plain(p.label))}${p.text ? ' — ' + esc(plain(p.text).replace(/\[\[[^|\]]+\|?([^\]]*)\]\]/g, '$1')) : ''}</title>${p.end ? `<rect x="${p.x1.toFixed(1)}" y="${H0 + p.lane * laneH - 4}" width="${Math.max(3, p.x2 - p.x1).toFixed(1)}" height="8" rx="4"/>` : `<circle cx="${p.x1.toFixed(1)}" cy="${H0 + p.lane * laneH}" r="5"/>`}<text x="${(p.x1 + 9).toFixed(1)}" y="${H0 + p.lane * laneH + 14}">${svgText(p.label)}</text></g>`).join('');
   const ticks = niceTicks(min, max, 8).filter(t => t >= min && t <= max).map(t => { const x = X(t), label = Math.abs(t) >= 1e6 ? geologicalAgeLabel(Number(((1950 - t) / 1e6).toPrecision(3))) : formatYear(Math.round(t) || 1); return `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="14" y2="22" class="enc-axis"/><text x="${x.toFixed(1)}" y="11" text-anchor="middle" class="enc-tick">${esc(label)}</text>`; }).join('');
   const list = `<ol class="enc-timeline">${items.map(i => `<li><time>${inline(i.when)}</time><span><strong>${inline(i.label)}</strong>${i.text ? ' — ' + inline(i.text) : ''}</span></li>`).join('')}</ol>`;
   return `<figure class="enc-component enc-tl">${args ? `<strong class="enc-chart-title">${inline(args)}</strong>` : ''}<div class="enc-scale-scroll"><svg viewBox="0 0 ${W} ${H}" style="min-width:${Math.min(W, 900)}px" role="img" aria-label="${esc(args || tx('encyclopediaComponents.lineaDeTiempo'))}"><line x1="30" x2="${W - RIGHT}" y1="22" y2="22" class="enc-axis"/>${ticks}${marks}</svg></div><details class="enc-data-table"><summary>${tx('encyclopediaComponents.verComoLista')}</summary>${list}</details></figure>`;
@@ -168,7 +172,7 @@ export function mapSvg(world: Record<string, string>, spec: { points: [number, n
   const w = x1 - x0, h = y1 - y0, scale = 720 / w, H = Math.round(h * scale);
   const paths = Object.entries(world).map(([code, d]) => `<path d="${d}" class="${spec.countries.includes(code) ? 'enc-map-hi' : ''}"/>`).join('');
   const r = 4 / scale, fs = 11 / scale;
-  const pts = spec.points.map(([lat, lon, label]) => `<g><circle cx="${lon}" cy="${-lat}" r="${r}"/>${label ? `<text x="${lon + r * 1.6}" y="${-lat + fs * .35}" font-size="${fs}">${esc(label)}</text>` : ''}</g>`).join('');
+  const pts = spec.points.map(([lat, lon, label]) => `<g><circle cx="${lon}" cy="${-lat}" r="${r}"/>${label ? `<text x="${lon + r * 1.6}" y="${-lat + fs * .35}" font-size="${fs}">${svgText(label)}</text>` : ''}</g>`).join('');
   return `<svg viewBox="${x0 - pad / scale} ${-y1 - pad / scale} ${w + 2 * pad / scale} ${h + 2 * pad / scale}" style="aspect-ratio:${720}/${H}" role="img" aria-label="${tx('encyclopediaComponents.mapaDeLocalizacion')}"><g class="enc-map-land" stroke-width="${.6 / scale}">${paths}</g><g class="enc-map-points">${pts}</g></svg>`;
 }
 

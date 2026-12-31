@@ -19,7 +19,7 @@ ficha:
   Ligas: Hansa, liga de Suabia (1376), liga renana, Confederación suiza (1291)
   Predecesor: '[[historia-sacro-imperio-1024-1250|El Imperio de salios y Staufen]]'
   Fuentes principales: autobiografía de Carlos IV, Bula de Oro, recesos de la Hansa, Lorenzo de Březová, crónicas de Zúrich y Lucerna
-relacionados: [historia-sacro-imperio-1024-1250, historia-avinon-cisma, historia-monarquia-papal, historia-ordenes-militares, historia-europa-occidental-1000-1450, historia-eslavos-siglos-vii-x, historia-francia-capetos, historia-inglaterra-1216-1450, historia-bohemia-premislidas, historia-hungria-1000-1450, historia-polonia-lituania, historia-escandinavia-1000-1450, historia-ciudades-comercio-medieval, historia-alfonso-x]
+relacionados: [historia-sacro-imperio-1024-1250, historia-avinon-cisma, historia-monarquia-papal, historia-ordenes-militares, historia-europa-occidental-1000-1450, historia-eslavos-siglos-vii-x, historia-francia-capetos, historia-inglaterra-1216-1450, historia-bohemia-premislidas, historia-hungria-1000-1450, historia-polonia-lituania, historia-escandinavia-1000-1450, historia-ciudades-comercio-medieval, historia-alfonso-x, historia-peste-negra-testigos, historia-crisis-siglo-xiv]
 fuentes:
   - titulo: Carlos IV · Vita ab eo ipso conscripta (≈ 1350)
   - titulo: Bula de Oro (1356)
@@ -91,7 +91,7 @@ En **Praga** había hecho erigir un arzobispado propio en **1344** y empezar la 
 
 ![Puente de piedra sobre un río con un castillo y una catedral al fondo](medios/historia-p16a2/praga-puente.jpg "El puente de Carlos y, arriba, San Vito. La catedral se acabó en 1929. Foto: Peter K Burian, CC BY-SA 4.0.")
 
-En 1349, durante la peste, vendió por adelantado a los de **Núremberg** las casas de los judíos que iban a matar. Era su rey y su protector.
+En 1349, durante [[historia-peste-negra-testigos|la peste]], vendió por adelantado a los de **Núremberg** las casas de los judíos que iban a matar. Era su rey y su protector.
 
 ### La Bula de Oro
 

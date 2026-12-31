@@ -19,7 +19,7 @@ ficha:
   Lenguas: polaco, latín, alemán, ruteno (lengua escrita del gran ducado), lituano, yidis
   Batallas: Legnica (1241), Płowce (1331), Aguas Azules (1362), Vorskla (1399), Grunwald (1410)
   Fuentes principales: Galo Anónimo, Vicente Kadłubek, Janko de Czarnków, Jan Długosz, Pedro de Dusburg, Metrica de Lituania
-relacionados: [historia-rus-1054-1462, historia-hungria-1000-1450, historia-bohemia-premislidas, historia-sacro-imperio-1250-1450, historia-ordenes-militares, historia-judios-europa-medieval, historia-universidades-escolastica, historia-eslavos-siglos-vii-x, historia-europa-occidental-1000-1450, historia-conquistas-mongolas, historia-horda-de-oro]
+relacionados: [historia-rus-1054-1462, historia-hungria-1000-1450, historia-bohemia-premislidas, historia-sacro-imperio-1250-1450, historia-ordenes-militares, historia-judios-europa-medieval, historia-universidades-escolastica, historia-eslavos-siglos-vii-x, historia-europa-occidental-1000-1450, historia-conquistas-mongolas, historia-horda-de-oro, historia-peste-negra]
 fuentes:
   - titulo: Galo Anónimo · Gesta principum Polonorum (≈ 1113–1117)
   - titulo: Pedro de Dusburg · Chronicon terrae Prussiae (1326)
@@ -95,7 +95,7 @@ En **1264** un duque, Boleslao de Kalisz, había garantizado por escrito a los *
 
 ### La gente
 
-Hacia 1000 vivían en el país de Boleslao un millón de personas, cinco por kilómetro cuadrado. En **1340**, casi dos. La **peste** apenas las tocó, o eso se ha creído siempre, porque ninguna crónica polaca la describe. Un estudio de **2022** sobre el polen de doscientos sesenta y un lagos y turberas de Europa le da la razón a la crónica. En Polonia, los países bálticos y el centro de España los campos de cereal no se abandonaron. Donde sí lo hicieron fue en Escandinavia, el suroeste de Alemania, Francia, Grecia y la Italia central.
+Hacia 1000 vivían en el país de Boleslao un millón de personas, cinco por kilómetro cuadrado. En **1340**, casi dos. La [[historia-peste-negra|**peste**]] apenas las tocó, o eso se ha creído siempre, porque ninguna crónica polaca la describe. Un estudio de **2022** sobre el polen de doscientos sesenta y un lagos y turberas de Europa le da la razón a la crónica. En Polonia, los países bálticos y el centro de España los campos de cereal no se abandonaron. Donde sí lo hicieron fue en Escandinavia, el suroeste de Alemania, Francia, Grecia y la Italia central.
 
 En la aldea nueva *de derecho alemán* cada familia tenía una franja que llegaba desde su casa hasta el bosque. La mandaba un ***sołtys***, el hijo o el nieto del que había traído a los colonos, con una finca doble, la taberna y el molino, y que iba a la guerra a caballo. Los campesinos pagaban en dinero el día de San Martín, y mientras no debiesen nada podían irse. A los nobles les convino que no se fueran a partir de **1496**.
 

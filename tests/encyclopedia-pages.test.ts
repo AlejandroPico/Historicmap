@@ -63,6 +63,13 @@ describe('componentes visuales', () => {
     const meso = scaleView('Mesozoic'); expect(meso).toContain('data-scale-zoom="Jurassic"'); expect(meso).toContain('data-scale-zoom="UpperJurassic"'); expect(meso).toContain('data-encyclopedia-entry="geo-Tithonian"');
     expect(scaleView('UpperJurassic')).toContain('Titoniense');
   });
+  it('dibuja las cursivas de los rótulos SVG y no deja asteriscos', () => {
+    const tl = component('linea-tiempo', '', { year: 1400 }, '1376 | Primera aparición de *Macabré*');
+    expect(tl).toContain('<tspan font-style="italic">Macabré</tspan>');
+    expect(tl.replace(/<details[\s\S]*$/, '')).not.toContain('*');
+    expect(mapSvg({}, { points: [[40.6, -4.1, 'El Escorial: *Dança general*']], countries: [], bbox: null })).toContain('<tspan font-style="italic">Dança general</tspan>');
+  });
+
   it('dibuja gráficos, líneas de tiempo, mapas y sucesiones', () => {
     const chart = component('grafico', 'barras | Prueba | %', { year: 2026 }, 'x; a\nUno; 10\nDos; 20');
     expect(chart).toContain('<rect'); expect(chart).toContain('Uno · a: 10 %');

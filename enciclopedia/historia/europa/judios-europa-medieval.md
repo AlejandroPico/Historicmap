@@ -18,7 +18,7 @@ ficha:
   Persecuciones mayores: 1096, 1146–1147, 1189–1190, 1236, 1287–1288, 1298, 1320–1321, 1336–1338, 1348–1350
   Expulsiones: Inglaterra (1290), Francia (1182, 1306, 1394), Nápoles, Viena (1421), muchas ciudades alemanas en el siglo XV
   Fuentes principales: responsa, comentarios, crónicas hebreas de 1096, libros de memoria, cartas reales, lápidas
-relacionados: [historia-europa-occidental-1000-1450, historia-judios-mozarabes-al-andalus, historia-cruzadas, historia-primera-cruzada, historia-monarquia-papal, historia-francia-capetos, historia-inglaterra-1066-1216, historia-inglaterra-1216-1450, historia-sacro-imperio-1250-1450, historia-polonia-lituania, historia-ciudades-comercio-medieval, historia-universidades-escolastica, historia-cultura-al-andalus-1031-1450, historia-castilla-1284-1454, historia-sefarad-1031-1450]
+relacionados: [historia-europa-occidental-1000-1450, historia-judios-mozarabes-al-andalus, historia-cruzadas, historia-primera-cruzada, historia-monarquia-papal, historia-francia-capetos, historia-inglaterra-1066-1216, historia-inglaterra-1216-1450, historia-sacro-imperio-1250-1450, historia-polonia-lituania, historia-ciudades-comercio-medieval, historia-universidades-escolastica, historia-cultura-al-andalus-1031-1450, historia-castilla-1284-1454, historia-sefarad-1031-1450, historia-peste-negra-testigos, historia-peste-negra]
 fuentes:
   - titulo: Salomón bar Simsón y Eliezer bar Natán · Crónicas hebreas de 1096 (siglo XII)
   - titulo: Benjamín de Tudela · Libro de viajes (≈ 1173)
@@ -161,7 +161,7 @@ El mecanismo de **1306** fue muy sencillo. El **22 de julio** los funcionarios d
 
 ### La peste
 
-En septiembre de **1348**, en el castillo de **Chillon**, junto al lago Lemán, un cirujano judío, **Balavigny**, confesó en el tormento que le habían mandado unos polvos en un saquito de cuero para echarlos en los pozos. El acta se envió a otras ciudades. En **Estrasburgo**, el sábado 14 de febrero de **1349**, antes de que hubiera allí un solo enfermo, llevaron a los judíos a su propio cementerio. Habían destituido al ayuntamiento, que no quería. Quemaron a cientos, quizá a cerca de dos mil. *El dinero fue lo que los mató*, escribe un cronista de la ciudad, **Closener**. *Si hubieran sido pobres y los señores no les hubiesen debido nada, no los habrían quemado.*
+La enfermedad y los que la contaron tienen [[historia-peste-negra-testigos|su propia página]]. En septiembre de **1348**, en el castillo de **Chillon**, junto al lago Lemán, un cirujano judío, **Balavigny**, confesó en el tormento que le habían mandado unos polvos en un saquito de cuero para echarlos en los pozos. El acta se envió a otras ciudades. En **Estrasburgo**, el sábado 14 de febrero de **1349**, antes de que hubiera allí un solo enfermo, llevaron a los judíos a su propio cementerio. Habían destituido al ayuntamiento, que no quería. Quemaron a cientos, quizá a cerca de dos mil. *El dinero fue lo que los mató*, escribe un cronista de la ciudad, **Closener**. *Si hubieran sido pobres y los señores no les hubiesen debido nada, no los habrían quemado.*
 
 ![Miniatura con personas en una hoguera](medios/historia-p16a3/quema-tournai.jpg "La quema de judíos en 1349, en la crónica de Gilles li Muisis, abad de Tournai. Bruselas, Biblioteca Real. Imagen: dominio público.")
 

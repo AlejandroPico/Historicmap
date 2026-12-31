@@ -19,7 +19,7 @@ ficha:
   Conquistas: Gales, 1277–1283; Escocia, intentada desde 1296
   Predecesor: '[[historia-inglaterra-1066-1216|Inglaterra, 1066–1216]]'
   Fuentes principales: Mateo de París, rollos del Parlamento, Canción de Lewes, Brut y Tywysogion, Bruce de Barbour, Froissart, Knighton, Anonimalle Chronicle
-relacionados: [historia-inglaterra-1066-1216, historia-francia-capetos, historia-europa-occidental-1000-1450, historia-avinon-cisma, historia-monarquia-papal, historia-cruzadas-siglo-xiii, historia-inglaterra-anglosajona, historia-sacro-imperio-1250-1450, historia-campesinos-aldea-medieval, historia-literatura-medieval, historia-judios-europa-medieval, historia-castilla-1284-1454, historia-portugal-1325-1450]
+relacionados: [historia-inglaterra-1066-1216, historia-francia-capetos, historia-europa-occidental-1000-1450, historia-avinon-cisma, historia-monarquia-papal, historia-cruzadas-siglo-xiii, historia-inglaterra-anglosajona, historia-sacro-imperio-1250-1450, historia-campesinos-aldea-medieval, historia-literatura-medieval, historia-judios-europa-medieval, historia-castilla-1284-1454, historia-portugal-1325-1450, historia-crisis-siglo-xiv, historia-peste-negra, historia-despues-de-la-peste, historia-guerra-cien-anos, historia-azincourt-troyes, historia-revueltas-1300-1450]
 fuentes:
   - titulo: Mateo de París · Chronica maiora (hasta 1259)
   - titulo: Anonimalle Chronicle (≈ 1381–1390)
@@ -131,13 +131,13 @@ En **Irlanda** los reyes ingleses tenían desde 1171 dos tercios de la isla. **E
 
 En enero de **1327** un parlamento oyó unos artículos según los cuales el rey era incapaz, y obligaron a Eduardo a abdicar, vestido de negro, desmayándose. No se había hecho nunca desde la conquista. Lo asesinaron el 21 de septiembre en **Berkeley**. El hierro al rojo aparece en las crónicas años más tarde. Un clérigo genovés, **Fieschi**, escribió al hijo que su padre seguía vivo de ermitaño en Lombardía, y hay quien se lo cree.
 
-**Eduardo III**, a los diecisiete años, entró de noche con sus amigos por un pasadizo en el castillo de **Nottingham** y detuvo a Mortimer en presencia de su madre. Le gustaban los torneos, las mujeres y los condes, y supo tenerlos contentos cincuenta años. En **1337** se quedó con el título de rey de Francia que reclamaba su sangre, y empezó la guerra que duraría hasta 1453. La **Guerra de los Cien Años** y la **peste negra** tendrán sus propias páginas. Aquí importa lo que hicieron en la isla.
+**Eduardo III**, a los diecisiete años, entró de noche con sus amigos por un pasadizo en el castillo de **Nottingham** y detuvo a Mortimer en presencia de su madre. Le gustaban los torneos, las mujeres y los condes, y supo tenerlos contentos cincuenta años. En **1337** se quedó con el título de rey de Francia que reclamaba su sangre, y empezó la guerra que duraría hasta 1453. La [[historia-guerra-cien-anos|**Guerra de los Cien Años**]] y la [[historia-peste-negra|**peste negra**]] tienen sus propias páginas. Aquí importa lo que hicieron en la isla.
 
 La guerra costaba, y se reunieron cuarenta y ocho parlamentos en cincuenta años. Los caballeros de los condados y los vecinos aprendieron a deliberar aparte, en la sala capitular de la abadía. Se los llamó los **comunes**. Cobraban las leyes a cambio de los impuestos. En **1376** acusaron a los ministros del rey ante los lores por robar, el primer *impeachment*, y nombraron a un portavoz, **Peter de la Mare**.
 
 ## 1381
 
-La peste de 1348–1349 mató a cerca de la mitad. Sobraba tierra y faltaban brazos. En **1351** el **Estatuto de los Trabajadores** mandó que nadie cobrase más que antes, y cientos de miles fueron multados por hacerlo. A los siervos que se iban los seguían buscando. Se decían ya cosas en los sermones. **John Ball**, un cura vagabundo, llevaba veinte años entrando y saliendo de la cárcel. *Cuando Adán cavaba y Eva hilaba, ¿quién era el señor?*
+La peste de 1348–1349 mató a cerca de la mitad. Sobraba tierra y faltaban brazos. En **1351** el [[historia-despues-de-la-peste|**Estatuto de los Trabajadores**]] mandó que nadie cobrase más que antes, y cientos de miles fueron multados por hacerlo. A los siervos que se iban los seguían buscando. Se decían ya cosas en los sermones. **John Ball**, un cura vagabundo, llevaba veinte años entrando y saliendo de la cárcel. *Cuando Adán cavaba y Eva hilaba, ¿quién era el señor?*
 
 La guerra iba mal. Entre 1377 y 1380 votaron tres veces un impuesto por cabeza, y el último, de un **chelín**, era igual para una sirvienta que para un mercader. Desaparecieron del censo 450.000 personas. Mandaron comisarios. El 30 de mayo de **1381** en **Brentwood**, en Essex, los echaron a palos.
 
@@ -167,7 +167,7 @@ Los seguidores de [[historia-avinon-cisma|Wyclif]], los **lolardos**, *murmurado
 
 Pasó el reinado defendiéndolo. El 16 de septiembre de **1400** un hacendado galés de más de cuarenta años, educado en Londres, **Owain Glyndŵr**, se proclamó príncipe de Gales. Tuvo diez años casi todo el país. Reunió un parlamento en Machynlleth, escribió al rey de Francia y al papa de Aviñón y pidió una Iglesia galesa y dos universidades. No se rindió, nadie lo delató, y desapareció hacia 1415. De unos primos suyos, los **Tudor**, saldría en 1485 un rey de Inglaterra.
 
-**Enrique V** (1413–1422) dio a los ingleses algo en que pensar en Francia. Su hijo, **Enrique VI**, fue rey de los dos países a los nueve meses y no estuvo nunca en condiciones de serlo de ninguno. En **1450** se perdió Normandía, unos marineros decapitaron en un bote al duque de Suffolk y los de Kent marcharon otra vez sobre Londres con **Jack Cade**. No pedían la libertad de los siervos, que ya no eran tantos. Pedían cuentas.
+[[historia-azincourt-troyes|**Enrique V**]] (1413–1422) dio a los ingleses algo en que pensar en Francia. Su hijo, **Enrique VI**, fue rey de los dos países a los nueve meses y no estuvo nunca en condiciones de serlo de ninguno. En **1450** se perdió [[historia-guerra-cien-anos-1431-1453|Normandía]], unos marineros decapitaron en un bote al duque de Suffolk y los de Kent marcharon otra vez sobre Londres con **Jack Cade**. No pedían la libertad de los siervos, que ya no eran tantos. Pedían cuentas.
 
 :::linea-tiempo Las islas Británicas, 1216–1450
 1216 | Enrique III

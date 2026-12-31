@@ -19,7 +19,7 @@ ficha:
   Moneda: denario; groschen de Praga desde 1300
   Riqueza: plata de Jihlava y Kutná Hora
   Fuentes principales: leyendas de san Wenceslao, Cosme de Praga, Crónica de Zbraslav, Crónica de Dalimil
-relacionados: [historia-cirilo-metodio-gran-moravia, historia-sacro-imperio-1024-1250, historia-sacro-imperio-1250-1450, historia-hungria-1000-1450, historia-polonia-lituania, historia-otones-europa-siglo-x, historia-eslavos-siglos-vii-x, historia-europa-occidental-1000-1450]
+relacionados: [historia-cirilo-metodio-gran-moravia, historia-sacro-imperio-1024-1250, historia-sacro-imperio-1250-1450, historia-hungria-1000-1450, historia-polonia-lituania, historia-otones-europa-siglo-x, historia-eslavos-siglos-vii-x, historia-europa-occidental-1000-1450, historia-guerra-cien-anos-1337-1360]
 fuentes:
   - titulo: Cosme de Praga · Chronica Boemorum (≈ 1119–1125)
   - titulo: Pedro de Zittau · Chronicon Aulae regiae (≈ 1305–1338)
@@ -140,7 +140,7 @@ Se aburría. Prefería París y los torneos. *Sin el rey de Bohemia*, se decía,
 
 ![Página con un diablo agachado con cuernos rojos](medios/historia-p16a3/diablo-gigas.jpg "El diablo del *Codex Gigas*, 1204–1230. Estocolmo, Biblioteca Real. Imagen: dominio público.")
 
-El **26 de agosto de 1346**, sesenta y ocho años justos después que Otakar, estaba en **Crécy** con los franceses ([[historia-inglaterra-1216-1450|la guerra de los Cien Años]]). Preguntó cómo iba y le dijeron que mal. Pidió que lo llevasen adonde pudiera dar un golpe de espada. No quiera Dios, dicen los checos que contestó, que el rey de Bohemia huya. Sus caballeros ataron las bridas de sus caballos a la suya. Al día siguiente los encontraron juntos. Su hijo **Carlos**, que estaba allí, se había marchado a tiempo. Hacía seis semanas que era rey de romanos.
+El **26 de agosto de 1346**, sesenta y ocho años justos después que Otakar, estaba en **Crécy** con los franceses ([[historia-guerra-cien-anos-1337-1360|la guerra de los Cien Años]]). Preguntó cómo iba y le dijeron que mal. Pidió que lo llevasen adonde pudiera dar un golpe de espada. No quiera Dios, dicen los checos que contestó, que el rey de Bohemia huya. Sus caballeros ataron las bridas de sus caballos a la suya. Al día siguiente los encontraron juntos. Su hijo **Carlos**, que estaba allí, se había marchado a tiempo. Hacía seis semanas que era rey de romanos.
 
 :::curiosidad
 En un monasterio pobre de **Podlažice** se escribió entre **1204** y **1230** el manuscrito más grande de la Edad Media, el ***Codex Gigas***. Mide noventa y dos centímetros de alto y pesa **setenta y cinco kilos**. Contiene la Biblia, a Flavio Josefo, a san Isidoro, a Cosme de Praga y conjuros contra el ladrón. Parece obra de una sola mano, que habría necesitado de veinte a treinta años. En una página hay un **diablo** de cuerpo entero, agachado, con taparrabos de armiño. La leyenda dice que un monje condenado a ser emparedado prometió escribirlo en una noche. Se lo llevaron los suecos en 1648, y está en Estocolmo. En el incendio de 1697 lo salvaron tirándolo por la ventana. Hirió a uno que pasaba.

@@ -18,7 +18,7 @@ ficha:
   Ciudades que siguieron siendo repúblicas: Venecia, Génova, Florencia, Siena, Lucca
   Final del periodo: paz de Lodi, 9 de abril de 1454
   Fuentes principales: estatutos, registros notariales, Rolandino de Padua, Salimbene, Bonvesin de la Riva, Dino Compagni, Giovanni Villani, frescos y edificios públicos
-relacionados: [historia-europa-occidental-1000-1450, historia-florencia-republica, historia-venecia-genova, historia-sacro-imperio-1024-1250, historia-sacro-imperio-1250-1450, historia-normandos-sicilia, historia-avinon-cisma, historia-ciudades-comercio-medieval, historia-universidades-escolastica, historia-literatura-medieval]
+relacionados: [historia-europa-occidental-1000-1450, historia-florencia-republica, historia-venecia-genova, historia-sacro-imperio-1024-1250, historia-sacro-imperio-1250-1450, historia-normandos-sicilia, historia-avinon-cisma, historia-ciudades-comercio-medieval, historia-universidades-escolastica, historia-literatura-medieval, historia-peste-negra-testigos, historia-guerra-cien-anos-1360-1413]
 fuentes:
   - titulo: Bonvesin de la Riva · De magnalibus urbis Mediolani (1288)
   - titulo: Salimbene de Adam · Cronica (≈ 1283–1288)
@@ -126,7 +126,7 @@ En la sala donde se reunían, **Ambrogio Lorenzetti** pintó en **1338–1339** 
 
 ![Fresco de una ciudad con tiendas, albañiles y muchachas que bailan](medios/historia-p16a3/buen-gobierno-ciudad.jpg "Los efectos del Buen Gobierno en la ciudad. Ambrogio Lorenzetti, 1338–1339. Siena, Palacio Público. Imagen: dominio público.")
 
-A los nueve años llegó la **peste**. **Agnolo di Tura** enterró con sus manos a cinco hijos. Murió más de la mitad de la ciudad, y seguramente Ambrogio. A los Nueve los echó un motín en 1355.
+A los nueve años llegó la [[historia-peste-negra-testigos|**peste**]]. **Agnolo di Tura** enterró con sus manos a cinco hijos. Murió más de la mitad de la ciudad, y seguramente Ambrogio. A los Nueve los echó un motín en 1355.
 
 ## Los señores
 
@@ -167,7 +167,7 @@ Los **Visconti** eran arzobispos antes que príncipes. **Otón** entró en Milá
 
 ### Contratos de guerra
 
-Los milicianos de barrio desaparecieron hacia 1300. La guerra la hacían compañías de mercenarios, primero alemanes, bretones e ingleses que se habían quedado sin trabajo en Francia. **John Hawkwood**, un hijo de curtidor de Essex, estuvo treinta años al servicio de Pisa, del papa, de Milán y de Florencia, y cobraba también por no trabajar para nadie. Fue suyo el ejército que mató a la gente de Cesena en 1377. Dos frailes le desearon un día la paz. Dios os quite las limosnas, contestó, ¿no sabéis que vivo de la guerra? Florencia lo pintó a caballo en su catedral.
+Los milicianos de barrio desaparecieron hacia 1300. La guerra la hacían compañías de mercenarios, primero alemanes, bretones e ingleses que se habían quedado [[historia-guerra-cien-anos-1360-1413|sin trabajo en Francia]]. **John Hawkwood**, un hijo de curtidor de Essex, estuvo treinta años al servicio de Pisa, del papa, de Milán y de Florencia, y cobraba también por no trabajar para nadie. Fue suyo el ejército que mató a la gente de Cesena en 1377. Dos frailes le desearon un día la paz. Dios os quite las limosnas, contestó, ¿no sabéis que vivo de la guerra? Florencia lo pintó a caballo en su catedral.
 
 El contrato se llamaba *condotta*, y ellos, ***condottieri***. En el siglo XV eran italianos y tenían ducados. **Braccio da Montone** y **Muzio Attendolo**, al que apodaron **Sforza** por la fuerza, inventaron dos escuelas. El hijo del segundo, **Francesco**, se casó con la hija natural del último Visconti. Cuando este murió, en **1447**, los milaneses proclamaron una **República Ambrosiana**, quemaron el castillo y contrataron a Francesco para que los defendiera. Los sitió por hambre. Entró el 26 de febrero de **1450**, y los soldados llevaban panes colgados de los arneses.
 

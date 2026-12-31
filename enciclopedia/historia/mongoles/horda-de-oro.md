@@ -19,7 +19,7 @@ ficha:
   Religión: islam desde Uzbek (1313–1341); ortodoxos, armenios, católicos y judíos con privilegios
   Comercio: esclavos, pieles, caballos, trigo, pescado, sal, seda
   Desmembramiento: 1359–1380 y desde h. 1420; Kazán, Crimea, Sibir, Astracán; fin de la Gran Horda, 1502
-relacionados: [historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-conquistas-mongolas, historia-rus-1054-1462, historia-ilkanato, historia-chagatai-moghulistan, historia-timur, historia-viajeros-paz-mongola, historia-venecia-genova, historia-polonia-lituania, historia-bizancio-1204-1453, historia-jazaros, historia-cruzadas-siglo-xiii]
+relacionados: [historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-conquistas-mongolas, historia-rus-1054-1462, historia-ilkanato, historia-chagatai-moghulistan, historia-timur, historia-viajeros-paz-mongola, historia-venecia-genova, historia-polonia-lituania, historia-bizancio-1204-1453, historia-jazaros, historia-cruzadas-siglo-xiii, historia-peste-negra]
 fuentes:
   - titulo: Ibn Battuta (1355) · Rihla, viaje de 1332–1334
   - titulo: Al-Umari (h. 1345) · Los caminos de la mirada (Masalik al-absar)
@@ -136,7 +136,7 @@ Tojtamish; 15
 
 ## La peste
 
-**Yani Beg** (1342–1357) mató a dos hermanos para reinar, fue muy piadoso y quiso echar a los italianos. En **1343** un veneciano había matado en Tana a un tártaro que le dio un puñetazo. Se refugiaron todos en Caffa. En el sitio, en **1346**, el ejército empezó a morirse. **Gabriele de Mussis**, notario de Piacenza, que no estaba allí, escribió que echaron por encima de la muralla los cadáveres con las catapultas, *para que el hedor acabase con los de dentro*. Aquella guerra se pudo contagiar igual por las ratas y los sacos. Llegó a Constantinopla y a Mesina en los barcos del trigo.
+**Yani Beg** (1342–1357) mató a dos hermanos para reinar, fue muy piadoso y quiso echar a los italianos. En **1343** un veneciano había matado en Tana a un tártaro que le dio un puñetazo. Se refugiaron todos en [[historia-peste-negra|Caffa]]. En el sitio, en **1346**, el ejército empezó a morirse. **Gabriele de Mussis**, notario de Piacenza, que no estaba allí, escribió que echaron por encima de la muralla los cadáveres con las catapultas, *para que el hedor acabase con los de dentro*. Aquella guerra se pudo contagiar igual por las ratas y los sacos. Llegó a Constantinopla y a Mesina en los barcos del trigo.
 
 En la Horda pasó antes que en Italia. Un cronista ruso dice que en Sarái, Urgench y las otras ciudades los vivos no daban abasto a enterrar. **Uli Schamiloglu** cree que ahí está la explicación de lo que siguió. Se murieron los artesanos, se perdió la escritura elegante, los que hablaban búlgaro del Volga desaparecieron, y se ve en las lápidas. Las ciudades dependían de que hubiera mucha gente en ellas. El nivel del **Caspio** subió además varios metros, y se inundó el delta.
 

@@ -22,7 +22,7 @@ ficha:
   Exportaciones: seda, azúcar, pasas, higos, almendras, loza dorada
   Predecesor: '[[historia-almohades|Almohades y terceras taifas]]'
   Fuentes principales: Ibn al-Jatib, Ibn Jaldún, crónicas castellanas, archivos de Barcelona y Génova, epigrafía de la Alhambra
-relacionados: [historia-peninsula-iberica-1031-1450, historia-almohades, historia-alhambra, historia-cultura-al-andalus-1031-1450, historia-castilla-leon-1157-1252, historia-alfonso-x, historia-castilla-1284-1454, historia-europa-occidental-1000-1450, historia-venecia-genova, historia-taifas, historia-mudejares, historia-corona-aragon-1276-1410, historia-portugal-1325-1450]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-almohades, historia-alhambra, historia-cultura-al-andalus-1031-1450, historia-castilla-leon-1157-1252, historia-alfonso-x, historia-castilla-1284-1454, historia-europa-occidental-1000-1450, historia-venecia-genova, historia-taifas, historia-mudejares, historia-corona-aragon-1276-1410, historia-portugal-1325-1450, historia-peste-negra-islam-bizancio]
 fuentes:
   - titulo: Ibn al-Jatib (1363–1369; trad. de E. Molina López y J. M. Casciaro, 1998) · Historia de los reyes de la Alhambra (Al-Lamha al-badriyya). Granada, Universidad de Granada
   - titulo: Ibn Jaldún (h. 1400) · Kitab al-ibar e historia de su vida
@@ -139,7 +139,7 @@ Los dos reinaron, juntos, más de medio siglo. A **Yusuf I** (1333–1354) y a s
 
 ### La peste
 
-Llegó a **Almería** a primeros de junio de **1348**, a casa de una familia pobre, los Banu Danna, en el barrio alto. El médico y poeta **Ibn Játima** apuntó los días y los síntomas. Los que tenían bultos en la ingle podían vivir. Los que escupían sangre, no. En lo peor del verano enterraba a setenta al día la ciudad, y él había oído que en Mallorca murieron mil doscientos en una jornada.
+Llegó a **Almería** a primeros de junio de **1348**, a casa de una familia pobre, los Banu Danna, en el barrio alto. El médico y poeta [[historia-peste-negra-islam-bizancio|**Ibn Játima**]] apuntó los días y los síntomas. Los que tenían bultos en la ingle podían vivir. Los que escupían sangre, no. En lo peor del verano enterraba a setenta al día la ciudad, y él había oído que en Mallorca murieron mil doscientos en una jornada.
 
 :::debate Contagio
 Una tradición del Profeta dice que el contagio no existe, y otra que del leproso se huye como del león. **Ibn Játima** se atuvo a la primera, aunque anotó que quien trataba al enfermo enfermaba. **Ibn al-Jatib** escribió que la existencia del contagio está demostrada por la experiencia, por la ropa, los vasos y los pendientes que lo transmitían, por el que llega sano de un barco y contagia un puerto. Una prueba de la tradición que contradiga lo que se ve, añadió, hay que interpretarla.

@@ -17,7 +17,7 @@ ficha:
   Duración: de Tana a Pekín, unos 270–300 días según el manual de Pegolotti
   Rutas: por la estepa (Crimea, Sarái, Almaliq); por Irán (Ayas, Tabriz, Balj, Kashgar); por mar (Ormuz, Quilon, Sumatra, Quanzhou)
   Mercancías: seda y tejidos de oro, especias, perlas, porcelana, pieles, plata, caballos, personas
-relacionados: [historia-mundo-mongol-1206-1450, historia-yuan, historia-imperio-mongol-1227-1260, historia-ilkanato, historia-horda-de-oro, historia-chagatai-moghulistan, historia-cultura-yuan, historia-cultura-ilkanato, historia-venecia-genova, historia-rutas-asia-600-1000, historia-ruta-seda-siglos-i-vi, historia-corona-aragon-1276-1410, historia-timur, historia-zheng-he, historia-economia-ciudades-song, historia-corea-goryeo-joseon, historia-ciudad-angkor, historia-cultura-sultanato-delhi, historia-sur-india-1000-1340, historia-sri-lanka-1000-1450, historia-estrechos-malaca-1000-1450, historia-vida-mali-siglo-xiv, historia-costa-suajili-1050-1450]
+relacionados: [historia-mundo-mongol-1206-1450, historia-yuan, historia-imperio-mongol-1227-1260, historia-ilkanato, historia-horda-de-oro, historia-chagatai-moghulistan, historia-cultura-yuan, historia-cultura-ilkanato, historia-venecia-genova, historia-rutas-asia-600-1000, historia-ruta-seda-siglos-i-vi, historia-corona-aragon-1276-1410, historia-timur, historia-zheng-he, historia-economia-ciudades-song, historia-corea-goryeo-joseon, historia-ciudad-angkor, historia-cultura-sultanato-delhi, historia-sur-india-1000-1340, historia-sri-lanka-1000-1450, historia-estrechos-malaca-1000-1450, historia-vida-mali-siglo-xiv, historia-costa-suajili-1050-1450, historia-peste-negra-islam-bizancio]
 fuentes:
   - titulo: Marco Polo y Rustichello de Pisa (1298) · Le divisament dou monde
   - titulo: Historia de Mar Yahballaha y de Rabban Sauma (h. 1320, en siríaco)
@@ -113,7 +113,7 @@ Pocos hacían el camino entero. **Chang De** llevó en 1259 un mensaje a Hulagu,
 
 De los cuatro Estados mongoles estuvo en tres. En **Delhi** fue juez ocho años, con miedo, de un sultán que tan pronto regalaba como despellejaba. Lo mandó de embajador a China con quince barcos de regalos. Se hundieron en el puerto de Calicut, antes de salir, con él en tierra rezando. Al sultán no se atrevió a volver. Fue por las Maldivas y por Bengala, y dice que llegó a **Quanzhou** y a Pekín hacia 1345. *Mi alma se angustiaba de ver tanto infiel. Si salía de casa veía mil cosas malas*. Bastantes estudiosos no se creen el tramo de Hangzhou para arriba. La página sobre los pintores que lo retrataron a él y a sus amigos nada más llegar, para poder detenerlo si hacía algo, es demasiado buena.
 
-A la vuelta fue atravesando la **peste**. En Damasco, dos mil cuatrocientos muertos en un día. Supo en ruta que hacía quince años que se había muerto su padre, y ya cerca de Tánger, que su madre, hacía unos meses.
+A la vuelta fue atravesando la [[historia-peste-negra-islam-bizancio|**peste**]]. En Damasco, dos mil cuatrocientos muertos en un día. Supo en ruta que hacía quince años que se había muerto su padre, y ya cerca de Tánger, que su madre, hacía unos meses.
 
 ## Instrucciones de uso
 
