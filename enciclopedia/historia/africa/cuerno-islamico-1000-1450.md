@@ -19,7 +19,7 @@ ficha:
   Religión: islam suní, safií y hanafí
   Exportaciones: esclavos, eunucos, oro, marfil, civeta, ganado, qat
   Fuentes: Anales de Shoa, al-Umari, Ibn Jaldún, al-Maqrizi, epitafios, crónicas etíopes
-relacionados: [historia-etiopia-1270-1450, historia-etiopia-600-1000, historia-lalibela-zagwe, historia-costa-suajili-1050-1450, historia-africa-1000-1450, historia-nubia-1000-1450, cultura-pueblos-del-cuerno-de-africa]
+relacionados: [historia-etiopia-1270-1450, historia-etiopia-600-1000, historia-lalibela-zagwe, historia-costa-suajili-1050-1450, historia-africa-1000-1450, historia-nubia-1000-1450, cultura-pueblos-del-cuerno-de-africa, historia-yemen-1000-1450, historia-ibn-battuta]
 fuentes:
   - titulo: Fauvelle, F.-X., Hirsch, B. y Chekroun, A. (2017) · Le sultanat de l’Awfāt, sa capitale et la nécropole des Walasmaʿ. Annales islamologiques 51
     url: https://www.ifao.eg/anisl/51/12

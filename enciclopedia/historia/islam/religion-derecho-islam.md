@@ -9,7 +9,7 @@ orden: 10
 inicio: 632
 fin: 1000
 anclaMapa: 833
-relacionados: [historia-ciencia-saber-abasi, historia-sociedad-economia-islam, historia-magreb-egipto-fatimies, historia-iran-asia-central-islamicos, historia-arabia-preislamica, historia-religion-cultura-sasanida]
+relacionados: [historia-ciencia-saber-abasi, historia-sociedad-economia-islam, historia-magreb-egipto-fatimies, historia-iran-asia-central-islamicos, historia-arabia-preislamica, historia-religion-cultura-sasanida, historia-religion-saber-islam-1000-1450]
 fuentes:
   - titulo: Hallaq, W. B. (2004) · The Origins and Evolution of Islamic Law. Cambridge, Cambridge University Press
     doi: 10.1017/cbo9780511818783
@@ -222,7 +222,7 @@ El tono cambió al hablar de amor. A **Rabia al-Adawiyya** (m. ≈ 801), que hab
 
 En Bagdad, **al-Yunayd** (m. 910) dio a ese vocabulario una forma sobria. La extinción del yo en Dios no termina el camino: después hay que volver, vivir entre los demás y cumplir la ley. Un antiguo discípulo de aquel ambiente, **al-Hallach**, predicó en público. Se le recuerda por la frase «Yo soy la Verdad», que es un nombre de Dios. Lo ejecutaron con crueldad en Bagdad el **26 de marzo del 922**, tras un proceso en el que contaron más las intrigas de la corte y el temor a una agitación popular que la mística. Unos lo tuvieron por impostor, otros por santo.
 
-En **Nishapur** había buscadores de otro estilo. Los **malamatíes**, «los de la censura», ocultaban su devoción para no gustarse a sí mismos, y los **karramíes** fundaban casas comunes y convertían a campesinos. **Ahmet Karamustafa** ha explicado que el sufismo de Bagdad se extendió hacia el este en el siglo X y absorbió esos movimientos. Los manuales de finales de siglo, como el de **al-Sarray** (m. 988), presentaban ya al sufismo como una ciencia islámica más. Las grandes cofradías son posteriores al 1000.
+En **Nishapur** había buscadores de otro estilo. Los **malamatíes**, «los de la censura», ocultaban su devoción para no gustarse a sí mismos, y los **karramíes** fundaban casas comunes y convertían a campesinos. **Ahmet Karamustafa** ha explicado que el sufismo de Bagdad se extendió hacia el este en el siglo X y absorbió esos movimientos. Los manuales de finales de siglo, como el de **al-Sarray** (m. 988), presentaban ya al sufismo como una ciencia islámica más. Las grandes [[historia-religion-saber-islam-1000-1450|cofradías]] son posteriores al 1000.
 
 ## Las mujeres que sabían
 
@@ -234,7 +234,7 @@ Hubo también ascetas. El sufí **al-Sulami** (m. 1021) reunió las biografías 
 
 ## Ulemas y gobernantes
 
-Un **ulema** no estaba ordenado ni consagrado. Lo era quien otros ulemas reconocían. La mayoría vivía de otra cosa: Abu Hanifa vendía seda, y entre los sabios citados en los diccionarios hay algodoneros, libreros, perfumistas y cerrajeros. Se enseñaba en mezquitas y casas. Las **madrasas** con rentas propias se generalizaron en el siglo XI, a partir de modelos de Jorasán.
+Un **ulema** no estaba ordenado ni consagrado. Lo era quien otros ulemas reconocían. La mayoría vivía de otra cosa: Abu Hanifa vendía seda, y entre los sabios citados en los diccionarios hay algodoneros, libreros, perfumistas y cerrajeros. Se enseñaba en mezquitas y casas. Las [[historia-religion-saber-islam-1000-1450|**madrasas**]] con rentas propias se generalizaron en el siglo XI, a partir de modelos de Jorasán.
 
 Con el poder mantuvieron una distancia incómoda. Circulaban historias de sabios que rechazaban el cargo de cadí y preferían los azotes. Otros lo aceptaban. Los califas necesitaban su aprobación, y ellos, un orden que garantizase los mercados, los caminos y la peregrinación. El acuerdo tácito que salió de la *mihna* repartía las tareas: el gobernante ejecutaba y defendía, y los sabios decían cuál era la ley. En el siglo X, cuando los emires militares reducían al califa a una firma, ese reparto permitió que la vida religiosa y civil siguiera casi sin él.
 

@@ -19,7 +19,7 @@ ficha:
   Enemigos: Mamelucos, Horda de Oro, Chagatai
   Ingresos: unos 17–21 millones de dinares hacia 1300–1335; más de 100 en época selyúcida, según Mustawfi
   Fin: muerte de Abu Said sin herederos, 30 de noviembre de 1335
-relacionados: [historia-mundo-mongol-1206-1450, historia-cultura-ilkanato, historia-conquistas-mongolas, historia-imperio-mongol-1227-1260, historia-horda-de-oro, historia-chagatai-moghulistan, historia-timur, historia-viajeros-paz-mongola, historia-abasies, historia-iran-asia-central-islamicos, historia-cruzadas-siglo-xiii, historia-bizancio-1204-1453]
+relacionados: [historia-mundo-mongol-1206-1450, historia-cultura-ilkanato, historia-conquistas-mongolas, historia-imperio-mongol-1227-1260, historia-horda-de-oro, historia-chagatai-moghulistan, historia-timur, historia-viajeros-paz-mongola, historia-abasies, historia-iran-asia-central-islamicos, historia-cruzadas-siglo-xiii, historia-bizancio-1204-1453, historia-turcomanos-1335-1467, historia-mamelucos-1250-1382, historia-selyucidas-rum-1077-1308]
 fuentes:
   - titulo: Rashid al-Din (h. 1310) · Compendio de crónicas
   - titulo: Bar Hebraeus (1286) · Cronografía
@@ -47,7 +47,7 @@ En el bazar de **Tabriz**, un día de septiembre de **1294**, no había pan. Las
 El kan, **Gaijatu**, era generoso y se había quedado sin una moneda. Le habían explicado que en China funcionaba. A los dos meses, con la ciudad medio desierta, lo quitó. Eran el primer impreso y el primer billete del mundo islámico. No ha aparecido ninguno.
 
 :::clave
-**Hulagu**, enviado a Irán por su hermano Mongke, convirtió desde **1256** una expedición en un reino para sus hijos. El **Ilkanato** iba del Amu Daria a Anatolia central. Estuvo en guerra casi continua con los mamelucos de Egipto y con sus propios primos de la Horda de Oro y de Chagatai. Al principio gobernó desde fuera a unos súbditos musulmanes. En **1295**, con **Ghazan**, se convirtió al islam y emprendió reformas. En **1335** la dinastía se extinguió y el país se partió en seis.
+**Hulagu**, enviado a Irán por su hermano Mongke, convirtió desde **1256** una expedición en un reino para sus hijos. El **Ilkanato** iba del Amu Daria a Anatolia central. Estuvo en guerra casi continua con los [[historia-mamelucos-1250-1382|mamelucos]] de Egipto y con sus propios primos de la Horda de Oro y de Chagatai. Al principio gobernó desde fuera a unos súbditos musulmanes. En **1295**, con **Ghazan**, se convirtió al islam y emprendió reformas. En **1335** la dinastía se extinguió y el país se partió en seis.
 :::
 
 Cómo cayeron Alamut y Bagdad está en [[historia-conquistas-mongolas|las conquistas]]. De los astrónomos, los libros y los azulejos trata [[historia-cultura-ilkanato|la página siguiente]].
@@ -157,7 +157,7 @@ En siete años hubo ocho pretendientes. Cada general buscó un descendiente de G
 
 | Quiénes | Dónde | Hasta |
 |---|---|---|
-| **Yalayíridas** | Irak y luego Azerbaiyán; de una familia de comandantes mongoles | 1432 |
+| [[historia-turcomanos-1335-1467|**Yalayíridas**]] | Irak y luego Azerbaiyán; de una familia de comandantes mongoles | 1432 |
 | **Chobaníes** | Tabriz; nietos de Chupan. Al último, Ashraf, lo colgó la Horda de Oro | 1357 |
 | **Inyuíes** y **muzaffaríes** | Fars, Yazd, Kirmán; con ellos escribió **Hafez** | 1357 y 1393 |
 | **Kartidas** | Herat; vasallos locales desde 1245 | 1389 |

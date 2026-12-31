@@ -19,7 +19,7 @@ ficha:
   Exportaciones: oro, marfil, hierro, mangle, ámbar gris, esclavos
   Dinastías de Kilwa: shirazíes (h. 1000–1277) y mahdalíes (desde h. 1277)
   Moneda: cobre en Kilwa; plata y cobre en Shanga y Pemba; oro, muy poco
-relacionados: [historia-costa-suajili-origenes, historia-africa-1000-1450, historia-gran-zimbabue, historia-mapungubwe, historia-africa-central-grandes-lagos-1000-1450, historia-cuerno-islamico-1000-1450, historia-zheng-he, historia-vida-mali-siglo-xiv, cultura-bantues-orientales-y-australes-swahilis-y-gran-zimbabue]
+relacionados: [historia-costa-suajili-origenes, historia-africa-1000-1450, historia-gran-zimbabue, historia-mapungubwe, historia-africa-central-grandes-lagos-1000-1450, historia-cuerno-islamico-1000-1450, historia-zheng-he, historia-vida-mali-siglo-xiv, cultura-bantues-orientales-y-australes-swahilis-y-gran-zimbabue, historia-ibn-battuta, historia-yemen-1000-1450, historia-arabia-1000-1450]
 fuentes:
   - titulo: Wynne-Jones, S. y LaViolette, A. (eds.) (2018) · The Swahili World. Londres, Routledge
     doi: 10.4324/9781315691459
@@ -70,7 +70,7 @@ Se casaban entre ellos. Tener casa de piedra en una ciudad y poder decir de qué
 
 ## Mogadiscio, 1331
 
-**Ibn Battuta** bajó por esta costa en 1331, o el año antes. En **Zeila** no quiso dormir en tierra. *Es la ciudad más sucia del mundo, la más triste y la que peor huele*, por el pescado y por la sangre de los camellos que mataban en la calle.
+[[historia-ibn-battuta|**Ibn Battuta**]] bajó por esta costa en 1331, o el año antes. En **Zeila** no quiso dormir en tierra. *Es la ciudad más sucia del mundo, la más triste y la que peor huele*, por el pescado y por la sangre de los camellos que mataban en la calle.
 
 **Mogadiscio** era *enormemente grande*. En cuanto fondeaba un barco, se le acercaban en barquitas unos jóvenes con platos de comida tapados. Cada uno se la ofrecía a un mercader y decía: *Este es mi huésped*. Desde entonces solo podía vender y comprar por su mano. Él no traía nada que vender. Le tocó el juez.
 
@@ -92,7 +92,7 @@ Murió aquel sultán, y lo sucedió su hermano **Daud**, que era al revés. Cuan
 
 Los de Kilwa se habían quedado con **Sofala**. La crónica cuenta que lo descubrió un pescador. El anzuelo lo arrastró hasta allí, vio que los de Mogadiscio compraban oro, y se lo contó a su sultán. Desde finales del siglo XIII todo el que salía de Sofala pasaba por su puerto y pagaba. Las telas pagaban al entrar en Kilwa y otra vez al llegar a Sofala, y el oro y el marfil, a la vuelta.
 
-Hacia **1277** había subido al poder una familia nueva, los **Mahdali**, *jerifes* del Yemen. De entonces es la ampliación de la **gran mezquita**, con treinta bahías de cúpulas y bóvedas sobre columnas octogonales. Se había hecho primero con pilares de una sola pieza de coral, y se cayó. Durante siglos no hubo en toda la costa otra mayor.
+Hacia **1277** había subido al poder una familia nueva, los **Mahdali**, *jerifes* del [[historia-yemen-1000-1450|Yemen]]. De entonces es la ampliación de la **gran mezquita**, con treinta bahías de cúpulas y bóvedas sobre columnas octogonales. Se había hecho primero con pilares de una sola pieza de coral, y se cayó. Durante siglos no hubo en toda la costa otra mayor.
 
 ![Arcos de piedra blanca y gris bajo un techo de bóvedas](medios/historia-p16e/kilwa-mezquita-interior.jpg "La gran mezquita de Kilwa por dentro. Foto: Robin Chew, CC BY-SA 4.0.")
 

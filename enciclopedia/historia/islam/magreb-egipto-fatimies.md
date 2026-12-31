@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Ibrahim ibn al-Aglab, Idris II, Abd al-Rahmán ibn Rustam, Ahmad ibn Tulun, Kafur, al-Mahdi, al-Muizz, al-Aziz"
   Predecesor: "Exarcado bizantino de África, reinos mauros, Egipto bizantino"
   Sucesor: "Ziríes en Ifriqiya, califato fatimí de El Cairo (hasta 1171), almorávides"
-relacionados: [historia-mundo-islamico-600-1000, historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-arte-arquitectura-islamica-temprana, historia-vandalos-africa, historia-africa-egipto-romanos, historia-nubia-1-600, historia-numidia-mauritania, historia-saladino-tercera-cruzada, historia-estados-latinos-oriente, historia-almoravides, historia-almohades, historia-sahel-1000-1235, historia-nubia-1000-1450]
+relacionados: [historia-mundo-islamico-600-1000, historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-arte-arquitectura-islamica-temprana, historia-vandalos-africa, historia-africa-egipto-romanos, historia-nubia-1-600, historia-numidia-mauritania, historia-saladino-tercera-cruzada, historia-estados-latinos-oriente, historia-almoravides, historia-almohades, historia-sahel-1000-1235, historia-nubia-1000-1450, historia-fatimies-egipto-1000-1171, historia-magreb-ziries-hammadies-1000-1160, historia-mundo-islamico-1000-1450]
 fuentes:
   - titulo: Fenwick, C. (2020) · Early Islamic North Africa. A New Perspective. Londres, Bloomsbury
   - titulo: Brett, M. (2017) · The Fatimid Empire. Edimburgo, Edinburgh University Press
@@ -242,7 +242,7 @@ Cristianos y judíos ocuparon cargos altos. Al-Aziz tuvo una esposa o concubina 
 **Lo que dejaron.** El Cairo, un ceremonial, un arte urbano y una comunidad ismailí que vive hoy, dividida en varias ramas, sobre todo en el sur de Asia.
 :::
 
-En el Magreb quedaron como gobernadores los **ziríes**, bereberes sanhaya, desde el **972**. Medio siglo más tarde se harían independientes. El mapa permite comparar el califato [[@FATIMID 920|en Mahdía]] y [[@FATIMID 990|en El Cairo]].
+En el Magreb quedaron como gobernadores los [[historia-magreb-ziries-hammadies-1000-1160|**ziríes**]], bereberes sanhaya, desde el **972**. Medio siglo más tarde se harían independientes. El mapa permite comparar el califato [[@FATIMID 920|en Mahdía]] y [[@FATIMID 990|en El Cairo]].
 
 ## Cronología
 

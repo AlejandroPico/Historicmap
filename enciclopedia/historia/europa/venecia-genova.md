@@ -18,7 +18,7 @@ ficha:
   Colonias de Génova: Pera, Caffa, Quíos, Focea, Famagusta (1373–1464); Córcega
   Guerras entre las dos: 1257–1270, 1294–1299, 1350–1355, 1378–1381
   Fuentes principales: Annali genovesi de Caffaro y sucesores, Martino da Canal, Andrea Dandolo, registros notariales, documentos de los senados, geniza de El Cairo
-relacionados: [historia-italia-comunas-senorias, historia-florencia-republica, historia-cuarta-cruzada, historia-estados-latinos-oriente, historia-cruzadas-siglo-xiii, historia-bizancio-1025-1204, historia-bizancio-1204-1453, historia-ciudades-comercio-medieval, historia-magreb-egipto-fatimies, historia-normandos-sicilia, historia-europa-occidental-1000-1450, historia-granada-nazari, historia-corona-aragon-1276-1410, historia-viajeros-paz-mongola, historia-horda-de-oro, historia-etiopia-1270-1450, historia-despues-de-la-peste, historia-peste-negra]
+relacionados: [historia-italia-comunas-senorias, historia-florencia-republica, historia-cuarta-cruzada, historia-estados-latinos-oriente, historia-cruzadas-siglo-xiii, historia-bizancio-1025-1204, historia-bizancio-1204-1453, historia-ciudades-comercio-medieval, historia-magreb-egipto-fatimies, historia-normandos-sicilia, historia-europa-occidental-1000-1450, historia-granada-nazari, historia-corona-aragon-1276-1410, historia-viajeros-paz-mongola, historia-horda-de-oro, historia-etiopia-1270-1450, historia-despues-de-la-peste, historia-peste-negra, historia-mamelucos-1382-1450, historia-hafsies-1229-1450]
 fuentes:
   - titulo: Caffaro y continuadores · Annales Ianuenses (1099–1293)
   - titulo: Martino da Canal · Les estoires de Venise (1267–1275)
@@ -79,7 +79,7 @@ El **6 de agosto de 1284**, junto al escollo de la **Meloria**, los genoveses es
 
 ## Los contratos
 
-Un viaje a Alejandría era cosa de seis meses y podía dar el ciento por ciento o nada. El que tenía dinero no quería ir, y el que quería ir no tenía. La solución se llamó en Génova ***commenda*** y en Venecia ***colleganza***, y se parece mucho al *qirad* que usaban los musulmanes. Uno, el que se quedaba, ponía el capital. El otro viajaba, compraba y vendía. Al volver, tres cuartas partes de la ganancia para el primero y una para el segundo. Si se hundía el barco, perdía cada cual lo suyo. Un muchacho sin nada podía hacer tres viajes y quedarse a la cuarta en tierra.
+Un viaje a [[historia-mamelucos-1382-1450|Alejandría]] era cosa de seis meses y podía dar el ciento por ciento o nada. El que tenía dinero no quería ir, y el que quería ir no tenía. La solución se llamó en Génova ***commenda*** y en Venecia ***colleganza***, y se parece mucho al *qirad* que usaban los musulmanes. Uno, el que se quedaba, ponía el capital. El otro viajaba, compraba y vendía. Al volver, tres cuartas partes de la ganancia para el primero y una para el segundo. Si se hundía el barco, perdía cada cual lo suyo. Un muchacho sin nada podía hacer tres viajes y quedarse a la cuarta en tierra.
 
 Invertía todo el mundo. En los libros de Génova hay viudas, curas, zapateros y criadas que ponen cinco liras. Se repartía el dinero entre varios barcos. Desde el siglo XIV hubo **seguros** marítimos con prima, por el nueve o el quince por ciento según la ruta y los piratas.
 

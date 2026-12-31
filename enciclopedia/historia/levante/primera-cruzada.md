@@ -19,7 +19,7 @@ ficha:
   Recorrido: entre 3.500 y 5.000 km según la ruta
   Resultado: conquista de Nicea, Edesa, Antioquía y Jerusalén; cuatro Estados latinos en Siria
   Fuentes principales: Gesta Francorum, Raimundo de Aguilers, Fulquerio de Chartres, Alberto de Aquisgrán; cartas de Esteban de Blois; Ana Comnena; Ibn al-Qalanisi, Ibn al-Athir
-relacionados: [historia-cruzadas, historia-estados-latinos-oriente, historia-reforma-gregoriana-investiduras, historia-saladino-tercera-cruzada, historia-ordenes-militares, historia-bizancio-602-1025, historia-magreb-egipto-fatimies, historia-francia-capetos, historia-sacro-imperio-1024-1250, historia-bizancio-1025-1204, historia-judios-europa-medieval]
+relacionados: [historia-cruzadas, historia-estados-latinos-oriente, historia-reforma-gregoriana-investiduras, historia-saladino-tercera-cruzada, historia-ordenes-militares, historia-bizancio-602-1025, historia-magreb-egipto-fatimies, historia-francia-capetos, historia-sacro-imperio-1024-1250, historia-bizancio-1025-1204, historia-judios-europa-medieval, historia-selyucidas-rum-1077-1308, historia-fatimies-egipto-1000-1171, historia-selyucidas-1037-1194]
 fuentes:
   - titulo: Gesta Francorum et aliorum Hierosolimitanorum (≈ 1100). Ed. y trad. R. Hill, 1962
   - titulo: Raimundo de Aguilers · Historia Francorum qui ceperunt Iherusalem (≈ 1101)
@@ -114,7 +114,7 @@ A cada uno le exigió que **jurase** devolver al Imperio las ciudades que había
 
 ### Nicea
 
-La capital del sultán **Kilij Arslan** estaba a tres jornadas. Él estaba en el este, peleando por Malatya con los danishmendíes, y se había dejado allí a la mujer, a los hijos y el tesoro. Había visto a los de Pedro. Cuando volvió a toda prisa, el 16 de mayo de **1097**, lo rechazaron con grandes bajas de ambos lados.
+La capital del sultán [[historia-selyucidas-rum-1077-1308|**Kilij Arslan**]] estaba a tres jornadas. Él estaba en el este, peleando por Malatya con los danishmendíes, y se había dejado allí a la mujer, a los hijos y el tesoro. Había visto a los de Pedro. Cuando volvió a toda prisa, el 16 de mayo de **1097**, lo rechazaron con grandes bajas de ambos lados.
 
 La ciudad tenía casi cinco kilómetros de muralla, más de cien torres y un lago por el que entraban víveres. Alejo hizo arrastrar barcos por tierra hasta el lago. El **19 de junio**, cuando los latinos se preparaban para el asalto, vieron las banderas imperiales en las torres. La guarnición se había rendido a los griegos en secreto. Recibieron oro y caballos en lugar del saqueo. No lo olvidaron.
 
@@ -142,7 +142,7 @@ En Navidad se había acabado la comida en ochenta kilómetros a la redonda. Un a
 
 ![Miniatura con un trabuco que dispara contra una ciudad amurallada](medios/historia-p16a1/antioquia-1098.jpg "El sitio de Antioquía según un taller de la propia Acre, hacia 1280. Lyon, Biblioteca Municipal, Ms. 828. Imagen: dominio público.")
 
-Dos ejércitos de socorro, el de Damasco y el de Alepo, fueron derrotados en diciembre y en febrero. En el segundo combate solo les quedaban setecientos caballos. En los días tranquilos recibieron una embajada de los **fatimíes** de El Cairo, que proponían repartirse Siria. Les enseñaron como regalo unas cuantas cabezas de turcos.
+Dos ejércitos de socorro, el de Damasco y el de Alepo, fueron derrotados en diciembre y en febrero. En el segundo combate solo les quedaban setecientos caballos. En los días tranquilos recibieron una embajada de los [[historia-fatimies-egipto-1000-1171|**fatimíes**]] de El Cairo, que proponían repartirse Siria. Les enseñaron como regalo unas cuantas cabezas de turcos.
 
 Los salvaron el mar y la traición. Unas naves inglesas y genovesas llevaron herramientas y madera al puerto de San Simeón. Con ellas levantaron torres frente a las puertas. Y un armero de origen armenio, **Firuz**, que mandaba tres torres y tenía una deuda pendiente con el gobernador, ofreció una escala a Bohemundo. Este preguntó a los demás de quién sería Antioquía si alguien consiguiera entrar. Les costó contestar. Venía un ejército enorme, y contestaron que suya.
 

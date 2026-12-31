@@ -18,7 +18,7 @@ ficha:
   Se pagaba con: sal, cobre, cauríes, telas y oro en polvo
   Escultura: terracotas del delta interior, siglos XII–XVI
   Megalitos: más de mil círculos entre el Gambia y el Saloum
-relacionados: [historia-mali-1235-1450, historia-mansa-musa, historia-sahel-1000-1235, historia-gao-rutas-sahara, historia-africa-1000-1450, historia-viajeros-paz-mongola, historia-costa-suajili-1050-1450, cultura-agricultores-y-reinos-del-sahel-occidental, cultura-nomadas-del-sahara-y-tuaregs]
+relacionados: [historia-mali-1235-1450, historia-mansa-musa, historia-sahel-1000-1235, historia-gao-rutas-sahara, historia-africa-1000-1450, historia-viajeros-paz-mongola, historia-costa-suajili-1050-1450, cultura-agricultores-y-reinos-del-sahel-occidental, cultura-nomadas-del-sahara-y-tuaregs, historia-ibn-battuta, historia-merinies-1244-1465]
 fuentes:
   - titulo: Levtzion, N. y Hopkins, J. F. P. (eds.) (1981) · Corpus of Early Arabic Sources for West African History. Cambridge, Cambridge University Press
   - titulo: Fauvelle, F.-X. (2018) · The Golden Rhinoceros. Histories of the African Middle Ages. Princeton, Princeton University Press
@@ -41,7 +41,7 @@ fuentes:
 
 A **Taghaza** se llegaba después de veinticinco días. *Es un pueblo en el que no hay nada bueno. Una de sus rarezas es que las casas y la mezquita son de piedras de sal, con el techo de pieles de camello. No hay árboles, solo arena y una mina de sal. Se cava y aparecen unas losas enormes, puestas una encima de otra, como si las hubieran tallado y guardado bajo tierra*. Vivían allí los esclavos de los massufa, que las sacaban, y comían dátiles de Marruecos y mijo de Malí. El agua era salobre. Tenía muchísimas moscas.
 
-**Ibn Battuta** estuvo diez días, y le dio pena pasar tan mal rato en un sitio *donde, con lo mísero que es, se negocian quintales y quintales de oro en polvo*. Tenía cuarenta y ocho años y había vuelto ya de China. Era su último viaje.
+[[historia-ibn-battuta|**Ibn Battuta**]] estuvo diez días, y le dio pena pasar tan mal rato en un sitio *donde, con lo mísero que es, se negocian quintales y quintales de oro en polvo*. Tenía cuarenta y ocho años y había vuelto ya de China. Era su último viaje.
 
 ![Muchas losas blancas de sal apiladas en la orilla de un río con barcas](medios/historia-p16e/losas-de-sal.jpg "Losas de sal del Sahara en el puerto de Mopti, en el Níger. Foto: Taguelmoust, CC BY-SA 3.0.")
 

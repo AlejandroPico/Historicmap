@@ -18,7 +18,7 @@ ficha:
   Rab-i Rashidi: barrio fundacional en Tabriz, escritura de 1309
   Mausoleo de Oljeitu, Sultaniya: 1302–1312; cúpula de unos 49 m de alto y 25 de diámetro
   Shahnama mongol: Tabriz, h. 1330–1336; quedan 57 o 58 pinturas
-relacionados: [historia-ilkanato, historia-mundo-mongol-1206-1450, historia-cultura-yuan, historia-conquistas-mongolas, historia-ciencia-saber-abasi, historia-arte-arquitectura-islamica-temprana, historia-timuridas-1405-1450, historia-universidades-escolastica, historia-viajeros-paz-mongola]
+relacionados: [historia-ilkanato, historia-mundo-mongol-1206-1450, historia-cultura-yuan, historia-conquistas-mongolas, historia-ciencia-saber-abasi, historia-arte-arquitectura-islamica-temprana, historia-timuridas-1405-1450, historia-universidades-escolastica, historia-viajeros-paz-mongola, historia-ciencia-islam-1000-1450, historia-religion-saber-islam-1000-1450, historia-literatura-islam-1000-1450, historia-arte-islam-1000-1450]
 fuentes:
   - titulo: Rashid al-Din (h. 1310) · Compendio de crónicas; escritura de fundación del Rab-i Rashidi (1309)
   - titulo: Kamola, S. (2019) · Making Mongol History. Rashid al-Din and the Jamiʿ al-Tawarikh. Edimburgo, Edinburgh University Press
@@ -68,7 +68,7 @@ El kan quería unas tablas para sus horóscopos. Los planetas mayores tardan tre
 
 ### Un círculo dentro de otro
 
-A **Tolomeo** le funcionaban los planetas a costa de una trampa. Los hacía girar a velocidad constante, pero no alrededor del centro de su círculo ni de la Tierra, sino de otro punto. Ibn al-Hayzam ya había protestado en El Cairo. Nasir al-Din demostró que si un círculo rueda por dentro de otro que mide el doble, un punto de su borde no hace curvas. Sube y baja por una línea recta. Con dos ruedas se conseguía un vaivén, y no hacía falta el punto aquel. Los manuales lo llaman *el par de Tusi*. Un discípulo, **Qutb al-Din al-Shirazi**, y luego otro en Damasco, **Ibn al-Shatir**, completaron el trabajo para la Luna, el Sol y los planetas.
+A **Tolomeo** le funcionaban los planetas a costa de una trampa. Los hacía girar a velocidad constante, pero no alrededor del centro de su círculo ni de la Tierra, sino de otro punto. Ibn al-Hayzam ya había protestado en El Cairo. Nasir al-Din demostró que si un círculo rueda por dentro de otro que mide el doble, un punto de su borde no hace curvas. Sube y baja por una línea recta. Con dos ruedas se conseguía un vaivén, y no hacía falta el punto aquel. Los manuales lo llaman *el par de Tusi*. Un discípulo, **Qutb al-Din al-Shirazi**, y luego otro en Damasco, [[historia-ciencia-islam-1000-1450|**Ibn al-Shatir**]], completaron el trabajo para la Luna, el Sol y los planetas.
 
 :::debate ¿Lo leyó Copérnico?
 En *De revolutionibus* (1543) está el mismo teorema, y en el dibujo las letras coinciden. **Otto Neugebauer** y **Noel Swerdlow** encontraron que los modelos de la Luna de **Copérnico** y de Ibn al-Shatir son el mismo. Desde 1957 se han ido juntando los parecidos.
@@ -148,7 +148,7 @@ Las escenas escogidas no son las de otras copias. Hay muchos reyes sin derecho, 
 
 ## Poetas, sufíes y un minarete
 
-Muchos escaparon a donde no hubo guerra. **Yalal al-Din Rumi**, que había salido de Balj de niño, vivía en Konya. **Saadi** volvió a Shiraz después de treinta años y en **1258**, el año de Bagdad, escribió el ***Gulistán***, el jardín, para que un amigo tuviera algo que no se marchitase. Empieza dando gracias por poder respirar. Los versos en los que dice que los hombres son miembros de un mismo cuerpo son de ahí. También compuso una elegía al califa. A Hulagu le dedicó unos elogios, y tenía razones para hacerlo.
+Muchos escaparon a donde no hubo guerra. [[historia-religion-saber-islam-1000-1450|**Yalal al-Din Rumi**]], que había salido de Balj de niño, vivía en Konya. **Saadi** volvió a Shiraz después de treinta años y en **1258**, el año de Bagdad, escribió el ***Gulistán***, el jardín, para que un amigo tuviera algo que no se marchitase. Empieza dando gracias por poder respirar. Los versos en los que dice que los hombres son miembros de un mismo cuerpo son de ahí. También compuso una elegía al califa. A Hulagu le dedicó unos elogios, y tenía razones para hacerlo.
 
 Al calígrafo **Yaqut**, esclavo del último califa, la toma de Bagdad lo cogió con tinta y sin papel. Se subió a un **minarete** y siguió haciendo letras en un trozo de tela. Lo enseñaba después. Había inventado cortar la caña en oblicuo, y con sus alumnos se formó la escritura de los coranes grandes. **Bruno De Nicola** ha contado en **2025** los manuscritos persas copiados en el Bagdad mongol. Salen muchos. Quienes describían una ciudad sin libros no miraban en los estantes.
 

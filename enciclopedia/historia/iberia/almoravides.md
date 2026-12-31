@@ -23,7 +23,7 @@ ficha:
   Predecesor: '[[historia-taifas|Reinos de taifas]]'
   Sucesor: '[[historia-almohades|Imperio almohade]]'
   Fuentes principales: al-Bakri, Abd Allah de Granada, Ibn Idhari, Ibn Abi Zar, al-Hulal al-mawshiyya, monedas
-relacionados: [historia-peninsula-iberica-1031-1450, historia-taifas, historia-almohades, historia-ghana-wagadu, historia-magreb-egipto-fatimies, historia-leon-castilla-1037-1157, historia-cid, historia-cultura-al-andalus-1031-1450, historia-judios-mozarabes-al-andalus, cultura-nomadas-del-sahara-y-tuaregs, cultura-pueblos-bereberes-del-magreb, historia-aragon-barcelona-1035-1213, historia-portugal-1096-1325, historia-sahel-1000-1235]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-taifas, historia-almohades, historia-ghana-wagadu, historia-magreb-egipto-fatimies, historia-leon-castilla-1037-1157, historia-cid, historia-cultura-al-andalus-1031-1450, historia-judios-mozarabes-al-andalus, cultura-nomadas-del-sahara-y-tuaregs, cultura-pueblos-bereberes-del-magreb, historia-aragon-barcelona-1035-1213, historia-portugal-1096-1325, historia-sahel-1000-1235, historia-magreb-ziries-hammadies-1000-1160, historia-merinies-1244-1465]
 fuentes:
   - titulo: al-Bakri (1068) · Kitab al-masalik wa-l-mamalik (Libro de los caminos y los reinos)
   - titulo: Ibn Idhari (h. 1312; trad. de A. Huici Miranda, 1963) · al-Bayan al-Mugrib. Nuevos fragmentos almorávides y almohades. Valencia, Anubar
@@ -147,7 +147,7 @@ En **1090** llegó por tercera vez sin que nadie lo hubiera llamado. Llevaba dic
 
 ### El oro
 
-De **Siyilmasa** salieron desde 1058 unos dinares que nadie se molestaba en rascar. Pesaban algo más de cuatro gramos, con más de un noventa por ciento de oro. Al margen llevan un versículo: *quien desee otra religión que el islam no le será aceptada, y en la otra vida será de los que pierden*. La cristiandad los usó con devoción. En latín se dijo ***morabetinus***, y de ahí el **maravedí**. Cuando dejaron de llegar, hacia **1173**, **Alfonso VIII** de Castilla acuñó los suyos en Toledo en letra árabe. En lugar de Mahoma se lee que el imán de la Iglesia cristiana es el papa de Roma.
+De [[historia-merinies-1244-1465|**Siyilmasa**]] salieron desde 1058 unos dinares que nadie se molestaba en rascar. Pesaban algo más de cuatro gramos, con más de un noventa por ciento de oro. Al margen llevan un versículo: *quien desee otra religión que el islam no le será aceptada, y en la otra vida será de los que pierden*. La cristiandad los usó con devoción. En latín se dijo ***morabetinus***, y de ahí el **maravedí**. Cuando dejaron de llegar, hacia **1173**, **Alfonso VIII** de Castilla acuñó los suyos en Toledo en letra árabe. En lugar de Mahoma se lee que el imán de la Iglesia cristiana es el papa de Roma.
 
 ![Moneda de oro con inscripciones árabes en círculo](medios/historia-p16b1/dinar-ali.jpg "Dinar acuñado en Sevilla en 1116. Londres, Museo Británico. Foto: PHGCOM, CC BY-SA 3.0.")
 

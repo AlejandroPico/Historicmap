@@ -1,5 +1,15 @@
 # Historial de versiones
 
+## 0.124.0 · 31 de diciembre de 2026
+
+- Enciclopedia P16-H, 1.ª parte · Oriente Próximo islámico y Magreb, 1000–1450: 28 páginas (≈ 59.700 palabras) y 214 imágenes.
+  - Síntesis: el mundo islámico entre 1000 y 1450.
+  - Oriente Próximo: selyúcidas, Alamut, karajánidas y Corasmia, Rum, turcomanos, los otomanos hasta 1451, Bagdad, fatimíes de Egipto, zenguíes y ayubíes, mamelucos, El Cairo y Damasco, Arabia y Yemen.
+  - Magreb: ziríes y hammadíes, meriníes, háfsidas y ziyánidas.
+  - Ibn Battuta e Ibn Jaldún.
+  - Ciencia, medicina y técnica, religión y saber, literatura, arte y sociedad.
+- Enlaces a estas páginas desde unas cincuenta anteriores y portada de Historia puesta al día.
+
 ## 0.123.0 · 31 de diciembre de 2026
 
 - Enciclopedia P16-G · América, 1000–1450: 28 páginas (≈ 73.300 palabras) y 264 imágenes.

@@ -18,7 +18,7 @@ ficha:
   Hitos: Melfi 1059; toma de Palermo, 1072; coronación de Roger II, 25 de diciembre de 1130; Vísperas, 30 de marzo de 1282; Caltabellotta, 1302
   Población: quizá 250.000 musulmanes en la isla hacia 1072, según estimaciones muy inseguras
   Fuentes principales: Amado de Montecassino, Godofredo Malaterra, Guillermo de Apulia, Alejandro de Telese, Falcón de Benevento, Hugo Falcando, Ibn Yubair, al-Idrisi
-relacionados: [historia-europa-occidental-1000-1450, historia-sacro-imperio-1024-1250, historia-monarquia-papal, historia-reforma-gregoriana-investiduras, historia-primera-cruzada, historia-magreb-egipto-fatimies, historia-bizancio-1025-1204, historia-italia-comunas-senorias, historia-cruzadas-siglo-xiii, historia-universidades-escolastica, historia-francia-capetos, historia-almohades, historia-corona-aragon-1276-1410, historia-corona-aragon-1410-1458, historia-peste-negra]
+relacionados: [historia-europa-occidental-1000-1450, historia-sacro-imperio-1024-1250, historia-monarquia-papal, historia-reforma-gregoriana-investiduras, historia-primera-cruzada, historia-magreb-egipto-fatimies, historia-bizancio-1025-1204, historia-italia-comunas-senorias, historia-cruzadas-siglo-xiii, historia-universidades-escolastica, historia-francia-capetos, historia-almohades, historia-corona-aragon-1276-1410, historia-corona-aragon-1410-1458, historia-peste-negra, historia-magreb-ziries-hammadies-1000-1160, historia-ciencia-islam-1000-1450]
 fuentes:
   - titulo: Godofredo Malaterra · De rebus gestis Rogerii Calabriae et Siciliae comitis (≈ 1098)
   - titulo: Ibn Yubair · Rihla (viaje a Sicilia, 1184–1185)
@@ -103,7 +103,7 @@ Bernardo de Claraval lo llamaba tirano. Un mosaico de la iglesia de la **Martora
 
 Las **asisas** de Ariano, hacia **1140**, son la primera colección de leyes de un rey occidental que copia a Justiniano. Discutir los juicios, decretos y nombramientos del rey era sacrilegio. Los médicos tenían que examinarse. Cada pueblo podía vivir según sus costumbres, siempre que no contradijeran las leyes nuevas.
 
-El registro de la tierra se llevaba en el **diván**, y lo atendían escribanos árabes, algunos convertidos de palabra. El primer ministro era el *emir de los emires*. **Jorge de Antioquía**, un cristiano sirio que se había formado en las finanzas de Túnez, lo fue durante treinta años. De ese cargo sacaron las lenguas europeas la palabra ***almirante***. Jorge mandaba la flota, que en **1147** raptó de Tebas y Corinto a los tejedores de seda del emperador, y entre **1146** y **1148** ocupó **Trípoli** y **Mahdía**. Los sicilianos cobraron impuestos en la costa africana hasta **1160**, en que los echaron los [[historia-almohades|almohades]].
+El registro de la tierra se llevaba en el **diván**, y lo atendían escribanos árabes, algunos convertidos de palabra. El primer ministro era el *emir de los emires*. **Jorge de Antioquía**, un cristiano sirio que se había formado en las finanzas de Túnez, lo fue durante treinta años. De ese cargo sacaron las lenguas europeas la palabra ***almirante***. Jorge mandaba la flota, que en **1147** raptó de Tebas y Corinto a los tejedores de seda del emperador, y entre **1146** y **1148** ocupó **Trípoli** y [[historia-magreb-ziries-hammadies-1000-1160|**Mahdía**]]. Los sicilianos cobraron impuestos en la costa africana hasta **1160**, en que los echaron los [[historia-almohades|almohades]].
 
 ### Una bola de plata
 

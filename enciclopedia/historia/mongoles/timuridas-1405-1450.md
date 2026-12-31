@@ -19,7 +19,7 @@ ficha:
   Catálogo: 1.018 estrellas, *Zij-i Sultani*, 1437
   Obra maestra del libro: Shahnama de Baisungur, Herat, 1430
   Lenguas: persa en la corte y la ciencia; turco chagatai en la poesía
-relacionados: [historia-timur, historia-mundo-mongol-1206-1450, historia-chagatai-moghulistan, historia-cultura-ilkanato, historia-cultura-yuan, historia-ilkanato, historia-mongolia-1368-1455, historia-ciencia-saber-abasi, historia-iran-asia-central-islamicos, historia-ming-1368-1450]
+relacionados: [historia-timur, historia-mundo-mongol-1206-1450, historia-chagatai-moghulistan, historia-cultura-ilkanato, historia-cultura-yuan, historia-ilkanato, historia-mongolia-1368-1455, historia-ciencia-saber-abasi, historia-iran-asia-central-islamicos, historia-ming-1368-1450, historia-ciencia-islam-1000-1450, historia-turcomanos-1335-1467]
 fuentes:
   - titulo: Al-Kashi, Y. (h. 1421–1422) · Cartas a su padre desde Samarcanda
   - titulo: Giyaz al-Din Naqqash (1422) · Diario de la embajada a China, transmitido por Hafiz-i Abru
@@ -39,7 +39,7 @@ fuentes:
   - titulo: Golombek, L. y Wilber, D. (1988) · The Timurid Architecture of Iran and Turan. Princeton, Princeton University Press
 ---
 
-*Su Majestad tiene costumbre de asistir a las clases. Hace unos días estábamos sentados treinta o cuarenta y salió un problema. Todos dijeron cosas sin sentido. A mí no me tocaba hablar. Entonces se volvió hacia mí*. **Yamshid al-Kashi**, médico de un pueblo de Kashán y calculista, llevaba en **Samarcanda** unos meses y se lo contaba por carta a su padre, hacia 1421. Había tardado una noche en contestar a lo que ellos llevaban un año pensando. El príncipe conocía el *Almagesto* de memoria. Un día, a caballo, quiso saber qué día del calendario había sido uno de dieciséis años antes, y lo calculó de cabeza, *sin bajarse, con la longitud del Sol en grados y en minutos*.
+*Su Majestad tiene costumbre de asistir a las clases. Hace unos días estábamos sentados treinta o cuarenta y salió un problema. Todos dijeron cosas sin sentido. A mí no me tocaba hablar. Entonces se volvió hacia mí*. [[historia-ciencia-islam-1000-1450|**Yamshid al-Kashi**]], médico de un pueblo de Kashán y calculista, llevaba en **Samarcanda** unos meses y se lo contaba por carta a su padre, hacia 1421. Había tardado una noche en contestar a lo que ellos llevaban un año pensando. El príncipe conocía el *Almagesto* de memoria. Un día, a caballo, quiso saber qué día del calendario había sido uno de dieciséis años antes, y lo calculó de cabeza, *sin bajarse, con la longitud del Sol en grados y en minutos*.
 
 El padre le había recomendado que hablase menos de sí mismo. No sirvió. Hay otra carta, que **Mohammad Bagheri** publicó en **2025**, y sigue en el mismo tono.
 

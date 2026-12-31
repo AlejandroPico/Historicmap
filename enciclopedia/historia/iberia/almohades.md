@@ -24,7 +24,7 @@ ficha:
   Predecesor: '[[historia-almoravides|Imperio almorávide]]'
   Sucesor: '[[historia-granada-nazari|Granada nazarí]], meriníes, zayyaníes y hafsíes; Castilla, Aragón y Portugal'
   Fuentes principales: al-Baydhaq, Ibn Sahib al-Sala, al-Marrakushi, Ibn Idhari, cartas oficiales, monedas
-relacionados: [historia-peninsula-iberica-1031-1450, historia-almoravides, historia-granada-nazari, historia-cultura-al-andalus-1031-1450, historia-castilla-leon-1157-1252, historia-cruzadas, historia-saladino-tercera-cruzada, historia-judios-europa-medieval, historia-normandos-sicilia, cultura-pueblos-bereberes-del-magreb, historia-portugal-1096-1325, historia-jaime-i, historia-sefarad-1031-1450]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-almoravides, historia-granada-nazari, historia-cultura-al-andalus-1031-1450, historia-castilla-leon-1157-1252, historia-cruzadas, historia-saladino-tercera-cruzada, historia-judios-europa-medieval, historia-normandos-sicilia, cultura-pueblos-bereberes-del-magreb, historia-portugal-1096-1325, historia-jaime-i, historia-sefarad-1031-1450, historia-merinies-1244-1465, historia-hafsies-1229-1450, historia-ziyanidas-tremecen, historia-magreb-ziries-hammadies-1000-1160]
 fuentes:
   - titulo: al-Baydhaq (siglo XII; ed. y trad. de E. Lévi-Provençal, 1928) · Documents inédits d'histoire almohade. París, Geuthner
   - titulo: Ibn Sahib al-Sala (h. 1198; trad. de A. Huici Miranda, 1969) · Al-Mann bil-imama. Valencia, Anubar

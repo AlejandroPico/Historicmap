@@ -17,7 +17,7 @@ ficha:
   Puertos más lejanos: Ormuz, Adén, La Meca, Mogadiscio, Brava, Malindi
   Testigos: Ma Huan, Fei Xin y Gong Zhen
   Inscripciones: Galle (1409), Liujiagang y Changle (1431)
-relacionados: [historia-ming-1368-1450, historia-economia-ciudades-song, historia-invasiones-mongolas-japon, historia-viajeros-paz-mongola, historia-timuridas-1405-1450, historia-costa-suajili-origenes, historia-portugal-1325-1450, historia-japon-muromachi, historia-estrechos-malaca-1000-1450, historia-sri-lanka-1000-1450, historia-java-majapahit-1000-1450, historia-tai-1200-1450, historia-costa-suajili-1050-1450]
+relacionados: [historia-ming-1368-1450, historia-economia-ciudades-song, historia-invasiones-mongolas-japon, historia-viajeros-paz-mongola, historia-timuridas-1405-1450, historia-costa-suajili-origenes, historia-portugal-1325-1450, historia-japon-muromachi, historia-estrechos-malaca-1000-1450, historia-sri-lanka-1000-1450, historia-java-majapahit-1000-1450, historia-tai-1200-1450, historia-costa-suajili-1050-1450, historia-arabia-1000-1450, historia-yemen-1000-1450]
 fuentes:
   - titulo: Ma Huan (1433; ed. 1451) · Visión completa de las costas del océano (Yingyai shenglan)
   - titulo: Dreyer, E. L. (2007) · Zheng He. China and the Oceans in the Early Ming Dynasty, 1405–1433. Nueva York, Pearson Longman
@@ -72,8 +72,8 @@ En el siglo XX se ha propuesto casi de todo. Que era por **comercio**, porque el
 | **1.º** | 1405–1407 | Calicut | En Palembang, derrota del pirata **Chen Zuyi**; cinco mil muertos |
 | **2.º** | 1407–1409 | Calicut | Llevan de vuelta a los embajadores; probablemente él no fue |
 | **3.º** | 1409–1411 | Calicut | Guerra en **Ceilán** y captura de un rey |
-| **4.º** | 1413–1415 | **Ormuz**; una parte, a Bengala | Guerra en Sumatra a favor del rey de Samudra |
-| **5.º** | 1417–1419 | Adén, **Mogadiscio**, Brava, Malindi | Devuelven a los embajadores; leones, cebras, avestruces |
+| **4.º** | 1413–1415 | [[historia-arabia-1000-1450|**Ormuz**]]; una parte, a Bengala | Guerra en Sumatra a favor del rey de Samudra |
+| **5.º** | 1417–1419 | [[historia-yemen-1000-1450|Adén]], **Mogadiscio**, Brava, Malindi | Devuelven a los embajadores; leones, cebras, avestruces |
 | **6.º** | 1421–1422 | Se dividen; hasta África | El que peor se conoce |
 | **7.º** | 1431–1433 | Ormuz; unos cuantos, a **La Meca** | Muere Zheng He |
 

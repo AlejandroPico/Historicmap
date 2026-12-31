@@ -18,7 +18,7 @@ ficha:
   Ciudades hausa: Daura, Kano, Katsina, Zaria, Gobir, Rano, Biram
   Exportaciones: esclavos, alumbre, marfil, cueros, telas teñidas
   Fuentes: Diwan, al-Idrisi, Ibn Saíd, al-Umari, al-Qalqashandi, Crónica de Kano
-relacionados: [historia-kanem-chad-600-1000, historia-africa-1000-1450, historia-mali-1235-1450, historia-sahel-1000-1235, historia-ife-benin-selva-1000-1450, historia-nubia-1000-1450, cultura-agricultores-y-reinos-del-sahel-occidental, cultura-nomadas-del-sahara-y-tuaregs]
+relacionados: [historia-kanem-chad-600-1000, historia-africa-1000-1450, historia-mali-1235-1450, historia-sahel-1000-1235, historia-ife-benin-selva-1000-1450, historia-nubia-1000-1450, cultura-agricultores-y-reinos-del-sahel-occidental, cultura-nomadas-del-sahara-y-tuaregs, historia-hafsies-1229-1450]
 fuentes:
   - titulo: Dewière, R. (2017) · Du lac Tchad à La Mecque. Le sultanat du Borno et son monde (XVIe–XVIIe siècle). París, Éditions de la Sorbonne
     doi: 10.4000/books.psorbonne.30097
@@ -62,7 +62,7 @@ El rey, el ***mai***, no se dejaba ver. **Al-Umari** lo cuenta hacia 1338. *Solo
 
 ### El que abrió el envoltorio
 
-De Dunama Dibalemi se dice que tuvo cuarenta y un mil caballos. En **1257** llegó a **Túnez**, de regalo del *rey de Kanem y señor de Borno*, una **jirafa**. *La gente salió en masa a verla y se llenó la explanada*, apunta Ibn Jaldún. *Se quedaron pasmados con aquella figura, que tenía algo de cada animal*.
+De Dunama Dibalemi se dice que tuvo cuarenta y un mil caballos. En **1257** llegó a [[historia-hafsies-1229-1450|**Túnez**]], de regalo del *rey de Kanem y señor de Borno*, una **jirafa**. *La gente salió en masa a verla y se llenó la explanada*, apunta Ibn Jaldún. *Se quedaron pasmados con aquella figura, que tenía algo de cada animal*.
 
 ![Un jinete con lanza sobre un caballo blanco y guerreros a pie con escudos largos](medios/historia-p16e/jefe-kanembu.jpg "Un jefe kanembu con los suyos, dibujado a partir de Heinrich Barth, hacia 1851. Imagen: dominio público.")
 

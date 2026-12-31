@@ -18,7 +18,7 @@ ficha:
   Teoría jurídica: martirio del creyente, no huir ni entrar, no hay contagio; discutida
   Tratado más completo: Ibn Hayar al-Asqalani, terminado en 1430
   Bizancio: diez u once oleadas entre 1347 y 1453
-relacionados: [historia-peste-negra, historia-peste-negra-testigos, historia-despues-de-la-peste, historia-granada-nazari, historia-bizancio-1204-1453, historia-magreb-egipto-fatimies, historia-horda-de-oro, historia-plaga-justiniano, historia-africa-1000-1450, historia-viajeros-paz-mongola]
+relacionados: [historia-peste-negra, historia-peste-negra-testigos, historia-despues-de-la-peste, historia-granada-nazari, historia-bizancio-1204-1453, historia-magreb-egipto-fatimies, historia-horda-de-oro, historia-plaga-justiniano, historia-africa-1000-1450, historia-viajeros-paz-mongola, historia-mamelucos-1250-1382, historia-mamelucos-1382-1450, historia-ibn-jaldun, historia-el-cairo-damasco]
 fuentes:
   - titulo: Dols, M. W. (1977) · The Black Death in the Middle East. Princeton, Princeton University Press
     doi: 10.1515/9780691196688
@@ -56,7 +56,7 @@ La peste entró por el norte y por el mar: **Constantinopla** y **Alejandría** 
 
 En Alepo vivía un hombre de letras, **Ibn al-Wardi**, que tenía casi sesenta años. Escribió en 1349 una epístola en prosa rimada sobre *la noticia de la peste*. Es ella la que habla, viaja y engaña. *Empezó en la tierra de las tinieblas. Qué visitante. Lleva quince años dando vueltas.* A la China no la salvaron sus fortalezas. Apedreó a los griegos con brasas, hizo callar a Alejandría, sacudió Ascalón, cayó sobre Beirut a traición y en Damasco se sentó como un rey en su trono. Al-Wardi murió de ella en marzo.
 
-Durante siglo y medio se ha leído ese texto como el informe de un viaje, y de él salió en parte la idea de que la enfermedad venía de China. En **2025** **Muhammed Omar** y **Nahyan Fancy** han editado otra epístola del mismo año, la de **al-Safadi**, de Damasco, amigo del anterior, que cuenta lo mismo con otra ruta y otras bromas. Hubo por lo menos una tercera. Era lo que hacían los escritores mamelucos cuando algo los sobrepasaba, escribir una **maqama**, el género del vagabundo tramposo que en cada ciudad estafa a alguien.
+Durante siglo y medio se ha leído ese texto como el informe de un viaje, y de él salió en parte la idea de que la enfermedad venía de China. En **2025** **Muhammed Omar** y **Nahyan Fancy** han editado otra epístola del mismo año, la de **al-Safadi**, de Damasco, amigo del anterior, que cuenta lo mismo con otra ruta y otras bromas. Hubo por lo menos una tercera. Era lo que hacían los escritores mamelucos cuando algo los sobrepasaba, escribir una [[historia-literatura-islam-1000-1450|**maqama**]], el género del vagabundo tramposo que en cada ciudad estafa a alguien.
 
 :::nota Reírse
 A los historiadores europeos los desconcertó mucho tiempo que en Siria se hicieran juegos de palabras sobre el asunto. Los nobles de Alepo estudian libros de medicina que no entienden, dice al-Wardi. Se untan los bultos con barro de Armenia, comen sardinas con cebolla y vinagre y se ponen anillos de rubí. Es la misma gente que enterraba todos los días. En el *Decamerón*, que se escribía a la vez en Florencia, también se ríen.
@@ -68,7 +68,7 @@ Era la ciudad más grande al oeste de China, con tal vez medio millón de person
 
 ![Mezquita enorme de piedra con alminar y cúpula](medios/historia-p16f/sultan-hasan.jpg "La madraza del sultán Hasan, en El Cairo, empezada en 1356. Una parte del dinero salió de las herencias de los muertos de la peste que no tenían a nadie. Foto: R Prazeres, CC BY-SA 4.0.")
 
-El que mejor lo cuenta, **al-Maqrizi**, nació quince años después y trabajaba con textos de testigos. Entre octubre de 1348 y enero de 1349, dice, los funerales no cabían por las calles. Se acabaron los **bancos** de lavar a los muertos y se usaron puertas, tablas y arcones. Se acabaron los que leían el Corán en los entierros, y cualquiera que se supiera una azora cobraba diez monedas de plata por ir de una casa a otra. Los barberos, los aguadores y los sastres dejaron su trabajo por ese. Se enterraba de treinta en treinta, en los huertos, en zanjas. Una casa, con todo lo que tenía dentro, pasaba en una semana por siete dueños.
+El que mejor lo cuenta, [[historia-mamelucos-1382-1450|**al-Maqrizi**]], nació quince años después y trabajaba con textos de testigos. Entre octubre de 1348 y enero de 1349, dice, los funerales no cabían por las calles. Se acabaron los **bancos** de lavar a los muertos y se usaron puertas, tablas y arcones. Se acabaron los que leían el Corán en los entierros, y cualquiera que se supiera una azora cobraba diez monedas de plata por ir de una casa a otra. Los barberos, los aguadores y los sastres dejaron su trabajo por ese. Se enterraba de treinta en treinta, en los huertos, en zanjas. Una casa, con todo lo que tenía dentro, pasaba en una semana por siete dueños.
 
 En muchas mezquitas no quedó quien subiera a llamar a la oración. En las orillas del Nilo, los pescadores se morían con la red en la mano y aparecían los peces con bultos. En los campos de Gaza, los labradores caían detrás del buey con la semilla en el puño. Los animales también, y las palmeras se secaban. Maqrizi era un gran historiador y un hombre muy triste, y no siempre se sabe si apunta o si compone.
 

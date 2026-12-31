@@ -19,7 +19,7 @@ ficha:
   Ejército: unos 675 caballeros de servicio feudal en el reino, sin contar las órdenes militares
   Moneda: besante de oro, imitación del dinar fatimí; dineros de vellón
   Fuentes principales: Fulquerio de Chartres, Guillermo de Tiro, Usama ibn Múnqid, Ibn al-Qalanisi, Ibn Yubair, Juan de Ibelín
-relacionados: [historia-cruzadas, historia-primera-cruzada, historia-ordenes-militares, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-bizancio-602-1025, historia-abasies, historia-magreb-egipto-fatimies, historia-sociedad-economia-islam, historia-venecia-genova, historia-bizancio-1025-1204]
+relacionados: [historia-cruzadas, historia-primera-cruzada, historia-ordenes-militares, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-bizancio-602-1025, historia-abasies, historia-magreb-egipto-fatimies, historia-sociedad-economia-islam, historia-venecia-genova, historia-bizancio-1025-1204, historia-zenguies-ayubies-1127-1250, historia-nizaries-alamut, historia-fatimies-egipto-1000-1171]
 fuentes:
   - titulo: Guillermo de Tiro · Chronicon (≈ 1170–1184)
   - titulo: Usama ibn Múnqid · Kitab al-Itibar, Libro de las enseñanzas con ejemplos (≈ 1183)
@@ -52,7 +52,7 @@ Entre 1098 y 1109 los francos crearon cuatro Estados entre Cilicia y el mar Rojo
 
 **Guillermo de Tiro** es la fuente principal y uno de los mejores historiadores de la Edad Media. Había nacido en Jerusalén hacia 1130. Pasó veinte años en París, Orleans y Bolonia, volvió, fue tutor del rey, canciller y arzobispo de Tiro, y trabajó en su historia hasta 1184 con los archivos del reino delante. Escribió otra de los príncipes musulmanes, que se ha perdido. **Peter Edbury** y **John Rowe** mostraron en 1988 que era menos imparcial de lo que aparenta, y que casi todo lo que creemos saber de las facciones de aquella corte es la versión de la suya.
 
-Del otro lado están **Ibn al-Qalanisi**, en Damasco, y **Usama ibn Múnqid** (1095–1188), que cazaba leones y dictó a los noventa años unas memorias llenas de francos. **Ibn Yubair** pasó un mes entre Acre y Tiro y le parecieron ciudades de cerdos y cruces, sucias, con el puerto más lleno que el de Constantinopla.
+Del otro lado están **Ibn al-Qalanisi**, en Damasco, y [[historia-zenguies-ayubies-1127-1250|**Usama ibn Múnqid**]] (1095–1188), que cazaba leones y dictó a los noventa años unas memorias llenas de francos. **Ibn Yubair** pasó un mes entre Acre y Tiro y le parecieron ciudades de cerdos y cruces, sucias, con el puerto más lleno que el de Constantinopla.
 
 Los documentos de propiedad conservados pasan de dos mil, casi todos de iglesias y órdenes. Y ha habido mucha excavación. **Denys Pringle** ha catalogado más de cuatrocientas iglesias. En 2024 **Ilya Berkovich** y **Amit Re'em** publicaron que una losa enorme llena de grafitos, apoyada en un pasillo del Santo Sepulcro, era el frontal del altar mayor consagrado en 1149. Al darle la vuelta apareció la decoración de discos y cintas de mármol que hacían los talleres de Roma.
 
@@ -104,7 +104,7 @@ En enero de **1120** el rey y el patriarca reunieron en **Nablus** un concilio p
 
 ### Zengi y Edesa
 
-**Imad al-Din Zengi**, hijo de un oficial turco, recibió Mosul en 1127 y Alepo en 1128. Era brutal hasta para los suyos. Su propio biógrafo cuenta que los soldados marchaban como entre dos cuerdas, para no pisar los sembrados, porque nadie se atrevía a hacer daño más que él. Casi toda su vida la gastó en intentar quedarse con Damasco.
+[[historia-zenguies-ayubies-1127-1250|**Imad al-Din Zengi**]], hijo de un oficial turco, recibió Mosul en 1127 y Alepo en 1128. Era brutal hasta para los suyos. Su propio biógrafo cuenta que los soldados marchaban como entre dos cuerdas, para no pisar los sembrados, porque nadie se atrevía a hacer daño más que él. Casi toda su vida la gastó en intentar quedarse con Damasco.
 
 En diciembre de **1144** supo que el conde **Joscelino II** no estaba en **Edesa**. Los defensores eran zapateros, tejedores y curas. Los zapadores minaron el muro y el **24 de diciembre** hicieron caer un trecho. Murieron miles en las puertas de la ciudadela, aplastados. A la mañana siguiente Zengi mandó parar, separó a los francos, los ejecutó, y devolvió sus casas y sus iglesias a los armenios y a los siríacos. Edesa había sido la primera ciudad cristiana del mundo, según su tradición. En Bagdad dieron al vencedor los títulos de ornamento del islam y rey ayudado por Dios. Dos años después lo mató en la cama un esclavo al que había amenazado estando borracho.
 

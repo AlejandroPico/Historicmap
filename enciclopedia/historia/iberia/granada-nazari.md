@@ -22,7 +22,7 @@ ficha:
   Exportaciones: seda, azúcar, pasas, higos, almendras, loza dorada
   Predecesor: '[[historia-almohades|Almohades y terceras taifas]]'
   Fuentes principales: Ibn al-Jatib, Ibn Jaldún, crónicas castellanas, archivos de Barcelona y Génova, epigrafía de la Alhambra
-relacionados: [historia-peninsula-iberica-1031-1450, historia-almohades, historia-alhambra, historia-cultura-al-andalus-1031-1450, historia-castilla-leon-1157-1252, historia-alfonso-x, historia-castilla-1284-1454, historia-europa-occidental-1000-1450, historia-venecia-genova, historia-taifas, historia-mudejares, historia-corona-aragon-1276-1410, historia-portugal-1325-1450, historia-peste-negra-islam-bizancio]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-almohades, historia-alhambra, historia-cultura-al-andalus-1031-1450, historia-castilla-leon-1157-1252, historia-alfonso-x, historia-castilla-1284-1454, historia-europa-occidental-1000-1450, historia-venecia-genova, historia-taifas, historia-mudejares, historia-corona-aragon-1276-1410, historia-portugal-1325-1450, historia-peste-negra-islam-bizancio, historia-merinies-1244-1465, historia-ibn-jaldun, historia-ziyanidas-tremecen]
 fuentes:
   - titulo: Ibn al-Jatib (1363–1369; trad. de E. Molina López y J. M. Casciaro, 1998) · Historia de los reyes de la Alhambra (Al-Lamha al-badriyya). Granada, Universidad de Granada
   - titulo: Ibn Jaldún (h. 1400) · Kitab al-ibar e historia de su vida
@@ -56,7 +56,7 @@ Al deshacerse el poder almohade, Muhammad ibn al-Ahmar se proclamó en Arjona en
 
 ## Con qué se cuenta
 
-De Granada se sabe mucho por un solo hombre. **Ibn al-Jatib** (1313–1374), visir de dos sultanes, escribió la historia de la dinastía, un diccionario biográfico de la ciudad en varios tomos, tratados de medicina, cartas, versos, un libro sobre la peste. Tuvo a mano los archivos y estaba en la habitación. **Ibn Jaldún**, su amigo, vivió allí dos años y medio. Cuando los dos se callan, hacia 1370–1390, no se ve casi nada desde dentro. Del XV queda, en árabe, una crónica anónima de los últimos años, y el resto llega por los castellanos.
+De Granada se sabe mucho por un solo hombre. **Ibn al-Jatib** (1313–1374), visir de dos sultanes, escribió la historia de la dinastía, un diccionario biográfico de la ciudad en varios tomos, tratados de medicina, cartas, versos, un libro sobre la peste. Tuvo a mano los archivos y estaba en la habitación. [[historia-ibn-jaldun|**Ibn Jaldún**]], su amigo, vivió allí dos años y medio. Cuando los dos se callan, hacia 1370–1390, no se ve casi nada desde dentro. Del XV queda, en árabe, una crónica anónima de los últimos años, y el resto llega por los castellanos.
 
 Los archivos de fuera han ayudado mucho. En **Barcelona** hay cientos de cartas con los sultanes, y en **Génova** contratos de fletes, seda y fruta seca. **Rachel Arié**, **Miguel Ángel Ladero**, **María Jesús Viguera**, **Cristóbal Torres Delgado** y **Emilio Molina** pusieron el conjunto en pie. Desde el año 2000 un grupo de historiadoras granadinas, como **Adela Fábregas** y **Bárbara Boloix**, ha abierto la economía y la vida de las mujeres de palacio.
 
@@ -84,7 +84,7 @@ En la misma guerra pidió por primera vez caballería al otro lado del mar.
 
 ### Tres jugadores
 
-Entre **1275** y **1350** se disputó un paso de catorce kilómetros. Jugaban Castilla, Granada y los sultanes **meriníes** de Fez, y cada uno cambió de pareja varias veces. Aragón y Génova apostaban desde fuera.
+Entre **1275** y **1350** se disputó un paso de catorce kilómetros. Jugaban Castilla, Granada y los sultanes [[historia-merinies-1244-1465|**meriníes**]] de Fez, y cada uno cambió de pareja varias veces. Aragón y Génova apostaban desde fuera.
 
 | Plaza | Musulmana, de Granada o de Fez | Castellana |
 |---|---|---|

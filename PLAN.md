@@ -2,9 +2,9 @@
 
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
-- **Actualizado:** 30 de diciembre de 2026.
-- **Versión:** 0.123.0.
-- **Enciclopedia:** 1.324 páginas, ≈ 5,4 millones de palabras y ≈ 41.000 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Actualizado:** 31 de diciembre de 2026.
+- **Versión:** 0.124.0.
+- **Enciclopedia:** 1.352 páginas, ≈ 5,5 millones de palabras y ≈ 41.800 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 empezada (166 páginas) |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 empezada (194 páginas) |
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P16-H · Oriente Próximo islámico, Magreb y Oceanía, 1000–1450.
+**Siguiente paso:** P16-H, 2.ª parte · Georgia, Armenia, Tíbet, Nepal y Oceanía, 1000–1450.
 
 ---
 
@@ -309,7 +309,8 @@ Cada fase histórica entrega para su intervalo:
 - [x] P16-E · África al sur del Sahara (0.121.0, 15 páginas: síntesis 1000–1450; el Sahel entre Ghana y Malí, el imperio de Malí, Mansa Musa, la vida en Malí, Ife y Benín, Kanem-Borno y los hausa; Mapungubwe, Gran Zimbabue, costa suajili, África central y Grandes Lagos; zagwe y Lalibela, Etiopía salomónica, sultanatos del Cuerno, Nubia).
 - [x] P16-F · Peste Negra, Guerra de los Cien Años (0.122.0, 18 páginas: síntesis de la crisis del siglo XIV; Gran Hambruna de 1315, Peste Negra, sus testigos, la peste en el islam y Bizancio, lo que cambió después; revueltas 1300–1450 y arte macabro; Guerra de los Cien Años en general, 1337–1360, 1360–1413, Azincourt y Troyes, Juana de Arco, 1431–1453; Francia de los Valois, Borgoña y Flandes, los ejércitos, vivir en guerra).
 - [x] P16-G · América 1000–1450 (0.123.0, 28 páginas: síntesis de América; toltecas, Mayapán, mayas del altiplano, mixtecos y zapotecos, purépechas, costa del Golfo, cuenca de México, mexicas, vida en Tenochtitlan, dioses y códices; Chimor, costa central y sur del Perú, señoríos de la sierra, Andes septentrionales, incas tempranos; muiscas y taironas, istmo, Amazonia, cono sur, Caribe; Cahokia, misisipianos, Chaco y Mesa Verde, hohokam y Paquimé, bosques y llanuras, costa del Pacífico, thule).
-- [ ] P16-H · Oriente Próximo islámico, Magreb y Oceanía, 1000–1450 (añadida el 30/12/2026 para no dejar huecos): selyúcidas y Corasmia, ayubíes, mamelucos, Rum y los primeros otomanos, Arabia y Yemen; Magreb de ziríes, hammadíes, almohades, meriníes, ziyánidas y háfsidas, con Ibn Jaldún; ciencia y sociedad del islam en estos siglos; Georgia y Armenia; Tíbet y Nepal; Oceanía (Nueva Zelanda, Rapa Nui, Hawái, Tonga, Micronesia).
+- [x] P16-H, 1.ª parte · Oriente Próximo islámico y Magreb, 1000–1450 (0.124.0, 28 páginas: síntesis del mundo islámico; selyúcidas, Alamut, karajánidas y Corasmia, Rum, turcomanos, otomanos hasta 1402 y hasta 1451, Bagdad, fatimíes, zenguíes y ayubíes, mamelucos en dos páginas, El Cairo y Damasco, Arabia, Yemen; ziríes y hammadíes, meriníes, háfsidas, ziyánidas; Ibn Battuta, Ibn Jaldún; ciencia, medicina y técnica, religión y saber, literatura, arte, sociedad).
+- [ ] P16-H, 2.ª parte · Georgia, Armenia, Tíbet, Nepal y Oceanía, 1000–1450: Nueva Zelanda, Rapa Nui, Hawái, Polinesia oriental y la navegación, Tonga–Samoa–Fiyi, Micronesia, Melanesia y Nueva Guinea, Australia, y síntesis de Oceanía.
 - [ ] P16-I · Panoramas de época y de siglo, 1000–1450 (los anales anuales pasan a P24).
 
 ### P17 · 1450–1650 ⬜ (~260); posible división

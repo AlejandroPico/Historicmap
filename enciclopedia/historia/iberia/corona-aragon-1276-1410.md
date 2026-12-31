@@ -20,7 +20,7 @@ ficha:
   Exportaciones: paños, coral, azafrán, loza, cueros, esclavos
   Numeración: los reyes Pedro y Alfonso se cuentan aquí al modo aragonés; ellos y los historiadores catalanes les dan un número menos
   Fuentes principales: crónicas de Desclot, Muntaner y Pedro el Ceremonioso; Archivo de la Corona de Aragón
-relacionados: [historia-peninsula-iberica-1031-1450, historia-jaime-i, historia-corona-aragon-1410-1458, historia-aragon-barcelona-1035-1213, historia-normandos-sicilia, historia-bizancio-1204-1453, historia-venecia-genova, historia-mudejares, historia-sefarad-1031-1450, historia-castilla-1284-1454, historia-literatura-reinos-hispanicos, historia-arte-reinos-hispanicos, historia-avinon-cisma, historia-repoblacion-concejos-cortes, historia-viajeros-paz-mongola, historia-mansa-musa, historia-peste-negra, historia-peste-negra-testigos, historia-despues-de-la-peste]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-jaime-i, historia-corona-aragon-1410-1458, historia-aragon-barcelona-1035-1213, historia-normandos-sicilia, historia-bizancio-1204-1453, historia-venecia-genova, historia-mudejares, historia-sefarad-1031-1450, historia-castilla-1284-1454, historia-literatura-reinos-hispanicos, historia-arte-reinos-hispanicos, historia-avinon-cisma, historia-repoblacion-concejos-cortes, historia-viajeros-paz-mongola, historia-mansa-musa, historia-peste-negra, historia-peste-negra-testigos, historia-despues-de-la-peste, historia-hafsies-1229-1450, historia-ziyanidas-tremecen]
 fuentes:
   - titulo: Pedro IV (h. 1375–1386; trad. inglesa de M. y J. N. Hillgarth, 1980) · Pere III of Catalonia. Chronicle. Toronto, Pontifical Institute of Mediaeval Studies
   - titulo: Muntaner, R. (h. 1325–1328) · Crònica
@@ -104,7 +104,7 @@ En tierra estaban los **almogávares**. Montañeses, pastores, desertores, algú
 ### Jinetes
 
 :::curiosidad La escolta mora del rey cruzado
-**Hussein Fancy** (2016) siguió en los registros a unos personajes a los que nadie había prestado atención, los ***jenets***. Eran jinetes bereberes, zenetas, que los reyes de Aragón contrataban en Tremecén o en Granada. Servían de escolta en la corte, cobraban en paño y dinero y conservaban su religión. Pelearon contra la cruzada francesa de 1285, y en Zaragoza contra la Unión. Nadie fingía tolerancia. El rey, dice Fancy, los quería precisamente porque eran de fuera y porque dependían solo de él, como los emperadores.
+**Hussein Fancy** (2016) siguió en los registros a unos personajes a los que nadie había prestado atención, los ***jenets***. Eran jinetes bereberes, zenetas, que los reyes de Aragón contrataban en [[historia-ziyanidas-tremecen|Tremecén]] o en Granada. Servían de escolta en la corte, cobraban en paño y dinero y conservaban su religión. Pelearon contra la cruzada francesa de 1285, y en Zaragoza contra la Unión. Nadie fingía tolerancia. El rey, dice Fancy, los quería precisamente porque eran de fuera y porque dependían solo de él, como los emperadores.
 :::
 
 ### Jaime el Justo
@@ -204,7 +204,7 @@ En Valencia escribía, por encargo de los jurados, el franciscano **Francesc Eix
 
 ### Un puerto
 
-En **Barcelona** vivían a mediados del XIV unas treinta o cuarenta mil personas. La muralla de 1285 se había quedado pequeña y se hizo otra, que incluía el **Raval**. Las mejores fachadas de la calle **Montcada** eran de comerciantes de paños. Salían galeras con tejidos catalanes, **coral** de Cerdeña, azafrán y aceite, y volvían con pimienta de **Alejandría**, algodón, trigo de Sicilia, y oro y esclavos de Túnez. Había cónsules en decenas de puertos. En los astilleros, las **Drassanes**, cabían treinta galeras. Los estibadores del barrio de la Ribera, los ***bastaixos***, bajaron cargando desde Montjuïc, en sus días libres, las piedras de **Santa María del Mar** (1329–1383); están representados en la puerta.
+En **Barcelona** vivían a mediados del XIV unas treinta o cuarenta mil personas. La muralla de 1285 se había quedado pequeña y se hizo otra, que incluía el **Raval**. Las mejores fachadas de la calle **Montcada** eran de comerciantes de paños. Salían galeras con tejidos catalanes, **coral** de Cerdeña, azafrán y aceite, y volvían con pimienta de **Alejandría**, algodón, trigo de Sicilia, y oro y esclavos de [[historia-hafsies-1229-1450|Túnez]]. Había cónsules en decenas de puertos. En los astilleros, las **Drassanes**, cabían treinta galeras. Los estibadores del barrio de la Ribera, los ***bastaixos***, bajaron cargando desde Montjuïc, en sus días libres, las piedras de **Santa María del Mar** (1329–1383); están representados en la puerta.
 
 El negocio era de sociedades cortas, la *comanda*. Uno pone tres cuartas partes, otro va en el barco. Para saber a qué atenerse, los usos de los marineros se reunieron en el ***Libro del Consulado de Mar***, que se siguió desde Lisboa hasta Constantinopla. En **1381** quebraron **Descaus y Olivella**, y luego **Pascual y Esquerit**. Eran los bancos que prestaban al rey. A un banquero insolvente, según una ley de 1321, había que pregonarlo por la ciudad con trompeta y tenerlo a pan y agua; si no pagaba, le cortaban la cabeza delante de su mesa. Se hizo por lo menos una vez, en 1360.
 

@@ -22,7 +22,7 @@ ficha:
   Poesía: más de 400 Cantigas de Santa María y 44 cantigas profanas, en gallego-portugués
   Conquistas: Jerez, Niebla (1262), Cádiz
   Fuentes principales: Crónica de Alfonso X (siglo XIV), diplomatario, Cantigas, prólogos de sus libros
-relacionados: [historia-peninsula-iberica-1031-1450, historia-castilla-leon-1157-1252, historia-castilla-1284-1454, historia-granada-nazari, historia-cultura-al-andalus-1031-1450, historia-sacro-imperio-1250-1450, historia-literatura-medieval, historia-universidades-escolastica, historia-judios-europa-medieval, historia-almohades, historia-jaime-i, historia-mudejares, historia-portugal-1096-1325, historia-repoblacion-concejos-cortes, historia-literatura-reinos-hispanicos]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-castilla-leon-1157-1252, historia-castilla-1284-1454, historia-granada-nazari, historia-cultura-al-andalus-1031-1450, historia-sacro-imperio-1250-1450, historia-literatura-medieval, historia-universidades-escolastica, historia-judios-europa-medieval, historia-almohades, historia-jaime-i, historia-mudejares, historia-portugal-1096-1325, historia-repoblacion-concejos-cortes, historia-literatura-reinos-hispanicos, historia-merinies-1244-1465]
 fuentes:
   - titulo: Alfonso X · Cantigas de Santa María (ed. de W. Mettmann, 1986–1989). Madrid, Castalia
   - titulo: Alfonso X · Las Siete Partidas (ed. de la Real Academia de la Historia, 1807)
@@ -202,7 +202,7 @@ Los puertos del norte iban a lo suyo. **Bayona**, San Sebastián, Laredo y Castr
 
 ### La sucesión
 
-El heredero, **Fernando de la Cerda**, regía el reino mientras el padre volvía de Beaucaire. Desembarcaron los **meriníes**. Salió a su encuentro y murió de repente en **Villa Real**, hoy Ciudad Real, en julio de **1275**. Tenía dos niños pequeños. El segundo hijo del rey, **Sancho**, de diecisiete años, se puso al frente de la defensa y la hizo bien, y pidió su recompensa.
+El heredero, **Fernando de la Cerda**, regía el reino mientras el padre volvía de Beaucaire. Desembarcaron los [[historia-merinies-1244-1465|**meriníes**]]. Salió a su encuentro y murió de repente en **Villa Real**, hoy Ciudad Real, en julio de **1275**. Tenía dos niños pequeños. El segundo hijo del rey, **Sancho**, de diecisiete años, se puso al frente de la defensa y la hizo bien, y pidió su recompensa.
 
 La costumbre de Castilla decía que heredaba el hijo; las *Partidas* de su padre, que el nieto. Alfonso dudó, y eso ya no lo dejó de hacer. En **1278** la reina **Violante** se escapó a Aragón con sus nietos. La madre de estos era hija de **san Luis**, y Francia amenazaba con una guerra.
 

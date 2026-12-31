@@ -20,7 +20,7 @@ ficha:
   Esposa principal: Saray Mulk Janum
   Hijos: Yahangir, Umar Shaij, Miran Shah, Shah Ruj
   Estatura y lesiones: unos 1,70 m; rodilla y brazo derechos inutilizados (examen de 1941)
-relacionados: [historia-mundo-mongol-1206-1450, historia-chagatai-moghulistan, historia-horda-de-oro, historia-ilkanato, historia-timuridas-1405-1450, historia-gengis-kan, historia-bizancio-1204-1453, historia-castilla-1284-1454, historia-balcanes-1018-1459, historia-viajeros-paz-mongola, historia-ming-1368-1450, historia-sultanato-delhi-1320-1451]
+relacionados: [historia-mundo-mongol-1206-1450, historia-chagatai-moghulistan, historia-horda-de-oro, historia-ilkanato, historia-timuridas-1405-1450, historia-gengis-kan, historia-bizancio-1204-1453, historia-castilla-1284-1454, historia-balcanes-1018-1459, historia-viajeros-paz-mongola, historia-ming-1368-1450, historia-sultanato-delhi-1320-1451, historia-ibn-jaldun, historia-otomanos-1299-1402, historia-turcomanos-1335-1467, historia-mamelucos-1382-1450]
 fuentes:
   - titulo: Nizam al-Din Shami (1404) · Libro de la victoria (Zafarnama)
   - titulo: Ibn Arabshah (1435) · Prodigios del destino en los sucesos de Timur
@@ -39,7 +39,7 @@ fuentes:
     doi: 10.1016/j.joics.2025.100022
 ---
 
-**Ibn Jaldún** tenía sesenta y ocho años y se había quedado encerrado en **Damasco**. El sultán se había vuelto a Egipto de noche. En la mezquita los cadíes discutían a gritos si rendirse. El 10 de enero de **1401**, al amanecer, se hizo bajar por la muralla con una cuerda. Lo llevaron a una tienda. El conquistador estaba tumbado, apoyado en un codo, y los criados le iban pasando platos. No se levantó. Le tendió la mano para que la besara.
+[[historia-ibn-jaldun|**Ibn Jaldún**]] tenía sesenta y ocho años y se había quedado encerrado en **Damasco**. El sultán se había vuelto a Egipto de noche. En la mezquita los cadíes discutían a gritos si rendirse. El 10 de enero de **1401**, al amanecer, se hizo bajar por la muralla con una cuerda. Lo llevaron a una tienda. El conquistador estaba tumbado, apoyado en un codo, y los criados le iban pasando platos. No se levantó. Le tendió la mano para que la besara.
 
 Le hizo muchas preguntas sobre el Magreb. Las ciudades, las distancias, los montes. *No me basta. Quiero que me lo escribas de modo que me parezca que lo veo*. Ibn Jaldún había pasado la vida pensando por qué un pueblo de nómadas con un jefe se come un reino, y por qué a los cien años se lo comen a él. Ahora tenía uno delante, con la pierna estirada, que no le dejaba arrodillarse. *Hace treinta o cuarenta años que deseaba conocerte*, le dijo, y puede que no fuera un cumplido. Al terminar le regaló un Corán, una alfombra y cuatro cajas de dulces de El Cairo, que Timur repartió entre los suyos.
 
@@ -114,7 +114,7 @@ Los soldados tenían miedo a los elefantes. Hizo cavar un foso y clavar en el su
 
 ### Dos cartas
 
-El otomano **Bayaceto**, el *Rayo*, había vencido a los cruzados en Nicópolis y tenía sitiada Constantinopla. Protegía a unos príncipes que se le habían escapado a Timur. Se escribieron. *¿Qué eres tú? Una hormiga. No provoques a los elefantes, que te aplastarán*. El otro le contestó que si no venía, que se le murieran tres veces sus mujeres. En su lengua aquello era lo peor que se podía decir. Timur dijo que el hijo de Osmán se había vuelto loco.
+El otomano [[historia-otomanos-1299-1402|**Bayaceto**]], el *Rayo*, había vencido a los cruzados en Nicópolis y tenía sitiada Constantinopla. Protegía a unos príncipes que se le habían escapado a Timur. Se escribieron. *¿Qué eres tú? Una hormiga. No provoques a los elefantes, que te aplastarán*. El otro le contestó que si no venía, que se le murieran tres veces sus mujeres. En su lengua aquello era lo peor que se podía decir. Timur dijo que el hijo de Osmán se había vuelto loco.
 
 El **28 de julio de 1402**, en la llanura de **Ankara**, los otomanos llegaron con sed. El otro les había dado la vuelta por el sur y desviado el arroyo. Los jinetes tártaros de Bayaceto vieron enfrente a sus parientes y se cambiaron de lado. Los que mejor aguantaron fueron los serbios, vasallos cristianos ([[historia-balcanes-1018-1459|los Balcanes]]). Al anochecer el sultán salió a caballo de la colina, tropezó y lo cogieron. Lo de la jaula es de una silla con rejas en que lo transportaban, y de ahí sacó **Marlowe** una escena en la que se rompe la cabeza contra los barrotes. Murió en marzo siguiente, preso.
 

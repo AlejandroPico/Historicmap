@@ -9,7 +9,7 @@ orden: 12
 inicio: 640
 fin: 1000
 anclaMapa: 851
-relacionados: [historia-religion-derecho-islam, historia-ciencia-saber-abasi, historia-arte-arquitectura-islamica-temprana, historia-ruta-seda-siglos-i-vi, historia-sasanidas, historia-plaga-justiniano]
+relacionados: [historia-religion-derecho-islam, historia-ciencia-saber-abasi, historia-arte-arquitectura-islamica-temprana, historia-ruta-seda-siglos-i-vi, historia-sasanidas, historia-plaga-justiniano, historia-sociedad-islam-1000-1450, historia-el-cairo-damasco]
 fuentes:
   - titulo: Watson, A. M. (1974) · The Arab Agricultural Revolution and Its Diffusion, 700–1100. The Journal of Economic History 34, 8–35
     doi: 10.1017/s0022050700079602
@@ -48,7 +48,7 @@ La conquista árabe unió en un solo espacio regiones que antes comerciaban a tr
 
 De economía hablan poco los historiadores antiguos, y mucho los objetos. Los **papiros** de Egipto, por decenas de miles, conservan recibos, contratos de arriendo, cartas de queja. Las **monedas** llevan escritos la ceca y el año, cosa que casi ningún otro Estado de la época hacía, y permiten saber dónde y cuándo se acuñó cada una. Los tratados de impuestos, como el de **Abu Yusuf** para Harún al-Rashid, explican cómo debían ser las cosas. Los geógrafos del siglo X anotan qué se vende en cada pueblo. La arqueología de Fustat, Siraf, Samarra o Raqqa corrige a todos.
 
-Faltan censos y series de precios completas. Las cifras de población y de renta que aparecen en los libros, y en esta página, son estimaciones con márgenes amplios. Los documentos de la **Geniza** de El Cairo, la mejor fuente para la vida corriente del mundo mediterráneo medieval, son en su mayoría posteriores al año 1000.
+Faltan censos y series de precios completas. Las cifras de población y de renta que aparecen en los libros, y en esta página, son estimaciones con márgenes amplios. Los documentos de la [[historia-fatimies-egipto-1000-1171|**Geniza**]] de El Cairo, la mejor fuente para la vida corriente del mundo mediterráneo medieval, son en su mayoría posteriores al año 1000.
 
 ## Pagar
 

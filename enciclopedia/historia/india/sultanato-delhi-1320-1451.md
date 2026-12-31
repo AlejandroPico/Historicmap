@@ -16,7 +16,7 @@ ficha:
   Mayor extensión: hacia 1330, de Lahore a Madurai
   Se separan: Madurai (1335), Vijayanagara (h. 1336), Bengala (1338–1342), Decán (1347), Jaunpur (1394), Malwa (1401), Guyarat (1407)
   Testigos: Barani, Ibn Battuta, Isami, Afif
-relacionados: [historia-sultanato-delhi-1206-1320, historia-cultura-sultanato-delhi, historia-timur, historia-vijayanagara-bahmani-1336-1450, historia-reinos-norte-india-1000-1450, historia-chagatai-moghulistan, historia-viajeros-paz-mongola, historia-ashoka, historia-sur-india-1000-1340]
+relacionados: [historia-sultanato-delhi-1206-1320, historia-cultura-sultanato-delhi, historia-timur, historia-vijayanagara-bahmani-1336-1450, historia-reinos-norte-india-1000-1450, historia-chagatai-moghulistan, historia-viajeros-paz-mongola, historia-ashoka, historia-sur-india-1000-1340, historia-ibn-battuta]
 fuentes:
   - titulo: Ibn Battuta (1355; trad. S. Fanjul y F. Arbós, 1981) · A través del islam. Madrid, Editora Nacional
   - titulo: Ziya al-Din Barani (1357) · Tārīkh-i Fīrūzshāhī
@@ -34,7 +34,7 @@ fuentes:
 
 En febrero de **1325** el sultán **Ghiyasuddin Tughlaq** volvía victorioso de Bengala. A unos kilómetros de Delhi su hijo mayor le había preparado en tres días un pabellón de madera para que descansara antes de entrar. Comieron. Cuando quitaban los manteles y los demás salían a lavarse las manos, el pabellón se cayó. Al sultán lo sacaron muerto, inclinado sobre el hijo pequeño como para protegerlo. Los picos y las palas habían tardado mucho en llegar.
 
-**Barani** dice que fue un rayo. **Ibn Battuta** habló con un hombre que estuvo. El edificio estaba hecho para caerse en cuanto los elefantes pisaran por un lado, y el hijo les había dicho que desfilaran.
+**Barani** dice que fue un rayo. [[historia-ibn-battuta|**Ibn Battuta**]] habló con un hombre que estuvo. El edificio estaba hecho para caerse en cuanto los elefantes pisaran por un lado, y el hijo les había dicho que desfilaran.
 
 ![Tumba de arenisca roja con cúpula blanca y muros inclinados](medios/historia-p16d2/tumba-ghiyasuddin.jpg "La tumba de Ghiyasuddin, que estaba en medio de un lago. Foto: David Haberlah, CC BY-SA 3.0.")
 

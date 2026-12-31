@@ -20,7 +20,7 @@ ficha:
   Leyes: Furs de València, Fueros de Aragón (Vidal de Canellas, 1247), confirmación de los Usatges (1251)
   Libro: Llibre dels fets
   Sepultura: Poblet
-relacionados: [historia-peninsula-iberica-1031-1450, historia-aragon-barcelona-1035-1213, historia-corona-aragon-1276-1410, historia-mudejares, historia-sefarad-1031-1450, historia-almohades, historia-castilla-leon-1157-1252, historia-alfonso-x, historia-cruzadas-siglo-xiii, historia-literatura-reinos-hispanicos, historia-monarquia-papal]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-aragon-barcelona-1035-1213, historia-corona-aragon-1276-1410, historia-mudejares, historia-sefarad-1031-1450, historia-almohades, historia-castilla-leon-1157-1252, historia-alfonso-x, historia-cruzadas-siglo-xiii, historia-literatura-reinos-hispanicos, historia-monarquia-papal, historia-hafsies-1229-1450]
 fuentes:
   - titulo: Jaime I (h. 1270–1276; trad. inglesa de D. J. Smith y H. Buffery, 2003) · The Book of Deeds of James I of Aragon. Aldershot, Ashgate
     doi: 10.4324/9781315241036
@@ -126,7 +126,7 @@ La reina era **Violante de Hungría**, con la que se había casado en 1235, desp
 
 ### 1238
 
-Puso el sitio el **22 de abril** con poco más de un centenar de caballeros y mil peones, y a los pocos meses, porque había cruzada predicada, llegaron de Narbona, de Provenza y de Inglaterra. Una flota de **Túnez** se acercó, tocó tambores, y se marchó. Un poeta, **Ibn al-Abbar**, había ido a pedirla con una casida en sin que en Túnez se supo todo el mundo de memoria, *alcanza con tu caballería, la caballería de Dios, a al-Ándalus* ([[historia-cultura-al-andalus-1031-1450|la poesía andalusí]]). A él le dieron en la frente con una **saeta** de ballesta un día que iba sin yelmo. Se la arrancó con rabia, le corrió la sangre por la cara, y se rio, para que no se asustaran. Se le hinchó tanto que estuvo cuatro o cinco días sin ver por ese ojo.
+Puso el sitio el **22 de abril** con poco más de un centenar de caballeros y mil peones, y a los pocos meses, porque había cruzada predicada, llegaron de Narbona, de Provenza y de Inglaterra. Una flota de [[historia-hafsies-1229-1450|**Túnez**]] se acercó, tocó tambores, y se marchó. Un poeta, **Ibn al-Abbar**, había ido a pedirla con una casida en sin que en Túnez se supo todo el mundo de memoria, *alcanza con tu caballería, la caballería de Dios, a al-Ándalus* ([[historia-cultura-al-andalus-1031-1450|la poesía andalusí]]). A él le dieron en la frente con una **saeta** de ballesta un día que iba sin yelmo. Se la arrancó con rabia, le corrió la sangre por la cara, y se rio, para que no se asustaran. Se le hinchó tanto que estuvo cuatro o cinco días sin ver por ese ojo.
 
 Las negociaciones las llevaron él y la reina, a solas, con un sobrino de Zayyán y un trujamán, porque si los nobles se enteraban de que no habría saqueo se opondrían. El acuerdo se firmó el **28 de septiembre**. Los que quisieran irse tendrían salvoconducto durante veinte días y podían llevar lo que llevaran encima, armas incluidas. Cuando vio subir su estandarte a la torre, bajó del caballo, se volvió hacia oriente, lloró y besó la tierra. Salieron, dice, cincuenta mil. A algunos soldados que robaban a los que se iban los hizo matar. Él entró el **9 de octubre**.
 

@@ -20,7 +20,7 @@ ficha:
   Mecenas: reyes de taifas, califas almohades, sultanes nazaríes
   Antecedente: '[[historia-cultura-ciencia-al-andalus|La cultura de la época omeya]]'
   Herederos: Magreb, Egipto y Siria; escuelas latinas y hebreas
-relacionados: [historia-peninsula-iberica-1031-1450, historia-cultura-ciencia-al-andalus, historia-taifas, historia-almoravides, historia-almohades, historia-granada-nazari, historia-alhambra, historia-ciencia-saber-abasi, historia-universidades-escolastica, historia-judios-europa-medieval, historia-alfonso-x, historia-literatura-medieval, historia-sefarad-1031-1450, historia-literatura-reinos-hispanicos, historia-mudejares]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-cultura-ciencia-al-andalus, historia-taifas, historia-almoravides, historia-almohades, historia-granada-nazari, historia-alhambra, historia-ciencia-saber-abasi, historia-universidades-escolastica, historia-judios-europa-medieval, historia-alfonso-x, historia-literatura-medieval, historia-sefarad-1031-1450, historia-literatura-reinos-hispanicos, historia-mudejares, historia-religion-saber-islam-1000-1450, historia-ibn-jaldun, historia-medicina-tecnica-islam-1000-1450, historia-ciencia-islam-1000-1450]
 fuentes:
   - titulo: Saíd al-Andalusí (1068) · Tabaqat al-umam (Libro de las categorías de las naciones)
   - titulo: Averroes (1179) · Fasl al-maqal (Tratado decisivo)
@@ -51,7 +51,7 @@ fuentes:
 
 En la primavera de **1199** llegó a Córdoba desde Marrakech una mula con dos bultos. En un lado traía un ataúd. En el otro, para hacer peso, los libros que había escrito el muerto. Miraban la escena un murciano de treinta y tres años, un secretario y un copista. El copista se rio. *Mira, el maestro a un lado y las obras al otro*. El murciano se lo guardó y años después, en Damasco, hizo con aquello un verso, en el que preguntaba si por lo menos se habrían cumplido sus esperanzas.
 
-El muerto era **Averroes**. El que miraba, **Ibn Arabi**. Uno había intentado demostrar que se llega a la verdad pensando y el otro iba a convencer a medio mundo islámico de que se llega de otra manera. Ninguno volvió a tener continuadores en su tierra.
+El muerto era **Averroes**. El que miraba, [[historia-religion-saber-islam-1000-1450|**Ibn Arabi**]]. Uno había intentado demostrar que se llega a la verdad pensando y el otro iba a convencer a medio mundo islámico de que se llega de otra manera. Ninguno volvió a tener continuadores en su tierra.
 
 La cultura de los omeyas de Córdoba tiene [[historia-cultura-ciencia-al-andalus|su página]]. Esta sigue desde que se dispersó la corte, con los [[historia-taifas|reyes de taifas]], hasta la [[historia-granada-nazari|Granada nazarí]]. Lo que hizo la Europa latina con estos libros se cuenta en [[historia-universidades-escolastica|las universidades]].
 
@@ -67,7 +67,7 @@ Los libros han corrido suertes distintas. De **Averroes** se conserva más en he
 
 ### Cómo se aprendía
 
-Un niño aprendía a leer con el Corán. En al-Ándalus, observa **Ibn Jaldún**, le enseñaban además poesía, gramática y buena letra, y por eso escribían mejor que los demás. Después buscaba a un maestro. No existían títulos. El estudiante oía un libro entero, lo copiaba o lo recitaba, y el profesor le escribía en su ejemplar una licencia, la **ijaza**, que lo autorizaba a enseñarlo. En ella constaba de quién lo había aprendido él, y el otro, hasta el autor. Una persona culta coleccionaba esas cadenas. Un erudito de Sevilla, **Ibn Jayr**, publicó en el siglo XII el catálogo de los mil cuarenta y cinco libros que había estudiado, con todos los nombres.
+Un niño aprendía a leer con el Corán. En al-Ándalus, observa [[historia-ibn-jaldun|**Ibn Jaldún**]], le enseñaban además poesía, gramática y buena letra, y por eso escribían mejor que los demás. Después buscaba a un maestro. No existían títulos. El estudiante oía un libro entero, lo copiaba o lo recitaba, y el profesor le escribía en su ejemplar una licencia, la **ijaza**, que lo autorizaba a enseñarlo. En ella constaba de quién lo había aprendido él, y el otro, hasta el autor. Una persona culta coleccionaba esas cadenas. Un erudito de Sevilla, **Ibn Jayr**, publicó en el siglo XII el catálogo de los mil cuarenta y cinco libros que había estudiado, con todos los nombres.
 
 Se enseñaba en la mezquita, en casa o en la tienda, y se pagaba en regalos. El que podía hacía el viaje a Oriente, dos o tres años, y volvía con libros y con prestigio. Las mujeres de buena familia estudiaban con el padre; algunas enseñaron a hombres detrás de una cortina, y a otras se las recuerda como copistas, un oficio decente que se hacía en casa.
 

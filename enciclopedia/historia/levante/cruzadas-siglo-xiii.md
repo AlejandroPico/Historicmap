@@ -18,7 +18,7 @@ ficha:
   Caída de Acre: 18 de mayo de 1291
   Reino de Chipre: 1192–1489
   Fuentes principales: Oliverio de Paderborn, Felipe de Novara, Joinville, el Templario de Tiro; Ibn Wasil, Ibn Abd al-Zahir, Abu al-Fida
-relacionados: [historia-cruzadas, historia-saladino-tercera-cruzada, historia-cuarta-cruzada, historia-ordenes-militares, historia-estados-latinos-oriente, historia-francia-capetos, historia-sacro-imperio-1024-1250, historia-monarquia-papal, historia-venecia-genova, historia-normandos-sicilia, historia-conquistas-mongolas, historia-ilkanato, historia-horda-de-oro, historia-nubia-1000-1450]
+relacionados: [historia-cruzadas, historia-saladino-tercera-cruzada, historia-cuarta-cruzada, historia-ordenes-militares, historia-estados-latinos-oriente, historia-francia-capetos, historia-sacro-imperio-1024-1250, historia-monarquia-papal, historia-venecia-genova, historia-normandos-sicilia, historia-conquistas-mongolas, historia-ilkanato, historia-horda-de-oro, historia-nubia-1000-1450, historia-mamelucos-1250-1382, historia-zenguies-ayubies-1127-1250, historia-hafsies-1229-1450]
 fuentes:
   - titulo: Juan de Joinville · Vie de saint Louis (1309)
   - titulo: El Templario de Tiro · Gestes des Chiprois, parte III (≈ 1315–1320)
@@ -44,7 +44,7 @@ No ocurrió ninguna de las dos cosas. Al-Kámil lo escuchó unos días, lo encon
 Dos meses después cayó la ciudad. De los sesenta mil habitantes que se le atribuyen quedaban tres mil, y muertos en las casas y en las camas.
 
 :::clave
-Después de 1192 los latinos tuvieron una franja de costa con capital en Acre, rica y mal avenida. Las cruzadas grandes ya no fueron a Jerusalén, fueron a Egipto, porque quien tuviera el Nilo tendría Palestina. Dos veces tomaron Damieta y dos veces se perdieron remontando el río. Lo que consiguieron lo consiguieron negociando, en 1229 y 1241. En 1250 los mamelucos quitaron el poder a los ayubíes, pararon a los mongoles en 1260 y desmontaron los Estados latinos plaza a plaza. Acre cayó en 1291.
+Después de 1192 los latinos tuvieron una franja de costa con capital en Acre, rica y mal avenida. Las cruzadas grandes ya no fueron a Jerusalén, fueron a Egipto, porque quien tuviera el Nilo tendría Palestina. Dos veces tomaron Damieta y dos veces se perdieron remontando el río. Lo que consiguieron lo consiguieron negociando, en 1229 y 1241. En 1250 los [[historia-mamelucos-1250-1382|mamelucos]] quitaron el poder a los ayubíes, pararon a los mongoles en 1260 y desmontaron los Estados latinos plaza a plaza. Acre cayó en 1291.
 :::
 
 ## Con qué se cuenta
@@ -133,7 +133,7 @@ En Damieta, la reina **Margarita** había hecho salir a todos de la habitación 
 
 ### Los esclavos en el poder
 
-Al-Sálih había muerto en noviembre. Su viuda, **Shayar al-Durr**, una antigua esclava turca, lo ocultó tres meses, con la comida entrando y saliendo de la tienda, y firmó por él. El heredero, **Turan Shah**, llegó de Mesopotamia, se emborrachaba y cortaba velas con la espada nombrando a los generales de su padre. El 2 de mayo, después de un banquete, los mamelucos lo persiguieron hasta el río y lo mataron. Uno de ellos entró con las manos llenas de sangre a preguntarle al rey de Francia qué le iba a dar. Luis no contestó.
+Al-Sálih había muerto en noviembre. Su viuda, [[historia-zenguies-ayubies-1127-1250|**Shayar al-Durr**]], una antigua esclava turca, lo ocultó tres meses, con la comida entrando y saliendo de la tienda, y firmó por él. El heredero, **Turan Shah**, llegó de Mesopotamia, se emborrachaba y cortaba velas con la espada nombrando a los generales de su padre. El 2 de mayo, después de un banquete, los mamelucos lo persiguieron hasta el río y lo mataron. Uno de ellos entró con las manos llenas de sangre a preguntarle al rey de Francia qué le iba a dar. Luis no contestó.
 
 Shayar al-Durr fue **sultana** ochenta días, con su nombre en las monedas y en la oración. El califa de Bagdad preguntó si en Egipto se habían acabado los hombres. Se casó con un general, **Aibak**, lo hizo asesinar en el baño en 1257, y las criadas de la otra mujer la mataron a golpes de zueco.
 

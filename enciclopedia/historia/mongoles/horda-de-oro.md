@@ -19,7 +19,7 @@ ficha:
   Religión: islam desde Uzbek (1313–1341); ortodoxos, armenios, católicos y judíos con privilegios
   Comercio: esclavos, pieles, caballos, trigo, pescado, sal, seda
   Desmembramiento: 1359–1380 y desde h. 1420; Kazán, Crimea, Sibir, Astracán; fin de la Gran Horda, 1502
-relacionados: [historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-conquistas-mongolas, historia-rus-1054-1462, historia-ilkanato, historia-chagatai-moghulistan, historia-timur, historia-viajeros-paz-mongola, historia-venecia-genova, historia-polonia-lituania, historia-bizancio-1204-1453, historia-jazaros, historia-cruzadas-siglo-xiii, historia-peste-negra]
+relacionados: [historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-conquistas-mongolas, historia-rus-1054-1462, historia-ilkanato, historia-chagatai-moghulistan, historia-timur, historia-viajeros-paz-mongola, historia-venecia-genova, historia-polonia-lituania, historia-bizancio-1204-1453, historia-jazaros, historia-cruzadas-siglo-xiii, historia-peste-negra, historia-mamelucos-1250-1382, historia-ibn-battuta]
 fuentes:
   - titulo: Ibn Battuta (1355) · Rihla, viaje de 1332–1334
   - titulo: Al-Umari (h. 1345) · Los caminos de la mirada (Masalik al-absar)
@@ -66,7 +66,7 @@ Detrás de él hay un lío de muertes seguidas. Su hijo **Sartaq**, cristiano se
 
 ## Berke y Egipto
 
-**Berke** (1257–1266) era musulmán. Lo había convertido un sufí de Bujará. La guerra que empezó en 1262 contra su primo Hulagu ([[historia-ilkanato|el Ilkanato]]) le dio un amigo a dos mil kilómetros. El sultán de Egipto, **Baibars**, había nacido en la estepa kipchaka y lo habían vendido de niño por ochocientas monedas, y el comprador lo devolvió porque tenía una nube en un ojo. Necesitaba que otros como él siguieran llegando.
+**Berke** (1257–1266) era musulmán. Lo había convertido un sufí de Bujará. La guerra que empezó en 1262 contra su primo Hulagu ([[historia-ilkanato|el Ilkanato]]) le dio un amigo a dos mil kilómetros. El sultán de Egipto, [[historia-mamelucos-1250-1382|**Baibars**]], había nacido en la estepa kipchaka y lo habían vendido de niño por ochocientas monedas, y el comprador lo devolvió porque tenía una nube en un ojo. Necesitaba que otros como él siguieran llegando.
 
 Le escribió. Los embajadores egipcios subieron por el Volga con una cebra, una jirafa, un elefante, un candelabro de plata, monos, un Corán copiado por el califa Uzmán y un par de papagayos. Vieron a un hombre con poca barba y la cara amarillenta, con una bota puesta y la otra quitada, porque tenía gota. El imperio de Bizancio, en medio, detuvo a unos cuantos, y la Horda le hizo entender que no.
 

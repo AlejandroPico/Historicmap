@@ -18,7 +18,7 @@ ficha:
   Hijo y sucesor: Magha (1337–1341)
   Hermano: Sulayman (1341–1360)
   Quién lo cuenta: al-Umari, Ibn al-Dawadari, al-Nuwayri, Ibn Jaldún, al-Maqrizi
-relacionados: [historia-mali-1235-1450, historia-vida-mali-siglo-xiv, historia-africa-1000-1450, historia-sahel-1000-1235, historia-gao-rutas-sahara, historia-portugal-1325-1450, historia-corona-aragon-1276-1410, cultura-agricultores-y-reinos-del-sahel-occidental]
+relacionados: [historia-mali-1235-1450, historia-vida-mali-siglo-xiv, historia-africa-1000-1450, historia-sahel-1000-1235, historia-gao-rutas-sahara, historia-portugal-1325-1450, historia-corona-aragon-1276-1410, cultura-agricultores-y-reinos-del-sahel-occidental, historia-mamelucos-1250-1382, historia-el-cairo-damasco, historia-merinies-1244-1465]
 fuentes:
   - titulo: Levtzion, N. y Hopkins, J. F. P. (eds.) (1981) · Corpus of Early Arabic Sources for West African History. Cambridge, Cambridge University Press
   - titulo: Collet, H. (2019) · Échos d’Arabie. Le Pèlerinage à La Mecque de Mansa Musa (724–725/1324–1325) d’après des nouvelles sources. History in Africa 46
@@ -62,7 +62,7 @@ La vuelta fue mala. Se rezagaron de la caravana, les dio el frío del invierno d
 
 ### Lo que vieron en El Cairo
 
-Era la ciudad más grande que ninguno de ellos había visto, y de las más grandes que había. Tenía entre un cuarto y medio millón de personas, casas de siete pisos, mercados especializados por calles y un canal con jardines. Mandaban los **mamelucos**, antiguos esclavos turcos que se compraban unos a otros. **Al-Nasir Muhammad** era hijo de uno. Había perdido el trono dos veces y lo había recuperado dos, y no se fiaba de nadie.
+Era la ciudad más grande que ninguno de ellos había visto, y de las más grandes que había. Tenía entre un cuarto y medio millón de personas, casas de siete pisos, mercados especializados por calles y un canal con jardines. Mandaban los **mamelucos**, antiguos esclavos turcos que se compraban unos a otros. [[historia-mamelucos-1250-1382|**Al-Nasir Muhammad**]] era hijo de uno. Había perdido el trono dos veces y lo había recuperado dos, y no se fiaba de nadie.
 
 Los de Malí iban de tiendas. Según **Ibn al-Dawadari**, que lo vio, *se asombraron de la abundancia del país, y fueron comprando esclavas turcas y abisinias, cantoras y vestidos*. Los comerciantes aprendieron enseguida a pedir cinco por lo que valía uno. Musa compró sobre todo **libros** de derecho de su escuela, la malikí. Los ulemas lo examinaron con educación. Les pareció que rezaba con más fervor que muchos de allí. Durante el camino, si llegaba el viernes, mandaba construir una mezquita donde estuviera, o eso contaban en Tombuctú.
 

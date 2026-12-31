@@ -17,7 +17,7 @@ ficha:
   Gobernantes destacados: "Qutayba ibn Muslim, Abu Múslim, Yaqub ibn al-Layth, Ismaíl Samaní, Nasr II, Adud al-Dawla, Sebüktigin"
   Predecesor: "Imperio sasánida, principados sogdianos, turcos occidentales"
   Sucesor: "Gaznavíes, karajaníes, selyúcidas"
-relacionados: [historia-mundo-islamico-600-1000, historia-sasanidas, historia-religion-cultura-sasanida, historia-hunos-iranios-hefthalitas, historia-ruta-seda-siglos-i-vi, historia-ciencia-saber-abasi, historia-sociedad-economia-islam, historia-zoroastro-religion-irania, historia-conquistas-mongolas, historia-chagatai-moghulistan, historia-ilkanato, historia-gaznavies-guries-1030-1206]
+relacionados: [historia-mundo-islamico-600-1000, historia-sasanidas, historia-religion-cultura-sasanida, historia-hunos-iranios-hefthalitas, historia-ruta-seda-siglos-i-vi, historia-ciencia-saber-abasi, historia-sociedad-economia-islam, historia-zoroastro-religion-irania, historia-conquistas-mongolas, historia-chagatai-moghulistan, historia-ilkanato, historia-gaznavies-guries-1030-1206, historia-selyucidas-1037-1194, historia-karajanidas-corasmia-1000-1231, historia-literatura-islam-1000-1450]
 fuentes:
   - titulo: Crone, P. (2012) · The Nativist Prophets of Early Islamic Iran. Rural Revolt and Local Zoroastrianism. Cambridge, Cambridge University Press
     doi: 10.1017/cbo9781139088459
@@ -177,7 +177,7 @@ Los nietos de **Samán**, señor de una aldea cercana a Balj o a Termez, recibie
 | **Mansur I** | 961–976 | Versiones persas de al-Tabari |
 | Nuh II | 976–997 | Los karajaníes entran en Bujará (992); Sebüktigin en Jorasán |
 
-En la corte trabajaban diez oficinas en torno a la plaza del Registán, en una ciudad apretada y hedionda en verano, según todos los visitantes. Los visires **al-Yayhani**, geógrafo, y **al-Balami** fueron hombres de letras. El dinero procedía de las minas de plata, del campo regado, de los tejidos y del mayor mercado de esclavos turcos del mundo. Sus dírhams llegaban al Báltico, como se explica en [[historia-sociedad-economia-islam|sociedad y economía]]. El joven **Avicena**, nacido cerca de Bujará en el 980, curó al emir Nuh II y pidió como pago leer en su biblioteca.
+En la corte trabajaban diez oficinas en torno a la plaza del Registán, en una ciudad apretada y hedionda en verano, según todos los visitantes. Los visires **al-Yayhani**, geógrafo, y **al-Balami** fueron hombres de letras. El dinero procedía de las minas de plata, del campo regado, de los tejidos y del mayor mercado de esclavos turcos del mundo. Sus dírhams llegaban al Báltico, como se explica en [[historia-sociedad-economia-islam|sociedad y economía]]. El joven [[historia-medicina-tecnica-islam-1000-1450|**Avicena**]], nacido cerca de Bujará en el 980, curó al emir Nuh II y pidió como pago leer en su biblioteca.
 
 Bajo **Nasr II**, un misionero de los ismailíes, **al-Nasafi**, convirtió a los secretarios, al chambelán y, al parecer, al propio emir. Los oficiales turcos y los ulemas suníes prepararon un golpe. Nasr abdicó y murió, y en el 943 su hijo hizo matar al misionero y a sus seguidores. El suceso muestra dónde estaba la fuerza: en los cuarteles y en las mezquitas. Mantener al ejército costaba cada año más, y desde los años cincuenta los generales de Jorasán nombraban a los emires.
 
@@ -209,13 +209,13 @@ Hubo también una poeta, **Rabia de Balj**, de la que quedan unas pocas composic
 
 ### Ferdousí
 
-En Tus, en Jorasán, un señor local, **Abu Mansur**, hizo reunir en el **957** en prosa las historias de los reyes. **Daqiqi** empezó a ponerlas en verso y lo mató su esclavo. **Abu l-Qásim Ferdousí** (≈ 940–1020), un *dihqán* de la misma ciudad, continuó. Trabajó más de treinta años. Hubo una versión hacia el **994** y otra terminada el **8 de marzo del 1010**. El ***Shahnameh***, «Libro de los reyes», tiene unos cincuenta mil versos dobles y va desde el primer hombre hasta la conquista árabe, sin un reproche al islam y con una tristeza inmensa por lo que acabó.
+En Tus, en Jorasán, un señor local, **Abu Mansur**, hizo reunir en el **957** en prosa las historias de los reyes. **Daqiqi** empezó a ponerlas en verso y lo mató su esclavo. [[historia-literatura-islam-1000-1450|**Abu l-Qásim Ferdousí**]] (≈ 940–1020), un *dihqán* de la misma ciudad, continuó. Trabajó más de treinta años. Hubo una versión hacia el **994** y otra terminada el **8 de marzo del 1010**. El ***Shahnameh***, «Libro de los reyes», tiene unos cincuenta mil versos dobles y va desde el primer hombre hasta la conquista árabe, sin un reproche al islam y con una tristeza inmensa por lo que acabó.
 
 La leyenda dice que **Mahmud de Ghazna** le había prometido una moneda de oro por verso y se la pagó en plata; que el poeta la repartió entre un mozo de baños y un vendedor de cerveza, y que el oro llegó por una puerta de Tus cuando su cadáver salía por la otra. Es posterior en un siglo. Lo cierto es que en el poema se queja de frío, de hambre, de la muerte de un hijo, y que pronosticó: «No moriré, porque he sembrado la palabra».
 
 ### Dos literaturas a la vez
 
-El éxito del persa no desplazó al árabe, que siguió siendo la lengua de la ley, de la ciencia y del prestigio. **Al-Thaalibi**, de Nishapur, reunió hacia el año 1000 una antología de los poetas árabes de su tiempo ordenada por países, y uno de sus capítulos más largos es el de Bujará. Allí se escribía en las dos lenguas, a veces en el mismo poema. **Al-Biruni**, corasmio, dejó dicho con cierta crueldad que prefería ser insultado en árabe a que lo elogiaran en persa.
+El éxito del persa no desplazó al árabe, que siguió siendo la lengua de la ley, de la ciencia y del prestigio. **Al-Thaalibi**, de Nishapur, reunió hacia el año 1000 una antología de los poetas árabes de su tiempo ordenada por países, y uno de sus capítulos más largos es el de Bujará. Allí se escribía en las dos lenguas, a veces en el mismo poema. [[historia-ciencia-islam-1000-1450|**Al-Biruni**]], corasmio, dejó dicho con cierta crueldad que prefería ser insultado en árabe a que lo elogiaran en persa.
 
 El modelo que salió de aquellas cortes tendría un éxito enorme. El persa literario incorporó miles de palabras árabes y la métrica de los árabes, adaptada, y desarrolló géneros que estos apenas habían cultivado, como la épica larga y el relato en pareados. Durante ocho siglos, un letrado de Delhi, de Konya o de Bujará aprendería a escribir con los mismos versos de memoria.
 

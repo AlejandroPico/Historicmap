@@ -16,7 +16,7 @@ ficha:
   Escrituras: kitán grande (920) y pequeña; tangut (1036), unos seis mil signos; yurchen grande (1119) y pequeña (1138)
   Población de los Jin: 53,5 millones en 1207
   Continuación: Liao Occidentales o Karakitai, en Asia central, 1131–1218
-relacionados: [historia-turquicos-uigures-kitan, historia-song-norte-1005-1127, historia-song-sur-1127-1279, historia-gengis-kan, historia-conquistas-mongolas, historia-cinco-dinastias-song-inicio, historia-corea-goryeo-joseon, historia-imperio-tibetano, historia-gran-muralla-origenes]
+relacionados: [historia-turquicos-uigures-kitan, historia-song-norte-1005-1127, historia-song-sur-1127-1279, historia-gengis-kan, historia-conquistas-mongolas, historia-cinco-dinastias-song-inicio, historia-corea-goryeo-joseon, historia-imperio-tibetano, historia-gran-muralla-origenes, historia-karajanidas-corasmia-1000-1231]
 fuentes:
   - titulo: Twitchett, D. y Tietze, K.-P. (1994) · The Liao. En The Cambridge History of China, vol. 6. Cambridge University Press
     doi: 10.1017/chol9780521243315.003
@@ -81,7 +81,7 @@ Al noroeste de Pekín, en **Xuanhua**, unos comerciantes chinos apellidados **Zh
 En las tumbas Liao hay mucha porcelana blanca azulada que se fabricaba a mil y pico kilómetros, en el país de los Song. Un equipo la ha analizado en **2026** para reconstruir ese comercio. La frontera, cerrada con zanjas y llena de reglamentos, se pasaba.
 
 :::curiosidad
-**Catay**, el nombre que daban a China los europeos de la Edad Media, viene de los *kitán*, y en ruso el país se llama todavía *Kitai*. A un príncipe de los Liao, **Yelü Dashi**, le parecía en **1124** que no había nada que hacer, y se marchó al oeste con doscientos jinetes. Siete u ocho años después era emperador, y mandaba desde lo que hoy es Kirguistán, con cancillería en chino y súbditos musulmanes. En **1141** derrotó cerca de Samarcanda al sultán **Sanyar**. En Europa, donde estaban perdiendo Edesa, llegó la noticia de que un rey de Oriente había vencido a los infieles. Tenía que ser cristiano. Lo llamaron **preste Juan**.
+**Catay**, el nombre que daban a China los europeos de la Edad Media, viene de los *kitán*, y en ruso el país se llama todavía *Kitai*. A un príncipe de los Liao, [[historia-karajanidas-corasmia-1000-1231|**Yelü Dashi**]], le parecía en **1124** que no había nada que hacer, y se marchó al oeste con doscientos jinetes. Siete u ocho años después era emperador, y mandaba desde lo que hoy es Kirguistán, con cancillería en chino y súbditos musulmanes. En **1141** derrotó cerca de Samarcanda al sultán **Sanyar**. En Europa, donde estaban perdiendo Edesa, llegó la noticia de que un rey de Oriente había vencido a los infieles. Tenía que ser cristiano. Lo llamaron **preste Juan**.
 :::
 
 ## El Gran Estado Blanco y Alto

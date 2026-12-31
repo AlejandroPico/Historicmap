@@ -19,7 +19,7 @@ ficha:
   Tercera cruzada: 1189–1192; Federico Barbarroja, Felipe Augusto y Ricardo de Inglaterra
   Final: tratado de Jaffa, 2 de septiembre de 1192
   Fuentes principales: Baha al-Din ibn Shaddad, Imad al-Din al-Isfahani, Ibn al-Athir; Ambrosio, Itinerarium peregrinorum, continuadores de Guillermo de Tiro
-relacionados: [historia-cruzadas, historia-estados-latinos-oriente, historia-ordenes-militares, historia-cruzadas-siglo-xiii, historia-magreb-egipto-fatimies, historia-abasies, historia-inglaterra-1066-1216, historia-francia-capetos, historia-sacro-imperio-1024-1250, historia-almohades]
+relacionados: [historia-cruzadas, historia-estados-latinos-oriente, historia-ordenes-militares, historia-cruzadas-siglo-xiii, historia-magreb-egipto-fatimies, historia-abasies, historia-inglaterra-1066-1216, historia-francia-capetos, historia-sacro-imperio-1024-1250, historia-almohades, historia-zenguies-ayubies-1127-1250, historia-fatimies-egipto-1000-1171, historia-nizaries-alamut, historia-yemen-1000-1450]
 fuentes:
   - titulo: Baha al-Din ibn Shaddad · Vida de Saladino (≈ 1198–1216). Trad. D. S. Richards, 2001
   - titulo: Imad al-Din al-Isfahani · Conquista de la ciudad santa (≈ 1192–1199)
@@ -56,7 +56,7 @@ Entre los cristianos, el poeta **Ambrosio** hizo la campaña a pie con Ricardo y
 
 ## Nur al-Din
 
-**Nur al-Din** (1118–1174) recibió Alepo en 1146, al morir asesinado su padre, [[historia-estados-latinos-oriente|Zengi]]. Ocho años después entró en **Damasco**. Era un hombre delgado, oscuro de piel y sin barba apenas, que ayunaba, comía de su bolsillo y se tomaba en serio la religión. Sembró Siria de madrasas, donde se enseñaba el derecho suní, de conventos sufíes y de hospitales. Fundó un tribunal al que cualquiera podía llevar a un emir. Hizo del **yihad** contra los francos un programa, con predicadores, poemas sobre los méritos de Jerusalén y un púlpito de madera tallada que encargó en **1168–1169** para el día en que se conquistara la ciudad.
+[[historia-zenguies-ayubies-1127-1250|**Nur al-Din**]] (1118–1174) recibió Alepo en 1146, al morir asesinado su padre, [[historia-estados-latinos-oriente|Zengi]]. Ocho años después entró en **Damasco**. Era un hombre delgado, oscuro de piel y sin barba apenas, que ayunaba, comía de su bolsillo y se tomaba en serio la religión. Sembró Siria de madrasas, donde se enseñaba el derecho suní, de conventos sufíes y de hospitales. Fundó un tribunal al que cualquiera podía llevar a un emir. Hizo del **yihad** contra los francos un programa, con predicadores, poemas sobre los méritos de Jerusalén y un púlpito de madera tallada que encargó en **1168–1169** para el día en que se conquistara la ciudad.
 
 Para eso necesitaba Egipto. La pugna con el rey Amalrico se decidió en enero de **1169**, cuando su general **Shirkuh**, un kurdo tuerto, gordo y sin modales, entró en El Cairo. Con él iba, protestando, un sobrino. Me sentí como si me llevasen a la muerte, contaba después. Shirkuh fue visir dos meses, y murió de una comilona. El califa fatimí eligió para sustituirlo al más joven e inofensivo.
 

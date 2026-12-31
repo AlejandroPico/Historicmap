@@ -17,7 +17,7 @@ ficha:
   Batallas: Dandanqan (1040), Tarain (1191 y 1192), Chandawar (1194)
   Lengua de corte: persa
   Edificios: minarete de Jam, mezquita de Quwwat al-Islam, arco de Ajmer
-relacionados: [historia-india-600-1000, historia-iran-asia-central-islamicos, historia-reinos-norte-india-1000-1450, historia-sultanato-delhi-1206-1320, historia-cultura-sultanato-delhi, historia-religion-saber-india-1000-1450, historia-gengis-kan, historia-ilkanato, historia-imperio-tibetano]
+relacionados: [historia-india-600-1000, historia-iran-asia-central-islamicos, historia-reinos-norte-india-1000-1450, historia-sultanato-delhi-1206-1320, historia-cultura-sultanato-delhi, historia-religion-saber-india-1000-1450, historia-gengis-kan, historia-ilkanato, historia-imperio-tibetano, historia-selyucidas-1037-1194, historia-karajanidas-corasmia-1000-1231, historia-literatura-islam-1000-1450, historia-ciencia-islam-1000-1450]
 fuentes:
   - titulo: Minhaj-i Siraj Juzjani (1260; trad. H. G. Raverty, 1881) · Ṭabaḳāt-i-Nāṣirī
   - titulo: Bosworth, C. E. (1977) · The Later Ghaznavids. Splendour and Decay. Edimburgo, Edinburgh University Press
@@ -52,7 +52,7 @@ Las campañas de Mahmud y Somnath están en [[historia-india-600-1000|la página
 
 ## Los que se quedaron en Lahore
 
-**Masud** (1030–1040), el hijo de Mahmud, era enorme, valiente y bebía mucho. Su secretario **Bayhaqi** apuntaba lo que pasaba en palacio, y de los treinta tomos quedan cinco. Es de lo mejor que se escribió en persa. Allí se ve a Masud empeñado en ir a la India a tomar una fortaleza, porque lo había prometido estando enfermo, mientras por el norte entraban los **selyúcidas**, unos turcos con sus ovejas. Los ministros se lo dijeron de todas las maneras. En **1040**, en **Dandanqan**, sus soldados llegaron muertos de sed a unos pozos que estaban cegados. Se perdió Irán en una mañana. Cargó el tesoro en tres mil camellos para irse a Lahore, y por el camino se lo robaron sus guardias, que lo mataron.
+**Masud** (1030–1040), el hijo de Mahmud, era enorme, valiente y bebía mucho. Su secretario **Bayhaqi** apuntaba lo que pasaba en palacio, y de los treinta tomos quedan cinco. Es de lo mejor que se escribió en persa. Allí se ve a Masud empeñado en ir a la India a tomar una fortaleza, porque lo había prometido estando enfermo, mientras por el norte entraban los [[historia-selyucidas-1037-1194|**selyúcidas**]], unos turcos con sus ovejas. Los ministros se lo dijeron de todas las maneras. En **1040**, en **Dandanqan**, sus soldados llegaron muertos de sed a unos pozos que estaban cegados. Se perdió Irán en una mañana. Cargó el tesoro en tres mil camellos para irse a Lahore, y por el camino se lo robaron sus guardias, que lo mataron.
 
 ![Pintura mural muy dañada con dos figuras de pie con túnicas](medios/historia-p16d2/lashkari-figuras.jpg "Guardias de palacio, en una pintura mural de Lashkari Bazar, la residencia de invierno de los gaznavíes. Imagen: dominio público.")
 
@@ -156,7 +156,7 @@ Se le ha discutido el número, por corto. Las mezquitas de estos años están he
 
 En **1203** murió Ghiyath al-Din. El hermano intentó sostener él solo los dos frentes. En **1204** los corasmios y los kara-kitai lo rodearon en Andkhud y tuvo que pagar para salir. En la primavera de **1206** volvía de castigar una rebelión en el Panyab. A la orilla del **Indo**, en Damyak, con la tienda abierta por el calor, entraron unos hombres mientras rezaba. Unos dicen que eran ismailíes, otros que khokhar, del pueblo al que venía de castigar.
 
-No tenía hijos varones. Un cortesano se lo había lamentado una vez. *Otros reyes tienen un hijo, o dos*, contestó. *Yo tengo miles, mis esclavos turcos, que heredarán mis tierras y harán que se diga la oración en mi nombre*. Acertó en lo primero. **Yildiz** se quedó con Ghazna, **Qabacha** con Sind, **Aibak** con Lahore y Delhi. Nueve años después el sah de **Corasmia** se había comido Ghor, y a los quince llegó [[historia-gengis-kan|Gengis Kan]]. Firuzkuh fue arrasada en **1222**. Solo quedó la torre.
+No tenía hijos varones. Un cortesano se lo había lamentado una vez. *Otros reyes tienen un hijo, o dos*, contestó. *Yo tengo miles, mis esclavos turcos, que heredarán mis tierras y harán que se diga la oración en mi nombre*. Acertó en lo primero. **Yildiz** se quedó con Ghazna, **Qabacha** con Sind, **Aibak** con Lahore y Delhi. Nueve años después el sah de [[historia-karajanidas-corasmia-1000-1231|**Corasmia**]] se había comido Ghor, y a los quince llegó [[historia-gengis-kan|Gengis Kan]]. Firuzkuh fue arrasada en **1222**. Solo quedó la torre.
 
 En **2002**, cuando pudieron volver los arqueólogos, los del valle llevaban meses cavando a escondidas alrededor de Jam para vender lo que salía. **David Thomas** y su equipo trabajaron en los agujeros de los saqueadores. Encontraron cerámica de Irán y de China, restos de una mezquita junto al río y, en la ladera, un cementerio **judío** con lápidas escritas en hebreo. El minarete está inclinado tres metros y medio. Un estudio de ingeniería de **2026** calcula qué puede tirarlo, si el río, un terremoto o su propio peso.
 

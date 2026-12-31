@@ -20,7 +20,7 @@ ficha:
   Ejército en 1206: 95 millares y una guardia de 10.000
   Fuente principal: Historia secreta de los mongoles, 282 párrafos
   Tumba: sin localizar; la tradición la pone en el Burkhan Khaldun
-relacionados: [historia-mundo-mongol-1206-1450, historia-estepa-vida-mongoles, historia-conquistas-mongolas, historia-imperio-mongol-1227-1260, historia-turquicos-uigures-kitan, historia-xiongnu, historia-yuan, historia-timur, historia-liao-xia-jin]
+relacionados: [historia-mundo-mongol-1206-1450, historia-estepa-vida-mongoles, historia-conquistas-mongolas, historia-imperio-mongol-1227-1260, historia-turquicos-uigures-kitan, historia-xiongnu, historia-yuan, historia-timur, historia-liao-xia-jin, historia-karajanidas-corasmia-1000-1231]
 fuentes:
   - titulo: Historia secreta de los mongoles (Mongqol-un ni'uca tobca'an, h. 1228–1252)
   - titulo: Rashid al-Din (h. 1310) · Compendio de crónicas (Yami al-tawarij)

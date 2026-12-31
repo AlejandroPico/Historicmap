@@ -20,7 +20,7 @@ ficha:
   Campesinos de remensa: unos 15.000–20.000 hogares en Cataluña
   Papas valencianos: Calixto III (Alfonso de Borja, 1455–1458)
   Fuentes principales: actas de Caspe, cartas de la reina María, Lorenzo Valla, Panormita, Zurita, Libro del sindicato remensa
-relacionados: [historia-peninsula-iberica-1031-1450, historia-corona-aragon-1276-1410, historia-castilla-1284-1454, historia-navarra-1035-1450, historia-avinon-cisma, historia-normandos-sicilia, historia-florencia-republica, historia-sefarad-1031-1450, historia-campesinos-aldea-medieval, historia-literatura-reinos-hispanicos, historia-arte-reinos-hispanicos, historia-portugal-1325-1450, historia-etiopia-1270-1450, historia-despues-de-la-peste]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-corona-aragon-1276-1410, historia-castilla-1284-1454, historia-navarra-1035-1450, historia-avinon-cisma, historia-normandos-sicilia, historia-florencia-republica, historia-sefarad-1031-1450, historia-campesinos-aldea-medieval, historia-literatura-reinos-hispanicos, historia-arte-reinos-hispanicos, historia-portugal-1325-1450, historia-etiopia-1270-1450, historia-despues-de-la-peste, historia-hafsies-1229-1450]
 fuentes:
   - titulo: Ryder, A. (1990) · Alfonso the Magnanimous. King of Aragon, Naples, and Sicily, 1396–1458. Oxford, Clarendon Press
     doi: 10.1093/acprof:oso/9780198219545.001.0001
@@ -133,7 +133,7 @@ De los nueve años que pasó después en sus reinos no le gustó ninguno. Les hi
 
 ### Ponza
 
-En mayo de **1432** se marchó otra vez, y no volvió. Pasó por **Yerba**, por Sicilia, esperó. Muerta la reina, en 1435, sitió **Gaeta** con sus hermanos. El **5 de agosto**, en el mar, frente a la isla de **Ponza**, una escuadra de Génova pequeña y bien mandada lo deshizo en diez horas. Cayeron prisioneros dos reyes, él y **Juan** de Navarra, el infante Enrique y un centenar de barones.
+En mayo de **1432** se marchó otra vez, y no volvió. Pasó por [[historia-hafsies-1229-1450|**Yerba**]], por Sicilia, esperó. Muerta la reina, en 1435, sitió **Gaeta** con sus hermanos. El **5 de agosto**, en el mar, frente a la isla de **Ponza**, una escuadra de Génova pequeña y bien mandada lo deshizo en diez horas. Cayeron prisioneros dos reyes, él y **Juan** de Navarra, el infante Enrique y un centenar de barones.
 
 Se los llevaron a **Milán**, al duque **Filippo Maria Visconti**, un gordo recluido que tenía miedo a los truenos y no se dejaba ver. Alfonso pidió hablar con él. Le explicó que si los franceses se quedaban con Nápoles, luego bajarían a por Milán. En dos meses estaban repartiéndose Italia. Lo dejó libre, con regalos y sin rescate. Los genoveses, furiosos, se rebelaron contra su duque.
 

@@ -9,7 +9,7 @@ orden: 11
 inicio: 750
 fin: 1000
 anclaMapa: 830
-relacionados: [historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-ciencia-imperio-galeno-ptolomeo, historia-cultura-ciencia-gupta, historia-euclides-matematica-helenistica, historia-aristoteles, historia-sasanidas, historia-cultura-ilkanato, historia-timuridas-1405-1450]
+relacionados: [historia-religion-derecho-islam, historia-sociedad-economia-islam, historia-ciencia-imperio-galeno-ptolomeo, historia-cultura-ciencia-gupta, historia-euclides-matematica-helenistica, historia-aristoteles, historia-sasanidas, historia-cultura-ilkanato, historia-timuridas-1405-1450, historia-ciencia-islam-1000-1450, historia-medicina-tecnica-islam-1000-1450]
 fuentes:
   - titulo: Gutas, D. (1998) · Greek Thought, Arabic Culture. The Graeco-Arabic Translation Movement in Baghdad and Early ʿAbbāsid Society. Londres, Routledge
     doi: 10.4324/9780203017432
@@ -160,7 +160,7 @@ El modelo era Ptolomeo. En **828**, al-Mamún mandó observar en el barrio bagda
 
 **Al-Sufi** (903–986), en Isfahán y Shiraz, comparó una a una las estrellas del catálogo de Ptolomeo con lo que veía. Su *Libro de las estrellas fijas* (**964**) dibuja cada constelación dos veces, vista desde la Tierra y desde fuera de la esfera, y anota «una pequeña nube» en la boca de un pez árabe: es la mención más antigua conocida de la **galaxia de Andrómeda**. En Rayy, **al-Juyandi** construyó hacia el 994 un sextante de unos veinte metros de radio para medir la inclinación de la eclíptica. **Abu l-Wafá** (940–998) dejó tablas de senos calculadas con gran precisión y ordenó las seis funciones trigonométricas.
 
-A caballo del año 1000 trabajaban ya **Ibn Yunus** en El Cairo, **Ibn al-Haytham** y **al-Biruni**. Los tres corresponden al periodo siguiente y nacieron de este.
+A caballo del año 1000 trabajaban ya **Ibn Yunus** en El Cairo, **Ibn al-Haytham** y **al-Biruni**. Los tres corresponden al [[historia-ciencia-islam-1000-1450|periodo siguiente]] y nacieron de este.
 
 ### La ciencia del cliente
 
@@ -221,7 +221,7 @@ Con los productos de la India y de Arabia, la farmacopea superó a la de Dioscó
 
 No había facultades de ciencias. Se aprendía en casa de un maestro, en el taller de un pariente o en el hospital, y se leían en voz alta los textos que él explicaba. Eso favoreció las **dinastías**: los Bujtishú dieron médicos durante ocho generaciones, y la familia de Thabit, médicos y matemáticos durante cinco. Las ciencias «de los antiguos» no entraban en la enseñanza de las mezquitas, salvo la aritmética de las herencias y la astronomía de las horas.
 
-Las bibliotecas eran privadas y a veces generosas. **Alí ibn Yahya al-Munáyyim**, cortesano, mantuvo en el campo una que recibía a los estudiosos y les daba de comer; Abu Mashar, que iba de peregrino a La Meca, se quedó en ella y no llegó. En Mosul, un jurista ofrecía papel gratis a los lectores pobres. En el 991 o el 993, el visir **Sabur ibn Ardashir** abrió en Bagdad una casa del saber con más de diez mil volúmenes. Al otro extremo, un médico joven llamado **Avicena** pudo consultar en Bujará la de los emires samánidas, con una sala para cada materia y un catálogo de los antiguos.
+Las bibliotecas eran privadas y a veces generosas. **Alí ibn Yahya al-Munáyyim**, cortesano, mantuvo en el campo una que recibía a los estudiosos y les daba de comer; Abu Mashar, que iba de peregrino a La Meca, se quedó en ella y no llegó. En Mosul, un jurista ofrecía papel gratis a los lectores pobres. En el 991 o el 993, el visir **Sabur ibn Ardashir** abrió en Bagdad una casa del saber con más de diez mil volúmenes. Al otro extremo, un médico joven llamado [[historia-medicina-tecnica-islam-1000-1450|**Avicena**]] pudo consultar en Bujará la de los emires samánidas, con una sala para cada materia y un catálogo de los antiguos.
 
 ## Los filósofos
 

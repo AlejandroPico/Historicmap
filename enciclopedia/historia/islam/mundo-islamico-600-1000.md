@@ -18,7 +18,7 @@ ficha:
   Moneda: "dinar de oro (≈ 4,25 g), dirham de plata (≈ 2,97 g) y fals de cobre, epigráficos desde 696–699"
   Predecesor: "Imperio sasánida, provincias orientales y africanas de Bizancio, reino visigodo, Arabia"
   Sucesor: "fatimíes, buyíes, gaznavíes, califato de Córdoba; más tarde, los selyúcidas"
-relacionados: [historia-arabia-preislamica, historia-mahoma-origenes-islam, historia-coran, historia-califas-conquistas-arabes, historia-omeyas-damasco, historia-abasies, historia-ultima-guerra-roma-persia, historia-religion-derecho-islam, historia-ciencia-saber-abasi, historia-sociedad-economia-islam, historia-arte-arquitectura-islamica-temprana, historia-magreb-egipto-fatimies, historia-iran-asia-central-islamicos, historia-sasanidas, historia-religion-cultura-sasanida, historia-imperio-oriente-395-602, historia-nubia-1-600]
+relacionados: [historia-arabia-preislamica, historia-mahoma-origenes-islam, historia-coran, historia-califas-conquistas-arabes, historia-omeyas-damasco, historia-abasies, historia-ultima-guerra-roma-persia, historia-religion-derecho-islam, historia-ciencia-saber-abasi, historia-sociedad-economia-islam, historia-arte-arquitectura-islamica-temprana, historia-magreb-egipto-fatimies, historia-iran-asia-central-islamicos, historia-sasanidas, historia-religion-cultura-sasanida, historia-imperio-oriente-395-602, historia-nubia-1-600, historia-mundo-islamico-1000-1450, historia-selyucidas-1037-1194, historia-fatimies-egipto-1000-1171]
 fuentes:
   - titulo: Robinson, C. F. (ed.) (2010) · The New Cambridge History of Islam, 1. The Formation of the Islamic World, Sixth to Eleventh Centuries. Cambridge, Cambridge University Press
     doi: 10.1017/chol9780521838238
@@ -96,7 +96,7 @@ Las divisiones habituales son políticas y proceden de los propios cronistas:
 
 **Las reservas.** Otros advierten que, con ese marco, el islam corre el riesgo de quedarse en epílogo de Roma. **Thomas Bauer** tituló un libro, en 2018, *Por qué no hubo una Edad Media islámica*: el término supone una decadencia entre dos esplendores que Oriente no conoció, y arrastra connotaciones de atraso.
 
-**El año mil como final.** Es una frontera cómoda. Hacia esa fecha los musulmanes eran ya mayoría en casi todas partes, el persa había vuelto a ser lengua literaria y los turcos se disponían a gobernar.
+**El año mil como final.** Es una frontera cómoda. Hacia esa fecha los musulmanes eran ya mayoría en casi todas partes, el persa había vuelto a ser lengua literaria y los turcos [[historia-mundo-islamico-1000-1450|se disponían a gobernar]].
 :::
 
 ## Los estados

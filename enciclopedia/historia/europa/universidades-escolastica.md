@@ -18,7 +18,7 @@ ficha:
   Estudiantes: París, 4.000–7.000; Oxford, unos 1.500–2.000 hacia 1300
   Método: lección y disputa; la quaestio
   Fuentes principales: estatutos, Chartularium de París, sermones, sumas, cartas de estudiantes
-relacionados: [historia-monarquia-papal, historia-europa-occidental-1000-1450, historia-cultura-ciencia-al-andalus, historia-italia-comunas-senorias, historia-literatura-medieval, historia-romanico-gotico, historia-aristoteles, historia-avinon-cisma, historia-judios-europa-medieval, historia-ciudades-comercio-medieval, historia-cultura-al-andalus-1031-1450, historia-alfonso-x, historia-literatura-reinos-hispanicos, historia-cultura-song, historia-peste-negra-testigos]
+relacionados: [historia-monarquia-papal, historia-europa-occidental-1000-1450, historia-cultura-ciencia-al-andalus, historia-italia-comunas-senorias, historia-literatura-medieval, historia-romanico-gotico, historia-aristoteles, historia-avinon-cisma, historia-judios-europa-medieval, historia-ciudades-comercio-medieval, historia-cultura-al-andalus-1031-1450, historia-alfonso-x, historia-literatura-reinos-hispanicos, historia-cultura-song, historia-peste-negra-testigos, historia-medicina-tecnica-islam-1000-1450, historia-religion-saber-islam-1000-1450]
 fuentes:
   - titulo: Pedro Abelardo · Historia calamitatum (≈ 1132)
   - titulo: Tomás de Aquino · Summa theologiae (1265–1273)
@@ -73,7 +73,7 @@ En **1999** **Constant Mews** atribuyó a la pareja otras ciento trece cartas de
 
 ## Los libros que faltaban
 
-**Aristóteles** se conocía en Occidente por dos folletos de lógica. En el siglo XII unos cuantos aventureros se enteraron de que en España y en Sicilia lo tenían entero, en árabe. En [[historia-leon-castilla-1037-1157|**Toledo**]], conquistada en 1085, **Gerardo de Cremona**, un italiano que fue buscando el *Almagesto* de Ptolomeo, *al ver la abundancia de libros en árabe y compadecido de la pobreza de los latinos*, aprendió la lengua y tradujo más de **setenta**, entre ellos el *Canon* de **Avicena**, Euclides y al-Juarismi. Murió allí en 1187. Solían trabajar de dos en dos. Un judío o un mozárabe leía en voz alta en castellano, y el otro lo escribía en latín.
+**Aristóteles** se conocía en Occidente por dos folletos de lógica. En el siglo XII unos cuantos aventureros se enteraron de que en España y en Sicilia lo tenían entero, en árabe. En [[historia-leon-castilla-1037-1157|**Toledo**]], conquistada en 1085, **Gerardo de Cremona**, un italiano que fue buscando el *Almagesto* de Ptolomeo, *al ver la abundancia de libros en árabe y compadecido de la pobreza de los latinos*, aprendió la lengua y tradujo más de **setenta**, entre ellos el *Canon* de [[historia-medicina-tecnica-islam-1000-1450|**Avicena**]], Euclides y al-Juarismi. Murió allí en 1187. Solían trabajar de dos en dos. Un judío o un mozárabe leía en voz alta en castellano, y el otro lo escribía en latín.
 
 Otros venían directamente del griego, en Venecia, en Palermo y en Constantinopla. Con el texto llegaron los comentarios de un juez de Córdoba, **Averroes**, que había explicado cada línea ([[historia-cultura-al-andalus-1031-1450|la ciencia en al-Ándalus]]). En los libros latinos Aristóteles es *el Filósofo*, y Averroes, *el Comentador*.
 
