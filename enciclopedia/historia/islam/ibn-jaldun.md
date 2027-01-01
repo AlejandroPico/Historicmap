@@ -139,7 +139,7 @@ En el atlas, el Magreb en el año de la *Muqaddima*, con [[@MARINID 1377|los mer
 
 ## Importancia
 
-Tuvo discípulos en El Cairo, entre ellos **al-Maqrizi**, y ninguna escuela. Lo leyeron los **otomanos** en el siglo XVII, cuando sospecharon que llegaban a la tercera generación. En Europa lo descubrieron en el XIX y lo compararon con Maquiavelo, con Montesquieu, con Marx. **Toynbee** escribió que era la mayor obra de su clase que ha hecho nadie, en ningún tiempo ni lugar.
+Tuvo discípulos en El Cairo, entre ellos **al-Maqrizi**, y ninguna escuela. Lo leyeron los [[historia-otomanos-1566-1650|**otomanos**]] en el siglo XVII, cuando sospecharon que llegaban a la tercera generación. En Europa lo descubrieron en el XIX y lo compararon con Maquiavelo, con Montesquieu, con Marx. **Toynbee** escribió que era la mayor obra de su clase que ha hecho nadie, en ningún tiempo ni lugar.
 
 Hay algo que no se le perdona del todo. Cuando después de la *Muqaddima* escribió los otros seis tomos, la historia de los árabes, los persas y los bereberes, hizo casi siempre lo mismo que los demás. Copiar.
 

@@ -1,5 +1,15 @@
 # Historial de versiones
 
+## 0.127.0 · 1 de enero de 2027
+
+- Enciclopedia P17-A, 1.ª parte · Caída de Constantinopla e Imperio otomano, 1451–1650: 14 páginas (≈ 34.500 palabras) y 78 imágenes. Empieza la fase P17 (1450–1650).
+  - La caída de Constantinopla en 1453, día a día, y Estambul hasta 1520.
+  - Los sultanes: Mehmed II, Bayaceto II y su hermano Cem, Selim I, Solimán, y de Selim II a la muerte de Ibrahim (1566–1650).
+  - Alrededor del imperio: Skanderbeg, Valaquia y Moldavia, Hungría partida en tres, los últimos mamelucos, el Mediterráneo de Barbarroja a Lepanto y el kanato de Crimea.
+  - Síntesis del imperio entre 1451 y 1650.
+- Enlaces a estas páginas desde veintiocho anteriores y sección nueva «De 1450 a 1650» en la portada de Historia.
+- Corregida la edad de Matías Corvino en la página de Hungría: tenía catorce años al ser elegido rey.
+
 ## 0.126.0 · 31 de diciembre de 2026
 
 - Enciclopedia P16-I · Panoramas 1000–1450: 6 páginas (≈ 31.100 palabras) y 6 imágenes. Con esto queda cerrada la fase P16 (224 páginas).

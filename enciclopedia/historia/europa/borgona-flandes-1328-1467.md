@@ -19,7 +19,7 @@ ficha:
   Moneda común de los Países Bajos: el *vierlander*, 1433–1434
   Orden del Toisón de Oro: Brujas, 10 de enero de 1430
   Artistas: Melchior Broederlam, Claus Sluter, Jan van Eyck, Rogier van der Weyden; en la música, Binchois y Dufay
-relacionados: [historia-crisis-siglo-xiv, historia-guerra-cien-anos, historia-azincourt-troyes, historia-guerra-cien-anos-1431-1453, historia-revueltas-1300-1450, historia-francia-valois-1328-1461, historia-francia-capetos, historia-ciudades-comercio-medieval, historia-sacro-imperio-1250-1450, historia-arte-macabro, historia-romanico-gotico, historia-portugal-1325-1450]
+relacionados: [historia-crisis-siglo-xiv, historia-guerra-cien-anos, historia-azincourt-troyes, historia-guerra-cien-anos-1431-1453, historia-revueltas-1300-1450, historia-francia-valois-1328-1461, historia-francia-capetos, historia-ciudades-comercio-medieval, historia-sacro-imperio-1250-1450, historia-arte-macabro, historia-romanico-gotico, historia-portugal-1325-1450, historia-caida-constantinopla-1453]
 fuentes:
   - titulo: Blockmans, W. y Prevenier, W. (1999) · The Promised Lands. The Low Countries Under Burgundian Rule, 1369–1530. Filadelfia, University of Pennsylvania Press
     doi: 10.9783/9780812200706

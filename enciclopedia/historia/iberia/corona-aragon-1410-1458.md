@@ -20,7 +20,7 @@ ficha:
   Campesinos de remensa: unos 15.000–20.000 hogares en Cataluña
   Papas valencianos: Calixto III (Alfonso de Borja, 1455–1458)
   Fuentes principales: actas de Caspe, cartas de la reina María, Lorenzo Valla, Panormita, Zurita, Libro del sindicato remensa
-relacionados: [historia-peninsula-iberica-1031-1450, historia-corona-aragon-1276-1410, historia-castilla-1284-1454, historia-navarra-1035-1450, historia-avinon-cisma, historia-normandos-sicilia, historia-florencia-republica, historia-sefarad-1031-1450, historia-campesinos-aldea-medieval, historia-literatura-reinos-hispanicos, historia-arte-reinos-hispanicos, historia-portugal-1325-1450, historia-etiopia-1270-1450, historia-despues-de-la-peste, historia-hafsies-1229-1450]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-corona-aragon-1276-1410, historia-castilla-1284-1454, historia-navarra-1035-1450, historia-avinon-cisma, historia-normandos-sicilia, historia-florencia-republica, historia-sefarad-1031-1450, historia-campesinos-aldea-medieval, historia-literatura-reinos-hispanicos, historia-arte-reinos-hispanicos, historia-portugal-1325-1450, historia-etiopia-1270-1450, historia-despues-de-la-peste, historia-hafsies-1229-1450, historia-skanderbeg-albania]
 fuentes:
   - titulo: Ryder, A. (1990) · Alfonso the Magnanimous. King of Aragon, Naples, and Sicily, 1396–1458. Oxford, Clarendon Press
     doi: 10.1093/acprof:oso/9780198219545.001.0001

@@ -19,7 +19,7 @@ ficha:
   Catálogo: 1.018 estrellas, *Zij-i Sultani*, 1437
   Obra maestra del libro: Shahnama de Baisungur, Herat, 1430
   Lenguas: persa en la corte y la ciencia; turco chagatai en la poesía
-relacionados: [historia-timur, historia-mundo-mongol-1206-1450, historia-chagatai-moghulistan, historia-cultura-ilkanato, historia-cultura-yuan, historia-ilkanato, historia-mongolia-1368-1455, historia-ciencia-saber-abasi, historia-iran-asia-central-islamicos, historia-ming-1368-1450, historia-ciencia-islam-1000-1450, historia-turcomanos-1335-1467]
+relacionados: [historia-timur, historia-mundo-mongol-1206-1450, historia-chagatai-moghulistan, historia-cultura-ilkanato, historia-cultura-yuan, historia-ilkanato, historia-mongolia-1368-1455, historia-ciencia-saber-abasi, historia-iran-asia-central-islamicos, historia-ming-1368-1450, historia-ciencia-islam-1000-1450, historia-turcomanos-1335-1467, historia-estambul-1453-1520]
 fuentes:
   - titulo: Al-Kashi, Y. (h. 1421–1422) · Cartas a su padre desde Samarcanda
   - titulo: Giyaz al-Din Naqqash (1422) · Diario de la embajada a China, transmitido por Hafiz-i Abru
@@ -139,7 +139,7 @@ Murió en junio de **1429**, en el mismo observatorio. *No conocía los modales 
 :::debate ¿Para qué se quería?
 Ulug Beg hacía las tablas para el cielo de los astrólogos. En ellas hay un capítulo de horóscopos, como en todas. Se ha comparado su caso con el de otro rey astrónomo exactamente contemporáneo, **Sejong** de Corea (1418–1450), que hizo fabricar relojes, esferas y un alfabeto. **Il-Seong Nha** lo ha recordado en **2025**. A los dos les servía para mandar. Un rey tiene que saber qué hora es.
 
-La conclusión de que el islam abandonó después la ciencia no se sostiene con este ejemplo. **Ali Qushji** se fue a Estambul con las tablas, y las enseñó a los otomanos. Había escrito un tratado en el que defiende que la astronomía no necesita la física de Aristóteles, y que no hay prueba que impida que la Tierra gire. En la India se hizo en 1728 un observatorio entero copiando a Ulug Beg, con arcos de piedra. En Oxford se imprimió su catálogo en **1665**.
+La conclusión de que el islam abandonó después la ciencia no se sostiene con este ejemplo. **Ali Qushji** se fue a [[historia-estambul-1453-1520|Estambul]] con las tablas, y las enseñó a los otomanos. Había escrito un tratado en el que defiende que la astronomía no necesita la física de Aristóteles, y que no hay prueba que impida que la Tierra gire. En la India se hizo en 1728 un observatorio entero copiando a Ulug Beg, con arcos de piedra. En Oxford se imprimió su catálogo en **1665**.
 :::
 
 ## Octubre de 1449

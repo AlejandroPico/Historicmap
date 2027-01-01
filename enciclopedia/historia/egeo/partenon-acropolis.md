@@ -17,7 +17,7 @@ ficha:
   Medidas del Partenón: estilóbato de 69,5 × 30,9 m; 8 × 17 columnas dóricas de 10,4 m de altura
   Patrimonio: Patrimonio de la Humanidad (UNESCO, 1987)
   Obras: Atenea Partenos; friso de las Panateneas (≈ 160 m); 92 metopas; frontones del nacimiento de Atenea y de la disputa con Poseidón; cariátides
-relacionados: [historia-atenas-pericles, historia-pericles, historia-grecia-clasica, historia-democracia-ateniense, historia-guerras-medicas, historia-atenas-arcaica]
+relacionados: [historia-atenas-pericles, historia-pericles, historia-grecia-clasica, historia-democracia-ateniense, historia-guerras-medicas, historia-atenas-arcaica, historia-mehmed-ii]
 fuentes:
   - titulo: Plutarco · Vida de Pericles 12–14; Pausanias · Descripción de Grecia I, 22–28
     url: https://en.wikipedia.org/wiki/Parthenon
@@ -135,7 +135,7 @@ El Partenón se mantuvo casi intacto durante la Antigüedad. Alejandro dedicó e
 
 ### La mezquita y la explosión de 1687
 
-Tras la conquista otomana de Atenas (1456–1458), el Partenón se transformó en **mezquita**, con un minarete, y el Erecteion fue residencia del gobernador y, según algunos viajeros, harén. Los Propileos sirvieron de polvorín; a mediados del siglo XVII un rayo provocó la explosión de la pólvora almacenada en ellos. Durante la guerra entre Venecia y el Imperio otomano, el **26 de septiembre de 1687**, el ejército veneciano de **Francesco Morosini**, que sitiaba la Acrópolis, alcanzó con un proyectil de mortero el Partenón, que los otomanos usaban como polvorín y refugio. La explosión mató a unas trescientas personas, derribó la parte central de los muros de la cella y numerosas columnas de los lados largos y destruyó buena parte del friso y de las metopas. Morosini intentó después llevarse los caballos del frontón oeste, que se cayeron y se rompieron. Tras la retirada veneciana, se construyó una pequeña mezquita dentro de las ruinas.
+Tras [[historia-mehmed-ii|la conquista otomana de Atenas]] (1456–1458), el Partenón se transformó en **mezquita**, con un minarete, y el Erecteion fue residencia del gobernador y, según algunos viajeros, harén. Los Propileos sirvieron de polvorín; a mediados del siglo XVII un rayo provocó la explosión de la pólvora almacenada en ellos. Durante la guerra entre Venecia y el Imperio otomano, el **26 de septiembre de 1687**, el ejército veneciano de **Francesco Morosini**, que sitiaba la Acrópolis, alcanzó con un proyectil de mortero el Partenón, que los otomanos usaban como polvorín y refugio. La explosión mató a unas trescientas personas, derribó la parte central de los muros de la cella y numerosas columnas de los lados largos y destruyó buena parte del friso y de las metopas. Morosini intentó después llevarse los caballos del frontón oeste, que se cayeron y se rompieron. Tras la retirada veneciana, se construyó una pequeña mezquita dentro de las ruinas.
 
 ### Elgin y los mármoles
 

@@ -18,7 +18,7 @@ ficha:
   Monopolios: azúcar (hacia 1423), pimienta (1428–1429)
   Historiadores: al-Maqrizi, Ibn Hayar, al-Ayni, Ibn Taghribirdi
   Oficio más temido: el recaudador; seguido de cerca por los reclutas del sultán
-relacionados: [historia-mamelucos-1250-1382, historia-el-cairo-damasco, historia-timur, historia-ibn-jaldun, historia-peste-negra-islam-bizancio, historia-arabia-1000-1450, historia-yemen-1000-1450, historia-turcomanos-1335-1467, historia-timuridas-1405-1450, historia-sociedad-islam-1000-1450, historia-literatura-islam-1000-1450]
+relacionados: [historia-mamelucos-1250-1382, historia-el-cairo-damasco, historia-timur, historia-ibn-jaldun, historia-peste-negra-islam-bizancio, historia-arabia-1000-1450, historia-yemen-1000-1450, historia-turcomanos-1335-1467, historia-timuridas-1405-1450, historia-sociedad-islam-1000-1450, historia-literatura-islam-1000-1450, historia-mamelucos-1450-1517]
 fuentes:
   - titulo: Borsch, S. (2015) · Plague Depopulation and Irrigation Decay in Medieval Egypt. The Medieval Globe 1
     doi: 10.1515/9781942401018-008
@@ -105,7 +105,7 @@ Al final de su vida, con otra peste en la ciudad, le dio por pensar cosas. Pregu
 
 Lo que se escribía entonces era que todo iba a peor, y casi todos los historiadores hasta 1980 lo creyeron. Los sultanes eran unos brutos que compraban niños ya crecidos, y los reclutas, los ***yulban***, saqueaban las casas de los ministros cuando no les daban la carne.
 
-Los que miran ahora tienen dudas. Se escribió más que nunca. Se construyó en piedra, y mejor. En Alepo y en Damasco se abrieron mercados. Lo que era seguro en 1450 es que El Cairo era más pequeño que cien años antes, y que el sultán vivía de vender cosas y no de la tierra. El país siguió así hasta **1517**, otros setenta años.
+Los que miran ahora tienen dudas. Se escribió más que nunca. Se construyó en piedra, y mejor. En Alepo y en Damasco se abrieron mercados. Lo que era seguro en 1450 es que El Cairo era más pequeño que cien años antes, y que el sultán vivía de vender cosas y no de la tierra. El país siguió así [[historia-mamelucos-1450-1517|hasta **1517**]], otros setenta años.
 :::
 
 ## Los que lo apuntaban

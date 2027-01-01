@@ -375,9 +375,13 @@ Del **Cáucaso**, siete páginas: [[historia-armenia-georgia-600-1020|Armenia y 
 
 El panorama de esta fase es [[historia-panorama-1001-1450|la época de los mongoles y las ciudades (1001–1450)]], con los siglos [[historia-panorama-siglo-11-dc|XI]], [[historia-panorama-siglo-12-dc|XII]], [[historia-panorama-siglo-13-dc|XIII]], [[historia-panorama-siglo-14-dc|XIV]] y [[historia-panorama-siglo-15-dc|XV]].
 
+### De 1450 a 1650
+
+La fase se abre con los **otomanos**, y su página de entrada es [[historia-otomanos-1451-1650|el Imperio otomano, 1451–1650]]. Empiezan con [[historia-caida-constantinopla-1453|la caída de Constantinopla]], [[historia-mehmed-ii|Mehmed II]] y [[historia-estambul-1453-1520|la ciudad que se volvió a llenar]]. Alrededor están [[historia-skanderbeg-albania|Skanderbeg y Albania]] y [[historia-valaquia-moldavia-1450-1601|Valaquia y Moldavia, con Vlad y Esteban el Grande]]. Siguen [[historia-bayaceto-ii-cem|Bayaceto II y el príncipe Cem]], [[historia-selim-i|Selim I]], [[historia-mamelucos-1450-1517|los últimos mamelucos de Egipto]] y [[historia-soliman|Solimán]]. Las fronteras se cuentan en [[historia-hungria-otomana-1526-1606|Hungría entre dos imperios]], [[historia-mediterraneo-otomano-1500-1574|el Mediterráneo, de Barbarroja a Lepanto]] y [[historia-crimea-1441-1650|el kanato de Crimea]], y el siglo XVII en [[historia-otomanos-1566-1650|los sultanes que se quedaron en casa]].
+
 ### Lo que vendrá
 
-El plan de la Historia avanza por fases cronológicas. Están completas las del **3500 a. C. al 1450 d. C.**, con sus panoramas por siglo. Las siguientes recorrerán la expansión europea y la historia moderna y contemporánea, hasta el presente. Cada una añadirá sus **panoramas por siglo** y, al final, los **anales anuales**, que cubrirán como mínimo desde el 3000 a. C. hasta hoy.
+El plan de la Historia avanza por fases cronológicas. Están completas las del **3500 a. C. al 1450 d. C.**, con sus panoramas por siglo. Está empezada la que va de 1450 a 1650. Las siguientes recorrerán la expansión europea y la historia moderna y contemporánea, hasta el presente. Cada una añadirá sus **panoramas por siglo** y, al final, los **anales anuales**, que cubrirán como mínimo desde el 3000 a. C. hasta hoy.
 
 ## Principios de redacción
 

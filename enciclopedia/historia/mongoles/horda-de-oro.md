@@ -19,7 +19,7 @@ ficha:
   Religión: islam desde Uzbek (1313–1341); ortodoxos, armenios, católicos y judíos con privilegios
   Comercio: esclavos, pieles, caballos, trigo, pescado, sal, seda
   Desmembramiento: 1359–1380 y desde h. 1420; Kazán, Crimea, Sibir, Astracán; fin de la Gran Horda, 1502
-relacionados: [historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-conquistas-mongolas, historia-rus-1054-1462, historia-ilkanato, historia-chagatai-moghulistan, historia-timur, historia-viajeros-paz-mongola, historia-venecia-genova, historia-polonia-lituania, historia-bizancio-1204-1453, historia-jazaros, historia-cruzadas-siglo-xiii, historia-peste-negra, historia-mamelucos-1250-1382, historia-ibn-battuta]
+relacionados: [historia-mundo-mongol-1206-1450, historia-imperio-mongol-1227-1260, historia-conquistas-mongolas, historia-rus-1054-1462, historia-ilkanato, historia-chagatai-moghulistan, historia-timur, historia-viajeros-paz-mongola, historia-venecia-genova, historia-polonia-lituania, historia-bizancio-1204-1453, historia-jazaros, historia-cruzadas-siglo-xiii, historia-peste-negra, historia-mamelucos-1250-1382, historia-ibn-battuta, historia-crimea-1441-1650]
 fuentes:
   - titulo: Ibn Battuta (1355) · Rihla, viaje de 1332–1334
   - titulo: Al-Umari (h. 1345) · Los caminos de la mirada (Masalik al-absar)
@@ -171,7 +171,7 @@ Desde 1397 el amo fue un jefe de los mangit, **Edigu**, que tampoco era de sangr
 | **Uzbekos** de Abul Jair y **kazajos** | 1428 y h. 1465 | — |
 | **Gran Horda**, en Sarái | h. 1430 | La destruye el kan de Crimea, 1502 |
 
-**Ulug Muhammad**, echado de Sarái, capturó en 1445 al gran príncipe de Moscú y lo soltó por un rescate que nadie había visto, y terminó en Kazán. **Hayi Guiray**, con ayuda de los lituanos, se quedó Crimea. Un descendiente de otro hijo de Jochi, **Abul Jair**, se hizo con las estepas del este. A los suyos los llamaban *uzbekos*, se piensa que por el kan de cien años antes. Dos primos riñeron con él y se fueron a los pastos del Chu, y a aquellos les quedó *kazajo*, *el que se ha ido por libre*.
+**Ulug Muhammad**, echado de Sarái, capturó en 1445 al gran príncipe de Moscú y lo soltó por un rescate que nadie había visto, y terminó en Kazán. **Hayi Guiray**, con ayuda de los lituanos, [[historia-crimea-1441-1650|se quedó Crimea]]. Un descendiente de otro hijo de Jochi, **Abul Jair**, se hizo con las estepas del este. A los suyos los llamaban *uzbekos*, se piensa que por el kan de cien años antes. Dos primos riñeron con él y se fueron a los pastos del Chu, y a aquellos les quedó *kazajo*, *el que se ha ido por libre*.
 
 ![Minarete y edificios antiguos de piedra en una pradera](medios/historia-p16c/bolgar.jpg "Bolgar, junto al Volga, con el minarete rehecho y los mausoleos del siglo XIV. Foto: Alaexis, CC BY-SA 3.0.")
 

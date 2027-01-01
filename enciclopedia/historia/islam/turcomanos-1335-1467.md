@@ -18,7 +18,7 @@ ficha:
   Lenguas: turco y mongol en las tribus, persa en la corte, árabe, armenio, siríaco y kurdo en el campo
   Interrupción: las campañas de Timur, 1386–1405
   Cierre: batalla de Chapakchur, noviembre de 1467
-relacionados: [historia-ilkanato, historia-cultura-ilkanato, historia-timur, historia-timuridas-1405-1450, historia-otomanos-1402-1451, historia-literatura-islam-1000-1450, historia-arte-islam-1000-1450, historia-bagdad-1000-1258, historia-mamelucos-1382-1450, historia-mundo-islamico-1000-1450, historia-trebisonda-1204-1461, historia-georgia-1223-1450, historia-armenia-1045-1450]
+relacionados: [historia-ilkanato, historia-cultura-ilkanato, historia-timur, historia-timuridas-1405-1450, historia-otomanos-1402-1451, historia-literatura-islam-1000-1450, historia-arte-islam-1000-1450, historia-bagdad-1000-1258, historia-mamelucos-1382-1450, historia-mundo-islamico-1000-1450, historia-trebisonda-1204-1461, historia-georgia-1223-1450, historia-armenia-1045-1450, historia-mehmed-ii]
 fuentes:
   - titulo: Wing, P. (2016) · The Jalayirids. Dynastic State Formation in the Mongol Middle East. Edimburgo, Edinburgh University Press
     doi: 10.3366/edinburgh/9781474402255.001.0001

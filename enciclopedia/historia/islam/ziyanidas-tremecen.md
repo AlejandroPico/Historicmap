@@ -19,7 +19,7 @@ ficha:
   Puertos: Honein, Orán
   Comercio: oro y esclavos del Sudán, paños y plata de Europa, cobre y telas propias
   Fin de la dinastía: hacia 1554
-relacionados: [historia-merinies-1244-1465, historia-hafsies-1229-1450, historia-almohades, historia-ibn-jaldun, historia-mali-1235-1450, historia-corona-aragon-1276-1410, historia-magreb-ziries-hammadies-1000-1160, historia-religion-saber-islam-1000-1450, historia-mundo-islamico-1000-1450]
+relacionados: [historia-merinies-1244-1465, historia-hafsies-1229-1450, historia-almohades, historia-ibn-jaldun, historia-mali-1235-1450, historia-corona-aragon-1276-1410, historia-magreb-ziries-hammadies-1000-1160, historia-religion-saber-islam-1000-1450, historia-mundo-islamico-1000-1450, historia-mediterraneo-otomano-1500-1574]
 fuentes:
   - titulo: Dhina, A. (1984) · Les États de l’Occident musulman aux XIIIe, XIVe et XVe siècles. Argel, Office des Publications Universitaires
   - titulo: Dufourcq, C.-E. (1966) · L’Espagne catalane et le Maghrib aux XIIIe et XIVe siècles. París, Presses Universitaires de France

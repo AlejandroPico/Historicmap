@@ -17,7 +17,7 @@ ficha:
   Autoridades: gobernador, jueces, jefe de policía y muhtasib
   Barrios: calles sin salida con puerta, llamadas hara
   Monumentos conservados: varios cientos, en las dos ciudades
-relacionados: [historia-fatimies-egipto-1000-1171, historia-zenguies-ayubies-1127-1250, historia-mamelucos-1250-1382, historia-mamelucos-1382-1450, historia-sociedad-islam-1000-1450, historia-medicina-tecnica-islam-1000-1450, historia-peste-negra-islam-bizancio, historia-literatura-islam-1000-1450, historia-arte-islam-1000-1450]
+relacionados: [historia-fatimies-egipto-1000-1171, historia-zenguies-ayubies-1127-1250, historia-mamelucos-1250-1382, historia-mamelucos-1382-1450, historia-sociedad-islam-1000-1450, historia-medicina-tecnica-islam-1000-1450, historia-peste-negra-islam-bizancio, historia-literatura-islam-1000-1450, historia-arte-islam-1000-1450, historia-mamelucos-1450-1517, historia-selim-i]
 fuentes:
   - titulo: Raymond, A. (2000) · Cairo. Cambridge (Massachusetts), Harvard University Press
   - titulo: Behrens-Abouseif, D. (2007) · Cairo of the Mamluks. A History of the Architecture and Its Culture. Londres, I. B. Tauris

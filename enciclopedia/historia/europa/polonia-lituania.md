@@ -19,7 +19,7 @@ ficha:
   Lenguas: polaco, latín, alemán, ruteno (lengua escrita del gran ducado), lituano, yidis
   Batallas: Legnica (1241), Płowce (1331), Aguas Azules (1362), Vorskla (1399), Grunwald (1410)
   Fuentes principales: Galo Anónimo, Vicente Kadłubek, Janko de Czarnków, Jan Długosz, Pedro de Dusburg, Metrica de Lituania
-relacionados: [historia-rus-1054-1462, historia-hungria-1000-1450, historia-bohemia-premislidas, historia-sacro-imperio-1250-1450, historia-ordenes-militares, historia-judios-europa-medieval, historia-universidades-escolastica, historia-eslavos-siglos-vii-x, historia-europa-occidental-1000-1450, historia-conquistas-mongolas, historia-horda-de-oro, historia-peste-negra]
+relacionados: [historia-rus-1054-1462, historia-hungria-1000-1450, historia-bohemia-premislidas, historia-sacro-imperio-1250-1450, historia-ordenes-militares, historia-judios-europa-medieval, historia-universidades-escolastica, historia-eslavos-siglos-vii-x, historia-europa-occidental-1000-1450, historia-conquistas-mongolas, historia-horda-de-oro, historia-peste-negra, historia-crimea-1441-1650, historia-valaquia-moldavia-1450-1601]
 fuentes:
   - titulo: Galo Anónimo · Gesta principum Polonorum (≈ 1113–1117)
   - titulo: Pedro de Dusburg · Chronicon terrae Prussiae (1326)
@@ -123,7 +123,7 @@ Con los mongoles la Rus se había quedado sin jefes. **Gediminas** (1316–1341)
 
 En la colina estaba el castillo del duque, y abajo, tres ciudades. En una vivían los **alemanes**, con una iglesia de San Nicolás a la que podían ir sin que nadie los molestara. En otra, los **rusos**. En el valle, los lituanos y su templo. Dos franciscanos escribían las cartas en latín del duque. Cuando unos frailes se pusieron a insultar en público a los dioses del país, hacia **1341**, los mataron. En **1347** otros tres, pero ortodoxos y de la propia corte, Antonio, Juan y Eustacio, fueron ahorcados de un roble por no querer comer carne en Cuaresma. Se los venera allí mismo.
 
-Los lituanos **araban** con bueyes, vivían en caseríos sueltos, enterraban a los hombres con el arnés del caballo y eran buenos en la guerra de emboscadas. No tenían moneda. Pagaban con lingotes de plata del largo de un dedo. Vytautas fue acogiendo en Trakai a los que se le unían en la estepa. A unos cientos de familias de **tártaros** les dio tierras a cambio de servir a caballo, y sus descendientes tienen allí mezquitas de madera. A unas decenas de **caraítas** de Crimea, judíos que solo admiten la Biblia, los hizo guardias del castillo. Hablan todavía, unos pocos, una lengua turca, y en las casas de Trakai hay tres ventanas que dan a la calle. Una para Dios, otra para la familia, y otra, dicen, para el gran duque.
+Los lituanos **araban** con bueyes, vivían en caseríos sueltos, enterraban a los hombres con el arnés del caballo y eran buenos en la guerra de emboscadas. No tenían moneda. Pagaban con lingotes de plata del largo de un dedo. Vytautas fue acogiendo en Trakai a los que se le unían en la estepa. A unos cientos de familias de **tártaros** les dio tierras a cambio de servir a caballo, y sus descendientes tienen allí mezquitas de madera. A unas decenas de **caraítas** de [[historia-crimea-1441-1650|Crimea]], judíos que solo admiten la Biblia, los hizo guardias del castillo. Hablan todavía, unos pocos, una lengua turca, y en las casas de Trakai hay tres ventanas que dan a la calle. Una para Dios, otra para la familia, y otra, dicen, para el gran duque.
 
 ## La unión
 

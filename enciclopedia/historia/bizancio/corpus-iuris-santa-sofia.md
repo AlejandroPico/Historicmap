@@ -18,7 +18,7 @@ ficha:
   Hundimiento: 7 de mayo del 558; nueva dedicación, 24 de diciembre del 562
   Usos del edificio: catedral ortodoxa, católica (1204–1261), mezquita (1453–1934), museo (1935–2020), mezquita desde 2020
   Otras obras: San Vital y San Apolinar in Classe (Rávena), monasterio del Sinaí, San Sergio y San Baco
-relacionados: [historia-justiniano-teodora, historia-imperio-oriente-395-602, historia-ciencia-tecnica-derecho-romano, historia-cultura-arte-antiguedad-tardia, historia-ostrogodos-teodorico, historia-ruta-seda-siglos-i-vi, historia-severos, historia-constantino, historia-aristoteles, historia-axum-reino]
+relacionados: [historia-justiniano-teodora, historia-imperio-oriente-395-602, historia-ciencia-tecnica-derecho-romano, historia-cultura-arte-antiguedad-tardia, historia-ostrogodos-teodorico, historia-ruta-seda-siglos-i-vi, historia-severos, historia-constantino, historia-aristoteles, historia-axum-reino, historia-caida-constantinopla-1453, historia-estambul-1453-1520]
 fuentes:
   - titulo: Corpus iuris civilis (texto latino, The Latin Library)
     url: https://www.thelatinlibrary.com/justinian.html
@@ -189,7 +189,7 @@ La segunda cúpula se rompió dos veces. En el **989** cayó el lado oeste, que 
 
 Durante novecientos dieciséis años fue la iglesia de los emperadores. Allí se coronaban, allí se dejó en 1054 la excomunión que se suele tomar como fecha del cisma entre Roma y Constantinopla. Los mosaicos con figuras que se ven hoy, la Virgen del ábside, los emperadores arrodillados, la *Deesis*, son de entre el **867** y el siglo XIII. Los cruzados [[historia-cuarta-cruzada|la saquearon en **1204**]] y fue catedral latina hasta el 1261.
 
-El **29 de mayo de 1453**, día de la conquista otomana, **Mehmed II** entró, ordenó respetar el edificio y la convirtió en mezquita. Se le agregaron nicho de oración, púlpito, cuatro minaretes en tiempos distintos, escuela, biblioteca y tumbas de sultanes. Las figuras se fueron tapando poco a poco. Los viajeros del siglo XVII todavía veían algunas. En **1847–1849** los hermanos **Fossati**, suizos, la restauraron para el sultán **Abdülmecid**, destaparon los mosaicos, los dibujaron y los volvieron a cubrir. Los ocho grandes medallones con caligrafía, obra de **Kazasker Mustafa İzzet**, son de entonces.
+El **29 de mayo de 1453**, día de [[historia-caida-constantinopla-1453|la conquista otomana]], **Mehmed II** entró, ordenó respetar el edificio y la convirtió en mezquita. Se le agregaron nicho de oración, púlpito, cuatro minaretes en tiempos distintos, escuela, biblioteca y tumbas de sultanes. Las figuras se fueron tapando poco a poco. Los viajeros del siglo XVII todavía veían algunas. En **1847–1849** los hermanos **Fossati**, suizos, la restauraron para el sultán **Abdülmecid**, destaparon los mosaicos, los dibujaron y los volvieron a cubrir. Los ocho grandes medallones con caligrafía, obra de **Kazasker Mustafa İzzet**, son de entonces.
 
 En **1931** el Instituto Bizantino de **Thomas Whittemore** empezó a descubrirlos con permiso del gobierno. Un decreto del **24 de noviembre de 1934**, con la firma de Atatürk, hizo del edificio un **museo**, que abrió en febrero de 1935. En **1985** la Unesco inscribió la zona histórica de Estambul en la lista del patrimonio mundial.
 

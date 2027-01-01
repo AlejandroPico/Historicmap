@@ -17,7 +17,7 @@ ficha:
   Emperadores: "Alejo I (1204–1222), Manuel I (1238–1263), Juan II (1280–1297), Alejo II (1297–1330), Alejo III (1349–1390), Juan IV (1429–1459), David (1459–1461)"
   Economía: "aduana del camino de Tabriz, plata, avellanas, vino, alumbre"
   Fin: "15 de agosto de 1461"
-relacionados: [historia-bizancio-1204-1453, historia-cuarta-cruzada, historia-tamar-georgia-1184-1223, historia-georgia-1223-1450, historia-selyucidas-rum-1077-1308, historia-turcomanos-1335-1467, historia-otomanos-1402-1451, historia-venecia-genova, historia-ilkanato, historia-peste-negra]
+relacionados: [historia-bizancio-1204-1453, historia-cuarta-cruzada, historia-tamar-georgia-1184-1223, historia-georgia-1223-1450, historia-selyucidas-rum-1077-1308, historia-turcomanos-1335-1467, historia-otomanos-1402-1451, historia-venecia-genova, historia-ilkanato, historia-peste-negra, historia-mehmed-ii]
 fuentes:
   - titulo: Miller, W. (1926) · Trebizond. The Last Greek Empire. Londres, SPCK
   - titulo: Bryer, A. y Winfield, D. (1985) · The Byzantine Monuments and Topography of the Pontos. Washington, Dumbarton Oaks
@@ -91,7 +91,7 @@ En Constantinopla los llamaban *príncipes de los lazos*, como quien dice jefes 
 
 El tío de la novia, **David**, se creyó con eso protegido. Escribió al duque de Borgoña que entre todos echarían a los otomanos, y le ofrecía el título de rey de Jerusalén.
 
-**Mehmed II** había tomado Constantinopla en **1453**. En la primavera de **1461** salió hacia el este y no le dijo a nadie adónde iba. *Si lo supiera un pelo de mi barba, me lo arrancaría*, le contestó a un juez. Con él iba, en realidad de rehén, la madre de Uzun Hasan, **Sara**. Subían las montañas a pie, y ella le preguntó por qué pasaba tantas fatigas por aquella ciudad. *Madre, en la mano llevo la espada del islam*, le dijo.
+[[historia-mehmed-ii|**Mehmed II**]] había tomado Constantinopla en **1453**. En la primavera de **1461** salió hacia el este y no le dijo a nadie adónde iba. *Si lo supiera un pelo de mi barba, me lo arrancaría*, le contestó a un juez. Con él iba, en realidad de rehén, la madre de Uzun Hasan, **Sara**. Subían las montañas a pie, y ella le preguntó por qué pasaba tantas fatigas por aquella ciudad. *Madre, en la mano llevo la espada del islam*, le dijo.
 
 La flota llevaba allí un mes. El jefe del gobierno, **Jorge Amirutzes**, era primo de un visir otomano, y negoció. David abrió las puertas el **15 de agosto de 1461**, el mismo día en que [[historia-bizancio-1204-1453|los griegos habían recuperado Constantinopla]] doscientos años antes. A un tercio de los vecinos se los llevaron a la capital, a otro lo repartieron los soldados, y al resto se lo dejó fuera de las murallas.
 

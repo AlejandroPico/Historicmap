@@ -17,7 +17,7 @@ ficha:
   Ciudades mayores: El Cairo, Bagdad, Damasco, Tabriz, Isfahán, Nishapur, Merv, Konya, Fez, Túnez
   Califas: abasíes en Bagdad hasta 1258 y en El Cairo desde 1261; fatimíes hasta 1171; almohades y háfsidas en el Magreb
   Golpes: sequías del siglo XI, mongoles (1219–1260), peste (desde 1347), Timur (1386–1405)
-relacionados: [historia-panorama-1001-1450, historia-selyucidas-1037-1194, historia-mamelucos-1250-1382, historia-otomanos-1299-1402, historia-fatimies-egipto-1000-1171, historia-merinies-1244-1465, historia-ibn-jaldun, historia-ibn-battuta, historia-mundo-islamico-600-1000, historia-mundo-mongol-1206-1450, historia-africa-1000-1450, historia-asia-1000-1450, historia-cruzadas, historia-almohades, historia-peste-negra-islam-bizancio, historia-america-1000-1450, historia-armenia-1045-1450, historia-cilicia-armenia-1080-1375, historia-georgia-1008-1184]
+relacionados: [historia-panorama-1001-1450, historia-selyucidas-1037-1194, historia-mamelucos-1250-1382, historia-otomanos-1299-1402, historia-fatimies-egipto-1000-1171, historia-merinies-1244-1465, historia-ibn-jaldun, historia-ibn-battuta, historia-mundo-islamico-600-1000, historia-mundo-mongol-1206-1450, historia-africa-1000-1450, historia-asia-1000-1450, historia-cruzadas, historia-almohades, historia-peste-negra-islam-bizancio, historia-america-1000-1450, historia-armenia-1045-1450, historia-cilicia-armenia-1080-1375, historia-georgia-1008-1184, historia-otomanos-1451-1650]
 fuentes:
   - titulo: Hodgson, M. G. S. (1974) · The Venture of Islam 2. The Expansion of Islam in the Middle Periods. Chicago, University of Chicago Press
   - titulo: Peacock, A. C. S. (2015) · The Great Seljuk Empire. Edimburgo, Edinburgh University Press
@@ -148,7 +148,7 @@ Y el **mar** cambió de manos. En 1000 el Mediterráneo era de los barcos de Egi
 
 **Murad II** ha vuelto a su trono de mala gana y le quedan unos meses. Su hijo, que tiene dieciocho años, mira en Manisa planos de murallas. En **El Cairo** manda Jaqmaq, viejo y rezador. En **Herat** se están matando los nietos de Timur. **Jahan Shah**, en Tabriz, hace versos y espera. En **Fez** hay un sultán que no manda, y en **Túnez** uno que sí. **Granada** paga parias. En **La Meca** corre más dinero que nunca, por Yeda. En un puerto de **Yemen** unos derviches han descubierto que con los granos de un arbusto tostados no se duerme uno rezando.
 
-Ninguno sabe que son los últimos. Dentro de setenta años casi todo lo que hay en esa lista lo tendrán los otomanos, y lo que no, los hijos de un derviche de **Ardabil** que se harán llamar sahs. Se acabará la época en que cada ciudad tenía su rey.
+Ninguno sabe que son los últimos. Dentro de setenta años casi todo lo que hay en esa lista lo tendrán [[historia-otomanos-1451-1650|los otomanos]], y lo que no, los hijos de un derviche de **Ardabil** que se harán llamar sahs. Se acabará la época en que cada ciudad tenía su rey.
 
 :::linea-tiempo Cuatro siglos y medio
 1010 | *Libro de los reyes*

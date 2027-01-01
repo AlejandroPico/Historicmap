@@ -18,7 +18,7 @@ ficha:
   Territorios propios: Chipre (Temple, 1191–1192), Rodas (Hospital, 1310–1522), Prusia y Livonia (Teutónica)
   Supresión del Temple: concilio de Vienne, 22 de marzo de 1312
   Fuentes principales: regla del Temple, estatutos del Hospital, cartularios, actas del proceso, crónicas de Pedro de Dusburgo y Juan de Posilge
-relacionados: [historia-cruzadas, historia-estados-latinos-oriente, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-francia-capetos, historia-monarquia-papal, historia-avinon-cisma, historia-sacro-imperio-1250-1450, historia-reinos-cristianos-711-1035, historia-polonia-lituania, historia-castilla-leon-1157-1252, historia-portugal-1096-1325, historia-repoblacion-concejos-cortes, historia-camino-santiago, historia-nizaries-alamut]
+relacionados: [historia-cruzadas, historia-estados-latinos-oriente, historia-saladino-tercera-cruzada, historia-cruzadas-siglo-xiii, historia-francia-capetos, historia-monarquia-papal, historia-avinon-cisma, historia-sacro-imperio-1250-1450, historia-reinos-cristianos-711-1035, historia-polonia-lituania, historia-castilla-leon-1157-1252, historia-portugal-1096-1325, historia-repoblacion-concejos-cortes, historia-camino-santiago, historia-nizaries-alamut, historia-mediterraneo-otomano-1500-1574]
 fuentes:
   - titulo: Regla del Temple (1129 y siglos XII–XIII). Ed. H. de Curzon, 1886
   - titulo: Bernardo de Claraval · De laude novae militiae (≈ 1130)
@@ -171,7 +171,7 @@ Los hospitalarios entendieron el aviso. Mientras arrestaban a los otros, su maes
 
 La herencia del Temple tardó decenios en cobrarse y no llegó nunca completa. En Aragón se creó con ella la [[historia-corona-aragon-1276-1410|**orden de Montesa**]] (1317), y en [[historia-portugal-1096-1325|Portugal]] la de **Cristo** (1319), cuya cruz llevaban las velas de las naves de Vasco de Gama.
 
-En **1480** la isla resistió a los otomanos. En **1522** cayó ante Solimán después de seis meses, y Carlos V les dio **Malta** en 1530. Allí los encontró Napoleón. La orden sigue existiendo en Roma, tiene relaciones diplomáticas con más de cien Estados y lleva hospitales.
+En **1480** la isla resistió a los otomanos. En **1522** [[historia-mediterraneo-otomano-1500-1574|cayó ante Solimán]] después de seis meses, y Carlos V les dio **Malta** en 1530. Allí los encontró Napoleón. La orden sigue existiendo en Roma, tiene relaciones diplomáticas con más de cien Estados y lleva hospitales.
 
 ## Un país
 
