@@ -18,7 +18,7 @@ ficha:
   Aceh, en Sumatra: embajada de 1564–1566; llegan dos barcos
   Costa de Zanzíbar: Mir Ali Bey, 1586 y 1589
   La Kaaba: se derrumba en la riada de abril de 1630 y se rehace
-relacionados: [historia-otomanos-1451-1650, historia-selim-i, historia-soliman, historia-egipto-siria-otomanos-1517-1650, historia-ciencia-geografia-otomana-1451-1650, historia-sociedad-otomana-1451-1650, historia-gobierno-otomano-1451-1650, historia-otomanos-1566-1650, historia-mamelucos-1450-1517]
+relacionados: [historia-otomanos-1451-1650, historia-selim-i, historia-soliman, historia-egipto-siria-otomanos-1517-1650, historia-ciencia-geografia-otomana-1451-1650, historia-sociedad-otomana-1451-1650, historia-gobierno-otomano-1451-1650, historia-otomanos-1566-1650, historia-mamelucos-1450-1517, historia-portugal-1495-1557]
 fuentes:
   - titulo: Casale, G. (2010) · The Ottoman Age of Exploration. Oxford, Oxford University Press
     doi: 10.1093/acprof:oso/9780195377828.001.0001

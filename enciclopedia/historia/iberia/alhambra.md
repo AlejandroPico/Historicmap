@@ -20,7 +20,7 @@ ficha:
   Agua: Acequia Real, desde el Darro
   Protección: monumento desde 1870; Patrimonio Mundial desde 1984 (con el Albaicín, desde 1994)
   Conservadores decisivos: Leopoldo Torres Balbás (1923–1936)
-relacionados: [historia-granada-nazari, historia-cultura-al-andalus-1031-1450, historia-almohades, historia-taifas, historia-cordoba-medina-azahara, historia-arte-arquitectura-islamica-temprana, historia-romanico-gotico, historia-castilla-1284-1454]
+relacionados: [historia-granada-nazari, historia-cultura-al-andalus-1031-1450, historia-almohades, historia-taifas, historia-cordoba-medina-azahara, historia-arte-arquitectura-islamica-temprana, historia-romanico-gotico, historia-castilla-1284-1454, historia-guerra-granada-1482-1492, historia-reyes-catolicos]
 fuentes:
   - titulo: Ibn al-Jatib (1362–1370) · descripciones de la Alhambra y de la fiesta del Mawlid en Nufadat al-yirab (trad. parcial de E. García Gómez, 1988, Foco de antigua luz sobre la Alhambra. Madrid, Instituto Egipcio)
   - titulo: Puerta Vílchez, J. M. (2010) · Leer la Alhambra. Guía visual del monumento a través de sus inscripciones. Granada, Patronato de la Alhambra y Edilux
@@ -216,7 +216,7 @@ Por encima hubo otros palacios. De **Dar al-Arusa** hay cimientos. De los **Alij
 
 ### La casa de otros
 
-El **2 de enero de 1492** entraron los Reyes Católicos, y eso pertenece a otra página. Se instalaron allí, mandaron limpiar y reparar y hasta vistieron de moros. Su primera sepultura estuvo en la Alhambra, en un palacio nazarí convertido en convento. Su nieto **Carlos V** pasó en ella la luna de miel, en **1526**, encontró a los moros interesantes y la casa incómoda, y encargó al lado un palacio romano con un patio redondo, que se quedó sin techo hasta el siglo XX. Pagaron su obra los moriscos, para que los dejaran en paz. Algo consiguieron.
+El **2 de enero de 1492** entraron los Reyes Católicos, y eso pertenece a [[historia-guerra-granada-1482-1492|otra página]]. Se instalaron allí, mandaron limpiar y reparar y hasta vistieron de moros. Su primera sepultura estuvo en la Alhambra, en un palacio nazarí convertido en convento. Su nieto **Carlos V** pasó en ella la luna de miel, en **1526**, encontró a los moros interesantes y la casa incómoda, y encargó al lado un palacio romano con un patio redondo, que se quedó sin techo hasta el siglo XX. Pagaron su obra los moriscos, para que los dejaran en paz. Algo consiguieron.
 
 En **1590** explotó un taller de pólvora junto al Darro y reventó las ventanas del Mexuar y la Sala de los Mocárabes. En el XVIII, con el alcaide sin sueldo, vivían allí gitanos, soldados inválidos, gallinas y contrabandistas. Los franceses la limpiaron, plantaron un jardín en los Leones y en **septiembre de 1812**, al retirarse, volaron ocho torres. Un cabo de inválidos, **José García**, cortó las mechas de las demás. Tiene una placa.
 

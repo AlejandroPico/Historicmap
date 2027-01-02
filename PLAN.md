@@ -3,8 +3,8 @@
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
 - **Actualizado:** 2 de enero de 2027.
-- **Versión:** 0.128.0.
-- **Enciclopedia:** 1.407 páginas, ≈ 5,6 millones de palabras y ≈ 43.900 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Versión:** 0.129.0.
+- **Enciclopedia:** 1.421 páginas, ≈ 5,6 millones de palabras y ≈ 44.200 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 cerrada (224 páginas); P17 empezada (25 páginas) |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 cerrada (224 páginas); P17 empezada (39 páginas) |
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P17-B · Reyes Católicos, Monarquía Hispánica (Carlos V, Felipe II) y Portugal.
+**Siguiente paso:** P17-B, 2.ª parte · Carlos V, Felipe II y la unión con Portugal (1516–1598).
 
 ---
 
@@ -317,7 +317,9 @@ Cada fase histórica entrega para su intervalo:
 
 - [x] P17-A, 1.ª parte · Caída de Constantinopla e Imperio otomano 1451–1650 (0.127.0, 14 páginas: síntesis; la caída de Constantinopla, Estambul 1453–1520; Mehmed II, Bayaceto II y Cem, Selim I, Solimán, 1566–1650; Skanderbeg, Valaquia y Moldavia, Hungría 1526–1606, los mamelucos 1450–1517, el Mediterráneo 1500–1574, Crimea 1441–1650).
 - [x] P17-A, 2.ª parte · El Imperio otomano por dentro (0.128.0, 11 páginas: gobierno, ley y *timar*; ejército y jenízaros; el harén; minorías; sociedad, gremios y café; Sinan; artes y letras; ciencia y geógrafos; Egipto y Siria 1517–1650; Argel, Túnez y Trípoli 1516–1650; Arabia, el Yemen y el Índico 1517–1650).
-- [ ] P17-B · Reyes Católicos, Monarquía Hispánica (Carlos V, Felipe II), Portugal.
+- [x] P17-B, 1.ª parte · La península ibérica 1450–1521 y Portugal hasta 1557 (0.129.0, 14 páginas: síntesis 1450–1650; Enrique IV, Corona de Aragón 1458–1479, Navarra 1450–1530; Reyes Católicos, guerra de Granada, Inquisición, expulsión de los judíos, Canarias, el Gran Capitán, Juana, Fernando y Cisneros; Portugal 1438–1495 y 1495–1557; letras y arte 1450–1520).
+- [ ] P17-B, 2.ª parte · Carlos V, Comunidades y Germanías, Felipe II, Flandes, Portugal 1557–1580 y la unión, la Armada, moriscos y Alpujarras, consejos y hacienda, economía y plata.
+- [ ] P17-B, 3.ª parte · Felipe III y Felipe IV, Olivares, crisis de 1640, Siglo de Oro (letras, pintura, El Escorial, mística, Salamanca) y sociedad.
 - [ ] P17-C · Colón, exploraciones, conquista de México y Perú, intercambio colombino.
 - [ ] P17-D · Renacimiento, Reforma y Contrarreforma, Guerra de los Treinta Años.
 - [ ] P17-E · Ming, Japón Sengoku y Tokugawa, Mogoles (Babur, Akbar), Safávidas.

@@ -19,7 +19,7 @@ ficha:
   Final: bautismo forzoso en Castilla (1502), Navarra (1516) y la Corona de Aragón (1525–1526)
   Antecedente: '[[historia-sociedad-economia-al-andalus|La sociedad de al-Ándalus]]'
   Fuentes principales: cartas de capitulación, registros de la cancillería de Aragón, dictámenes de juristas, arqueología de cementerios
-relacionados: [historia-peninsula-iberica-1031-1450, historia-jaime-i, historia-corona-aragon-1276-1410, historia-corona-aragon-1410-1458, historia-navarra-1035-1450, historia-alfonso-x, historia-granada-nazari, historia-sefarad-1031-1450, historia-repoblacion-concejos-cortes, historia-arte-reinos-hispanicos, historia-sociedad-economia-al-andalus]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-jaime-i, historia-corona-aragon-1276-1410, historia-corona-aragon-1410-1458, historia-navarra-1035-1450, historia-alfonso-x, historia-granada-nazari, historia-sefarad-1031-1450, historia-repoblacion-concejos-cortes, historia-arte-reinos-hispanicos, historia-sociedad-economia-al-andalus, historia-guerra-granada-1482-1492, historia-peninsula-iberica-1450-1650]
 fuentes:
   - titulo: Harvey, L. P. (1990) · Islamic Spain, 1250 to 1500. Chicago, University of Chicago Press
     doi: 10.7208/chicago/9780226227740.001.0001
@@ -266,7 +266,7 @@ países: ESP
 34.063, -4.977 | Fez
 :::
 
-No aparecen en ningún mapa político. En [[@ARAGON 1300|1300]] el color de la Corona de Aragón cubre comarcas enteras donde el viernes era fiesta. En [[@CASTILE 1300|Castilla]] eran unas calles.
+No aparecen en ningún mapa político. Lo que pasó con los de Granada después de 1492 está en [[historia-guerra-granada-1482-1492|su página]]. En [[@ARAGON 1300|1300]] el color de la Corona de Aragón cubre comarcas enteras donde el viernes era fiesta. En [[@CASTILE 1300|Castilla]] eran unas calles.
 
 ## Importancia
 

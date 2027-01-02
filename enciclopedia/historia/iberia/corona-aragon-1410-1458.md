@@ -20,7 +20,7 @@ ficha:
   Campesinos de remensa: unos 15.000–20.000 hogares en Cataluña
   Papas valencianos: Calixto III (Alfonso de Borja, 1455–1458)
   Fuentes principales: actas de Caspe, cartas de la reina María, Lorenzo Valla, Panormita, Zurita, Libro del sindicato remensa
-relacionados: [historia-peninsula-iberica-1031-1450, historia-corona-aragon-1276-1410, historia-castilla-1284-1454, historia-navarra-1035-1450, historia-avinon-cisma, historia-normandos-sicilia, historia-florencia-republica, historia-sefarad-1031-1450, historia-campesinos-aldea-medieval, historia-literatura-reinos-hispanicos, historia-arte-reinos-hispanicos, historia-portugal-1325-1450, historia-etiopia-1270-1450, historia-despues-de-la-peste, historia-hafsies-1229-1450, historia-skanderbeg-albania]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-corona-aragon-1276-1410, historia-castilla-1284-1454, historia-navarra-1035-1450, historia-avinon-cisma, historia-normandos-sicilia, historia-florencia-republica, historia-sefarad-1031-1450, historia-campesinos-aldea-medieval, historia-literatura-reinos-hispanicos, historia-arte-reinos-hispanicos, historia-portugal-1325-1450, historia-etiopia-1270-1450, historia-despues-de-la-peste, historia-hafsies-1229-1450, historia-skanderbeg-albania, historia-peninsula-iberica-1450-1650, historia-corona-aragon-1458-1479, historia-gran-capitan-napoles-1494-1504, historia-reyes-catolicos]
 fuentes:
   - titulo: Ryder, A. (1990) · Alfonso the Magnanimous. King of Aragon, Naples, and Sicily, 1396–1458. Oxford, Clarendon Press
     doi: 10.1093/acprof:oso/9780198219545.001.0001
@@ -295,6 +295,6 @@ En el atlas, [[@ARAGON 1410|1410]] y [[@ARAGON 1443|1443]] son dos posesiones mu
 
 ## Importancia
 
-Con Caspe entró en Aragón la misma familia que reinaba en Castilla. Sesenta y siete años después un nieto de Fernando de Antequera, del mismo nombre, llevaba las dos coronas por matrimonio. No era el plan de nadie en 1412, y no habría ocurrido sin los nueve de Caspe.
+Con Caspe entró en Aragón la misma familia que reinaba en Castilla. Sesenta y siete años después [[historia-reyes-catolicos|un nieto de Fernando de Antequera]], del mismo nombre, llevaba las dos coronas por matrimonio. No era el plan de nadie en 1412, y no habría ocurrido sin los nueve de Caspe.
 
-De la aventura italiana quedaron tres siglos de virreyes en Nápoles y en Palermo, una manera de gobernar países distintos por medio de consejos, que copiarían los Austrias, y un palacio con un arco. En Valencia, el hospital de los locos. En los archivos de Gerona, los nombres de diez mil personas que no sabían firmar.
+De la aventura italiana quedaron [[historia-gran-capitan-napoles-1494-1504|tres siglos de virreyes en Nápoles]] y en Palermo, una manera de gobernar países distintos por medio de consejos, que copiarían los Austrias, y un palacio con un arco. En Valencia, el hospital de los locos. En los archivos de Gerona, los nombres de diez mil personas que no sabían firmar.

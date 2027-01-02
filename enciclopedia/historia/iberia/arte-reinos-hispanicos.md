@@ -18,7 +18,7 @@ ficha:
   Colección mayor de pintura mural románica: Museu Nacional d'Art de Catalunya, Barcelona
   Panorama europeo: '[[historia-romanico-gotico|El románico y el gótico]]'
   Antecedente: '[[historia-sociedad-arte-reinos-cristianos|El arte de los reinos cristianos hasta 1035]]'
-relacionados: [historia-peninsula-iberica-1031-1450, historia-romanico-gotico, historia-sociedad-arte-reinos-cristianos, historia-camino-santiago, historia-mudejares, historia-alhambra, historia-corona-aragon-1276-1410, historia-corona-aragon-1410-1458, historia-castilla-leon-1157-1252, historia-castilla-1284-1454, historia-navarra-1035-1450, historia-portugal-1325-1450]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-romanico-gotico, historia-sociedad-arte-reinos-cristianos, historia-camino-santiago, historia-mudejares, historia-alhambra, historia-corona-aragon-1276-1410, historia-corona-aragon-1410-1458, historia-castilla-leon-1157-1252, historia-castilla-1284-1454, historia-navarra-1035-1450, historia-portugal-1325-1450, historia-letras-arte-iberia-1450-1520]
 fuentes:
   - titulo: Yarza Luaces, J. (1979) · Arte y arquitectura en España, 500–1250. Madrid, Cátedra
   - titulo: Castiñeiras, M. (2017) · Catalan Panel Painting Around 1200, the Eastern Mediterranean and Byzantium, en Romanesque and the Mediterranean. Londres, Routledge
@@ -217,7 +217,7 @@ En **Barcelona**, **Lluís Borrassà** tuvo un taller con un esclavo tártaro, *
 
 ![Virgen entronizada con consejeros arrodillados](medios/historia-p16b2/dalmau-consellers.jpg "La *Verge dels Consellers*, de Lluís Dalmau, 1445. Barcelona, MNAC. Imagen: dominio público.")
 
-No gustó del todo. Tres años después otro cliente le exigió por contrato que pusiera oro. **Jaume Huguet**, que sabía dar a los santos cara de vecino, hizo carrera hasta 1492 con fondos de estuco dorado en relieve. Hacia **1450**, en Lisboa, trabajaba para el rey de Portugal **Nuno Gonçalves**, de quien queda un retrato colectivo de sesenta personas en seis tablas, muy quietas. No hay acuerdo sobre quién es ninguna de ellas.
+No gustó del todo. Tres años después otro cliente le exigió por contrato que pusiera oro. **Jaume Huguet**, que sabía dar a los santos cara de vecino, hizo carrera hasta 1492 con fondos de estuco dorado en relieve. Hacia **1450**, en Lisboa, trabajaba para el rey de Portugal [[historia-portugal-1438-1495|**Nuno Gonçalves**]], de quien queda un retrato colectivo de sesenta personas en seis tablas, muy quietas. No hay acuerdo sobre quién es ninguna de ellas.
 
 ## Tabla
 
@@ -291,6 +291,6 @@ Casi todo lo que se cita para el siglo XI está al norte de la línea que muestr
 
 ## Importancia
 
-Los libros de arte se dividen por países, y en este caso funciona mal. Quien pintó Sigena era inglés, el que trazó Toledo, probablemente francés, el yesero de Sevilla, de Granada. Lo que hubo aquí de particular fue la **elección**. Un cliente con dinero, en 1360, podía encargar una bóveda de crucería o un techo de estrellas, y a menudo pedía las dos cosas para el mismo edificio, una para la capilla y otra para el comedor.
+Los libros de arte se dividen por países, y en este caso funciona mal. También por siglos, y Bermejo, Guas y Gil de Siloé están en [[historia-letras-arte-iberia-1450-1520|la página que sigue]]. Quien pintó Sigena era inglés, el que trazó Toledo, probablemente francés, el yesero de Sevilla, de Granada. Lo que hubo aquí de particular fue la **elección**. Un cliente con dinero, en 1360, podía encargar una bóveda de crucería o un techo de estrellas, y a menudo pedía las dos cosas para el mismo edificio, una para la capilla y otra para el comedor.
 
 Hay también una historia posterior, la de lo que cada época ha querido salvar y dónde. Taüll está en Barcelona porque alguien lo quiso evitar a tiempo. Sigena, porque no quedó más remedio. Dentro de unos meses quizá haya que cambiar esta frase.

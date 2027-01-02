@@ -19,7 +19,7 @@ ficha:
   Cortes: León, 1188, con ciudadanos; reunidas con las de Castilla desde comienzos del siglo XIV
   Antecedentes: '[[historia-reinos-cristianos-711-1035|Los reinos cristianos]]'
   Fuentes principales: fueros, crónica de la población de Ávila, Becerro de las behetrías (1352), cuadernos de Cortes
-relacionados: [historia-peninsula-iberica-1031-1450, historia-leon-castilla-1037-1157, historia-castilla-leon-1157-1252, historia-alfonso-x, historia-castilla-1284-1454, historia-aragon-barcelona-1035-1213, historia-portugal-1096-1325, historia-mudejares, historia-camino-santiago, historia-ordenes-militares]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-leon-castilla-1037-1157, historia-castilla-leon-1157-1252, historia-alfonso-x, historia-castilla-1284-1454, historia-aragon-barcelona-1035-1213, historia-portugal-1096-1325, historia-mudejares, historia-camino-santiago, historia-ordenes-militares, historia-reyes-catolicos, historia-peninsula-iberica-1450-1650]
 fuentes:
   - titulo: Anónimo (h. 1190; trad. inglesa de J. F. Powers, 2000) · The Code of Cuenca. Municipal Law on the Twelfth-Century Castilian Frontier. Filadelfia, University of Pennsylvania Press
     doi: 10.9783/9781512806762

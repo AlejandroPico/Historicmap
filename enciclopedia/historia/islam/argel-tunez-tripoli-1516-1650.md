@@ -18,7 +18,7 @@ ficha:
   Cautivos: tal vez 35.000 a la vez entre todas las ciudades, hacia 1580–1680; muy discutido
   Moriscos llegados a Túnez: entre 60.000 y 80.000, hacia 1609–1614
   Incursiones lejanas: Islandia, 1627; Baltimore, en Irlanda, 1631
-relacionados: [historia-otomanos-1451-1650, historia-mediterraneo-otomano-1500-1574, historia-gobierno-otomano-1451-1650, historia-ejercito-otomano-1451-1650, historia-otomanos-1566-1650, historia-hafsies-1229-1450, historia-ziyanidas-tremecen, historia-sociedad-otomana-1451-1650]
+relacionados: [historia-otomanos-1451-1650, historia-mediterraneo-otomano-1500-1574, historia-gobierno-otomano-1451-1650, historia-ejercito-otomano-1451-1650, historia-otomanos-1566-1650, historia-hafsies-1229-1450, historia-ziyanidas-tremecen, historia-sociedad-otomana-1451-1650, historia-juana-fernando-cisneros-1504-1518, historia-guerra-granada-1482-1492]
 fuentes:
   - titulo: Garcés, M. A. (ed.) (2011) · An Early Modern Dialogue with Islam. Antonio de Sosa’s Topography of Algiers (1612). Notre Dame, University of Notre Dame Press
     doi: 10.2307/j.ctv19m6423

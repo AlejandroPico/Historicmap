@@ -1,5 +1,15 @@
 # Historial de versiones
 
+## 0.129.0 · 2 de enero de 2027
+
+- Enciclopedia P17-B, 1.ª parte · La península ibérica de 1450 a 1521, y Portugal hasta 1557: 14 páginas (≈ 28.000 palabras) y 87 imágenes.
+  - Síntesis de la península entre 1450 y 1650.
+  - Antes de la unión: Enrique IV y Juana; la Corona de Aragón y su guerra civil; Navarra hasta la conquista.
+  - Los Reyes Católicos y su tiempo: el gobierno, la guerra de Granada, la Inquisición, la expulsión de los judíos, la conquista de Canarias, el Gran Capitán en Nápoles, y Juana, Fernando y Cisneros.
+  - Portugal: de Alfonso V a Juan II, y de Manuel I a Juan III.
+  - Letras, imprenta y arte, 1450–1520.
+- Enlaces a estas páginas desde 24 anteriores y desde la portada de Historia.
+
 ## 0.128.0 · 2 de enero de 2027
 
 - Enciclopedia P17-A, 2.ª parte · El Imperio otomano por dentro, 1451–1650: 11 páginas (≈ 25.700 palabras) y 77 imágenes. Con esto queda cerrada P17-A (25 páginas).

@@ -17,7 +17,7 @@ ficha:
   Safed: 233 casas judías en 1525; 945 en 1567–1568
   Patriarcas: Constantinopla, Alejandría, Antioquía, Jerusalén; Peć, para los serbios, desde 1557; Moscú, reconocido en 1589
   Imprentas: hebrea, 1493 o 1504; armenia, 1567; griega, 1627
-relacionados: [historia-otomanos-1451-1650, historia-estambul-1453-1520, historia-bayaceto-ii-cem, historia-sefarad-1031-1450, historia-gobierno-otomano-1451-1650, historia-sociedad-otomana-1451-1650, historia-balcanes-1018-1459, historia-haren-otomano, historia-egipto-siria-otomanos-1517-1650, historia-mediterraneo-otomano-1500-1574]
+relacionados: [historia-otomanos-1451-1650, historia-estambul-1453-1520, historia-bayaceto-ii-cem, historia-sefarad-1031-1450, historia-gobierno-otomano-1451-1650, historia-sociedad-otomana-1451-1650, historia-balcanes-1018-1459, historia-haren-otomano, historia-egipto-siria-otomanos-1517-1650, historia-mediterraneo-otomano-1500-1574, historia-expulsion-judios-1492, historia-portugal-1495-1557]
 fuentes:
   - titulo: Braude, B. (ed.) (2014) · Christians and Jews in the Ottoman Empire. The Abridged Edition. Boulder, Lynne Rienner
     doi: 10.1515/9781685850753
@@ -59,7 +59,7 @@ En el siglo XIX, en los Balcanes, se escribió la historia al revés, como cuatr
 
 El Estado descubrió que aquel paño azul le iba bien. Desde principios del siglo XVI los **jenízaros** se vestían con él, y los judíos de Salónica pagaban en ropa sus impuestos. Era un buen trato. En **1576** una orden obligó a los pastores a venderles la lana a ellos antes que a nadie. Después hubo más jenízaros y la lana subió. De mil doscientas piezas al año se pasó a más de cuatro mil hacia **1620**, al mismo precio. Las familias se iban a Esmirna para no pagar. En **1637** fue a la capital el rabino **Judá Covo** con el encargo, los soldados dijeron que el paño era malo, y Murad IV lo mandó ahorcar.
 
-Había de todo lo demás, cargadores del puerto, pescadores, impresores, rabinos. La escuela grande, el **Talmud Torá**, tenía cientos de alumnos y enseñaba también latín y astronomía. Las mujeres guardaron los romances. En el siglo XX todavía cantaban en Salónica y en Sarajevo la muerte del príncipe don Juan, el hijo de los Reyes Católicos que los habían echado.
+Había de todo lo demás, cargadores del puerto, pescadores, impresores, rabinos. La escuela grande, el **Talmud Torá**, tenía cientos de alumnos y enseñaba también latín y astronomía. Las mujeres guardaron los romances. En el siglo XX todavía cantaban en Salónica y en Sarajevo la muerte del príncipe don Juan, el hijo de los Reyes Católicos [[historia-expulsion-judios-1492|que los habían echado]].
 
 ## La señora
 

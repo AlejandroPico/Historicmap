@@ -19,7 +19,7 @@ ficha:
   Prosa histórica: Estoria de España, cuatro grandes crónicas catalanas, Ayala, Fernão Lopes
   Antecedente: '[[historia-cultura-al-andalus-1031-1450|La cultura de al-Ándalus]]'
   Panorama europeo: '[[historia-literatura-medieval|La literatura medieval de Occidente]]'
-relacionados: [historia-peninsula-iberica-1031-1450, historia-literatura-medieval, historia-cid, historia-alfonso-x, historia-portugal-1096-1325, historia-portugal-1325-1450, historia-corona-aragon-1276-1410, historia-corona-aragon-1410-1458, historia-castilla-1284-1454, historia-sefarad-1031-1450, historia-mudejares, historia-universidades-escolastica, historia-camino-santiago]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-literatura-medieval, historia-cid, historia-alfonso-x, historia-portugal-1096-1325, historia-portugal-1325-1450, historia-corona-aragon-1276-1410, historia-corona-aragon-1410-1458, historia-castilla-1284-1454, historia-sefarad-1031-1450, historia-mudejares, historia-universidades-escolastica, historia-camino-santiago, historia-letras-arte-iberia-1450-1520, historia-enrique-iv-castilla]
 fuentes:
   - titulo: Deyermond, A. D. (1973) · Historia de la literatura española. 1. La Edad Media. Barcelona, Ariel
   - titulo: Riquer, M. de (1964) · Història de la literatura catalana. Barcelona, Ariel
@@ -262,6 +262,6 @@ Los colores del mapa no son las lenguas. En [[@CASTILE 1270|1270]] el rey de Cas
 
 ## Importancia
 
-Ninguna de aquellas lenguas era más que las otras en 1300. La que tenía más prestigio, la gallega, se dejó de escribir en Galicia, y siguió en Portugal con otro nombre. La que tenía mejor prosa, la catalana, perdió a sus lectores nobles en el siglo XVI. Lo que decidió no fue la literatura.
+Ninguna de aquellas lenguas era más que las otras en 1300. Las letras que vienen después, de Manrique a *La Celestina*, están en [[historia-letras-arte-iberia-1450-1520|otra página]]. La que tenía más prestigio, la gallega, se dejó de escribir en Galicia, y siguió en Portugal con otro nombre. La que tenía mejor prosa, la catalana, perdió a sus lectores nobles en el siglo XVI. Lo que decidió no fue la literatura.
 
 Lo que leyó Europa fue lo de Toledo. Durante cuatrocientos años en las facultades de medicina de Bolonia, París y Montpellier se estudió por el *Canon* tal como lo dejó Gerardo. El que lo tradujo no aparece en la portada. De los judíos que se lo iban diciendo en voz alta, conocemos, y con dudas, tres nombres.

@@ -18,7 +18,7 @@ ficha:
   Rebelión: Şahkulu, en Anatolia, 1511
   Obras: hospital y mezquita de Edirne (1484–1488), mezquita de Estambul (1501–1506)
   Hijos: Ahmed, Korkut, Selim
-relacionados: [historia-mehmed-ii, historia-selim-i, historia-otomanos-1451-1650, historia-estambul-1453-1520, historia-mamelucos-1450-1517, historia-valaquia-moldavia-1450-1601, historia-sefarad-1031-1450, historia-ordenes-militares, historia-turcomanos-1335-1467, historia-medicina-tecnica-islam-1000-1450, historia-minorias-otomanas-1453-1650]
+relacionados: [historia-mehmed-ii, historia-selim-i, historia-otomanos-1451-1650, historia-estambul-1453-1520, historia-mamelucos-1450-1517, historia-valaquia-moldavia-1450-1601, historia-sefarad-1031-1450, historia-ordenes-militares, historia-turcomanos-1335-1467, historia-medicina-tecnica-islam-1000-1450, historia-minorias-otomanas-1453-1650, historia-expulsion-judios-1492]
 fuentes:
   - titulo: Vatin, N. (1997) · Sultan Djem. Un prince ottoman dans l’Europe du XVe siècle d’après deux sources contemporaines. Ankara, Türk Tarih Kurumu
   - titulo: Har-El, S. (1995) · Struggle for Domination in the Middle East. The Ottoman-Mamluk War, 1485–91. Leiden, Brill
@@ -81,7 +81,7 @@ En **1952** apareció en Topkapi la traducción al turco de una carta de un inge
 
 ## Los que venían de España
 
-En **1492**, y luego en 1497, llegaron los judíos expulsados de Castilla, Aragón y Portugal ([[historia-sefarad-1031-1450|Sefarad]]). Otros muchos fueron a Fez, a Nápoles, a Navarra. En el Imperio pudieron desembarcar unas decenas de miles, seguramente menos de los que se suele decir. El sultán mandó a los gobernadores que no los echaran. Se instalaron en Estambul, en Edirne y sobre todo en **Salónica**, que se había quedado sin judíos cuando los llevaron a la capital, y que a los treinta años era [[historia-minorias-otomanas-1453-1650|una ciudad donde se hablaba castellano]].
+En **1492**, y luego en 1497, llegaron [[historia-expulsion-judios-1492|los judíos expulsados]] de Castilla, Aragón y Portugal ([[historia-sefarad-1031-1450|Sefarad]]). Otros muchos fueron a Fez, a Nápoles, a Navarra. En el Imperio pudieron desembarcar unas decenas de miles, seguramente menos de los que se suele decir. El sultán mandó a los gobernadores que no los echaran. Se instalaron en Estambul, en Edirne y sobre todo en **Salónica**, que se había quedado sin judíos cuando los llevaron a la capital, y que a los treinta años era [[historia-minorias-otomanas-1453-1650|una ciudad donde se hablaba castellano]].
 
 Se cuenta que Bayaceto dijo que cómo llamaban sabio a **Fernando**, que empobrecía su reino y enriquecía el suyo. La frase la escribió un rabino de Creta que no estaba delante. Se sabe, en cambio, que cerró sinagogas nuevas y que presionó a algunos para que se convirtieran. Las cosas mejoraron de verdad con su hijo y con su nieto. Lo que traían era útil. Sabían de paños, de medicina, de préstamos, de armas y de imprenta.
 

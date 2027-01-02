@@ -18,7 +18,7 @@ ficha:
   Rentas: tierra, monopolios, especias del mar Rojo, y cada vez más confiscaciones
   Obras: mausoleo de Qaitbay (1472–1474), fuerte de Alejandría (1477–1479), conjunto de al-Ghuri (1503–1505)
   Final: Marj Dabiq (24 de agosto de 1516) y Ridaniya (22 de enero de 1517)
-relacionados: [historia-mamelucos-1382-1450, historia-mamelucos-1250-1382, historia-selim-i, historia-bayaceto-ii-cem, historia-el-cairo-damasco, historia-peste-negra-islam-bizancio, historia-arabia-1000-1450, historia-yemen-1000-1450, historia-otomanos-1451-1650, historia-arte-islam-1000-1450, historia-egipto-siria-otomanos-1517-1650, historia-arabia-yemen-indico-otomano-1517-1650]
+relacionados: [historia-mamelucos-1382-1450, historia-mamelucos-1250-1382, historia-selim-i, historia-bayaceto-ii-cem, historia-el-cairo-damasco, historia-peste-negra-islam-bizancio, historia-arabia-1000-1450, historia-yemen-1000-1450, historia-otomanos-1451-1650, historia-arte-islam-1000-1450, historia-egipto-siria-otomanos-1517-1650, historia-arabia-yemen-indico-otomano-1517-1650, historia-guerra-granada-1482-1492, historia-portugal-1495-1557]
 fuentes:
   - titulo: Petry, C. F. (1993) · Twilight of Majesty. The Reigns of the Mamlūk Sultans al-Ashraf Qāytbāy and Qānṣūh al-Ghawrī in Egypt. Seattle, University of Washington Press
   - titulo: Petry, C. F. (1994) · Protectors or Praetorians? The Last Mamlūk Sultans and Egypt’s Waning as a Great Power. Albany, State University of New York Press

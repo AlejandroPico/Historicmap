@@ -22,7 +22,7 @@ ficha:
   Exportaciones: seda, azúcar, pasas, higos, almendras, loza dorada
   Predecesor: '[[historia-almohades|Almohades y terceras taifas]]'
   Fuentes principales: Ibn al-Jatib, Ibn Jaldún, crónicas castellanas, archivos de Barcelona y Génova, epigrafía de la Alhambra
-relacionados: [historia-peninsula-iberica-1031-1450, historia-almohades, historia-alhambra, historia-cultura-al-andalus-1031-1450, historia-castilla-leon-1157-1252, historia-alfonso-x, historia-castilla-1284-1454, historia-europa-occidental-1000-1450, historia-venecia-genova, historia-taifas, historia-mudejares, historia-corona-aragon-1276-1410, historia-portugal-1325-1450, historia-peste-negra-islam-bizancio, historia-merinies-1244-1465, historia-ibn-jaldun, historia-ziyanidas-tremecen]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-almohades, historia-alhambra, historia-cultura-al-andalus-1031-1450, historia-castilla-leon-1157-1252, historia-alfonso-x, historia-castilla-1284-1454, historia-europa-occidental-1000-1450, historia-venecia-genova, historia-taifas, historia-mudejares, historia-corona-aragon-1276-1410, historia-portugal-1325-1450, historia-peste-negra-islam-bizancio, historia-merinies-1244-1465, historia-ibn-jaldun, historia-ziyanidas-tremecen, historia-guerra-granada-1482-1492]
 fuentes:
   - titulo: Ibn al-Jatib (1363–1369; trad. de E. Molina López y J. M. Casciaro, 1998) · Historia de los reyes de la Alhambra (Al-Lamha al-badriyya). Granada, Universidad de Granada
   - titulo: Ibn Jaldún (h. 1400) · Kitab al-ibar e historia de su vida
@@ -48,7 +48,7 @@ En febrero de **1246** llevaba semanas lloviendo sobre el campamento de Fernando
 
 Había nacido en **Arjona**, a treinta kilómetros de allí, y también la había perdido. Sus vecinos lo recordaban labrando. Dos años después cumplió, y fue a **Sevilla** con quinientos jinetes a ayudar a los cristianos a quitársela a los musulmanes.
 
-A cambio le dejaron lo demás, las montañas que nadie había tomado todavía. Aquel arreglo de circunstancias, hecho para unos años, llegó hasta 1492. Esta página lo sigue hasta mediados del siglo XV; el final pertenece a otra época. La [[historia-alhambra|Alhambra]] tiene monografía aparte, igual que [[historia-cultura-al-andalus-1031-1450|la cultura andalusí]].
+A cambio le dejaron lo demás, las montañas que nadie había tomado todavía. Aquel arreglo de circunstancias, hecho para unos años, llegó hasta 1492. Esta página lo sigue hasta mediados del siglo XV; [[historia-guerra-granada-1482-1492|el final]] pertenece a otra época. La [[historia-alhambra|Alhambra]] tiene monografía aparte, igual que [[historia-cultura-al-andalus-1031-1450|la cultura andalusí]].
 
 :::clave
 Al deshacerse el poder almohade, Muhammad ibn al-Ahmar se proclamó en Arjona en 1232 y se instaló en Granada en 1238. Sobrevivió haciéndose vasallo de Castilla (1246), acogiendo a los musulmanes que huían de las conquistas y llamando a los meriníes de Fez cuando le convenía. En la batalla por el Estrecho (1275–1350) perdió Tarifa y Algeciras. Tuvo su mejor momento con Yusuf I y Muhammad V, mientras Castilla se mataba en su guerra civil. Desde 1408 vivió una sucesión de golpes de palacio, con cinco o seis pretendientes a la vez, y empezó a retroceder.
