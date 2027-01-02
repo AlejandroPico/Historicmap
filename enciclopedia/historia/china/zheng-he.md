@@ -17,7 +17,7 @@ ficha:
   Puertos más lejanos: Ormuz, Adén, La Meca, Mogadiscio, Brava, Malindi
   Testigos: Ma Huan, Fei Xin y Gong Zhen
   Inscripciones: Galle (1409), Liujiagang y Changle (1431)
-relacionados: [historia-ming-1368-1450, historia-economia-ciudades-song, historia-invasiones-mongolas-japon, historia-viajeros-paz-mongola, historia-timuridas-1405-1450, historia-costa-suajili-origenes, historia-portugal-1325-1450, historia-japon-muromachi, historia-estrechos-malaca-1000-1450, historia-sri-lanka-1000-1450, historia-java-majapahit-1000-1450, historia-tai-1200-1450, historia-costa-suajili-1050-1450, historia-arabia-1000-1450, historia-yemen-1000-1450]
+relacionados: [historia-ming-1368-1450, historia-economia-ciudades-song, historia-invasiones-mongolas-japon, historia-viajeros-paz-mongola, historia-timuridas-1405-1450, historia-costa-suajili-origenes, historia-portugal-1325-1450, historia-japon-muromachi, historia-estrechos-malaca-1000-1450, historia-sri-lanka-1000-1450, historia-java-majapahit-1000-1450, historia-tai-1200-1450, historia-costa-suajili-1050-1450, historia-arabia-1000-1450, historia-yemen-1000-1450, historia-arabia-yemen-indico-otomano-1517-1650]
 fuentes:
   - titulo: Ma Huan (1433; ed. 1451) · Visión completa de las costas del océano (Yingyai shenglan)
   - titulo: Dreyer, E. L. (2007) · Zheng He. China and the Oceans in the Early Ming Dynasty, 1405–1433. Nueva York, Pearson Longman

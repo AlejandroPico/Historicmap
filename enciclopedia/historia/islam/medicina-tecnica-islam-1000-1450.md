@@ -17,7 +17,7 @@ ficha:
   Farmacología: Ibn al-Baytar (muerto en 1248), unas 1.400 sustancias
   Ingeniería: al-Jazari, Libro de las máquinas ingeniosas, 1206
   Médicos: musulmanes, cristianos y judíos
-relacionados: [historia-ciencia-islam-1000-1450, historia-ciencia-saber-abasi, historia-zenguies-ayubies-1127-1250, historia-mamelucos-1250-1382, historia-el-cairo-damasco, historia-peste-negra-islam-bizancio, historia-cultura-al-andalus-1031-1450, historia-universidades-escolastica, historia-sociedad-islam-1000-1450, historia-mundo-islamico-1000-1450]
+relacionados: [historia-ciencia-islam-1000-1450, historia-ciencia-saber-abasi, historia-zenguies-ayubies-1127-1250, historia-mamelucos-1250-1382, historia-el-cairo-damasco, historia-peste-negra-islam-bizancio, historia-cultura-al-andalus-1031-1450, historia-universidades-escolastica, historia-sociedad-islam-1000-1450, historia-mundo-islamico-1000-1450, historia-ciencia-geografia-otomana-1451-1650]
 fuentes:
   - titulo: Pormann, P. E. y Savage-Smith, E. (2007) · Medieval Islamic Medicine. Edimburgo, Edinburgh University Press
     doi: 10.1515/9780748629244

@@ -2,9 +2,9 @@
 
 Documento único para saber **en qué punto está el proyecto y qué queda por hacer**. Lo puede leer el propietario o cualquier asistente que retome el trabajo. Cada casilla `[x]` está terminada y entregada; cada casilla `[ ]` está pendiente.
 
-- **Actualizado:** 1 de enero de 2027.
-- **Versión:** 0.127.0.
-- **Enciclopedia:** 1.396 páginas, ≈ 5,6 millones de palabras y ≈ 43.600 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
+- **Actualizado:** 2 de enero de 2027.
+- **Versión:** 0.128.0.
+- **Enciclopedia:** 1.407 páginas, ≈ 5,6 millones de palabras y ≈ 43.900 enlaces internos. Además, 178 unidades geológicas, 12.606 dirigentes y 2.423 entidades indexados.
 - **Documentos relacionados:**
   - [`enciclopedia/PLAN.md`](enciclopedia/PLAN.md): plan rector original, con el diagnóstico, la arquitectura y la norma editorial.
   - [`tareas.md`](tareas.md): historial detallado de tareas y continuidad.
@@ -28,11 +28,11 @@ Documento único para saber **en qué punto está el proyecto y qué queda por h
 | 1 · La Tierra antes de la vida compleja | P03–P04 | ✅ |
 | 2 · Fanerozoico y procesos | P05–P08 | ✅ |
 | 3 · Humanidad prehistórica | P09–P10 | ✅ |
-| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 cerrada (224 páginas); P17 empezada (14 páginas) |
+| 4 · Historia (3500 a. C.–2026) | P11–P21 | 🟡 P11 cerrada (147 páginas); P12 cerrada (86 páginas); P13 cerrada (128 páginas); P14 cerrada (98 páginas); P15 cerrada (84 páginas); P16 cerrada (224 páginas); P17 empezada (25 páginas) |
 | 5 · Cobertura total, temas y cierre | P22–P25 | ⬜ Pendiente |
 | Opcionales | PX1, PX2 | 🟡 PX2 empezada (1.ª parte) |
 
-**Siguiente paso:** P17-A, 2.ª parte · Imperio otomano: gobierno, sociedad, cultura y provincias.
+**Siguiente paso:** P17-B · Reyes Católicos, Monarquía Hispánica (Carlos V, Felipe II) y Portugal.
 
 ---
 
@@ -316,7 +316,7 @@ Cada fase histórica entrega para su intervalo:
 ### P17 · 1450–1650 🟡 (~260); posible división
 
 - [x] P17-A, 1.ª parte · Caída de Constantinopla e Imperio otomano 1451–1650 (0.127.0, 14 páginas: síntesis; la caída de Constantinopla, Estambul 1453–1520; Mehmed II, Bayaceto II y Cem, Selim I, Solimán, 1566–1650; Skanderbeg, Valaquia y Moldavia, Hungría 1526–1606, los mamelucos 1450–1517, el Mediterráneo 1500–1574, Crimea 1441–1650).
-- [ ] P17-A, 2.ª parte · Imperio otomano por dentro (~11): gobierno, ley y *timar*; ejército y jenízaros; el harén; minorías (patriarcado, sefardíes, armenios); sociedad, economía, gremios y café; Sinan y la arquitectura; artes del libro, İznik y letras; ciencia y geógrafos; Egipto y Siria otomanos; Argel, Túnez y Trípoli; Arabia, Yemen y el Índico otomano.
+- [x] P17-A, 2.ª parte · El Imperio otomano por dentro (0.128.0, 11 páginas: gobierno, ley y *timar*; ejército y jenízaros; el harén; minorías; sociedad, gremios y café; Sinan; artes y letras; ciencia y geógrafos; Egipto y Siria 1517–1650; Argel, Túnez y Trípoli 1516–1650; Arabia, el Yemen y el Índico 1517–1650).
 - [ ] P17-B · Reyes Católicos, Monarquía Hispánica (Carlos V, Felipe II), Portugal.
 - [ ] P17-C · Colón, exploraciones, conquista de México y Perú, intercambio colombino.
 - [ ] P17-D · Renacimiento, Reforma y Contrarreforma, Guerra de los Treinta Años.

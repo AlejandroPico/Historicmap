@@ -19,7 +19,7 @@ ficha:
   Chipre: Nicosia (9 de septiembre de 1570) y Famagusta (agosto de 1571)
   Lepanto: 7 de octubre de 1571; unas 210 galeras y 6 galeazas contra unas 230 galeras y otros barcos menores
   Muertos en Lepanto: quizá 25.000 otomanos y 7.500 cristianos; unos 12.000 galeotes liberados
-relacionados: [historia-soliman, historia-otomanos-1451-1650, historia-otomanos-1566-1650, historia-bayaceto-ii-cem, historia-selim-i, historia-ordenes-militares, historia-venecia-genova, historia-ziyanidas-tremecen, historia-hafsies-1229-1450, historia-caida-constantinopla-1453]
+relacionados: [historia-soliman, historia-otomanos-1451-1650, historia-otomanos-1566-1650, historia-bayaceto-ii-cem, historia-selim-i, historia-ordenes-militares, historia-venecia-genova, historia-ziyanidas-tremecen, historia-hafsies-1229-1450, historia-caida-constantinopla-1453, historia-argel-tunez-tripoli-1516-1650, historia-arabia-yemen-indico-otomano-1517-1650]
 fuentes:
   - titulo: Hess, A. C. (1972) · The Battle of Lepanto and Its Place in Mediterranean History. Past & Present 57, 53–73
     doi: 10.1093/past/57.1.53
@@ -53,7 +53,7 @@ En diciembre no les quedaba pólvora a unos ni ganas a los otros. Solimán les o
 
 Los castellanos habían ido tomando desde 1497 los puertos de África, **Melilla**, **Orán**, Bugía, Trípoli. En una roca delante de **Argel** hicieron un fuerte, el **Peñón**, a tiro de la ciudad. Los argelinos llamaron en **1516** a Oruç. Entró, se bañó con el señor que lo había llamado, lo ahogó en el baño y se quedó. A los dos años lo mataron los españoles cerca de **Tremecén** ([[historia-ziyanidas-tremecen|los ziyánidas]]). **Hızır** se vio solo, entre Carlos V y unos vecinos que no lo querían, y en **1519** mandó a Estambul una carta y le ofreció la ciudad a Selim. El sultán le envió dos mil jenízaros, cañones, permiso para reclutar y el nombre de **Hayreddin**, «el bien de la religión».
 
-En mayo de **1529** voló el Peñón y con las piedras unió la roca a la orilla. De ahí salió el puerto. Se llenó de renegados calabreses, corsos y mallorquines, de moriscos y de judíos, y de **cautivos**. Había unas veinticinco mil personas presas a mediados del siglo siguiente. Unas remaban, otras cuidaban huertos, y unas pocas escribían a casa pidiendo dinero. **Cervantes** estuvo allí cinco años, de 1575 a 1580. Lo de los corsarios de Argel, Túnez y Trípoli merece página propia, y la tendrá.
+En mayo de **1529** voló el Peñón y con las piedras unió la roca a la orilla. De ahí salió el puerto. Se llenó de renegados calabreses, corsos y mallorquines, de moriscos y de judíos, y de **cautivos**. Había unas veinticinco mil personas presas a mediados del siglo siguiente. Unas remaban, otras cuidaban huertos, y unas pocas escribían a casa pidiendo dinero. **Cervantes** estuvo allí cinco años, de 1575 a 1580. Lo de los corsarios de Argel, Túnez y Trípoli tiene [[historia-argel-tunez-tripoli-1516-1650|página propia]].
 
 En **1533** Solimán lo hizo ir a Estambul. Llegó con cuarenta barcos, con un regalo de doscientas muchachas y doscientos muchachos, leones y tejidos. Unos meses más tarde era almirante de todo. Se pasó el invierno en las **atarazanas**, y en el verano de **1534** arrasó la costa de Italia. En **Fondi** fue de noche a raptar a **Giulia Gonzaga**, la condesa más guapa del país, para mandársela al sultán. Se escapó en camisa a caballo. Al volver se quedó con **Túnez**.
 

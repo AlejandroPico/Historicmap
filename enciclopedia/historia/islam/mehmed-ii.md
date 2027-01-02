@@ -19,7 +19,7 @@ ficha:
   Fracasos: Belgrado (1456), Krujë (1466 y 1467), Moldavia (1475), Rodas (1480)
   Hijos: Bayaceto, Mustafá (m. 1474), Cem
   Retratos: óleo de Gentile Bellini (1480), medallas de Costanzo da Ferrara y de Bertoldo
-relacionados: [historia-caida-constantinopla-1453, historia-estambul-1453-1520, historia-otomanos-1451-1650, historia-otomanos-1402-1451, historia-bayaceto-ii-cem, historia-skanderbeg-albania, historia-valaquia-moldavia-1450-1601, historia-crimea-1441-1650, historia-trebisonda-1204-1461, historia-balcanes-1018-1459, historia-hungria-1000-1450, historia-venecia-genova, historia-turcomanos-1335-1467, historia-timuridas-1405-1450]
+relacionados: [historia-caida-constantinopla-1453, historia-estambul-1453-1520, historia-otomanos-1451-1650, historia-otomanos-1402-1451, historia-bayaceto-ii-cem, historia-skanderbeg-albania, historia-valaquia-moldavia-1450-1601, historia-crimea-1441-1650, historia-trebisonda-1204-1461, historia-balcanes-1018-1459, historia-hungria-1000-1450, historia-venecia-genova, historia-turcomanos-1335-1467, historia-timuridas-1405-1450, historia-gobierno-otomano-1451-1650, historia-ejercito-otomano-1451-1650, historia-haren-otomano, historia-ciencia-geografia-otomana-1451-1650]
 fuentes:
   - titulo: Babinger, F. (1978) · Mehmed the Conqueror and His Time. Princeton, Princeton University Press (1.ª ed. alemana, 1953)
   - titulo: İnalcık, H. (1960) · Mehmed the Conqueror (1432–1481) and His Time. Speculum 35, 408–427
@@ -45,7 +45,7 @@ Su padre le había puesto varios maestros, y ninguno podía con él. Le mandó u
 
 ## El orden de las cosas
 
-El día de su segunda subida al trono, en febrero de **1451**, mandó ahogar a su hermano pequeño. Más tarde lo hizo ley. En el código que lleva su nombre, el ***Kanunname***, se lee que *a cualquiera de mis hijos a quien le toque el sultanato le conviene matar a sus hermanos por el orden del mundo*, y que la mayoría de los ulemas lo permite. Hay quien sospecha que esa frase se añadió después. Se cumplió ciento cincuenta años.
+El día de su segunda subida al trono, en febrero de **1451**, mandó ahogar a su hermano pequeño. Más tarde lo hizo ley. En el código que lleva su nombre, el [[historia-gobierno-otomano-1451-1650|***Kanunname***]], se lee que *a cualquiera de mis hijos a quien le toque el sultanato le conviene matar a sus hermanos por el orden del mundo*, y que la mayoría de los ulemas lo permite. Hay quien sospecha que esa frase se añadió después. Se cumplió ciento cincuenta años.
 
 A **Halil Çandarlı**, el visir de su padre, lo ejecutó en el verano de 1453. Su familia había dado cuatro grandes visires, tenía tierras, amigos y opiniones. Los siguientes fueron **esclavos** suyos, educados en su palacio. El mejor, **Mahmud**, era un muchacho de la nobleza serbia y bizantina que habían capturado en un camino. Ganaba batallas, escribía poemas en persa, y ofrecía a sus invitados un arroz en el que había garbanzos de oro. Lo destituyó dos veces, y en **1474** lo mandó estrangular. La primera vez le tiraron la tienda encima, que era la manera de decírselo a un visir en campaña.
 
@@ -101,7 +101,7 @@ A los historiadores del siglo XIX les gustaba imaginarlo como a un Médici. Dije
 
 ## Lo que costaba
 
-Todos los años había campaña, y todos los años se pagaba a más soldados. Los **jenízaros** pasaron de cinco mil a unos diez mil. En su reinado cambió la moneda de plata, el ***akçe***, cinco o seis veces. Cada vez pesaba menos, y había que entregar las viejas con pérdida de una sexta parte. Unos inspectores registraban los equipajes para ver quién escondía. Arrendó a particulares la sal, el jabón, la cera y las minas. En los años setenta confiscó las tierras de más de **mil** pueblos y fundaciones piadosas, muchas de derviches y de familias viejas de Anatolia, con el argumento de que los papeles no estaban en regla.
+Todos los años había campaña, y todos los años se pagaba a más soldados. Los [[historia-ejercito-otomano-1451-1650|**jenízaros**]] pasaron de cinco mil a unos diez mil. En su reinado cambió la moneda de plata, el ***akçe***, cinco o seis veces. Cada vez pesaba menos, y había que entregar las viejas con pérdida de una sexta parte. Unos inspectores registraban los equipajes para ver quién escondía. Arrendó a particulares la sal, el jabón, la cera y las minas. En los años setenta confiscó las tierras de más de **mil** pueblos y fundaciones piadosas, muchas de derviches y de familias viejas de Anatolia, con el argumento de que los papeles no estaban en regla.
 
 Eso no se lo perdonaron. En las crónicas de aquellos años el sultán es un héroe y sus ministros unos ladrones, porque era lo que se podía escribir. **Aşıkpaşazade**, un derviche muy viejo que había estado en Kosovo, se queja una y otra vez de los que enseñaron al sultán a cobrar por todo.
 

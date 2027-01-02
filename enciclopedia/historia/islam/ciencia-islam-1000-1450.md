@@ -18,7 +18,7 @@ ficha:
   Astronomía sin ecuante: Urdi, al-Tusi, al-Shirazi, Ibn al-Shatir (1304–1375)
   Geografía: al-Idrisi (1154), Yaqut (1224–1228)
   Obras conservadas: decenas de miles de manuscritos, la mayoría sin estudiar
-relacionados: [historia-ciencia-saber-abasi, historia-medicina-tecnica-islam-1000-1450, historia-cultura-ilkanato, historia-timuridas-1405-1450, historia-religion-saber-islam-1000-1450, historia-cultura-al-andalus-1031-1450, historia-selyucidas-1037-1194, historia-gaznavies-guries-1030-1206, historia-ibn-jaldun, historia-mundo-islamico-1000-1450]
+relacionados: [historia-ciencia-saber-abasi, historia-medicina-tecnica-islam-1000-1450, historia-cultura-ilkanato, historia-timuridas-1405-1450, historia-religion-saber-islam-1000-1450, historia-cultura-al-andalus-1031-1450, historia-selyucidas-1037-1194, historia-gaznavies-guries-1030-1206, historia-ibn-jaldun, historia-mundo-islamico-1000-1450, historia-ciencia-geografia-otomana-1451-1650]
 fuentes:
   - titulo: Saliba, G. (2007) · Islamic Science and the Making of the European Renaissance. Cambridge (Massachusetts), MIT Press
     doi: 10.7551/mitpress/3981.001.0001

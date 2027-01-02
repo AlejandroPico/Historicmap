@@ -18,7 +18,7 @@ ficha:
   Vidrio: esmaltado y dorado, Siria y Egipto, 1200–1400
   Libro: los seis estilos de letra; pintura desde hacia 1200
   Textil: alfombras de Anatolia y de El Cairo; sedas con letras
-relacionados: [historia-arte-arquitectura-islamica-temprana, historia-selyucidas-1037-1194, historia-selyucidas-rum-1077-1308, historia-mamelucos-1250-1382, historia-merinies-1244-1465, historia-cultura-ilkanato, historia-timuridas-1405-1450, historia-turcomanos-1335-1467, historia-literatura-islam-1000-1450, historia-alhambra, historia-ciencia-islam-1000-1450, historia-mundo-islamico-1000-1450]
+relacionados: [historia-arte-arquitectura-islamica-temprana, historia-selyucidas-1037-1194, historia-selyucidas-rum-1077-1308, historia-mamelucos-1250-1382, historia-merinies-1244-1465, historia-cultura-ilkanato, historia-timuridas-1405-1450, historia-turcomanos-1335-1467, historia-literatura-islam-1000-1450, historia-alhambra, historia-ciencia-islam-1000-1450, historia-mundo-islamico-1000-1450, historia-sinan-arquitectura-otomana, historia-artes-letras-otomanas-1451-1650]
 fuentes:
   - titulo: Behrens-Abouseif, D. (2007) · Cairo of the Mamluks. A History of the Architecture and Its Culture. Londres, I. B. Tauris
     doi: 10.5040/9780755696536

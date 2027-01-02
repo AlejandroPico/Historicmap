@@ -18,7 +18,7 @@ ficha:
   Guerra Larga: 1593–1606
   Paz: Zsitvatorok, 11 de noviembre de 1606
   Reliquias en pie: baños de Buda, tumba de Gül Baba, mezquitas de Pécs, minarete de Eger
-relacionados: [historia-soliman, historia-otomanos-1451-1650, historia-otomanos-1566-1650, historia-hungria-1000-1450, historia-mehmed-ii, historia-valaquia-moldavia-1450-1601, historia-balcanes-1018-1459, historia-polonia-lituania]
+relacionados: [historia-soliman, historia-otomanos-1451-1650, historia-otomanos-1566-1650, historia-hungria-1000-1450, historia-mehmed-ii, historia-valaquia-moldavia-1450-1601, historia-balcanes-1018-1459, historia-polonia-lituania, historia-ejercito-otomano-1451-1650, historia-gobierno-otomano-1451-1650]
 fuentes:
   - titulo: Pálffy, G. (2021) · Hungary between Two Empires 1526–1711. Bloomington, Indiana University Press
     doi: 10.2307/j.ctv21hrjwj

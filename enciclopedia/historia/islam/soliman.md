@@ -19,7 +19,7 @@ ficha:
   Conquistas: Belgrado (1521), Rodas (1522), Bagdad (1534), Buda (1541), Adén y Yemen (1538–1547), Trípoli (1551)
   Fracasos: Viena (1529), Malta (1565)
   Seudónimo de poeta: *Muhibbi*, «el que ama»
-relacionados: [historia-selim-i, historia-otomanos-1451-1650, historia-hungria-otomana-1526-1606, historia-mediterraneo-otomano-1500-1574, historia-otomanos-1566-1650, historia-estambul-1453-1520, historia-valaquia-moldavia-1450-1601, historia-crimea-1441-1650, historia-mamelucos-1450-1517, historia-corpus-iuris-santa-sofia]
+relacionados: [historia-selim-i, historia-otomanos-1451-1650, historia-hungria-otomana-1526-1606, historia-mediterraneo-otomano-1500-1574, historia-otomanos-1566-1650, historia-estambul-1453-1520, historia-valaquia-moldavia-1450-1601, historia-crimea-1441-1650, historia-mamelucos-1450-1517, historia-corpus-iuris-santa-sofia, historia-gobierno-otomano-1451-1650, historia-haren-otomano, historia-sinan-arquitectura-otomana, historia-artes-letras-otomanas-1451-1650, historia-ciencia-geografia-otomana-1451-1650, historia-ejercito-otomano-1451-1650, historia-arabia-yemen-indico-otomano-1517-1650]
 fuentes:
   - titulo: Şahin, K. (2023) · Peerless among Princes. The Life and Times of Sultan Süleyman. Nueva York, Oxford University Press
     doi: 10.1093/oso/9780197531631.001.0001
@@ -92,7 +92,7 @@ Hacia **1550** ya no se hablaba de eso. **Kaya Şahin**, en la biografía de **2
 
 A los otomanos les hacían falta dos leyes. La **sharía** decía cómo se heredaba, se compraba y se rezaba, y no decía cuánto valía la multa por robar una gallina ni qué pagaba una colmena. Para eso los sultanes publicaban ***kanun***. Solimán hizo reunir los de sus antepasados, quitar las contradicciones y poner por escrito los de cada provincia. Se leían en la plaza. A un campesino se le cobraban veintidós monedas por la casa y la yunta y una parte de la cosecha, y si el señor se pasaba podía ir al juez, que era de fuera. Los registros de los juzgados están llenos de campesinos y de mujeres que iban.
 
-El que lo hizo encajar todo fue **Ebussuud**, el muftí de Estambul desde **1545** y durante veintinueve años. Era capaz de contestar mil consultas en un día, y contestaba con tres palabras. Si es lícito prestar con interés a una fundación piadosa, sí. Matar a los *kızılbaş*, sí. Bailar rezando, no.
+El que lo hizo encajar todo fue [[historia-gobierno-otomano-1451-1650|**Ebussuud**]], el muftí de Estambul desde **1545** y durante veintinueve años. Era capaz de contestar mil consultas en un día, y contestaba con tres palabras. Si es lícito prestar con interés a una fundación piadosa, sí. Matar a los *kızılbaş*, sí. Bailar rezando, no.
 
 También se compraron cargos y se subieron impuestos, y los escritores de cincuenta años después, que se quejaban de todo, situaron allí el comienzo de los males. **Rüstem**, el gran visir de los últimos años, dejó en su casa mil setecientos esclavos, dos mil novecientos caballos y ochocientos Coranes.
 
@@ -102,7 +102,7 @@ La habían cogido de niña o de joven los tártaros en **Rutenia**, que es el oe
 
 ![Retrato de una mujer con un tocado en punta, con joyas y un velo](medios/historia-p17a/sultana-rossa.jpg "*La Sultana Rossa*, del taller de Tiziano. Se la ha llamado retrato de Hürrem, a la que ningún pintor de fuera pudo ver. Sarasota, Museo Ringling. Imagen: dominio público.")
 
-La costumbre era que de cada esclava el sultán tuviera un solo hijo varón. Luego la madre se iba con él a la provincia, a educarlo. De Hürrem tuvo **cinco** y una hija, y no la mandó a ninguna parte. En **1534** la liberó y se **casó** con ella. *Ha pasado un acontecimiento de lo más extraordinario*, escribió un banquero genovés, y que se hablaba mucho de la boda y nadie sabía decir qué significaba. Se decía que lo había hechizado. Por primera vez una mujer del sultán vivía en el palacio donde se gobernaba. Le hacía llegar noticias a las campañas. *Mi señor, mi sultán*, le escribía, *tu ausencia ha encendido en mí un fuego que no se apaga*, y a renglón seguido que la peste había bajado y que hiciera caso a tal visir.
+[[historia-haren-otomano|La costumbre]] era que de cada esclava el sultán tuviera un solo hijo varón. Luego la madre se iba con él a la provincia, a educarlo. De Hürrem tuvo **cinco** y una hija, y no la mandó a ninguna parte. En **1534** la liberó y se **casó** con ella. *Ha pasado un acontecimiento de lo más extraordinario*, escribió un banquero genovés, y que se hablaba mucho de la boda y nadie sabía decir qué significaba. Se decía que lo había hechizado. Por primera vez una mujer del sultán vivía en el palacio donde se gobernaba. Le hacía llegar noticias a las campañas. *Mi señor, mi sultán*, le escribía, *tu ausencia ha encendido en mí un fuego que no se apaga*, y a renglón seguido que la peste había bajado y que hiciera caso a tal visir.
 
 Hizo una mezquita con hospital junto al **mercado de las esclavas**, y en **Jerusalén** un comedor que ha dado sopa cuatrocientos años.
 
@@ -167,6 +167,6 @@ En el atlas, [[@OTT 1525|el Imperio en 1525]] y [[@OTT 1566|en 1566]].
 
 Con él los otomanos se hicieron una idea de cómo tenía que ser el mundo, y ese mundo duró menos que la idea. Durante doscientos años, cada vez que algo iba mal, un escritor recomendaba volver a los tiempos de **Süleyman**. Se olvidaban de los motines, de las monedas rebajadas y de los príncipes.
 
-Su mezquita se terminó en **1557**. La hizo **Sinan**, y a su lado, en dos tumbas octogonales, están él y Hürrem. En 2011 una serie de televisión, *El siglo magnífico*, la vieron doscientos millones de personas en cuarenta y tantos países. El primer ministro turco protestó. Decía que sus antepasados se pasaban treinta años a caballo, y no en el harén. Había pasado diez.
+Su mezquita se terminó en **1557**. La hizo [[historia-sinan-arquitectura-otomana|**Sinan**]], y a su lado, en dos tumbas octogonales, están él y Hürrem. En 2011 una serie de televisión, *El siglo magnífico*, la vieron doscientos millones de personas en cuarenta y tantos países. El primer ministro turco protestó. Decía que sus antepasados se pasaban treinta años a caballo, y no en el harén. Había pasado diez.
 
 ![Interior de una mezquita con vidrieras, arcos rojos y blancos y lámparas en círculo](medios/historia-p17a/suleymaniye.jpg "Dentro de la mezquita de Solimán. Foto: Robert Prazeres, CC BY-SA 4.0.")

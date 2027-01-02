@@ -18,7 +18,7 @@ ficha:
   Hundimiento: 7 de mayo del 558; nueva dedicación, 24 de diciembre del 562
   Usos del edificio: catedral ortodoxa, católica (1204–1261), mezquita (1453–1934), museo (1935–2020), mezquita desde 2020
   Otras obras: San Vital y San Apolinar in Classe (Rávena), monasterio del Sinaí, San Sergio y San Baco
-relacionados: [historia-justiniano-teodora, historia-imperio-oriente-395-602, historia-ciencia-tecnica-derecho-romano, historia-cultura-arte-antiguedad-tardia, historia-ostrogodos-teodorico, historia-ruta-seda-siglos-i-vi, historia-severos, historia-constantino, historia-aristoteles, historia-axum-reino, historia-caida-constantinopla-1453, historia-estambul-1453-1520]
+relacionados: [historia-justiniano-teodora, historia-imperio-oriente-395-602, historia-ciencia-tecnica-derecho-romano, historia-cultura-arte-antiguedad-tardia, historia-ostrogodos-teodorico, historia-ruta-seda-siglos-i-vi, historia-severos, historia-constantino, historia-aristoteles, historia-axum-reino, historia-caida-constantinopla-1453, historia-estambul-1453-1520, historia-sinan-arquitectura-otomana]
 fuentes:
   - titulo: Corpus iuris civilis (texto latino, The Latin Library)
     url: https://www.thelatinlibrary.com/justinian.html

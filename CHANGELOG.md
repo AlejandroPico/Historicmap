@@ -1,5 +1,14 @@
 # Historial de versiones
 
+## 0.128.0 · 2 de enero de 2027
+
+- Enciclopedia P17-A, 2.ª parte · El Imperio otomano por dentro, 1451–1650: 11 páginas (≈ 25.700 palabras) y 77 imágenes. Con esto queda cerrada P17-A (25 páginas).
+  - Cómo se mandaba: el gobierno, los jueces y la tierra; los jenízaros y el ejército; el harén.
+  - Cómo se vivía: judíos, griegos y armenios; gremios, esclavos, baños y café.
+  - Lo que se hizo: Sinan y sus mezquitas; la letra, los azulejos de İznik, las alfombras y la poesía; la ciencia y los mapas, de Ali Qushji a Evliya Çelebi.
+  - Las provincias: Egipto y Siria; Argel, Túnez y Trípoli; La Meca, el Yemen y el Índico.
+- Enlaces a estas páginas desde veintisiete anteriores y desde la portada de Historia.
+
 ## 0.127.0 · 1 de enero de 2027
 
 - Enciclopedia P17-A, 1.ª parte · Caída de Constantinopla e Imperio otomano, 1451–1650: 14 páginas (≈ 34.500 palabras) y 78 imágenes. Empieza la fase P17 (1450–1650).

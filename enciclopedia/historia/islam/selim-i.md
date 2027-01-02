@@ -18,7 +18,7 @@ ficha:
   Conquistas: este de Anatolia y norte de Irak (1514–1517), Siria (1516), Egipto (1517); La Meca y Medina, por sumisión
   Superficie: el Imperio creció cerca de un 70 %
   Lengua de sus versos: persa
-relacionados: [historia-bayaceto-ii-cem, historia-soliman, historia-mamelucos-1450-1517, historia-otomanos-1451-1650, historia-turcomanos-1335-1467, historia-el-cairo-damasco, historia-arabia-1000-1450, historia-crimea-1441-1650, historia-mediterraneo-otomano-1500-1574]
+relacionados: [historia-bayaceto-ii-cem, historia-soliman, historia-mamelucos-1450-1517, historia-otomanos-1451-1650, historia-turcomanos-1335-1467, historia-el-cairo-damasco, historia-arabia-1000-1450, historia-crimea-1441-1650, historia-mediterraneo-otomano-1500-1574, historia-egipto-siria-otomanos-1517-1650, historia-arabia-yemen-indico-otomano-1517-1650, historia-ciencia-geografia-otomana-1451-1650]
 fuentes:
   - titulo: Çıpa, H. E. (2017) · The Making of Selim. Succession, Legitimacy, and Memory in the Early Modern Ottoman World. Bloomington, Indiana University Press
     doi: 10.2307/j.ctt2005tzx
@@ -143,6 +143,6 @@ En el atlas, [[@OTT 1513|el Imperio en 1513]] y [[@OTT 1520|en 1520]], con [[@SA
 
 ## Importancia
 
-El Imperio de su padre era de los Balcanes y de Anatolia, con tantos cristianos como musulmanes. El que dejó a [[historia-soliman|Solimán]] tenía El Cairo, Damasco, Alepo, Jerusalén y las rutas de la peregrinación. Solo Egipto mandaba a Estambul, después de pagar lo suyo, medio millón de monedas de oro al año. Llegaron juristas árabes, que sabían mucho más que los turcos y se lo hacían notar.
+El Imperio de su padre era de los Balcanes y de Anatolia, con tantos cristianos como musulmanes. El que dejó a [[historia-soliman|Solimán]] tenía El Cairo, Damasco, Alepo, Jerusalén y [[historia-arabia-yemen-indico-otomano-1517-1650|las rutas de la peregrinación]]. [[historia-egipto-siria-otomanos-1517-1650|Solo Egipto]] mandaba a Estambul, después de pagar lo suyo, medio millón de monedas de oro al año. Llegaron juristas árabes, que sabían mucho más que los turcos y se lo hacían notar.
 
 El mapa que dibujó en el este sigue ahí. Los kurdos quedaron partidos entre dos países, y los **alevíes** de Turquía, que descienden en buena parte de los *kızılbaş*, no le perdonan. Cuando en 2013 el Gobierno anunció que el tercer puente sobre el Bósforo se llamaría **Yavuz Sultan Selim**, salieron a protestar.

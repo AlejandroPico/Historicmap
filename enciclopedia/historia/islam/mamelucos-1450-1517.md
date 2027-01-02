@@ -18,7 +18,7 @@ ficha:
   Rentas: tierra, monopolios, especias del mar Rojo, y cada vez más confiscaciones
   Obras: mausoleo de Qaitbay (1472–1474), fuerte de Alejandría (1477–1479), conjunto de al-Ghuri (1503–1505)
   Final: Marj Dabiq (24 de agosto de 1516) y Ridaniya (22 de enero de 1517)
-relacionados: [historia-mamelucos-1382-1450, historia-mamelucos-1250-1382, historia-selim-i, historia-bayaceto-ii-cem, historia-el-cairo-damasco, historia-peste-negra-islam-bizancio, historia-arabia-1000-1450, historia-yemen-1000-1450, historia-otomanos-1451-1650, historia-arte-islam-1000-1450]
+relacionados: [historia-mamelucos-1382-1450, historia-mamelucos-1250-1382, historia-selim-i, historia-bayaceto-ii-cem, historia-el-cairo-damasco, historia-peste-negra-islam-bizancio, historia-arabia-1000-1450, historia-yemen-1000-1450, historia-otomanos-1451-1650, historia-arte-islam-1000-1450, historia-egipto-siria-otomanos-1517-1650, historia-arabia-yemen-indico-otomano-1517-1650]
 fuentes:
   - titulo: Petry, C. F. (1993) · Twilight of Majesty. The Reigns of the Mamlūk Sultans al-Ashraf Qāytbāy and Qānṣūh al-Ghawrī in Egypt. Seattle, University of Washington Press
   - titulo: Petry, C. F. (1994) · Protectors or Praetorians? The Last Mamlūk Sultans and Egypt’s Waning as a Great Power. Albany, State University of New York Press
@@ -151,4 +151,4 @@ En el atlas, [[@MAMLUKS 1490|los mamelucos en 1490]] y [[@MAMLUKS 1516|en 1516]]
 
 Suelen contarse aquellos años como los de una casa que se cae, y en parte porque **Ibn Iyas**, que los vivió, los contaba así. Pero el sultanato derrotó a los otomanos en 1486 y en 1488, y a su gente de letras no la igualaba nadie. Le faltaban soldados, dinero y barcos, y al lado le había crecido un Estado que tenía las tres cosas.
 
-Hayır Bey perdonó a los mamelucos que quedaban, a cambio de que se afeitaran la barba y se vistieran a la turca. A los diez años volvían a mandar en los pueblos, y dos siglos después en todo. A los nietos de sus nietos los encontró **Napoleón** en 1798, a caballo, con las mismas sillas, al pie de las pirámides.
+Hayır Bey perdonó a los mamelucos que quedaban, a cambio de que se afeitaran la barba y se vistieran a la turca. [[historia-egipto-siria-otomanos-1517-1650|A los diez años volvían a mandar]] en los pueblos, y dos siglos después en todo. A los nietos de sus nietos los encontró **Napoleón** en 1798, a caballo, con las mismas sillas, al pie de las pirámides.

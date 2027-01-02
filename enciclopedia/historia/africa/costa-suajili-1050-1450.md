@@ -19,7 +19,7 @@ ficha:
   Exportaciones: oro, marfil, hierro, mangle, ámbar gris, esclavos
   Dinastías de Kilwa: shirazíes (h. 1000–1277) y mahdalíes (desde h. 1277)
   Moneda: cobre en Kilwa; plata y cobre en Shanga y Pemba; oro, muy poco
-relacionados: [historia-costa-suajili-origenes, historia-africa-1000-1450, historia-gran-zimbabue, historia-mapungubwe, historia-africa-central-grandes-lagos-1000-1450, historia-cuerno-islamico-1000-1450, historia-zheng-he, historia-vida-mali-siglo-xiv, cultura-bantues-orientales-y-australes-swahilis-y-gran-zimbabue, historia-ibn-battuta, historia-yemen-1000-1450, historia-arabia-1000-1450]
+relacionados: [historia-costa-suajili-origenes, historia-africa-1000-1450, historia-gran-zimbabue, historia-mapungubwe, historia-africa-central-grandes-lagos-1000-1450, historia-cuerno-islamico-1000-1450, historia-zheng-he, historia-vida-mali-siglo-xiv, cultura-bantues-orientales-y-australes-swahilis-y-gran-zimbabue, historia-ibn-battuta, historia-yemen-1000-1450, historia-arabia-1000-1450, historia-arabia-yemen-indico-otomano-1517-1650]
 fuentes:
   - titulo: Wynne-Jones, S. y LaViolette, A. (eds.) (2018) · The Swahili World. Londres, Routledge
     doi: 10.4324/9781315691459
