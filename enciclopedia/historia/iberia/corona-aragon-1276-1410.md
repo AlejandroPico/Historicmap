@@ -20,7 +20,7 @@ ficha:
   Exportaciones: paños, coral, azafrán, loza, cueros, esclavos
   Numeración: los reyes Pedro y Alfonso se cuentan aquí al modo aragonés; ellos y los historiadores catalanes les dan un número menos
   Fuentes principales: crónicas de Desclot, Muntaner y Pedro el Ceremonioso; Archivo de la Corona de Aragón
-relacionados: [historia-peninsula-iberica-1031-1450, historia-jaime-i, historia-corona-aragon-1410-1458, historia-aragon-barcelona-1035-1213, historia-normandos-sicilia, historia-bizancio-1204-1453, historia-venecia-genova, historia-mudejares, historia-sefarad-1031-1450, historia-castilla-1284-1454, historia-literatura-reinos-hispanicos, historia-arte-reinos-hispanicos, historia-avinon-cisma, historia-repoblacion-concejos-cortes, historia-viajeros-paz-mongola, historia-mansa-musa, historia-peste-negra, historia-peste-negra-testigos, historia-despues-de-la-peste, historia-hafsies-1229-1450, historia-ziyanidas-tremecen, historia-canarias-conquista-1402-1496]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-jaime-i, historia-corona-aragon-1410-1458, historia-aragon-barcelona-1035-1213, historia-normandos-sicilia, historia-bizancio-1204-1453, historia-venecia-genova, historia-mudejares, historia-sefarad-1031-1450, historia-castilla-1284-1454, historia-literatura-reinos-hispanicos, historia-arte-reinos-hispanicos, historia-avinon-cisma, historia-repoblacion-concejos-cortes, historia-viajeros-paz-mongola, historia-mansa-musa, historia-peste-negra, historia-peste-negra-testigos, historia-despues-de-la-peste, historia-hafsies-1229-1450, historia-ziyanidas-tremecen, historia-canarias-conquista-1402-1496, historia-aragon-antonio-perez]
 fuentes:
   - titulo: Pedro IV (h. 1375–1386; trad. inglesa de M. y J. N. Hillgarth, 1980) · Pere III of Catalonia. Chronicle. Toronto, Pontifical Institute of Mediaeval Studies
   - titulo: Muntaner, R. (h. 1325–1328) · Crònica
@@ -163,7 +163,7 @@ En **1347**, sin hijos varones, nombró heredera a su hija **Constanza**. Los he
 
 La peste lo salvó. Los unionistas lo dejaron marcharse. El **21 de julio de 1348**, en **Épila**, los suyos los destrozaron. En octubre, en el convento de los dominicos de Zaragoza, rompió los privilegios con el puñal, con tanta furia que se cortó la mano. *Fuero que permite a los vasallos elegir rey, sangre de rey ha de costar*, habría dicho. En diciembre tomó Valencia. Quería sembrar el solar de sal, y lo convencieron de que no. Al barbero lo ahorcaron. A unos cuantos les hizo beber el **metal** fundido de la campana con que los llamaban a reunirse. *Era cosa justa que los que la habían hecho bebieran de su licor.* Está en su crónica.
 
-No volvió atrás del todo. Confirmó el Privilegio General, y desde entonces el **Justicia** ganó autoridad. Un particular podía acudir a él para que lo sacara de una cárcel del rey.
+No volvió atrás del todo. Confirmó el Privilegio General, y desde entonces el **Justicia** ganó autoridad. Un particular [[historia-aragon-antonio-perez|podía acudir a él]] para que lo sacara de una cárcel del rey.
 
 ### Lo que pasó en 1348
 

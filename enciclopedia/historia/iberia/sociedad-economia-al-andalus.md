@@ -9,7 +9,7 @@ orden: 58
 inicio: 711
 fin: 1031
 anclaMapa: 950
-relacionados: [historia-califato-cordoba, historia-emirato-cordoba, historia-cordoba-medina-azahara, historia-judios-mozarabes-al-andalus, historia-cultura-ciencia-al-andalus, historia-sociedad-economia-islam, historia-mundo-islamico-600-1000, historia-economia-hispania-romana, historia-hispania-visigoda-siglo-vi, humanidad-paleogenomica, historia-taifas, historia-granada-nazari]
+relacionados: [historia-califato-cordoba, historia-emirato-cordoba, historia-cordoba-medina-azahara, historia-judios-mozarabes-al-andalus, historia-cultura-ciencia-al-andalus, historia-sociedad-economia-islam, historia-mundo-islamico-600-1000, historia-economia-hispania-romana, historia-hispania-visigoda-siglo-vi, humanidad-paleogenomica, historia-taifas, historia-granada-nazari, historia-moriscos-1502-1614]
 fuentes:
   - titulo: Guichard, P. (1976; reed. 1995) · Al-Andalus. Estructura antropológica de una sociedad islámica en Occidente. Granada, Universidad de Granada
   - titulo: Manzano Moreno, E. (2006) · Conquistadores, emires y califas. Los omeyas y la formación de al-Andalus. Barcelona, Crítica
@@ -319,7 +319,7 @@ Desde 2019 se han secuenciado esqueletos de los siglos VIII al XII, y la genéti
 - **Segorbe**, siglo XI. Un hombre de talla notable, estudiado en **2021**, tenía los dos linajes, paterno y materno, del norte de África, y el resto del genoma era un mosaico de los dos continentes. Los autores lo explican por la mezcla de bereberes recién llegados con la población anterior.
 - **Valencia.** **Gonzalo Oteo-García** y su equipo analizaron en **2025** doce individuos de los siglos III al XVII. En los islámicos la ascendencia norteafricana ronda el **catorce a dieciocho** por ciento. En uno de los enterramientos musulmanes más antiguos de España, en **Vall d'Uixó**, fechado entre 706 y 888, llega al **treinta y uno**, y sus padres eran parientes cercanos.
 - **Ibiza**, conquistada en el 902. Trece individuos de un cementerio de los siglos X a XII, publicados en **2026**, forman un grupo muy variado. Dos tenían antepasados del **sur del Sahara**, uno de la zona del Chad y otro de Senegambia. La mezcla se dató hacia el siglo IX. Uno padecía **lepra**.
-- **Hoy.** **Clare Bycroft** comprobó en 2019 que en la población española actual queda entre cero y once por ciento, y que es mayor en **Galicia** y el oeste que en Granada. La paradoja se explica por la expulsión de los moriscos en 1609 y por las repoblaciones medievales, que barrieron de norte a sur.
+- **Hoy.** **Clare Bycroft** comprobó en 2019 que en la población española actual queda entre cero y once por ciento, y que es mayor en **Galicia** y el oeste que en Granada. La paradoja se explica por [[historia-moriscos-1502-1614|la expulsión de los moriscos]] en 1609 y por las repoblaciones medievales, que barrieron de norte a sur.
 
 :::nota Qué no dice
 El ADN no lleva religión ni lengua. No permite distinguir a un árabe de un sirio, a un muladí de un mozárabe ni a un esclavo de un comerciante. Las series son todavía de pocas decenas de personas, y casi todas proceden de Levante y las islas. Lo que confirman es una sociedad mezclada desde las primeras generaciones.

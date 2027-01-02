@@ -18,7 +18,7 @@ ficha:
   Colección mayor de pintura mural románica: Museu Nacional d'Art de Catalunya, Barcelona
   Panorama europeo: '[[historia-romanico-gotico|El románico y el gótico]]'
   Antecedente: '[[historia-sociedad-arte-reinos-cristianos|El arte de los reinos cristianos hasta 1035]]'
-relacionados: [historia-peninsula-iberica-1031-1450, historia-romanico-gotico, historia-sociedad-arte-reinos-cristianos, historia-camino-santiago, historia-mudejares, historia-alhambra, historia-corona-aragon-1276-1410, historia-corona-aragon-1410-1458, historia-castilla-leon-1157-1252, historia-castilla-1284-1454, historia-navarra-1035-1450, historia-portugal-1325-1450, historia-letras-arte-iberia-1450-1520]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-romanico-gotico, historia-sociedad-arte-reinos-cristianos, historia-camino-santiago, historia-mudejares, historia-alhambra, historia-corona-aragon-1276-1410, historia-corona-aragon-1410-1458, historia-castilla-leon-1157-1252, historia-castilla-1284-1454, historia-navarra-1035-1450, historia-portugal-1325-1450, historia-letras-arte-iberia-1450-1520, historia-arquitectura-escorial]
 fuentes:
   - titulo: Yarza Luaces, J. (1979) · Arte y arquitectura en España, 500–1250. Madrid, Cátedra
   - titulo: Castiñeiras, M. (2017) · Catalan Panel Painting Around 1200, the Eastern Mediterranean and Byzantium, en Romanesque and the Mediterranean. Londres, Routledge

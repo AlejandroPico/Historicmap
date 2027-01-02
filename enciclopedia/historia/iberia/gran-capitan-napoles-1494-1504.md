@@ -18,7 +18,7 @@ ficha:
   Garellano: 28 y 29 de diciembre de 1503
   Paz: tregua de Lyon, enero de 1504
   Nápoles: de Aragón y de España hasta 1707
-relacionados: [historia-peninsula-iberica-1450-1650, historia-reyes-catolicos, historia-corona-aragon-1458-1479, historia-guerra-granada-1482-1492, historia-juana-fernando-cisneros-1504-1518, historia-corona-aragon-1410-1458, historia-mediterraneo-otomano-1500-1574]
+relacionados: [historia-peninsula-iberica-1450-1650, historia-reyes-catolicos, historia-corona-aragon-1458-1479, historia-guerra-granada-1482-1492, historia-juana-fernando-cisneros-1504-1518, historia-corona-aragon-1410-1458, historia-mediterraneo-otomano-1500-1574, historia-tercios-ejercito, historia-guerras-carlos-v-1521-1559, historia-italia-espanola]
 fuentes:
   - titulo: Shaw, C. y Mallett, M. (2018) · The Italian Wars, 1494–1559. War, State and Society in Early Modern Europe. 2.ª ed. Londres, Routledge
     doi: 10.4324/9780429429354
@@ -62,7 +62,7 @@ En junio, en **Seminara**, el rey de Nápoles se empeñó en dar una batalla. Go
 Después hizo lo que sabía. No volvió a presentarse en campo abierto. Les quitaba el agua, los molinos, las mulas, les cogía un pueblo cada noche. En un año los encerró en **Atella** y se rindieron. Allí, parece, le empezaron a llamar **el Gran Capitán**. Lo primero que hizo fue repartir las ganancias. En **Ostia** echó a un corsario vizcaíno que tenía cerrado el Tíber, y entró en Roma con él atado a la cola. El papa Borgia se quejó de los Reyes Católicos, y Gonzalo le dijo delante de todos lo que se decía de su casa.
 
 :::curiosidad
-Cambió a los hombres de sitio. De cada doce, seis llevaban **pica**, como los suizos, para parar a los caballos. Cuatro, espada corta y rodela, para meterse por debajo de las picas del otro. Dos, **espingarda**. Juntó las compañías en **coronelías** de mil y pico, con un coronel, que es una palabra que empieza ahí. Les hizo andar al paso, obedecer un tambor, dormir en casas pagando y cobrar, aunque fuera tarde. En **1534** aquello se llamó **tercio**.
+Cambió a los hombres de sitio. De cada doce, seis llevaban **pica**, como los suizos, para parar a los caballos. Cuatro, espada corta y rodela, para meterse por debajo de las picas del otro. Dos, **espingarda**. Juntó las compañías en **coronelías** de mil y pico, con un coronel, que es una palabra que empieza ahí. Les hizo andar al paso, obedecer un tambor, dormir en casas pagando y cobrar, aunque fuera tarde. En **1534** aquello se llamó [[historia-tercios-ejercito|**tercio**]].
 :::
 
 ## Dos ladrones

@@ -19,7 +19,7 @@ ficha:
   Arquitectos: Juan Guas, Simón de Colonia, Enrique Egas
   Escultores: Gil de Siloé, Egas Cueman
   Pintores: Bartolomé Bermejo, Pedro Berruguete, Juan de Flandes
-relacionados: [historia-peninsula-iberica-1450-1650, historia-reyes-catolicos, historia-literatura-reinos-hispanicos, historia-arte-reinos-hispanicos, historia-enrique-iv-castilla, historia-corona-aragon-1458-1479, historia-juana-fernando-cisneros-1504-1518, historia-expulsion-judios-1492, historia-portugal-1495-1557]
+relacionados: [historia-peninsula-iberica-1450-1650, historia-reyes-catolicos, historia-literatura-reinos-hispanicos, historia-arte-reinos-hispanicos, historia-enrique-iv-castilla, historia-corona-aragon-1458-1479, historia-juana-fernando-cisneros-1504-1518, historia-expulsion-judios-1492, historia-portugal-1495-1557, historia-carlos-v, historia-letras-siglo-oro, historia-teatro-siglo-oro, historia-pintura-siglo-oro, historia-arquitectura-escorial, historia-musica-siglo-oro]
 fuentes:
   - titulo: Severin, D. S. (1989) · Tragicomedy and Novelistic Discourse in Celestina. Cambridge, Cambridge University Press
     doi: 10.1017/cbo9780511898013
@@ -67,7 +67,7 @@ Enseñaban también italianos. **Pedro Mártir de Anglería** dio clase en la co
 
 **Jorge Manrique** era un capitán de la familia que menos respetó a [[historia-enrique-iv-castilla|Enrique IV]]. Su padre, el maestre **Rodrigo**, se murió en **1476**, con setenta años, de un cáncer en la cara. Le escribió cuarenta **coplas**. Dicen que los ríos van al mar y que el rey don Juan dónde está, y las galas, y los caballos. Al final entra la Muerte en la habitación y le habla al viejo con mucho respeto, y él le contesta que bueno. No hay en ellas casi una palabra que no se use hoy. El hijo murió tres años después, delante de un castillo de Cuenca, de una lanzada. Le encontraron en la ropa, dicen, unos versos empezados.
 
-En **Valencia** el autor del ***Tirant lo Blanch***, **Joanot Martorell**, se había pasado la vida retando por carta a un primo que no se casaba con su hermana. Fue hasta Londres para que el rey les hiciera de juez. Empeñó el manuscrito por cien reales, y no lo pudo recuperar. Se imprimió en **1490**, muerto él. Es un libro de caballerías en el que los caballeros comen, duermen, tienen miedo, se mueren de una pulmonía y hacen testamento. Cervantes lo salvó del fuego por eso. Todos los demás leyeron el ***Amadís***, que es justo lo contrario, y un pedazo de América se llama **California** por una isla que sale en la continuación.
+En **Valencia** el autor del ***Tirant lo Blanch***, **Joanot Martorell**, se había pasado la vida retando por carta a un primo que no se casaba con su hermana. Fue hasta Londres para que el rey les hiciera de juez. Empeñó el manuscrito por cien reales, y no lo pudo recuperar. Se imprimió en **1490**, muerto él. Es un libro de caballerías en el que los caballeros comen, duermen, tienen miedo, se mueren de una pulmonía y hacen testamento. [[historia-cervantes|Cervantes]] lo salvó del fuego por eso. Todos los demás leyeron el ***Amadís***, que es justo lo contrario, y un pedazo de América se llama **California** por una isla que sale en la continuación.
 
 :::curiosidad
 ***La Celestina*** se imprimió hacia **1500**, sin nombre. En unos versos del principio, leyendo la primera letra de cada uno, pone que el bachiller **Fernando de Rojas** la acabó y que nació en La Puebla de Montalbán. Él contó que se había encontrado en Salamanca el primer acto, que era muy largo, sin autor, y que había hecho los otros quince en unas **vacaciones**. Debía de tener unos veinticinco años. Después añadió cinco más, porque el público quería que los enamorados durasen. No volvió a escribir nada. Fue abogado en Talavera, se compró una casa y unas colmenas, y en el testamento dejó a su mujer los libros en romance y al hijo los de leyes. De la comedia tenía un ejemplar.
@@ -148,6 +148,6 @@ En el atlas, [[@CASTILE 1492|Castilla]] y [[@ARAGON 1490|la Corona de Aragón]],
 
 ## Importancia
 
-Con las Coplas se puede todavía enterrar a alguien. Con *La Celestina* hay problemas, porque en los institutos no se sabe muy bien cómo explicarla. De las dos sale lo que después se llamó **Siglo de Oro**, el verso que parece que se habla y la gente de la calle en mitad de un libro.
+Con las Coplas se puede todavía enterrar a alguien. Con *La Celestina* hay problemas, porque en los institutos no se sabe muy bien cómo explicarla. De las dos sale lo que después se llamó [[historia-letras-siglo-oro|**Siglo de Oro**]], el verso que parece que se habla y la gente de la calle en mitad de un libro.
 
 Fue un momento abierto, con judíos hasta **1492**, moros que hacían los techos, flamencos, alemanes, italianos y una lengua que estaba cambiando de sonido. Medio siglo más tarde no dejaban salir a estudiar fuera ni traer libros, y los nietos de aquellos autores escondían el árbol de la familia.

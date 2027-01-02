@@ -19,7 +19,7 @@ ficha:
   Cortes: León, 1188, con ciudadanos; reunidas con las de Castilla desde comienzos del siglo XIV
   Antecedentes: '[[historia-reinos-cristianos-711-1035|Los reinos cristianos]]'
   Fuentes principales: fueros, crónica de la población de Ávila, Becerro de las behetrías (1352), cuadernos de Cortes
-relacionados: [historia-peninsula-iberica-1031-1450, historia-leon-castilla-1037-1157, historia-castilla-leon-1157-1252, historia-alfonso-x, historia-castilla-1284-1454, historia-aragon-barcelona-1035-1213, historia-portugal-1096-1325, historia-mudejares, historia-camino-santiago, historia-ordenes-militares, historia-reyes-catolicos, historia-peninsula-iberica-1450-1650]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-leon-castilla-1037-1157, historia-castilla-leon-1157-1252, historia-alfonso-x, historia-castilla-1284-1454, historia-aragon-barcelona-1035-1213, historia-portugal-1096-1325, historia-mudejares, historia-camino-santiago, historia-ordenes-militares, historia-reyes-catolicos, historia-peninsula-iberica-1450-1650, historia-comunidades-germanias, historia-economia-plata-castilla]
 fuentes:
   - titulo: Anónimo (h. 1190; trad. inglesa de J. F. Powers, 2000) · The Code of Cuenca. Municipal Law on the Twelfth-Century Castilian Frontier. Filadelfia, University of Pennsylvania Press
     doi: 10.9783/9781512806762
@@ -145,7 +145,7 @@ Se sembraba la mitad de la tierra y la otra mitad descansaba. Por cada grano se 
 
 ### Bajar y subir
 
-El **2 de septiembre de 1273**, en **Gualda**, **Alfonso X** tomó bajo su protección a *todos los pastores de los míos reinos*, que ya se reunían en asambleas llamadas *mestas*, quizá porque allí se devolvían a su dueño las reses *mezcladas*. El **Honrado Concejo de la Mesta** duró **quinientos sesenta y tres años**.
+El **2 de septiembre de 1273**, en **Gualda**, **Alfonso X** tomó bajo su protección a *todos los pastores de los míos reinos*, que ya se reunían en asambleas llamadas *mestas*, quizá porque allí se devolvían a su dueño las reses *mezcladas*. El **Honrado Concejo de la Mesta** duró [[historia-economia-plata-castilla|**quinientos sesenta y tres años**]].
 
 A mediados de septiembre se marcaba el ganado con almagre. El rebaño medio era de mil cabezas, con un pastor y cuatro mozos, cinco mastines y unas mulas con la sal, las redes y el caldero. Hacían veinte o treinta kilómetros al día donde no había pasto y seis donde lo había. La **cañada** leonesa, la segoviana y la soriana tenían noventa varas de ancho (setenta y cinco metros) al pasar entre campos cultivados. Fuera de eso cruzaban por donde querían. En **mayo** volvían, y las esquilaban por el camino, en un cobertizo donde antes las habían hecho sudar una noche apretadas para que la tijera corriera mejor.
 

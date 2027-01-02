@@ -18,7 +18,7 @@ ficha:
   Guerra Larga: 1593–1606
   Paz: Zsitvatorok, 11 de noviembre de 1606
   Reliquias en pie: baños de Buda, tumba de Gül Baba, mezquitas de Pécs, minarete de Eger
-relacionados: [historia-soliman, historia-otomanos-1451-1650, historia-otomanos-1566-1650, historia-hungria-1000-1450, historia-mehmed-ii, historia-valaquia-moldavia-1450-1601, historia-balcanes-1018-1459, historia-polonia-lituania, historia-ejercito-otomano-1451-1650, historia-gobierno-otomano-1451-1650]
+relacionados: [historia-soliman, historia-otomanos-1451-1650, historia-otomanos-1566-1650, historia-hungria-1000-1450, historia-mehmed-ii, historia-valaquia-moldavia-1450-1601, historia-balcanes-1018-1459, historia-polonia-lituania, historia-ejercito-otomano-1451-1650, historia-gobierno-otomano-1451-1650, historia-carlos-v]
 fuentes:
   - titulo: Pálffy, G. (2021) · Hungary between Two Empires 1526–1711. Bloomington, Indiana University Press
     doi: 10.2307/j.ctv21hrjwj
@@ -54,7 +54,7 @@ En **Buda** entraron sin pelear. Se llevaron en barcos los bronces, los cañones
 
 ## Dos reyes
 
-La reina viuda, **María**, era hermana de **Fernando de Habsburgo**. Había un tratado que le daba el reino. Media nobleza eligió a Zápolya, porque era húngaro, y la otra media, un mes más tarde, a Fernando, porque su hermano era Carlos V y podía defenderlos. Fernando lo echó. Zápolya, desde Polonia, le pidió ayuda al único que quedaba. Solimán le contestó que le regalaba el país que había ganado con la espada.
+La reina viuda, **María**, era hermana de **Fernando de Habsburgo**. Había un tratado que le daba el reino. Media nobleza eligió a Zápolya, porque era húngaro, y la otra media, un mes más tarde, a Fernando, porque su hermano era [[historia-carlos-v|Carlos V]] y podía defenderlos. Fernando lo echó. Zápolya, desde Polonia, le pidió ayuda al único que quedaba. Solimán le contestó que le regalaba el país que había ganado con la espada.
 
 En **1529** volvió, se lo entregó, y siguió hasta **Viena**. Había llovido todo el verano, y los cañones grandes se quedaron en el barro. Llegó el **27 de septiembre**, tardísimo. Dentro había diecisiete o veinte mil hombres, alemanes, bohemios y unos setecientos arcabuceros **españoles**, a las órdenes de un conde de setenta años, **Niklas Salm**, que miraba desde la torre de la catedral. Los otomanos cavaron minas. Unos desertores las señalaron, y en la ciudad ponían en los sótanos cubos con agua para ver si temblaba. Volaron trozos de la muralla y no pudieron pasar. El 14 de octubre empezó a **nevar**. Quemaron el campamento y se marcharon. Lo de que un panadero inventó entonces el cruasán es una leyenda de hace poco más de cien años, y se cuenta también de 1683.
 

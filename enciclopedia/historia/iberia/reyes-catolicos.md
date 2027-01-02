@@ -19,7 +19,7 @@ ficha:
   Cortes de Toledo: 1479–1480; devolución de unos 30 millones de maravedíes de renta al año
   Título de Católicos: Alejandro VI, 19 de diciembre de 1496
   Tumbas: Capilla Real de Granada
-relacionados: [historia-peninsula-iberica-1450-1650, historia-enrique-iv-castilla, historia-corona-aragon-1458-1479, historia-guerra-granada-1482-1492, historia-inquisicion-espanola, historia-expulsion-judios-1492, historia-gran-capitan-napoles-1494-1504, historia-canarias-conquista-1402-1496, historia-juana-fernando-cisneros-1504-1518, historia-letras-arte-iberia-1450-1520, historia-repoblacion-concejos-cortes]
+relacionados: [historia-peninsula-iberica-1450-1650, historia-enrique-iv-castilla, historia-corona-aragon-1458-1479, historia-guerra-granada-1482-1492, historia-inquisicion-espanola, historia-expulsion-judios-1492, historia-gran-capitan-napoles-1494-1504, historia-canarias-conquista-1402-1496, historia-juana-fernando-cisneros-1504-1518, historia-letras-arte-iberia-1450-1520, historia-repoblacion-concejos-cortes, historia-carlos-v, historia-consejos-hacienda-monarquia, historia-sociedad-siglo-oro]
 fuentes:
   - titulo: Edwards, J. (2014) · Ferdinand and Isabella. Profiles in Power. Londres, Routledge
     doi: 10.4324/9781315843964
@@ -99,7 +99,7 @@ En **1497** llegó Margarita. El príncipe **Juan**, el único chico, tenía die
 
 Quedaba la mayor, Isabel, reina de Portugal. Murió de parto en Zaragoza en agosto de **1498**, y el niño vivió. Se llamaba **Miguel**. Las Cortes de Portugal, las de Castilla y las de Aragón lo juraron, una detrás de otra. Lo criaba la abuela. Se murió en Granada en julio de **1500**, sin haber cumplido dos años.
 
-La siguiente era [[historia-juana-fernando-cisneros-1504-1518|Juana]], y estaba en Flandes. Había dado a luz en febrero a un niño al que pusieron Carlos.
+La siguiente era [[historia-juana-fernando-cisneros-1504-1518|Juana]], y estaba en Flandes. Había dado a luz en febrero a un niño al que pusieron [[historia-carlos-v|Carlos]].
 
 ## El testamento
 

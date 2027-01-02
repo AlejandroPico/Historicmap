@@ -270,7 +270,7 @@ Para la mayoría de los juristas, una versión en otra lengua deja de ser el Cor
 | **1143** | Latín | **Robert de Ketton**, por encargo de Pedro el Venerable; hecha en el valle del Ebro |
 | hacia 1210 | Latín | Marcos de Toledo, más literal |
 | 1456 | Castellano y latín | **Juan de Segovia** con el alfaquí **Isa de Yébir**, de Segovia; perdida casi por completo |
-| 1606 | Castellano | Copia morisca completa, hoy en Toledo |
+| 1606 | Castellano | [[historia-moriscos-1502-1614|Copia morisca]] completa, hoy en Toledo |
 | 1647 | Francés | André du Ryer |
 | 1734 | Inglés | George Sale |
 | 1953 | Español | **Juan Vernet**; nueva versión en 1963 |

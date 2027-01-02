@@ -117,7 +117,7 @@ Java, 1292; 20
 :::
 
 :::debate Cuánto creerse
-Cuatro mil cuatrocientos barcos son más de treinta veces la **Armada Invencible**. Los cronistas chinos contaban todo lo que flotaba, hasta las barcas para sacar agua, y los generales inflaban la nómina. En el fondo de Takashima, después de cuarenta años de buscar, hay tres pecios y varias decenas de anclas. **Randall Sasaki** cree que muchos eran barcos de río o de cabotaje, y que los clavos están puestos unos encima de otros porque las tablas venían de otros desguaces.
+Cuatro mil cuatrocientos barcos son más de treinta veces la [[historia-inglaterra-armada-1585-1604|**Armada Invencible**]]. Los cronistas chinos contaban todo lo que flotaba, hasta las barcas para sacar agua, y los generales inflaban la nómina. En el fondo de Takashima, después de cuarenta años de buscar, hay tres pecios y varias decenas de anclas. **Randall Sasaki** cree que muchos eran barcos de río o de cabotaje, y que los clavos están puestos unos encima de otros porque las tablas venían de otros desguaces.
 
 **Mechtild Mertz** y **Takao Itoh** han mirado al microscopio **606** maderas y publicado los resultados en **2026**. Hay cuarenta y seis especies. Mucho abeto de China, que no crece ni en Japón ni en Corea, y alcanforero, y algunas maderas del sudeste de Asia. La flota del sur era china, como decían los libros.
 :::

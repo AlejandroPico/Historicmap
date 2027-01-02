@@ -1,5 +1,22 @@
 # Historial de versiones
 
+## 0.131.0 · 2 de enero de 2027
+
+- Enciclopedia P17-B, 3.ª parte · De Felipe III a la crisis de 1640, y el Siglo de Oro: 16 páginas (≈ 32.600 palabras) y 129 imágenes. Con ella queda completa P17-B, la península ibérica de 1450 a 1650.
+  - Felipe III y el duque de Lerma; Felipe IV y Olivares; las guerras de 1621 a 1659, de Breda a la paz de los Pirineos.
+  - Cataluña, 1640–1652; Portugal con los Felipes y la Restauración (1581–1668); la Italia española, con Masaniello.
+  - Cervantes y el *Quijote*; las letras; el teatro; Velázquez; la pintura y la escultura; El Escorial y la arquitectura; la música.
+  - La mística, los herejes y la vida religiosa; la Escuela de Salamanca y la ciencia; la sociedad.
+- Enlaces a estas páginas desde 27 anteriores y desde la portada de Historia.
+
+## 0.130.0 · 2 de enero de 2027
+
+- Enciclopedia P17-B, 2.ª parte · La Monarquía de Carlos V y Felipe II, y la unión con Portugal: 12 páginas (≈ 25.200 palabras) y 89 imágenes.
+  - Carlos V; las Comunidades y las Germanías; las guerras con Francia (Pavía, el saco de Roma, San Quintín).
+  - Felipe II; los consejos, los virreyes y los banqueros; la plata y la economía de Castilla; los moriscos, de las conversiones a la expulsión; los tercios y el camino español.
+  - Los Países Bajos, de 1555 a la tregua de 1609; la Armada y la guerra con Inglaterra; Antonio Pérez y las Alteraciones de Aragón; Portugal, de don Sebastián a las Cortes de Tomar.
+- Enlaces a estas páginas desde 35 anteriores y desde la portada de Historia.
+
 ## 0.129.0 · 2 de enero de 2027
 
 - Enciclopedia P17-B, 1.ª parte · La península ibérica de 1450 a 1521, y Portugal hasta 1557: 14 páginas (≈ 28.000 palabras) y 87 imágenes.

@@ -17,7 +17,7 @@ ficha:
   Safed: 233 casas judías en 1525; 945 en 1567–1568
   Patriarcas: Constantinopla, Alejandría, Antioquía, Jerusalén; Peć, para los serbios, desde 1557; Moscú, reconocido en 1589
   Imprentas: hebrea, 1493 o 1504; armenia, 1567; griega, 1627
-relacionados: [historia-otomanos-1451-1650, historia-estambul-1453-1520, historia-bayaceto-ii-cem, historia-sefarad-1031-1450, historia-gobierno-otomano-1451-1650, historia-sociedad-otomana-1451-1650, historia-balcanes-1018-1459, historia-haren-otomano, historia-egipto-siria-otomanos-1517-1650, historia-mediterraneo-otomano-1500-1574, historia-expulsion-judios-1492, historia-portugal-1495-1557]
+relacionados: [historia-otomanos-1451-1650, historia-estambul-1453-1520, historia-bayaceto-ii-cem, historia-sefarad-1031-1450, historia-gobierno-otomano-1451-1650, historia-sociedad-otomana-1451-1650, historia-balcanes-1018-1459, historia-haren-otomano, historia-egipto-siria-otomanos-1517-1650, historia-mediterraneo-otomano-1500-1574, historia-expulsion-judios-1492, historia-portugal-1495-1557, historia-moriscos-1502-1614]
 fuentes:
   - titulo: Braude, B. (ed.) (2014) · Christians and Jews in the Ottoman Empire. The Abridged Edition. Boulder, Lynne Rienner
     doi: 10.1515/9781685850753

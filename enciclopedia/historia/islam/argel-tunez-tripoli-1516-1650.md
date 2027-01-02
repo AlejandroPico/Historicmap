@@ -18,7 +18,7 @@ ficha:
   Cautivos: tal vez 35.000 a la vez entre todas las ciudades, hacia 1580–1680; muy discutido
   Moriscos llegados a Túnez: entre 60.000 y 80.000, hacia 1609–1614
   Incursiones lejanas: Islandia, 1627; Baltimore, en Irlanda, 1631
-relacionados: [historia-otomanos-1451-1650, historia-mediterraneo-otomano-1500-1574, historia-gobierno-otomano-1451-1650, historia-ejercito-otomano-1451-1650, historia-otomanos-1566-1650, historia-hafsies-1229-1450, historia-ziyanidas-tremecen, historia-sociedad-otomana-1451-1650, historia-juana-fernando-cisneros-1504-1518, historia-guerra-granada-1482-1492]
+relacionados: [historia-otomanos-1451-1650, historia-mediterraneo-otomano-1500-1574, historia-gobierno-otomano-1451-1650, historia-ejercito-otomano-1451-1650, historia-otomanos-1566-1650, historia-hafsies-1229-1450, historia-ziyanidas-tremecen, historia-sociedad-otomana-1451-1650, historia-juana-fernando-cisneros-1504-1518, historia-guerra-granada-1482-1492, historia-moriscos-1502-1614, historia-portugal-1557-1581, historia-cervantes, historia-guerras-felipe-iv]
 fuentes:
   - titulo: Garcés, M. A. (ed.) (2011) · An Early Modern Dialogue with Islam. Antonio de Sosa’s Topography of Algiers (1612). Notre Dame, University of Notre Dame Press
     doi: 10.2307/j.ctv19m6423
@@ -60,7 +60,7 @@ En las montañas de la Cabilia había dos reyes, el de **Cuco** y el de **la Kal
 
 Un clérigo portugués, **Antonio de Sosa**, fue esclavo allí de **1577** a **1581**. Se pasó los años encerrado, leyendo y preguntando a todo el que entraba. El libro salió en **1612** con la firma de otro, un abad llamado Diego de Haedo. Cuenta las casas, más de doce mil, las fuentes, los baños, las mujeres que se pintan las manos, lo que se come en una boda, las maneras de castigar.
 
-La mitad de las casas, dice, son de **renegados**, y los hay de todas partes. Hace la lista, con moscovitas, griegos, calabreses, corsos, flamencos, ingleses, gallegos y hasta indios de México. De los treinta y cinco capitanes de galeota que había en **1581**, más de veinte habían nacido cristianos. Hasán Agá, el que resistió a Carlos V, era un pastor sardo. **Uluj Ali**, el que salvó sus galeras en Lepanto, iba para cura en Calabria. El pachá de Cervantes, **Hasán**, era un veneciano.
+La mitad de las casas, dice, son de **renegados**, y los hay de todas partes. Hace la lista, con moscovitas, griegos, calabreses, corsos, flamencos, ingleses, gallegos y hasta indios de México. De los treinta y cinco capitanes de galeota que había en **1581**, más de veinte habían nacido cristianos. Hasán Agá, el que resistió a Carlos V, era un pastor sardo. **Uluj Ali**, el que salvó sus galeras en Lepanto, iba para cura en Calabria. El pachá de [[historia-cervantes|Cervantes]], **Hasán**, era un veneciano.
 
 Se hacían musulmanes por dejar de remar, por dinero, por una mujer, por convicción, o de niños, sin que les preguntaran. Un campesino de Córcega en su pueblo no iba a ser nunca nada más. Aquí podía ser almirante.
 
@@ -114,7 +114,7 @@ En **Túnez** los soldados rasos se cansaron en **1591** y mataron a sus oficial
 
 ![Calle con una mezquita y un minarete de ocho lados con un balcón cubierto](medios/historia-p17a2/minarete-yusuf.jpg "El minarete de la mezquita de Yusuf Dey, en Túnez, de ocho lados. Foto: Wildtunis, CC BY-SA 4.0.")
 
-Entre **1609** y **1614** España echó a los **moriscos**, unas trescientas mil personas. En Tremecén y en Orán los robaron por el camino. Uthman les abrió la puerta, les quitó los impuestos tres años y les dio tierras en el valle del Meyerda. Fueron sesenta mil o más. Hicieron una veintena de pueblos, con plaza, calles rectas, teja y corridas de toros. Muchos no sabían árabe. Escribieron en español libros para aprender a ser musulmanes, con versos de Lope de Vega dentro. Pusieron en marcha la fábrica de la **chechía**, el gorro rojo de lana, que dio de comer a medio Túnez hasta el siglo XIX.
+Entre **1609** y **1614** España echó a los [[historia-moriscos-1502-1614|**moriscos**]], unas trescientas mil personas. En Tremecén y en Orán los robaron por el camino. Uthman les abrió la puerta, les quitó los impuestos tres años y les dio tierras en el valle del Meyerda. Fueron sesenta mil o más. Hicieron una veintena de pueblos, con plaza, calles rectas, teja y corridas de toros. Muchos no sabían árabe. Escribieron en español libros para aprender a ser musulmanes, con versos de Lope de Vega dentro. Pusieron en marcha la fábrica de la **chechía**, el gorro rojo de lana, que dio de comer a medio Túnez hasta el siglo XIX.
 
 El mejor de los pueblos es **Testour**. En la torre de la mezquita, que parece de Aragón, hay un reloj con los números puestos al revés.
 

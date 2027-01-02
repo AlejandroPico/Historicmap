@@ -18,7 +18,7 @@ ficha:
   Navarra: 1498
   Derogación: 1869 en la práctica; 1968 de forma expresa
   Ley de nacionalidad para sefardíes: 2015–2019
-relacionados: [historia-peninsula-iberica-1450-1650, historia-sefarad-1031-1450, historia-inquisicion-espanola, historia-reyes-catolicos, historia-minorias-otomanas-1453-1650, historia-portugal-1495-1557, historia-navarra-1450-1530, historia-portugal-1438-1495]
+relacionados: [historia-peninsula-iberica-1450-1650, historia-sefarad-1031-1450, historia-inquisicion-espanola, historia-reyes-catolicos, historia-minorias-otomanas-1453-1650, historia-portugal-1495-1557, historia-navarra-1450-1530, historia-portugal-1438-1495, historia-sociedad-siglo-oro, historia-salamanca-ciencia]
 fuentes:
   - titulo: Beinart, H. (2002) · The Expulsion of the Jews from Spain. Oxford, Littman Library of Jewish Civilization
     doi: 10.2307/j.ctv4rfr25

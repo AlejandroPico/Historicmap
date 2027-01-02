@@ -18,7 +18,7 @@ ficha:
   Ejecutados: unos 2.000 entre 1480 y 1530; de 3.000 a 5.000 en total, según las cuentas más aceptadas
   Procesos conservados, 1540–1700: unos 44.000–49.000, con menos de un 3,5 % de condenas a muerte
   Abolida: 15 de julio de 1834
-relacionados: [historia-peninsula-iberica-1450-1650, historia-reyes-catolicos, historia-expulsion-judios-1492, historia-sefarad-1031-1450, historia-guerra-granada-1482-1492, historia-juana-fernando-cisneros-1504-1518, historia-portugal-1495-1557]
+relacionados: [historia-peninsula-iberica-1450-1650, historia-reyes-catolicos, historia-expulsion-judios-1492, historia-sefarad-1031-1450, historia-guerra-granada-1482-1492, historia-juana-fernando-cisneros-1504-1518, historia-portugal-1495-1557, historia-moriscos-1502-1614, historia-felipe-ii, historia-aragon-antonio-perez, historia-religion-mistica, historia-italia-espanola, historia-sociedad-siglo-oro]
 fuentes:
   - titulo: Kamen, H. (2014) · The Spanish Inquisition. A Historical Revision. 4.ª ed. New Haven, Yale University Press
     doi: 10.12987/9780300182873
@@ -91,7 +91,7 @@ Hacia **1530** quedaban pocos judaizantes que encontrar. En Valladolid y en Sevi
 
 ![Gran cuadro de una plaza llena de gente, con gradas, tribunas y reos en el centro](medios/historia-p17b1/auto-madrid-rizi.jpg "El auto de fe de la plaza Mayor de Madrid, el 30 de junio de 1680, por Francisco Rizi. Duró catorce horas. Madrid, Museo del Prado. Imagen: dominio público.")
 
-En Aragón, en Valencia y en Granada lo que más hubo fueron **moriscos**. Con los libros había empezado en **1551** una lista de prohibidos. La de **1559** incluía a Erasmo, media docena de Biblias y un libro de rezos de fray Luis de Granada. El **Lazarillo** se pudo leer, pero sin dos capítulos. No se podía traer libros de fuera ni salir a estudiar. Los canónigos tachaban a mano las líneas, y todavía se leen si se mira a contraluz.
+En Aragón, en Valencia y en Granada lo que más hubo fueron [[historia-moriscos-1502-1614|**moriscos**]]. Con los libros había empezado en **1551** una lista de prohibidos. La de **1559** incluía a Erasmo, media docena de Biblias y un libro de rezos de fray Luis de Granada. El **Lazarillo** se pudo leer, pero sin dos capítulos. No se podía traer libros de fuera ni salir a estudiar. Los canónigos tachaban a mano las líneas, y todavía se leen si se mira a contraluz.
 
 La mayoría de los que pasaron por allí después de **1560** eran cristianos viejos, labradores y artesanos, que habían dicho algo. Que el infierno era para meter miedo. Que mejor casado bien que fraile malo. Que acostarse con una mujer pagándole no era pecado. También bígamos, que había muchos porque la gente se iba a las Indias, y curas que se propasaban en el confesonario.
 
@@ -137,7 +137,7 @@ Las últimas pruebas de este tipo se quitaron en **1865**.
 40.6560, -4.7000 | Ávila
 :::
 
-En el atlas, [[@ESP 1560|la Monarquía de Felipe II]]. En Nápoles, que era del mismo rey, se intentó poner dos veces y las dos hubo motín.
+En el atlas, [[@ESP 1560|la Monarquía de Felipe II]]. En [[historia-italia-espanola|Nápoles]], que era del mismo rey, se intentó poner dos veces y las dos hubo motín.
 
 ## Importancia
 

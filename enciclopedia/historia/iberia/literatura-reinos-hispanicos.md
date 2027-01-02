@@ -19,7 +19,7 @@ ficha:
   Prosa histórica: Estoria de España, cuatro grandes crónicas catalanas, Ayala, Fernão Lopes
   Antecedente: '[[historia-cultura-al-andalus-1031-1450|La cultura de al-Ándalus]]'
   Panorama europeo: '[[historia-literatura-medieval|La literatura medieval de Occidente]]'
-relacionados: [historia-peninsula-iberica-1031-1450, historia-literatura-medieval, historia-cid, historia-alfonso-x, historia-portugal-1096-1325, historia-portugal-1325-1450, historia-corona-aragon-1276-1410, historia-corona-aragon-1410-1458, historia-castilla-1284-1454, historia-sefarad-1031-1450, historia-mudejares, historia-universidades-escolastica, historia-camino-santiago, historia-letras-arte-iberia-1450-1520, historia-enrique-iv-castilla]
+relacionados: [historia-peninsula-iberica-1031-1450, historia-literatura-medieval, historia-cid, historia-alfonso-x, historia-portugal-1096-1325, historia-portugal-1325-1450, historia-corona-aragon-1276-1410, historia-corona-aragon-1410-1458, historia-castilla-1284-1454, historia-sefarad-1031-1450, historia-mudejares, historia-universidades-escolastica, historia-camino-santiago, historia-letras-arte-iberia-1450-1520, historia-enrique-iv-castilla, historia-letras-siglo-oro, historia-salamanca-ciencia]
 fuentes:
   - titulo: Deyermond, A. D. (1973) · Historia de la literatura española. 1. La Edad Media. Barcelona, Ariel
   - titulo: Riquer, M. de (1964) · Història de la literatura catalana. Barcelona, Ariel
@@ -111,7 +111,7 @@ Para **Félix Lecoy** (1938) era un clérigo que conocía a Ovidio y las comedia
 
 ### Estudios
 
-Los clérigos necesitaban dónde estudiar. **Palencia** (hacia 1212) duró poco. **Alfonso IX** de León abrió en **1218** el estudio de **Salamanca**, y su nieto, en **1254**, le puso sueldos fijos. Dos profesores de leyes, tres de cánones, dos de lógica, dos de gramática, dos de medicina, uno de música, un librero y un boticario. En el siglo XIV se fundaron los de **Lérida** (1300), **Perpiñán** y **Huesca**. El que quería ser alguien se marchaba a Bolonia, a Montpellier o a París, y el cardenal **Gil de Albornoz** pagó desde 1364 en Bolonia un colegio para españoles que sigue abierto ([[historia-universidades-escolastica|las universidades]]).
+Los clérigos necesitaban dónde estudiar. **Palencia** (hacia 1212) duró poco. **Alfonso IX** de León abrió en **1218** el estudio de [[historia-salamanca-ciencia|**Salamanca**]], y su nieto, en **1254**, le puso sueldos fijos. Dos profesores de leyes, tres de cánones, dos de lógica, dos de gramática, dos de medicina, uno de música, un librero y un boticario. En el siglo XIV se fundaron los de **Lérida** (1300), **Perpiñán** y **Huesca**. El que quería ser alguien se marchaba a Bolonia, a Montpellier o a París, y el cardenal **Gil de Albornoz** pagó desde 1364 en Bolonia un colegio para españoles que sigue abierto ([[historia-universidades-escolastica|las universidades]]).
 
 A los que no leían les quedaban los romances, las procesiones y los sermones. En **Montserrat**, hacia **1399**, los monjes copiaron diez canciones en latín, en catalán y en occitano, el ***Llibre Vermell***. *Porque los peregrinos, cuando velan en la iglesia, quieren cantar y bailar, y también de día en la plaza*, dice una nota, y convenía que tuvieran algo decente. Una es para saltar en corro. Otra se titula *A la muerte corremos*.
 

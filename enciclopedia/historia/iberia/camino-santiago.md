@@ -64,7 +64,7 @@ El evangelio dice que Herodes Agripa mandó matar a **Santiago**, hermano de Jua
 ![Relieve de plata con Cristo entre apóstoles](medios/historia-p16b2/sepulcro-santiago.jpg "La urna de plata de 1886 en la que se guardan los restos atribuidos a Santiago. Foto: Le Galicien, dominio público.")
 
 :::debate ¿Quién está enterrado allí?
-Debajo de la catedral hay un **mausoleo romano**, del siglo I o II, en medio de una necrópolis que se usó hasta la época sueva. Alguien importante, por tanto, tuvo allí una tumba. Los huesos se escondieron en 1589, cuando venía Drake, tan bien que se perdieron, y aparecieron en **1879**. **León XIII** los declaró auténticos.
+Debajo de la catedral hay un **mausoleo romano**, del siglo I o II, en medio de una necrópolis que se usó hasta la época sueva. Alguien importante, por tanto, tuvo allí una tumba. Los huesos se escondieron en 1589, [[historia-inglaterra-armada-1585-1604|cuando venía Drake]], tan bien que se perdieron, y aparecieron en **1879**. **León XIII** los declaró auténticos.
 
 Los historiadores se dividen más o menos entre los que callan y los que buscan un candidato. **Monseñor Duchesne** en 1900, y después **Unamuno** y **Sánchez-Albornoz**, sugirieron a **Prisciliano**, el obispo hereje de Galicia, decapitado en Tréveris en 385, cuyos discípulos trajeron el cuerpo a casa. No hay pruebas. El primer escéptico con cargo fue español. Al arzobispo de Toledo, **Jiménez de Rada**, se le atribuye haber dicho en Roma en 1215 que lo de la predicación en España se lo había oído contar de niño a unas monjas y a unas viudas piadosas. **Lutero**, en 1522, desaconsejó el viaje. No se sabe si lo que hay allí es Santiago, o un perro muerto, o un caballo.
 :::

@@ -19,7 +19,7 @@ ficha:
   Yacimiento: cerro de La Muela, Garray (Soria), 1.087 m de altitud
   Superficie de la ciudad: unas 8 ha
   Excavadores principales: Eduardo Saavedra (1853–1867), Adolf Schulten (1905–1912), Comisión de Excavaciones (1906–1923), Blas Taracena, Alfredo Jimeno (1993–2020), Raquel Liceras-Garrido (desde 2026)
-relacionados: [historia-conquista-romana-hispania, historia-viriato-lusitanos, historia-celtas-meseta, historia-destruccion-cartago, historia-ejercito-romano-republicano, historia-gracos, historia-sertorio, cultura-celtas-continentales]
+relacionados: [historia-conquista-romana-hispania, historia-viriato-lusitanos, historia-celtas-meseta, historia-destruccion-cartago, historia-ejercito-romano-republicano, historia-gracos, historia-sertorio, cultura-celtas-continentales, historia-cervantes]
 fuentes:
   - titulo: Apiano · Historia de Roma, Sobre Iberia 44–55 y 76–98
     url: https://www.livius.org/sources/content/appian/appian-the-spanish-wars/
@@ -270,9 +270,9 @@ La **necrópolis**, en la ladera sur, se localizó en 1993. Contiene más de cie
 
 ### Cervantes
 
-En los años ochenta del siglo XVI **Miguel de Cervantes** escribió una tragedia, ***El cerco de Numancia***, de las poquísimas que conservamos de su primer teatro. No tiene protagonista. Hablan los ciudadanos, el hambre, la enfermedad, el río **Duero** y **España**, que oye profetizar su grandeza bajo Felipe II. El último superviviente es un muchacho llamado **Bariato**, eco de Viriato, que se arroja de la torre con las llaves para privar a Escipión de la victoria. El vencedor ha de reconocer que ha triunfado un caído.
+En los años ochenta del siglo XVI [[historia-cervantes|**Miguel de Cervantes**]] escribió una tragedia, ***El cerco de Numancia***, de las poquísimas que conservamos de su primer teatro. No tiene protagonista. Hablan los ciudadanos, el hambre, la enfermedad, el río **Duero** y **España**, que oye profetizar su grandeza bajo Felipe II. El último superviviente es un muchacho llamado **Bariato**, eco de Viriato, que se arroja de la torre con las llaves para privar a Escipión de la victoria. El vencedor ha de reconocer que ha triunfado un caído.
 
-La pieza se ha leído de maneras opuestas. Para unos anuncia un imperio que hereda la virtud de sus mártires. Para otros sitúa a los españoles del tiempo en el papel de Escipión, con los flamencos, los moriscos de las Alpujarras o los araucanos en el de Numancia. Quedó manuscrita hasta 1784. Los románticos alemanes, Schlegel y Goethe entre ellos, la descubrieron con asombro. Se dice que se representó en Zaragoza en los sitios de 1808–1809. En 1937 **Rafael Alberti** la adaptó en un Madrid bombardeado, y el mismo año **Jean-Louis Barrault** la montó en París. El público no necesitaba explicaciones.
+La pieza se ha leído de maneras opuestas. Para unos anuncia un imperio que hereda la virtud de sus mártires. Para otros sitúa a los españoles del tiempo en el papel de Escipión, con los flamencos, [[historia-moriscos-1502-1614|los moriscos de las Alpujarras]] o los araucanos en el de Numancia. Quedó manuscrita hasta 1784. Los románticos alemanes, Schlegel y Goethe entre ellos, la descubrieron con asombro. Se dice que se representó en Zaragoza en los sitios de 1808–1809. En 1937 **Rafael Alberti** la adaptó en un Madrid bombardeado, y el mismo año **Jean-Louis Barrault** la montó en París. El público no necesitaba explicaciones.
 
 ### Pintores, soldados y políticos
 

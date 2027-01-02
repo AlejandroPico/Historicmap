@@ -19,7 +19,7 @@ ficha:
   Inglaterra: 1381 y 1450
   Cuántas: 1.112 movimientos en Italia, Francia y Flandes entre 1200 y 1425, según Samuel Cohn
   Impuesto como motivo: más después de 1350 que antes; el hambre, muy pocas veces
-relacionados: [historia-crisis-siglo-xiv, historia-despues-de-la-peste, historia-francia-valois-1328-1461, historia-borgona-flandes-1328-1467, historia-inglaterra-1216-1450, historia-florencia-republica, historia-campesinos-aldea-medieval, historia-ciudades-comercio-medieval, historia-corona-aragon-1410-1458, historia-navarra-1035-1450, historia-escandinavia-1000-1450]
+relacionados: [historia-crisis-siglo-xiv, historia-despues-de-la-peste, historia-francia-valois-1328-1461, historia-borgona-flandes-1328-1467, historia-inglaterra-1216-1450, historia-florencia-republica, historia-campesinos-aldea-medieval, historia-ciudades-comercio-medieval, historia-corona-aragon-1410-1458, historia-navarra-1035-1450, historia-escandinavia-1000-1450, historia-comunidades-germanias]
 fuentes:
   - titulo: Cohn, S. K. (2006) · Lust for Liberty. The Politics of Social Revolt in Medieval Europe, 1200–1425. Cambridge (Massachusetts), Harvard University Press
     doi: 10.4159/9780674029675

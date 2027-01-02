@@ -84,13 +84,15 @@ Encargo del propietario (7/11/2026): enciclopedia monumental, técnica, autocomp
 - [x] P16-I (0.126.0): panoramas de época y de siglo 1000–1450 (el XV, entero), 6 páginas. P16 cerrada con 224 páginas.
 - [x] P17-A, 1.ª parte (0.127.0): caída de Constantinopla e Imperio otomano 1451–1650, historia política, 14 páginas.
 - [x] P17-A, 2.ª parte (0.128.0): el Imperio otomano por dentro, 11 páginas. P17-A cerrada (25 páginas).
-- [x] P17-B, 1.ª parte (0.129.0): la península ibérica 1450–1521 y Portugal hasta 1557, 14 páginas. Siguiente: P17-B, 2.ª parte (Carlos V, Felipe II y la unión con Portugal).
+- [x] P17-B, 1.ª parte (0.129.0): la península ibérica 1450–1521 y Portugal hasta 1557, 14 páginas.
+- [x] P17-B, 2.ª parte (0.130.0): Carlos V, Felipe II y la unión con Portugal, 12 páginas.
+- [x] P17-B, 3.ª parte (0.131.0): de Felipe III a la crisis de 1640 y el Siglo de Oro, 16 páginas. Siguiente: P17-C (Colón, las exploraciones, la conquista de México y del Perú y el intercambio colombino).
 - [x] 0.91.0: estrellas en el globo en todas las épocas, superficie glacial del Pleistoceno y tierras emergidas por la bajada del mar.
 - [x] P10-G (29/11/2026): primeros metales, 6 páginas. P10-H en curso: 112 fichas de familias de culturas del mapa.
 - [x] P08 · «Tectónica de placas y cratones» rehecha con cortes interactivos (0.69.0).
 - [ ] P05–P25 y opcionales PX1/PX2 según el plan.
 
-Riesgo anotado: el sitio publicado ocupa ≈2,7 GB en 0.129.0 (1,3 GB son imágenes de la enciclopedia; límite recomendado de Pages: 1 GB). Si el despliegue vuelve a agotar el plazo, relanzar el trabajo; a medio plazo conviene sacar retratos/datos pesados de Pages.
+Riesgo anotado: el sitio publicado ocupa ≈2,8 GB en 0.131.0 (1,3 GB son imágenes de la enciclopedia; límite recomendado de Pages: 1 GB). Si el despliegue vuelve a agotar el plazo, relanzar el trabajo; a medio plazo conviene sacar retratos/datos pesados de Pages.
 
 Pendientes conocidos tras P01: el contenido heredado de Tierra/ conserva su redacción anterior hasta las fases P03–P10; las 177 unidades geológicas sin página propia muestran una ficha generada; las fichas del mapa aún no enlazan a las fichas de dirigentes (P02). En el entorno de trabajo, varias esperas de carga del globo agotan su tiempo también con 0.56.0; CI es la referencia.
 

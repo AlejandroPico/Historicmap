@@ -19,7 +19,7 @@ ficha:
   Inquisición: desde 1231–1233
   Final: atentado de Anagni, 7 de septiembre de 1303
   Fuentes principales: registros papales, cánones de 1215, Pedro de Vaux-de-Cernay, Canción de la cruzada, registros de Bernardo Gui y Jacques Fournier
-relacionados: [historia-reforma-gregoriana-investiduras, historia-avinon-cisma, historia-cruzadas, historia-cuarta-cruzada, historia-cruzadas-siglo-xiii, historia-ordenes-militares, historia-francia-capetos, historia-sacro-imperio-1024-1250, historia-inglaterra-1066-1216, historia-europa-occidental-1000-1450, historia-universidades-escolastica, historia-mujeres-medievales, historia-judios-europa-medieval, historia-aragon-barcelona-1035-1213, historia-portugal-1096-1325, historia-viajeros-paz-mongola, historia-inquisicion-espanola]
+relacionados: [historia-reforma-gregoriana-investiduras, historia-avinon-cisma, historia-cruzadas, historia-cuarta-cruzada, historia-cruzadas-siglo-xiii, historia-ordenes-militares, historia-francia-capetos, historia-sacro-imperio-1024-1250, historia-inglaterra-1066-1216, historia-europa-occidental-1000-1450, historia-universidades-escolastica, historia-mujeres-medievales, historia-judios-europa-medieval, historia-aragon-barcelona-1035-1213, historia-portugal-1096-1325, historia-viajeros-paz-mongola, historia-inquisicion-espanola, historia-guerras-carlos-v-1521-1559]
 fuentes:
   - titulo: Registros de Inocencio III (1198–1216)
   - titulo: Cánones del concilio IV de Letrán (1215)

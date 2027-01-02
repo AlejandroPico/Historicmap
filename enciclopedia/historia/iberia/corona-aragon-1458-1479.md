@@ -18,7 +18,7 @@ ficha:
   Rosellón y Cerdaña: ocupados por Francia, 1463–1493
   Segunda guerra remensa: 1484–1485
   Sentencia de Guadalupe: 21 de abril de 1486; fin de los seis malos usos, a diez sueldos cada uno, sesenta por masía
-relacionados: [historia-peninsula-iberica-1450-1650, historia-corona-aragon-1410-1458, historia-navarra-1450-1530, historia-enrique-iv-castilla, historia-reyes-catolicos, historia-letras-arte-iberia-1450-1520, historia-gran-capitan-napoles-1494-1504]
+relacionados: [historia-peninsula-iberica-1450-1650, historia-corona-aragon-1410-1458, historia-navarra-1450-1530, historia-enrique-iv-castilla, historia-reyes-catolicos, historia-letras-arte-iberia-1450-1520, historia-gran-capitan-napoles-1494-1504, historia-aragon-antonio-perez, historia-comunidades-germanias, historia-cataluna-1640-1652]
 fuentes:
   - titulo: Ryder, A. (2007) · The Wreck of Catalonia. Civil War in the Fifteenth Century. Oxford, Oxford University Press
     doi: 10.1093/acprof:oso/9780199207367.001.0001

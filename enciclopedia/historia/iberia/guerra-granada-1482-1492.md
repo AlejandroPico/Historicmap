@@ -18,7 +18,7 @@ ficha:
   Ejército: hasta 10.000 jinetes y 50.000 peones; unas 200 piezas de artillería
   Coste: unos mil millones de maravedíes para la Corona
   Conversión forzosa: Granada, 1499–1501; toda Castilla, febrero de 1502
-relacionados: [historia-granada-nazari, historia-alhambra, historia-reyes-catolicos, historia-peninsula-iberica-1450-1650, historia-mudejares, historia-juana-fernando-cisneros-1504-1518, historia-expulsion-judios-1492, historia-gran-capitan-napoles-1494-1504, historia-argel-tunez-tripoli-1516-1650]
+relacionados: [historia-granada-nazari, historia-alhambra, historia-reyes-catolicos, historia-peninsula-iberica-1450-1650, historia-mudejares, historia-juana-fernando-cisneros-1504-1518, historia-expulsion-judios-1492, historia-gran-capitan-napoles-1494-1504, historia-argel-tunez-tripoli-1516-1650, historia-moriscos-1502-1614]
 fuentes:
   - titulo: Ladero Quesada, M. Á. (1987) · Castilla y la conquista del reino de Granada. 2.ª ed. Granada, Diputación Provincial
   - titulo: Harvey, L. P. (1990) · Islamic Spain, 1250 to 1500. Chicago, University of Chicago Press
@@ -156,4 +156,4 @@ En el atlas, [[@GRANADA-EMIRATE 1480|Granada en 1480]] y [[@CASTILE 1493|Castill
 
 En **Granada** se celebra el 2 de enero. Sale el pendón al balcón del ayuntamiento y una parte de la gente aplaude y otra silba.
 
-El ejército que se hizo allí, peones con picas y espingardas, artilleros, intendencia, oficiales que se conocían, desembarcó tres años después en Calabria. La costumbre de repartir la tierra ganada, fundar una ciudad en cuadrícula y bautizar deprisa cruzó el océano. Y los que se quedaron, bautizados a la fuerza, volvieron a levantarse en **1568**, y a los nietos los echaron en **1609**.
+El ejército que se hizo allí, peones con picas y espingardas, artilleros, intendencia, oficiales que se conocían, desembarcó tres años después en Calabria. La costumbre de repartir la tierra ganada, fundar una ciudad en cuadrícula y bautizar deprisa cruzó el océano. Y los que se quedaron, bautizados a la fuerza, [[historia-moriscos-1502-1614|volvieron a levantarse]] en **1568**, y a los nietos los echaron en **1609**.

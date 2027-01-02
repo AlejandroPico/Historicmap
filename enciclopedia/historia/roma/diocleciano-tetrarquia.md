@@ -321,4 +321,4 @@ El siglo XX proyectó sobre él sus obsesiones. Se escribió de un Estado totali
 
 Diocleciano pertenecía a la clase de reformadores que creen restaurar. Quiso recuperar la disciplina, la moneda y los dioses antiguos. De sus tres propósitos, el último resultó un desastre, el segundo se quedó a medias y el primero dio al Imperio otro siglo de vida en Occidente y más de mil años en Oriente.
 
-La abdicación fue quizá lo más difícil de imitar. Carlos V se la ganó mil doscientos cincuenta años después, y se hizo un palacio junto a un monasterio. Muchos lectores han envidiado las coles. Pocos recuerdan que las cultivó mientras los suyos se mataban y que ni siquiera pudo salvar a su hija.
+La abdicación fue quizá lo más difícil de imitar. [[historia-carlos-v|Carlos V]] se la ganó mil doscientos cincuenta años después, y se hizo un palacio junto a un monasterio. Muchos lectores han envidiado las coles. Pocos recuerdan que las cultivó mientras los suyos se mataban y que ni siquiera pudo salvar a su hija.

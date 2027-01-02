@@ -215,7 +215,7 @@ En Barcelona, hacia 1018, un judío llamado **Bonnom** empezó a copiar los dina
 
 Los tratados de agricultura, las norias y los nombres de las acequias son de esta época o de la anterior. Los impuestos legales eran un diezmo de la cosecha y, para judíos y cristianos, la capitación. Encima cayeron otros, sobre las casas, las colmenas, el vino, los mercados, por cabeza y por mes. **Ibn Hazm** los enumeró y los llamó por su nombre, robo. Las tierras de los que no podían pagar las cogían los soldados o los visires.
 
-En **Segorbe**, en el valle del Palancia, se enterró en el siglo XI un hombre de cerca de un metro noventa, del que ya se habló en [[historia-sociedad-economia-al-andalus|sociedad y economía]]. Por las dos líneas, la paterna y la materna, venía del norte de África, y los isótopos de sus huesos indican que se había criado allí mismo. Un estudio de **2025**, con más esqueletos del Levante, muestra que aquella mezcla seguía en la región seis siglos más tarde, en vísperas de la expulsión de los moriscos.
+En **Segorbe**, en el valle del Palancia, se enterró en el siglo XI un hombre de cerca de un metro noventa, del que ya se habló en [[historia-sociedad-economia-al-andalus|sociedad y economía]]. Por las dos líneas, la paterna y la materna, venía del norte de África, y los isótopos de sus huesos indican que se había criado allí mismo. Un estudio de **2025**, con más esqueletos del Levante, muestra que aquella mezcla seguía en la región seis siglos más tarde, en vísperas de [[historia-moriscos-1502-1614|la expulsión de los moriscos]].
 
 ### Soldados
 

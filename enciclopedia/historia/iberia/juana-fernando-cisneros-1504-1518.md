@@ -20,7 +20,7 @@ ficha:
   Biblia Políglota: 1514–1517; seis tomos, 600 ejemplares
   Muere Fernando: Madrigalejo, 23 de enero de 1516
   Llega Carlos: Villaviciosa, septiembre de 1517
-relacionados: [historia-peninsula-iberica-1450-1650, historia-reyes-catolicos, historia-navarra-1450-1530, historia-gran-capitan-napoles-1494-1504, historia-guerra-granada-1482-1492, historia-inquisicion-espanola, historia-letras-arte-iberia-1450-1520, historia-argel-tunez-tripoli-1516-1650]
+relacionados: [historia-peninsula-iberica-1450-1650, historia-reyes-catolicos, historia-navarra-1450-1530, historia-gran-capitan-napoles-1494-1504, historia-guerra-granada-1482-1492, historia-inquisicion-espanola, historia-letras-arte-iberia-1450-1520, historia-argel-tunez-tripoli-1516-1650, historia-carlos-v, historia-comunidades-germanias, historia-salamanca-ciencia]
 fuentes:
   - titulo: Aram, B. (2005) · Juana the Mad. Sovereignty and Dynasty in Renaissance Europe. Baltimore, Johns Hopkins University Press
   - titulo: Fleming, G. B. (2018) · Juana I. Legitimacy and Conflict in Sixteenth-Century Castile. Cham, Palgrave Macmillan
@@ -39,7 +39,7 @@ El muerto había dejado escrito que lo enterraran en Granada, y Granada está al
 ![Dos vidrieras, una mujer de pelo largo y un hombre rubio, con mantos](medios/historia-p17b1/juana-felipe-vidriera.jpg "Juana y Felipe, en unas vidrieras de Brujas. Londres, Victoria and Albert Museum. Imagen: dominio público.")
 
 :::clave
-Al morir [[historia-reyes-catolicos|Isabel]] en **1504**, la corona de Castilla fue para **Juana**, que vivía en Flandes, casada con **Felipe** de Habsburgo. Su padre y su marido se pelearon por gobernar en su nombre. Felipe ganó y murió a los pocos meses. **Fernando** volvió en **1507** y la encerró en **Tordesillas**. A su muerte, en **1516**, gobernó el cardenal **Cisneros** hasta que llegó de Flandes el hijo de Juana, **Carlos**. Ella fue reina cincuenta años y no reinó ninguno.
+Al morir [[historia-reyes-catolicos|Isabel]] en **1504**, la corona de Castilla fue para **Juana**, que vivía en Flandes, casada con **Felipe** de Habsburgo. Su padre y su marido se pelearon por gobernar en su nombre. Felipe ganó y murió a los pocos meses. **Fernando** volvió en **1507** y la encerró en **Tordesillas**. A su muerte, en **1516**, gobernó el cardenal **Cisneros** hasta que llegó de Flandes el hijo de Juana, [[historia-carlos-v|**Carlos**]]. Ella fue reina cincuenta años y no reinó ninguno.
 :::
 
 ## La archiduquesa
